@@ -1,0 +1,209 @@
+{
+  "category_scores": {
+    "lighting": 35,
+    "pets": 91,
+    "kitchen": 68,
+    "office": 68,
+    "phone": 6,
+    "storage": 6,
+    "beauty": 12,
+    "eco": 68,
+    "crafts": 100,
+    "garden": 12,
+    "car": 56,
+    "home decor": 33,
+    "seasonal": 33,
+    "cleaning": 12,
+    "bedding": 12,
+    "travel": 6,
+    "sports": 6
+  },
+  "category_evidence": {
+    "lighting": [
+      "light",
+      "lamp",
+      "led"
+    ],
+    "pets": [
+      "toy",
+      "cat",
+      "pet",
+      "collar"
+    ],
+    "kitchen": [
+      "gadget",
+      "cup"
+    ],
+    "office": [
+      "pen",
+      "office"
+    ],
+    "phone": [
+      "phone"
+    ],
+    "storage": [
+      "box"
+    ],
+    "beauty": [
+      "makeup",
+      "hair"
+    ],
+    "eco": [
+      "eco"
+    ],
+    "crafts": [
+      "craft",
+      "art"
+    ],
+    "garden": [
+      "outdoor",
+      "garden"
+    ],
+    "car": [
+      "car"
+    ],
+    "home decor": [
+      "decor",
+      "candle"
+    ],
+    "seasonal": [
+      "christmas",
+      "gift",
+      "halloween"
+    ],
+    "cleaning": [
+      "cleaning",
+      "mop"
+    ],
+    "bedding": [
+      "throw",
+      "blanket"
+    ],
+    "travel": [
+      "travel"
+    ],
+    "sports": [
+      "sport"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "lighting": 1,
+      "pets": 1,
+      "kitchen": 1,
+      "office": 1,
+      "phone": 1,
+      "storage": 1,
+      "beauty": 1,
+      "eco": 1
+    },
+    "dealabs": {
+      "pets": 3,
+      "crafts": 3,
+      "office": 2,
+      "kitchen": 1
+    },
+    "temu": {
+      "garden": 1,
+      "car": 2,
+      "pets": 3,
+      "kitchen": 1,
+      "crafts": 3,
+      "home decor": 1,
+      "eco": 1
+    },
+    "etsy": {
+      "office": 1,
+      "pets": 2,
+      "crafts": 2,
+      "home decor": 1,
+      "eco": 1,
+      "car": 1,
+      "seasonal": 1
+    },
+    "youtube": {
+      "kitchen": 2,
+      "eco": 1,
+      "cleaning": 1,
+      "pets": 1,
+      "crafts": 1,
+      "bedding": 2,
+      "beauty": 1,
+      "home decor": 1,
+      "seasonal": 1
+    },
+    "google_trends": {
+      "cleaning": 1,
+      "car": 2,
+      "office": 1,
+      "crafts": 3,
+      "travel": 1,
+      "eco": 2,
+      "seasonal": 1
+    },
+    "reddit": {
+      "kitchen": 3,
+      "car": 1,
+      "office": 2,
+      "crafts": 3,
+      "eco": 2,
+      "pets": 1
+    },
+    "market_intel": {
+      "kitchen": 1,
+      "office": 2,
+      "pets": 2,
+      "sports": 1,
+      "crafts": 2,
+      "garden": 1,
+      "car": 1,
+      "lighting": 4,
+      "eco": 1
+    }
+  },
+  "cross_validated": {
+    "pets": 7,
+    "kitchen": 6,
+    "office": 6,
+    "eco": 7,
+    "crafts": 7,
+    "car": 5,
+    "home decor": 3,
+    "seasonal": 3
+  },
+  "demand_keywords": [
+    "accessoire d",
+    "acheter toutes les cat",
+    "amazon en",
+    "amazon trendy must have fall",
+    "amazon va concurrencer temu",
+    "are these",
+    "autumn clothes sold on",
+    "avec des v",
+    "best selling items",
+    "bijoux et",
+    "bon plan",
+    "bons plans",
+    "bons plans en",
+    "code promo",
+    "collections automne",
+    "comment vendre sur",
+    "conseils frugaux sur",
+    "consumer trends in e",
+    "dopamine decor accessories",
+    "déco extérieur automne",
+    "french country autumn cottage",
+    "gift ideas trending now",
+    "handmade decor items",
+    "handmade products for home decor",
+    "jardinage en",
+    "la consommation des m",
+    "le top des produits",
+    "les articles les plus populaires",
+    "les meilleures ventes",
+    "les voil"
+  ],
+  "season": "autumn",
+  "total_queries": 24,
+  "total_results_chars": 78727
+}

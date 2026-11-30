@@ -1,0 +1,321 @@
+{
+  "scan_date": "2026-11-30",
+  "scan_time": "09:00",
+  "scan_ts": "2026-11-30_0900",
+  "stats": {
+    "total_scanned": 16,
+    "passed": 0,
+    "sources": [
+      "amazon",
+      "amazon_de",
+      "keyword",
+      "tiktok"
+    ]
+  },
+  "products": [
+    {
+      "asin": "B0GRK9KZ2P",
+      "name": "Oura Ring 5 Smart Ring - Gold - Gr. 8 - Schlaf & Fitness-Tracker | Größe mit Größenset prüfen| Weltweit kompaktester Sma",
+      "price": 335.29,
+      "reviews": 2765,
+      "rating": 4.5,
+      "rank": 1,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2765 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0GRK9KZ2P",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/612D0Ayd+1L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08Z8C9D42",
+      "name": "Sigg - Edelstahl Trinkflasche - Shield ONE - Einwandig & federleicht - Für kohlensäurehaltige Getränke geeignet - Auslau",
+      "price": 13.95,
+      "reviews": 3963,
+      "rating": 4.0,
+      "rank": 2,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3963 Bewertungen, 4.0★",
+      "amazon_url": "https://www.amazon.de/dp/B08Z8C9D42",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61i58vgeXvL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B078XXP3RH",
+      "name": "Amazon Basics Neopren Hanteln Gewichte, Hantelset, 2er-Set, 1–5kg, Sechseckig, für Krafttraining und Fitnesskurse",
+      "price": 8.38,
+      "reviews": 32910,
+      "rating": 4.8,
+      "rank": 3,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "32910 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B078XXP3RH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81NlaW85aBL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07KH5YC1T",
+      "name": "ATNKE LED Beleuchtete Mütze,Wiederaufladbare USB Laufmütze mit Licht Extrem Heller 4 LED Lampe Winter Warme Stirnlampe f",
+      "price": 9.5,
+      "reviews": 17121,
+      "rating": 4.6,
+      "rank": 4,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "17121 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B07KH5YC1T",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61FVnIjKaHL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B01F2OGJQM",
+      "name": "Fitgriff® Zughilfen (gepolstert) für Krafttraining, Bodybuilding, Fitness - Kreuzheben Gurte - Lifting Straps - für Frau",
+      "price": 7.13,
+      "reviews": 24149,
+      "rating": 4.6,
+      "rank": 5,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "24149 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B01F2OGJQM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81ZDizb0wEL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B09S5SZBY5",
+      "name": "Reusch Torwarthandschuhe Kinder | sicherer Grip & stabile Passform | für Training & Spiel, für Kunstrasen, Naturrasen & ",
+      "price": 15.12,
+      "reviews": 2731,
+      "rating": 4.4,
+      "rank": 6,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2731 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B09S5SZBY5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81jmQI+unML._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0B9443SWF",
+      "name": "Fit-Flip Mikrofaser Handtuch schnelltrocknend für Fitness, Sport & Sauna",
+      "price": 14.92,
+      "reviews": 32433,
+      "rating": 4.6,
+      "rank": 7,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "32433 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0B9443SWF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71PBYgXx6bL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FN8TLQHH",
+      "name": "air up Trinkflasche Twist Pro Lavender (600 ml) für Schule, Sport, Gym | inkl. 5 zuckerfreien Duft-Pods & Strohhalm | Wa",
+      "price": 8795.0,
+      "reviews": 2025,
+      "rating": 4.2,
+      "rank": 8,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2025 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0FN8TLQHH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51HryKPVPYL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07113WZ15",
+      "name": "Fit-Flip Fitness Handtuch aus Mikrofaser kompakt und schnelltrocknend | mit Magnet und Reißverschluss Tasche, Fitnesshan",
+      "price": 15.59,
+      "reviews": 4385,
+      "rating": 4.4,
+      "rank": 9,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4385 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B07113WZ15",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/714DapP0gFL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FLQDCR7X",
+      "name": "Wahoo Fitness KICKR CORE 2 Indoor Fahrradtrainer mit ZWIFT COG und Click - Orange Zahnrad 3. Generation",
+      "price": 336.13,
+      "reviews": 594,
+      "rating": 4.6,
+      "rank": 10,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "594 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0FLQDCR7X",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51LVUzR-SZL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FS785WWX",
+      "name": "FISCHER Fahrrad Beleuchtung-Set Square, 90 Lumen, 40/20 Lux, Front- und Rückleuchte, Fahrradlicht mit USB-Ladefunktion, ",
+      "price": 10.7,
+      "reviews": 451,
+      "rating": 4.4,
+      "rank": 11,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "451 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0FS785WWX",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/715rckiOpQL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H8Q4NC8J",
+      "name": "Laufband für Zuhause Walking Pad Klappbar - Home Schreibtisch Laufpad Faltbares Foldable Treadmill Leise Klappbares Lauf",
+      "price": 67.22,
+      "reviews": 73,
+      "rating": 4.3,
+      "rank": 1,
+      "category": "Sports",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "73 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0H8Q4NC8J",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/613LIjupHgL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H5HLSNLH",
+      "name": "Handwärmer Elektrisch 2er-Set, Taschenwärmer Wiederverwendbar | 1s Schnellheizung, 3 Stufen, 11h Wärme, 4000mAh Ultradün",
+      "price": 14.99,
+      "reviews": 121,
+      "rating": 4.6,
+      "rank": 2,
+      "category": "Sports",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "121 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0H5HLSNLH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61LYupvy68L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H93Y497R",
+      "name": "Garmin CIRQA Smart Band, Fitnesstracker ohne Display, L/XL, Schwarz | ohne Abo, bis zu 10 Tage Akkulaufzeit, 80+ Sportpr",
+      "price": 147.05,
+      "reviews": 366,
+      "rating": 4.1,
+      "rank": 3,
+      "category": "Sports",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "366 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0H93Y497R",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81ESAFsgNbL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GVGFHK7K",
+      "name": "AXV Vibrationsplatte Vibration Plate Rüttelplatte Sport für Zuhause | Vibrationsplatte Testsieger 200W Kraftvolle 120 St",
+      "price": 57.97,
+      "reviews": 15692,
+      "rating": 4.5,
+      "rank": 4,
+      "category": "Sports",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "15692 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0GVGFHK7K",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71tUDzXtmAL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H7WHTMCP",
+      "name": "Walking Pad, 12 HIIT Programes Laufband für Zuhause mit 9% Steigung | Leises Laufband 1-10KM/H 2.5HP Bürstenloser Motor,",
+      "price": 25999.0,
+      "reviews": 173,
+      "rating": 4.7,
+      "rank": 5,
+      "category": "Sports",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "173 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0H7WHTMCP",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61-4fwbZMxL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    }
+  ]
+}
