@@ -1,0 +1,833 @@
+{
+  "scan_date": "2026-12-01",
+  "scan_time": "09:00",
+  "scan_ts": "2026-12-01_0900",
+  "stats": {
+    "total_scanned": 129,
+    "passed_filter": 4,
+    "rejected": 125,
+    "channels": {
+      "multi_source": 4,
+      "keyword_search": 4
+    },
+    "detail_reject": {},
+    "theme_trimmed": [],
+    "trend_categories": {
+      "crafts": 100,
+      "eco": 80,
+      "car": 68,
+      "office": 68,
+      "pets": 62,
+      "lighting": 56
+    },
+    "supply_demand": {
+      "office": {
+        "ratio": 5.6,
+        "demand": 68,
+        "supply": 187101,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "kitchen": {
+        "ratio": 4.1,
+        "demand": 50,
+        "supply": 217318,
+        "label": "💧 浅蓝海",
+        "level": "light_blue"
+      },
+      "sports": {
+        "ratio": 0.5,
+        "demand": 6,
+        "supply": 124178,
+        "label": "🔴 红海",
+        "level": "red_ocean"
+      },
+      "car": {
+        "ratio": 0,
+        "demand": 68,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "beauty": {
+        "ratio": 0,
+        "demand": 24,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "crafts": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "eco": {
+        "ratio": 0,
+        "demand": 80,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "seasonal": {
+        "ratio": 0,
+        "demand": 44,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      }
+    },
+    "divergences": {
+      "lighting": {
+        "current_heat": 35,
+        "previous_heat": 70,
+        "heat_change_pct": -50.0,
+        "direction": "falling",
+        "dates": [
+          "2026-11-28_1530",
+          "2026-11-30_0900"
+        ]
+      },
+      "pets": {
+        "current_heat": 91,
+        "previous_heat": 95,
+        "heat_change_pct": -4.2,
+        "direction": "stable",
+        "dates": [
+          "2026-11-28_1530",
+          "2026-11-30_0900"
+        ]
+      },
+      "kitchen": {
+        "current_heat": 68,
+        "previous_heat": 35,
+        "heat_change_pct": 94.3,
+        "direction": "rising",
+        "dates": [
+          "2026-11-28_1530",
+          "2026-11-30_0900"
+        ]
+      },
+      "office": {
+        "current_heat": 68,
+        "previous_heat": 50,
+        "heat_change_pct": 36.0,
+        "direction": "rising",
+        "dates": [
+          "2026-11-28_1530",
+          "2026-11-30_0900"
+        ]
+      },
+      "phone": {
+        "current_heat": 6,
+        "previous_heat": 40,
+        "heat_change_pct": -85.0,
+        "direction": "falling",
+        "dates": [
+          "2026-11-28_1530",
+          "2026-11-30_0900"
+        ]
+      },
+      "storage": {
+        "current_heat": 6,
+        "previous_heat": 5,
+        "heat_change_pct": 20.0,
+        "direction": "stable",
+        "dates": [
+          "2026-11-28_1530",
+          "2026-11-30_0900"
+        ]
+      },
+      "beauty": {
+        "current_heat": 12,
+        "previous_heat": 30,
+        "heat_change_pct": -60.0,
+        "direction": "falling",
+        "dates": [
+          "2026-11-28_1530",
+          "2026-11-30_0900"
+        ]
+      },
+      "eco": {
+        "current_heat": 68,
+        "previous_heat": 80,
+        "heat_change_pct": -15.0,
+        "direction": "stable",
+        "dates": [
+          "2026-11-28_1530",
+          "2026-11-30_0900"
+        ]
+      },
+      "crafts": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-11-28_1530",
+          "2026-11-30_0900"
+        ]
+      },
+      "garden": {
+        "current_heat": 12,
+        "previous_heat": 15,
+        "heat_change_pct": -20.0,
+        "direction": "stable",
+        "dates": [
+          "2026-11-28_1530",
+          "2026-11-30_0900"
+        ]
+      },
+      "car": {
+        "current_heat": 56,
+        "previous_heat": 55,
+        "heat_change_pct": 1.8,
+        "direction": "stable",
+        "dates": [
+          "2026-11-28_1530",
+          "2026-11-30_0900"
+        ]
+      },
+      "home decor": {
+        "current_heat": 33,
+        "previous_heat": 50,
+        "heat_change_pct": -34.0,
+        "direction": "falling",
+        "dates": [
+          "2026-11-28_1530",
+          "2026-11-30_0900"
+        ]
+      },
+      "seasonal": {
+        "current_heat": 33,
+        "previous_heat": 30,
+        "heat_change_pct": 10.0,
+        "direction": "stable",
+        "dates": [
+          "2026-11-28_1530",
+          "2026-11-30_0900"
+        ]
+      },
+      "cleaning": {
+        "current_heat": 12,
+        "previous_heat": 10,
+        "heat_change_pct": 20.0,
+        "direction": "stable",
+        "dates": [
+          "2026-11-28_1530",
+          "2026-11-30_0900"
+        ]
+      },
+      "travel": {
+        "current_heat": 6,
+        "previous_heat": 5,
+        "heat_change_pct": 20.0,
+        "direction": "stable",
+        "dates": [
+          "2026-11-28_1530",
+          "2026-11-30_0900"
+        ]
+      },
+      "sports": {
+        "current_heat": 6,
+        "previous_heat": 5,
+        "heat_change_pct": 20.0,
+        "direction": "stable",
+        "dates": [
+          "2026-11-28_1530",
+          "2026-11-30_0900"
+        ]
+      }
+    },
+    "gap_opportunities": 8
+  },
+  "products": [
+    {
+      "asin": "B0H1G92Q9C",
+      "name": "BOBPPOP 5 Stück Bunte Künstliche Federboas mit 5 Paar Herz-Sonnenbrillen, Flauschige Party Accessoires für Damen für Kar",
+      "price": 13.44,
+      "reviews": 5,
+      "rating": 4.6,
+      "rank": 22,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "5 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0H1G92Q9C",
+      "image_url": "https://m.media-amazon.com/images/I/81p1JK1FAQL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "federboa karneval",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.307,
+      "net_profit": 4.12,
+      "cost_breakdown": {
+        "vat": 2.69,
+        "commission": 2.02,
+        "fba": 2.2,
+        "ads": 1.34,
+        "returns": 0.27,
+        "sourcing": 0.8,
+        "total_cost": 9.32
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 48,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(crafts)": 23,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "📈 排名上升": 10,
+        "⚠️ 未验证": -8
+      },
+      "stars": 2,
+      "is_new": false,
+      "first_seen": "2026-11-26",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0H154XPJW",
+      "name": "Federboa‑Sonnenbrille Set, 5 Stk, rahmenlos, Geburtstag‑ & Partydekoration | bunte Farben: Grün, Weiß, Pink, Rosa, Blau,",
+      "price": 10.92,
+      "reviews": 4,
+      "rating": 4.1,
+      "rank": 43,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "4 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0H154XPJW",
+      "image_url": "https://m.media-amazon.com/images/I/61fGWe0CETL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "federboa karneval",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.255,
+      "net_profit": 2.79,
+      "cost_breakdown": {
+        "vat": 2.18,
+        "commission": 1.64,
+        "fba": 2.2,
+        "ads": 1.09,
+        "returns": 0.22,
+        "sourcing": 0.8,
+        "total_cost": 8.13
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 16,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(crafts)": 23,
+        "⏳ 评论偏少": -8,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-01",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0DLKML597",
+      "name": "Dmnnlp Feder Manschetten, Federn Bunt Manschetten, Karneval Regenbogen Kostüm Accessoires, Bunte Federstulpen für Karnev",
+      "price": 9.24,
+      "reviews": 12,
+      "rating": 4.2,
+      "rank": 17,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "12 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0DLKML597",
+      "image_url": "https://m.media-amazon.com/images/I/71PFVSG20DL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "federboa karneval",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.205,
+      "net_profit": 1.9,
+      "cost_breakdown": {
+        "vat": 1.85,
+        "commission": 1.39,
+        "fba": 2.2,
+        "ads": 0.92,
+        "returns": 0.18,
+        "sourcing": 0.8,
+        "total_cost": 7.34
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 10,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "📈 趋势(office)": 8,
+        "🌊 蓝海": 15,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-11-26",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0GJSPR3XX",
+      "name": "LEIIERUY Rosenrot Damen Kostüm Set – 2m Federboa & Kunststoff Brille – Party Zubehör für Karneval, Hochzeit, Cosplay & F",
+      "price": 9.58,
+      "reviews": 4,
+      "rating": 3.8,
+      "rank": 30,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "4 Bewertungen, 3.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0GJSPR3XX",
+      "image_url": "https://m.media-amazon.com/images/I/71UtpIc6JOL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "federboa karneval",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.217,
+      "net_profit": 2.08,
+      "cost_breakdown": {
+        "vat": 1.92,
+        "commission": 1.44,
+        "fba": 2.2,
+        "ads": 0.96,
+        "returns": 0.19,
+        "sourcing": 0.8,
+        "total_cost": 7.5
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "_degraded": true,
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 2,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(crafts)": 23,
+        "⏳ 评论偏少": -8,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-11-26",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "keyword": "crafts",
+      "category": "crafts",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "art"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "art supplies",
+        "paint set",
+        "drawing kit"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=art+supplies",
+      "url_google": "https://trends.google.com/trends/explore?q=art+supplies&geo=GB"
+    },
+    {
+      "keyword": "eco",
+      "category": "eco",
+      "heat": 80,
+      "score": 71,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "eco"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "eco products",
+        "reusable bag",
+        "bamboo products"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 80,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=eco+products",
+      "url_google": "https://trends.google.com/trends/explore?q=eco+products&geo=GB"
+    },
+    {
+      "keyword": "car",
+      "category": "car",
+      "heat": 68,
+      "score": 67,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "car"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "car accessories",
+        "car organizer",
+        "car phone holder"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 68,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=car+accessories",
+      "url_google": "https://trends.google.com/trends/explore?q=car+accessories&geo=GB"
+    },
+    {
+      "keyword": "pets",
+      "category": "pets",
+      "heat": 62,
+      "score": 65,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "collar",
+        "pet",
+        "cat"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "dog collar",
+        "cat collar",
+        "pet collar",
+        "pet grooming",
+        "pet bed",
+        "pet feeder",
+        "cat toy",
+        "cat bed"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 62,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=dog+collar",
+      "url_google": "https://trends.google.com/trends/explore?q=dog+collar&geo=GB"
+    },
+    {
+      "keyword": "lighting",
+      "category": "lighting",
+      "heat": 56,
+      "score": 63,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "led",
+        "lamp",
+        "light"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "LED bulb",
+        "LED light",
+        "LED panel",
+        "desk lamp",
+        "night light",
+        "table lamp",
+        "fairy lights",
+        "string lights"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 56,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=LED+bulb",
+      "url_google": "https://trends.google.com/trends/explore?q=LED+bulb&geo=GB"
+    },
+    {
+      "keyword": "home decor",
+      "category": "home decor",
+      "heat": 50,
+      "score": 61,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "decor",
+        "frame"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "home decor",
+        "room decor",
+        "table decor",
+        "photo frame",
+        "picture frame",
+        "wall frame"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 50,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=home+decor",
+      "url_google": "https://trends.google.com/trends/explore?q=home+decor&geo=GB"
+    },
+    {
+      "keyword": "seasonal",
+      "category": "seasonal",
+      "heat": 44,
+      "score": 59,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "gift"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "gift ideas",
+        "gift set",
+        "gift box"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 44,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=gift+ideas",
+      "url_google": "https://trends.google.com/trends/explore?q=gift+ideas&geo=GB"
+    },
+    {
+      "keyword": "kitchen",
+      "category": "kitchen",
+      "heat": 50,
+      "score": 31,
+      "gap_level": "weak",
+      "amazon_count": 6,
+      "amazon_reviews": 217318,
+      "evidence": [
+        "gadget",
+        "kitchen"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "gadget",
+        "kitchen"
+      ],
+      "sd_info": {
+        "ratio": 4.1,
+        "demand": 50,
+        "supply": 217318,
+        "label": "💧 浅蓝海",
+        "level": "light_blue"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=gadget",
+      "url_google": "https://trends.google.com/trends/explore?q=gadget&geo=GB"
+    }
+  ],
+  "trend_summary": {
+    "top_categories": [
+      [
+        "crafts",
+        100
+      ],
+      [
+        "eco",
+        80
+      ],
+      [
+        "car",
+        68
+      ],
+      [
+        "office",
+        68
+      ],
+      [
+        "pets",
+        62
+      ],
+      [
+        "lighting",
+        56
+      ]
+    ],
+    "cross_validated": [
+      "car",
+      "office",
+      "crafts",
+      "eco",
+      "seasonal",
+      "kitchen",
+      "cleaning",
+      "lighting",
+      "pets",
+      "home decor",
+      "garden"
+    ],
+    "demand_keywords": [
+      "accessoire d",
+      "amazon",
+      "amazon contre",
+      "amazon haul",
+      "amazon lance sa propre variante",
+      "amazon se diversifie dans le",
+      "amazon veut",
+      "are these",
+      "best selling items",
+      "best selling trends"
+    ],
+    "season": "winter",
+    "sources_scanned": [
+      "tiktok",
+      "dealabs",
+      "temu",
+      "etsy",
+      "youtube",
+      "google_trends",
+      "reddit",
+      "market_intel"
+    ]
+  }
+}

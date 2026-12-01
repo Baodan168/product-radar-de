@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "asin": "B0H1G92Q9C",
+    "domain": "de",
+    "bsr_rank": null,
+    "bsr_category": null,
+    "bsr_sub_rank": null,
+    "bsr_sub_category": null,
+    "reviews": null,
+    "rating": null,
+    "image_url": "https://m.media-amazon.com/images/I/41NO+qnp3kL._AC_SR38,50_.jpg",
+    "title": "5 Stück Bunte Künstliche Federboas mit 5 Paar Herz-Sonnenbrillen, Flauschige Party Accessoires für Damen für Karneval, Junggesellenabschied, Hochzeit & Geburtstag (2m)",
+    "price": null,
+    "scraped_at": "2026-12-01T09:04:18.024580"
+  },
+  {
+    "asin": "B0H154XPJW",
+    "domain": "de",
+    "bsr_rank": null,
+    "bsr_category": null,
+    "bsr_sub_rank": null,
+    "bsr_sub_category": null,
+    "reviews": null,
+    "rating": null,
+    "image_url": "https://m.media-amazon.com/images/I/41DKXOScvLL._AC_US40_.jpg",
+    "title": "Federboa‑Sonnenbrille Set, 5 Stk, rahmenlos, Geburtstag‑ & Partydekoration",
+    "price": 10.59,
+    "scraped_at": "2026-12-01T09:04:18.024731"
+  },
+  {
+    "asin": "B0DLKML597",
+    "domain": "de",
+    "bsr_rank": null,
+    "bsr_category": null,
+    "bsr_sub_rank": null,
+    "bsr_sub_category": null,
+    "reviews": null,
+    "rating": null,
+    "image_url": "https://m.media-amazon.com/images/I/41MpP8NcW-L._AC_SR38,50_.jpg",
+    "title": "Feder Manschetten, Federn Bunt Manschetten, Karneval Regenbogen Kostüm Accessoires, Bunte Federstulpen für Karneval Halloween Cosplay Party Kostüm Accessoire",
+    "price": null,
+    "scraped_at": "2026-12-01T09:04:18.024811"
+  },
+  {
+    "asin": "B0GJSPR3XX",
+    "domain": "de",
+    "bsr_rank": null,
+    "bsr_category": null,
+    "bsr_sub_rank": null,
+    "bsr_sub_category": null,
+    "reviews": null,
+    "rating": null,
+    "image_url": "https://m.media-amazon.com/images/I/41nhxemQr5L._AC_SR38,50_.jpg",
+    "title": "Rosenrot Damen Kostüm Set – 2m Federboa & Kunststoff Brille – Party Zubehör für Karneval, Hochzeit, Cosplay & Festival",
+    "price": null,
+    "scraped_at": "2026-12-01T09:04:25.791976"
+  }
+]
