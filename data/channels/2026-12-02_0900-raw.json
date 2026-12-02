@@ -1,0 +1,2612 @@
+{
+  "scan_date": "2026-12-02",
+  "scan_time": "09:00",
+  "scan_ts": "2026-12-02_0900",
+  "stats": {
+    "total_scanned": 129,
+    "passed": 0,
+    "sources": [
+      "amazon",
+      "amazon_de",
+      "keyword",
+      "tiktok"
+    ]
+  },
+  "products": [
+    {
+      "asin": "B08Z8C9D42",
+      "name": "Sigg - Edelstahl Trinkflasche - Shield ONE - Einwandig & federleicht - Für kohlensäurehaltige Getränke geeignet - Auslau",
+      "price": 120.55,
+      "reviews": 3969,
+      "rating": 4.0,
+      "rank": 1,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3969 Bewertungen, 4.0★",
+      "amazon_url": "https://www.amazon.de/dp/B08Z8C9D42",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61i58vgeXvL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GRK9KZ2P",
+      "name": "Oura Ring 5 Smart Ring - Gold - Gr. 8 - Schlaf & Fitness-Tracker | Größe mit Größenset prüfen| Weltweit kompaktester Sma",
+      "price": 2442.27,
+      "reviews": 2778,
+      "rating": 4.5,
+      "rank": 2,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2778 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0GRK9KZ2P",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/612D0Ayd+1L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07KH5YC1T",
+      "name": "ATNKE LED Beleuchtete Mütze,Wiederaufladbare USB Laufmütze mit Licht Extrem Heller 4 LED Lampe Winter Warme Stirnlampe f",
+      "price": 85.66,
+      "reviews": 17129,
+      "rating": 4.6,
+      "rank": 3,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "17129 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B07KH5YC1T",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61FVnIjKaHL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B01F2OGJQM",
+      "name": "Fitgriff® Zughilfen (gepolstert) für Krafttraining, Bodybuilding, Fitness - Kreuzheben Gurte - Lifting Straps - für Frau",
+      "price": 61.11,
+      "reviews": 24169,
+      "rating": 4.6,
+      "rank": 4,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "24169 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B01F2OGJQM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81ZDizb0wEL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07113WZ15",
+      "name": "Fit-Flip Fitness Handtuch aus Mikrofaser kompakt und schnelltrocknend | mit Magnet und Reißverschluss Tasche, Fitnesshan",
+      "price": 140.73,
+      "reviews": 4390,
+      "rating": 4.5,
+      "rank": 5,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4390 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B07113WZ15",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/714DapP0gFL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FS785WWX",
+      "name": "FISCHER Fahrrad Beleuchtung-Set Square, 90 Lumen, 40/20 Lux, Front- und Rückleuchte, Fahrradlicht mit USB-Ladefunktion, ",
+      "price": 11647.0,
+      "reviews": 460,
+      "rating": 4.4,
+      "rank": 6,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "460 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0FS785WWX",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/715rckiOpQL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CGRRXL17",
+      "name": "ALPIDEX Yoga Matte 183x60x0,8cm Fitnessmatte Gymnastikmatte | Rutschfest, Yogamatte, Sportmatte, Turnmatte, Trainingsmat",
+      "price": 12376.0,
+      "reviews": 1624,
+      "rating": 4.5,
+      "rank": 7,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1624 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0CGRRXL17",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61uSf02AtuL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B078XXP3RH",
+      "name": "Amazon Basics Neopren Hanteln Gewichte, Hantelset, 2er-Set, 1–5kg, Sechseckig, für Krafttraining und Fitnesskurse",
+      "price": 64.25,
+      "reviews": 32972,
+      "rating": 4.8,
+      "rank": 8,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "32972 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B078XXP3RH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81NlaW85aBL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FTFRQ236",
+      "name": "Reusch Torwarthandschuhe Kinder | sicherer Grip & stabile Passform | für Training & Spiel, für Kunstrasen, Naturrasen & ",
+      "price": 110.13,
+      "reviews": 2733,
+      "rating": 4.4,
+      "rank": 9,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2733 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0FTFRQ236",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81ep1Fm5JUL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0B945VBJJ",
+      "name": "Fit-Flip Mikrofaser Handtuch schnelltrocknend für Fitness, Sport & Sauna",
+      "price": 104.02,
+      "reviews": 32444,
+      "rating": 4.6,
+      "rank": 10,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "32444 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0B945VBJJ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71PBYgXx6bL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FN8TLQHH",
+      "name": "air up Trinkflasche Twist Pro Lavender (600 ml) für Schule, Sport, Gym | inkl. 5 zuckerfreien Duft-Pods & Strohhalm | Wa",
+      "price": 64063.0,
+      "reviews": 2033,
+      "rating": 4.2,
+      "rank": 11,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2033 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0FN8TLQHH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51HryKPVPYL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0BCQNN2LG",
+      "name": "LYVANAS Eiskratzer Auto TESTSIEGER 2026* - Ergonomisch, schnell & stark | Profi Scheibenkratzer - Effizienter & sicherer",
+      "price": 9462.0,
+      "reviews": 6969,
+      "rating": 4.4,
+      "rank": 1,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "6969 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0BCQNN2LG",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71Aa5tTlg4L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08JKHDR2Y",
+      "name": "NIGRIN Scheiben Frostschutz Fertigmix ENERGIZER | 5 Liter | wirksam bis -18°C | Reinigungszusatz für Autoscheiben und Sc",
+      "price": 6468.0,
+      "reviews": 2736,
+      "rating": 4.6,
+      "rank": 2,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2736 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B08JKHDR2Y",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71RlQSOZz0L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0C813PVBZ",
+      "name": "Castrol Edge 5W-30 LL Motoröl, 5 Liter",
+      "price": 50952.0,
+      "reviews": 18426,
+      "rating": 4.8,
+      "rank": 3,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "18426 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0C813PVBZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81HwaxSMtaL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GSRZT2TY",
+      "name": "OOONO P-DISC NO4 – Elektronische Parkscheibe im kompakten Design mit automatischer Zeiteinstellung, Hochkontrast-Display",
+      "price": 25458.0,
+      "reviews": 1242,
+      "rating": 4.6,
+      "rank": 4,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1242 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0GSRZT2TY",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61vZTP09qhL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CD7PRLM6",
+      "name": "LYVANAS Eiskratzer Auto mit Besen TESTSIEGER 2026* - schnell & stark | Ergonomischer Profi Schneebesen Auto - Langlebige",
+      "price": 11647.0,
+      "reviews": 2446,
+      "rating": 4.3,
+      "rank": 5,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2446 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0CD7PRLM6",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71JcBqF4b6L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00DEID79G",
+      "name": "CTEK MXS 5.0 Batterieladegerät 12V, 5A, Auto & Motorrad mit AGM-Modus | Temperaturkompensation, Rekonditionierungs- & AG",
+      "price": 49284.0,
+      "reviews": 39260,
+      "rating": 4.8,
+      "rank": 6,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "39260 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B00DEID79G",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81aqUf5Ns3L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08144X7H6",
+      "name": "SONAX FelgenBeast (1 Liter) Felgenreiniger | Felgenreiniger für alle polierten, verchromten und matten Stahl- & Leichtme",
+      "price": 6519.0,
+      "reviews": 13272,
+      "rating": 4.7,
+      "rank": 7,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "13272 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B08144X7H6",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61dCEohScAL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B09GVNLD83",
+      "name": "OOONO P-DISC NO1 - Elektronische Parkscheibe mit Zulassung fürs Auto - Automatische Digitale Parkscheibe Elektrisch mit ",
+      "price": 16717.0,
+      "reviews": 29068,
+      "rating": 4.5,
+      "rank": 8,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "29068 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B09GVNLD83",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81EZlfOjqHL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0F98R4MY5",
+      "name": "Miracase Handyhalterung Auto [Stabilere Doppelhaken] für Lüftung Universale | Halterung für Navigationsgeräte，360 Grad V",
+      "price": 73.42,
+      "reviews": 23630,
+      "rating": 4.6,
+      "rank": 9,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "23630 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0F98R4MY5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81qH3MI2q6L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CS3B7MD8",
+      "name": "AstroAI Kabellose Elektrische Luftpumpe, Tragbare Akku Fahrradpumpe | mit alle ventile LED-Licht, Wiederaufladbare Reife",
+      "price": 22573.0,
+      "reviews": 20701,
+      "rating": 4.5,
+      "rank": 10,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "20701 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0CS3B7MD8",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/716H7mjw+1L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0BCQ8VYCS",
+      "name": "LYVANAS Eiskratzer Auto mit Handschuh TESTSIEGER 2026* mit 100% Komfort | “Eismonster” Profi Scheibenkratzer Auto trifft",
+      "price": 10919.0,
+      "reviews": 1983,
+      "rating": 4.4,
+      "rank": 11,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1983 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0BCQ8VYCS",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71sh2tZ1O-L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00FZWPO5Y",
+      "name": "Bosch Aerotwin A 863 S Front-Scheibenwischer - 2 Wischblätter | Set mit 2 Ersatz-Scheibenwischern und vormontiertem Adap",
+      "price": 11560.0,
+      "reviews": 26275,
+      "rating": 4.7,
+      "rank": 12,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "26275 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B00FZWPO5Y",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51rGGbKbejL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B01N7RVVEE",
+      "name": "Pingi Luftentfeuchter Auto - Auto Entfeuchter Beutel, Wiederverwendbar | Nimmt Feuchtigkeit & Kondenswasser auf, gegen b",
+      "price": 140.73,
+      "reviews": 34469,
+      "rating": 4.3,
+      "rank": 13,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "34469 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B01N7RVVEE",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/816XDRTNEsL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B077RQ6WKQ",
+      "name": "Tevlaphee Frontscheibenabdeckung, Windschutzscheibenabdeckung, Autoscheibenabdeckung, Scheibenabdeckung Auto Frontscheib",
+      "price": 20388.0,
+      "reviews": 10563,
+      "rating": 4.5,
+      "rank": 14,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "10563 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B077RQ6WKQ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71n3D5vEyZL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0F9W71RQQ",
+      "name": "Lyiazsoy Handstaubsauger Akku ,Mini Kabellos auto staubsauger stark 27000Pa | Aufladbar Tragbar Leicht Auto Staubsaug St",
+      "price": 31751.0,
+      "reviews": 2271,
+      "rating": 4.3,
+      "rank": 15,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2271 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0F9W71RQQ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71f9ErI1--L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00S9NX2PK",
+      "name": "ROBBYROB Enteiserspray 500 ml Klarblick – Scheibenenteiser fürs Auto | Löst Eis & Reif schnell ohne Kratzen – für Windsc",
+      "price": 7255.0,
+      "reviews": 180,
+      "rating": 4.3,
+      "rank": 16,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "180 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B00S9NX2PK",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71or+foZPeL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B01MTNYWUR",
+      "name": "Eiskratzer Auto [2 Stück] - Messing - TESTSIEGER 2024* Scheibenkratzer Auto | schnell, mühelos & schonend - Murska - eff",
+      "price": 12376.0,
+      "reviews": 6154,
+      "rating": 4.5,
+      "rank": 17,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "6154 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B01MTNYWUR",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71BYrV9wtkL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0BN48F6LP",
+      "name": "HELDENWERK® Erste Hilfe Set Auto Norm 2026 DIN 13164:2022 StVZO konform | Verbandskasten Auto europaweit nutzbar, Nach n",
+      "price": 103.87,
+      "reviews": 5228,
+      "rating": 4.7,
+      "rank": 18,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "5228 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0BN48F6LP",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61FF8YuOckL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B002NF2S6E",
+      "name": "Nigrin 73803 Anti-Beschlag-Schwamm, für Auto Innenscheiben, beseitigt Kondenswasser-Beschläge, verhindert erneutes Besch",
+      "price": 15.01,
+      "reviews": 2455,
+      "rating": 4.3,
+      "rank": 19,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2455 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B002NF2S6E",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51p428KejcL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0D845VTG7",
+      "name": "OSRAM Cool Blue Intense H7, Auto/LKW, +100% More Brightness, up to 5,000K, Halogen Headlight Lamp, LED Look (2 Lamps)",
+      "price": 7452.0,
+      "reviews": 3400,
+      "rating": 4.3,
+      "rank": 20,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3400 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0D845VTG7",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71rhOVkGCBL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07D4TBKRZ",
+      "name": "MjAMjAM - Premium Nassfutter für Katzen - Quetschie - saftiges Huhn an leckeren Möhrchen, 12er Pack (12 x 125 g), getrei",
+      "price": 10919.0,
+      "reviews": 4035,
+      "rating": 4.5,
+      "rank": 1,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4035 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B07D4TBKRZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/718vQVfnFUL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07CPK4T22",
+      "name": "Biokat's Diamond Care Fresh Katzenstreu mit Babypuder-Duft - Feine Klumpstreu aus Bentonit mit Aktivkohle und Aloe Vera ",
+      "price": 70.36,
+      "reviews": 26892,
+      "rating": 4.5,
+      "rank": 2,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "26892 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B07CPK4T22",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61JZ0-J35cL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B01J57509O",
+      "name": "animonda Carny Adult Katzenfutter nass Kräftige Variation (12 x 400g) | getreidefreies Katzennassfutter ohne Zucker, für",
+      "price": 12740.0,
+      "reviews": 4843,
+      "rating": 4.4,
+      "rank": 3,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4843 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B01J57509O",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81orE2t7nGL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0B6GKHS2S",
+      "name": "Ring Innenkamera (Indoor Camera 2. Gen.) | 1080p-HD-Video, Privatsphäre-Sichtschutz, WLAN, ideal für Haustiere, Mini Sic",
+      "price": 36413.0,
+      "reviews": 4243,
+      "rating": 4.5,
+      "rank": 4,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4243 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0B6GKHS2S",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51N-W3kyGpL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0DFCQ682Y",
+      "name": "Vitakraft Adventskalender 2026, Hundeleckerli, Vorweihnachtszeit (1x 244g) | 24 abwechslungsreiche herzhafte, fleischige",
+      "price": 6548.0,
+      "reviews": 1060,
+      "rating": 4.7,
+      "rank": 5,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1060 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0DFCQ682Y",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/91MZ4zj9LgL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07VS1HWQG",
+      "name": "Savlot Hundejacke Winterweste Jacken Hundemantel Hundepullover Haustier Skifahren Kostüm Ärmellose Baumwolle Gepolsterte",
+      "price": 185.74,
+      "reviews": 9190,
+      "rating": 4.5,
+      "rank": 6,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "9190 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B07VS1HWQG",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61EpZQml4rL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CP2G2SZ5",
+      "name": "SHEBA Adult Sauce Collection Mix Katzennassfutter in Sauce Schale 32 x 85g | 100% Qualität, Huhn, Ente, Lachs, Thunfisch",
+      "price": 9032.0,
+      "reviews": 1970,
+      "rating": 4.7,
+      "rank": 7,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1970 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0CP2G2SZ5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71avbjmhLTL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B077GPYZYL",
+      "name": "SHEBA Adult Katzennassfutter Geflügel in Sauce 40 x 85g (40er-Pack) | Katzenfutter als vollwertiges Alleinfuttermittel m",
+      "price": 10919.0,
+      "reviews": 3664,
+      "rating": 4.7,
+      "rank": 8,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3664 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B077GPYZYL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71j-SX5ONnL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08HP7BH9B",
+      "name": "FELIX So gut wie es aussieht Nassfutter für Katzen Geschmacksvielfalt vom Land Vorteilspack, 44 praktische Portionsbeute",
+      "price": 10190.0,
+      "reviews": 6232,
+      "rating": 4.7,
+      "rank": 9,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "6232 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B08HP7BH9B",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/810nqdlF5kL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00NABTGY2",
+      "name": "Amazon Basics Hundekotbeutel für Hunde, Unparfümiert, 900 Beutel, Schwarz",
+      "price": 195.07,
+      "reviews": 237218,
+      "rating": 4.8,
+      "rank": 10,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "237218 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B00NABTGY2",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/810dO54ZD6L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H2BD3XQX",
+      "name": "animonda Vom Feinsten Katzenfutter in Gelee Mix Land & Wasser (12 x 85 g) | Katzen Nassfutter in Gelee mit Taurin und Vi",
+      "price": 3853.0,
+      "reviews": 98,
+      "rating": 4.8,
+      "rank": 11,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "98 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0H2BD3XQX",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/714k2yzTPtL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CTCFWBQC",
+      "name": "by Amazon weißes Ultra-Klumpstreu für Katzen 10L",
+      "price": 50.41,
+      "reviews": 5762,
+      "rating": 4.1,
+      "rank": 12,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "5762 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0CTCFWBQC",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61KZL8zBzHL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00MW8G3YU",
+      "name": "Amazon Basics Welpen Unterlagen, Pipi Matten für Hunde, 5-lagiges Auslaufsicheres Design, 56cm x 56cm, 50 Stück, Blau",
+      "price": 102.34,
+      "reviews": 223699,
+      "rating": 4.6,
+      "rank": 13,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "223699 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B00MW8G3YU",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71hU8UqntLL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0821DWR9D",
+      "name": "MjAMjAM - Premium Nassfutter für Katzen - Kitten saftiges Hühnchen mit Lachsöl, 6er Pack (6 x 400 g), getreidefrei mit e",
+      "price": 10919.0,
+      "reviews": 3474,
+      "rating": 4.6,
+      "rank": 14,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3474 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0821DWR9D",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61Bf8DnCSuL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H1W16RJF",
+      "name": "MjAMjAM - Premium Trockenfutter für Katzen - Knusprige Mahlzeiten - Frisches Geflügelfleisch, 1er Pack (1x1,5kg), getrei",
+      "price": 11647.0,
+      "reviews": 84,
+      "rating": 4.7,
+      "rank": 15,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "84 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0H1W16RJF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61iCE6Oz76L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07CPDVRD9",
+      "name": "Biokat's Diamond Care Classic Katzenstreu ohne Duft - Feine Klumpstreu aus Bentonit mit Aktivkohle und Aloe Vera - 1 Sac",
+      "price": 70.36,
+      "reviews": 9901,
+      "rating": 4.5,
+      "rank": 16,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "9901 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B07CPDVRD9",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71BTCs+F4GL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B001MZV3JO",
+      "name": "animonda GranCarno Adult Rind (6 x 800 g), Hundenassfutter für ausgewachsene Tiere, Nassfutter für Hunde mit 100 % frisc",
+      "price": 8734.0,
+      "reviews": 661,
+      "rating": 4.4,
+      "rank": 17,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "661 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B001MZV3JO",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81B4yIHTKrL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GR6F6C57",
+      "name": "Miaura® Katzenbrunnen kabellos und super leise - Trinkbrunnen für Katze 2.8L Kapazität - Katzen Trinkbrunnen mit Bewegun",
+      "price": 213.64,
+      "reviews": 326,
+      "rating": 4.7,
+      "rank": 18,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "326 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0GR6F6C57",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81NfBmXnb+L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08HPMP2QF",
+      "name": "FELIX So gut wie es aussieht Nassfutter für Katzen Gemischte Vielfalt Vorteilspack, 44 praktische Portionsbeutel, zarte ",
+      "price": 10190.0,
+      "reviews": 4605,
+      "rating": 4.7,
+      "rank": 19,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4605 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B08HPMP2QF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81ExbQAi+2L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0F7LY2FSZ",
+      "name": "Vitakraft Liquid Snack, Katzen Leckerli, Mega Pack, feine Auswahl (48x 15g) | cremiger Katzensnack, kalorienarm, pur ode",
+      "price": 27658.0,
+      "reviews": 1602,
+      "rating": 4.8,
+      "rank": 20,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1602 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0F7LY2FSZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81Lwj0YlbIL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B09P1WBRJM",
+      "name": "SHEBA Filets Katzennassfutter Huhn 16 x 60g (16er-Pack)",
+      "price": 11538.0,
+      "reviews": 1741,
+      "rating": 4.7,
+      "rank": 21,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1741 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B09P1WBRJM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71MZmlAtKsL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B01HDAX59W",
+      "name": "flexi Classic L Hunde Roll-Leine, 8m Gurt, schwarz | Die original flexi Leine – seit 1973 in Deutschland hergestellt, fü",
+      "price": 119.31,
+      "reviews": 37675,
+      "rating": 4.6,
+      "rank": 22,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "37675 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B01HDAX59W",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/7176gzxZqyS._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B01EQZB85U",
+      "name": "bosch HPC Adult Hundefutter trocken mit Lamm & Reis, 15 kg | Weizenfrei, für sensible Hunde, Made in Germany, Muschelext",
+      "price": 22937.0,
+      "reviews": 9369,
+      "rating": 4.6,
+      "rank": 23,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "9369 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B01EQZB85U",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/812p+E9WvxL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CLDG25Y9",
+      "name": "animonda GranCarno Adult Hunde Nassfutter Herzhafte Variation (6 x 400 g) | Hunde Nassfutter für ausgewachsene Tiere, Na",
+      "price": 7277.0,
+      "reviews": 1226,
+      "rating": 4.6,
+      "rank": 24,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1226 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0CLDG25Y9",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/918d2xtToGL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0079F3N12",
+      "name": "GOURMET Gold Feine Pastete, mit Thunfisch, 12 x 85g | Katzenfutter nass",
+      "price": 4946.0,
+      "reviews": 921,
+      "rating": 4.6,
+      "rank": 25,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "921 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0079F3N12",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71IDFpBGaML._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HLPZ84DH",
+      "name": "LEGAMI - Gelschreiber mit dekorativem Tier Lovely Friends, rollt nicht, abnehmbares und wiederverwendbares Tier, 0,5 mm ",
+      "price": 41.59,
+      "reviews": 77,
+      "rating": 4.8,
+      "rank": 1,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "77 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HLPZ84DH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61po4BQRSJL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HHN1GJ86",
+      "name": "Demotivierender Tischkalender 2027 | 52 Wochen mit 52 unmotivierendenden Sprüchen als Witzige Geschenkidee für Büro Deko",
+      "price": 110.13,
+      "reviews": 49,
+      "rating": 4.8,
+      "rank": 2,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "49 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HHN1GJ86",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71OH+834WvL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GXHS5T6R",
+      "name": "Abreißkalender 2027 täglich von Lebenskompass® – Achtsamkeitskalender | 384 Seiten beidseitig gestaltet – Atemtechniken,",
+      "price": 10919.0,
+      "reviews": 769,
+      "rating": 4.6,
+      "rank": 3,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "769 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0GXHS5T6R",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61q52KvMOQL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HLPNVTKN",
+      "name": "Legami – Kawaii 2-in-1 Eisbärenbeutel, Silikon | Kawaii Dual-Use-Tasche, Stifthalter, Eisbär, Weihnachts-2026 Limited Ed",
+      "price": 79.25,
+      "reviews": 65,
+      "rating": 4.6,
+      "rank": 4,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "65 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HLPNVTKN",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/614+Rxm3giL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HLPKKRZZ",
+      "name": "Legami - Set mit Löschbaren Gelstiften - Xmas 2026 | Set aus 5 Dream Peaks Mini Erasable Gel-Stiften, limitierte Edition",
+      "price": 13832.0,
+      "reviews": 321,
+      "rating": 4.8,
+      "rank": 5,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "321 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HLPKKRZZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71WnCNlBOQL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPCZ3RF5",
+      "name": "LEGAMI Löschbarer Gelstift Koala „Sleeping la Vida Loca“ - Erasable Pen",
+      "price": 2032.0,
+      "reviews": 13,
+      "rating": 4.2,
+      "rank": 6,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "13 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPCZ3RF5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/41cACuEkj0L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HR9PC8H4",
+      "name": "Set mit fünf löschbaren Mini-Weihnachtsstiften – Dream Peaks Limited Edition",
+      "price": 13760.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 7,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HR9PC8H4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61Kwp675mDL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPL3D22S",
+      "name": "Blumtal Geschenkpapier Aufbewahrung - Geschenkpapier Organizer Grau | geräumige Aufbewahrung Geschenkpapier Box mit vers",
+      "price": 14561.0,
+      "reviews": 13,
+      "rating": 4.8,
+      "rank": 8,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "13 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPL3D22S",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81LbJoTbOwL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "3440184404",
+      "name": "Kosmos Himmelsjahr 2027: Sonne, Mond und Sterne im Jahreslauf – Astronomie-Jahrbuch mit digitalem Astrokalender, Planete",
+      "price": 16025.0,
+      "reviews": 30,
+      "rating": 5.0,
+      "rank": 9,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "30 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/3440184404",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71iMNU7Hz2L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HQ6RMHF3",
+      "name": "Saatgut Kalender 2027 mit Samen, 12 Monatskarten und Holzständer | 12 pflanzbare Monatskarten mit Blumenmotiven und Holz",
+      "price": 6548.0,
+      "reviews": 5,
+      "rating": 3.9,
+      "rank": 10,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "5 Bewertungen, 3.9★",
+      "amazon_url": "https://www.amazon.de/dp/B0HQ6RMHF3",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71DhuaMuNrL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FSDC953S",
+      "name": "Kander Kugelschreiber hochwertig, 12 Stück Kugelschreiber mit Touchpen | 2-in-1 Ergonomische Druckkugelschreiber 1.0mm S",
+      "price": 61.11,
+      "reviews": 187,
+      "rating": 4.6,
+      "rank": 11,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "187 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0FSDC953S",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71rpzJfskJL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H9YQGTPF",
+      "name": "WLUSEAXI 24 Adventskalender Tüten Zum Befüllen, Papiertüten Adventskalender | Weihnachtskalender Selbst Befüllen – DIY-K",
+      "price": 30.52,
+      "reviews": 54,
+      "rating": 4.6,
+      "rank": 12,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "54 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0H9YQGTPF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81+82-TRT6L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07PHJHFJ4",
+      "name": "Pelikan Combino Buntstifte, 12 Farben, dicke Dreikantstifte, Tiermotive | Kombinierbare Tiermotive und praktisches Namen",
+      "price": 50.77,
+      "reviews": 5931,
+      "rating": 4.7,
+      "rank": 13,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "5931 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B07PHJHFJ4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61v5n-noXcL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPKTMYRY",
+      "name": "YUSMAN Elektrischer Staubbläser 300000 U/min, Air Duster für PC, Tastatur | Wiederaufladbar, stufenlos regelbar, 5 Düsen",
+      "price": 27672.0,
+      "reviews": 25,
+      "rating": 5.0,
+      "rank": 14,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "25 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPKTMYRY",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61z3i-4+MxL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GXHNLZRG",
+      "name": "Tischkalender 2027 quer - Lebenskompass® Schreibtischkalender fürs Büro | Tischquerkalender 2027 für deine Terminplanung",
+      "price": 9462.0,
+      "reviews": 298,
+      "rating": 4.7,
+      "rank": 15,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "298 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0GXHNLZRG",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71zw98j7Z6L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HNS79SD2",
+      "name": "Grupo Erik FC Barcelona Saison 2026/2027 Kalender 2027 Wandkalender Merch | Familienkalender Familienplaner Jahresplaner",
+      "price": 116.03,
+      "reviews": 2,
+      "rating": 3.1,
+      "rank": 16,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "2 Bewertungen, 3.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0HNS79SD2",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71wBnKXqs0L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HQJ59PR2",
+      "name": "LEGAMI Löschbares Gelstifte-Set – 2026 Christmas Dream Peaks + Friends, 8 Stück",
+      "price": 16025.0,
+      "reviews": 1,
+      "rating": 1.0,
+      "rank": 17,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1 Bewertungen, 1.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HQJ59PR2",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/714PKgrFOEL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GZV4JH53",
+      "name": "EBERHARD FABER - Tintenroller radierbar Animal Erase It | Eule, Reh, Waschbär und Leo, 4 Gelschreiber blau 0,7 mm",
+      "price": 7430.0,
+      "reviews": 22,
+      "rating": 4.3,
+      "rank": 18,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "22 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0GZV4JH53",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71qsl5H9YPL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HJ1FHR7K",
+      "name": "AhfuLife 2 Rollen Große Geschenkpapier Weihnachten Recycelbar Kraftpapier | 70CM x 7M, Geschenkpapier Natur Vintage, mit",
+      "price": 97.9,
+      "reviews": 443,
+      "rating": 4.5,
+      "rank": 19,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "443 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HJ1FHR7K",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/516c4BhCGgL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B008YETL18",
+      "name": "De'Longhi Decalk - Entkalker für Kaffeemaschinen 5 Entkalkungsdosen | Echt De'Longhi Entkalker, Pflegezubehör für Kaffee",
+      "price": 12164.0,
+      "reviews": 169917,
+      "rating": 4.8,
+      "rank": 1,
+      "category": "Kitchen",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "169917 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B008YETL18",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71DuIPbpAaL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B09ZYLM43B",
+      "name": "Ninja Foodi MAX Dual Zone Heißluftfritteuse, 9,5 L, 6-in-1, Kupfer/Schwarz | 2 Fächer, mit Zange, Antihaftbeschichtung, ",
+      "price": 1144.54,
+      "reviews": 8518,
+      "rating": 4.7,
+      "rank": 2,
+      "category": "Kitchen",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "8518 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B09ZYLM43B",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61FZ31g+LeL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08GH6R477",
+      "name": "Tefal Jamie Oliver Cook's Direct On Bratpfanne 28 cm, Thermo-Signal | Edelstahlpfanne Induktion, Titanium-Antihaftbeschi",
+      "price": 306.0,
+      "reviews": 11858,
+      "rating": 4.6,
+      "rank": 3,
+      "category": "Kitchen",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "11858 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B08GH6R477",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/616N+FuD+WL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B06XFS8NFB",
+      "name": "Yankee Candle Duftkerze im Glas (groß) | Christmas Magic | Kerze mit langer Brenndauer bis zu 150 Stunden | Perfekte Ges",
+      "price": 186.62,
+      "reviews": 16600,
+      "rating": 4.7,
+      "rank": 4,
+      "category": "Kitchen",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "16600 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B06XFS8NFB",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81dEyBHlipL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B001JYP09M",
+      "name": "tesa Powerstrips DECO Haken SMALL - 200 g - 1 x 5 Dekohaken | Klebehaken zur Befestigung von Deko an Glas und Spiegeln -",
+      "price": 28.48,
+      "reviews": 5337,
+      "rating": 4.6,
+      "rank": 5,
+      "category": "Kitchen",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "5337 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B001JYP09M",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71N-B8ebrUL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00M0HMYIW",
+      "name": "WMF Profi Bratpfanne 28 cm, Edelstahlpfanne unbeschichtet, Cromargan Edelstahl Pfanne Induktion, für alle Herdarten geei",
+      "price": 241.25,
+      "reviews": 5141,
+      "rating": 4.4,
+      "rank": 6,
+      "category": "Kitchen",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "5141 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B00M0HMYIW",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71lJNAtegEL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HMCQV4RN",
+      "name": "Maskerade Maske, Venezianische Spitzenmaske mit Federn für Maskenball | Schwarze Halbmaske mit Blumen und Bändern, elega",
+      "price": 9.24,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 1,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HMCQV4RN",
+      "image_url": "https://m.media-amazon.com/images/I/71eKEhrqR4L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0G3PR4T9N",
+      "name": "IHLOOTD Venezianische Maske Damen Federn Maskenball Maske Damen Elegant Masquerade Mask Venezianisch Masken für Karneval",
+      "price": 10.08,
+      "reviews": 9,
+      "rating": 3.9,
+      "rank": 2,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "9 Bewertungen, 3.9★",
+      "amazon_url": "https://www.amazon.de/dp/B0G3PR4T9N",
+      "image_url": "https://m.media-amazon.com/images/I/81XurFjVZ4L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HFJR4MQY",
+      "name": "IMLDUY Venezianische Maske Damen mit Federn - Schwarze Maskenball Maske Schmetterling Design mit Pailletten - Elegante A",
+      "price": 11.99,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 3,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HFJR4MQY",
+      "image_url": "https://m.media-amazon.com/images/I/51NUWxIRSdL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FY5RSNZV",
+      "name": "Lanna msk Venezianische Colombina-Maske, handgefertigte Ballmaske mit goldenen Ornamenten und Notenmotiven, elegante Aug",
+      "price": 14.28,
+      "reviews": 7,
+      "rating": 4.8,
+      "rank": 4,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "7 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0FY5RSNZV",
+      "image_url": "https://m.media-amazon.com/images/I/61szy3k7R+L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HKWHTPGD",
+      "name": "Wcyueliye Venezianische Masken 2 Stück Schwarz für Maskenball und Halloween | Filigrane Spitzenoptik plus ornamentierte ",
+      "price": 7.55,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 5,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HKWHTPGD",
+      "image_url": "https://m.media-amazon.com/images/I/71ZFQs+1GgL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H4QSFB41",
+      "name": "PWCTNT Venezianische Maske Damen, Maskenball Maske Damen, Elegante Federmaske Für Karneval Und Halloween",
+      "price": 7.55,
+      "reviews": 2,
+      "rating": 2.0,
+      "rank": 6,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "2 Bewertungen, 2.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0H4QSFB41",
+      "image_url": "https://m.media-amazon.com/images/I/71QLYqWyqGL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HGDZ238T",
+      "name": "DTDULL Maskenball Maske mit Federn, Venezianische Maske Damen für Halloween Kostüm, Elegante Augenmaske für Karneval, Pa",
+      "price": 9.89,
+      "reviews": 1,
+      "rating": 5.0,
+      "rank": 7,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "1 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HGDZ238T",
+      "image_url": "https://m.media-amazon.com/images/I/71ToD1Dw-qL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H28YYH24",
+      "name": "XFSRG Venezianische Maskerade Maske Augenmaske Maskenball Karneval Maske Damen Maskerademaske mit Federn Venezianische F",
+      "price": 9.99,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 8,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0H28YYH24",
+      "image_url": "https://m.media-amazon.com/images/I/618QwkE9a6L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0BJBS8SP4",
+      "name": "MIMIKRY Venezianische Schnabelmaske Maske Rabe Schwarz Vogel Venedig Maskenball Commedia dell'arte Halloween",
+      "price": 27.69,
+      "reviews": 13,
+      "rating": 3.9,
+      "rank": 9,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "13 Bewertungen, 3.9★",
+      "amazon_url": "https://www.amazon.de/dp/B0BJBS8SP4",
+      "image_url": "https://m.media-amazon.com/images/I/61qJ3gXqkkL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HMS2JQBN",
+      "name": "Lanna msk Venezianische Kinder Colombina-Maske, handgefertigte Ballmaske mit goldenen Ornamenten und Notenmotiven, elega",
+      "price": 14.28,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 10,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HMS2JQBN",
+      "image_url": "https://m.media-amazon.com/images/I/71QaS1HZYwL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0G48FZ8L9",
+      "name": "OIDEA Damen Metall Maske mit Feder: Schwarz Rot Sexy Venezianische Karneval Maskerade Abnehmbare Federn Augenmaske Krist",
+      "price": 21.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 11,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0G48FZ8L9",
+      "image_url": "https://m.media-amazon.com/images/I/61tPbqhSfhL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0DCMWCBF9",
+      "name": "HDCRYSTALGIFTS Ein Paar Paare Venezianische Cosplay Masken",
+      "price": 14.36,
+      "reviews": 23,
+      "rating": 4.0,
+      "rank": 12,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "23 Bewertungen, 4.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0DCMWCBF9",
+      "image_url": "https://m.media-amazon.com/images/I/61oz-D1UtgL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H499RZM6",
+      "name": "MIFKLMV Venezianische maske für Damen & Paare, venezianisches Masken-Set, Halloween Maskerade Maske, Kostümzubehör für M",
+      "price": 14.9,
+      "reviews": 2,
+      "rating": 5.0,
+      "rank": 13,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "2 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0H499RZM6",
+      "image_url": "https://m.media-amazon.com/images/I/719UTs9-G-L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CB7RZW4V",
+      "name": "Fowecelt Venezianische Maske Damen Karneval: Maske Maskenball Cosplay Fasching Verkleidung Masquerade Mask Karneval Vene",
+      "price": 8.39,
+      "reviews": 39,
+      "rating": 3.8,
+      "rank": 14,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "39 Bewertungen, 3.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0CB7RZW4V",
+      "image_url": "https://m.media-amazon.com/images/I/71Sc1NpS3bL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FK5VFTS6",
+      "name": "Lanna msk Handgefertigte Venezianische Colombina Maske – Elegante Augenmaske mit Goldverzierungen, Ballmaske für Damen u",
+      "price": 14.28,
+      "reviews": 17,
+      "rating": 4.2,
+      "rank": 16,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "17 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0FK5VFTS6",
+      "image_url": "https://m.media-amazon.com/images/I/716vQ0V+GpL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FMYH66Q4",
+      "name": "JewelryWe Venezianische Maske für Damen, Metall Maskerade Maske Phoenix Schwanz Design mit Strass & Ketten Halbmaske Kos",
+      "price": 16.81,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 17,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0FMYH66Q4",
+      "image_url": "https://m.media-amazon.com/images/I/71la64w7e1L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H5VPRMZP",
+      "name": "Hshenjhu Venezianische Maske, Maskerade Augenmaske, Feder Spitzen Maskenmaske, Spitze Masken Damen für Fasching Maskenba",
+      "price": 8.39,
+      "reviews": 17,
+      "rating": 4.5,
+      "rank": 18,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "17 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0H5VPRMZP",
+      "image_url": "https://m.media-amazon.com/images/I/71NttCTcBlL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CB3WST6N",
+      "name": "NICEYEA Damen Federmaske Venezianische Halloween Karneval Kostüme Party Ball Abschlussball Maske Frauen Feder Maske Cosp",
+      "price": 12.6,
+      "reviews": 6,
+      "rating": 4.8,
+      "rank": 19,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "6 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0CB3WST6N",
+      "image_url": "https://m.media-amazon.com/images/I/71UKY6M6s7L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FPWVDBQ3",
+      "name": "ETOFETE Blau Venetianische Augenmaske für Frauen Maskenball Fasching Karneval Kostüm mit glänzenden Rhinestones Vintage ",
+      "price": 6.71,
+      "reviews": 2,
+      "rating": 3.6,
+      "rank": 20,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "2 Bewertungen, 3.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0FPWVDBQ3",
+      "image_url": "https://m.media-amazon.com/images/I/81zCiXdyMaL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H5CJFY33",
+      "name": "DOITOOL Venezianische Maske Schwarz, Augenmaske für Herren, Maskenball | Schlichte Halbmaske Mit Augenöffnungen Und Schw",
+      "price": 7.89,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 21,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0H5CJFY33",
+      "image_url": "https://m.media-amazon.com/images/I/619xoRPtW6L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H8DQPZ43",
+      "name": "BDBFPAN 5PCS Venezianische Masken, 5 Farben Halbmaske mit Band Maskenball | 5 venezianische Halbmasken in 5 Farben, je m",
+      "price": 8.48,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 22,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0H8DQPZ43",
+      "image_url": "https://m.media-amazon.com/images/I/81SKiDZHp3L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0C3GKC7YV",
+      "name": "Katzenohr Maske Damen, Katzenmaske mit Metallketten & Nieten | PU Leder Halbgesichtsmaske, Gothic Maske, Venezianische A",
+      "price": 7.55,
+      "reviews": 32,
+      "rating": 4.4,
+      "rank": 23,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "32 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0C3GKC7YV",
+      "image_url": "https://m.media-amazon.com/images/I/61eN28sfgZL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FPX4SQLH",
+      "name": "ETOFETE Schwarze Frauen Veneziänische Augenmaske Maskenball Fasching Karneval Kostüm mit Glitzernden Rhinsteinen 1920er-",
+      "price": 8.39,
+      "reviews": 2,
+      "rating": 4.7,
+      "rank": 25,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "2 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0FPX4SQLH",
+      "image_url": "https://m.media-amazon.com/images/I/81XJAoaRRoL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HNNMRY8W",
+      "name": "SIQUK Spitze Venezianisch Maske Spitze Augenmaske Spitzenmaske für Damen",
+      "price": 5.87,
+      "reviews": 9,
+      "rating": 4.4,
+      "rank": 26,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "9 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0HNNMRY8W",
+      "image_url": "https://m.media-amazon.com/images/I/71wPYhGZR9L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H6J77YXG",
+      "name": "FLAVNTEL 3er Set Venezianische Halbmaske Damen – Gold Silber Weiß Spitzen Maske mit 3D Blume & Strass – Maskenball, Karn",
+      "price": 9.59,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 27,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0H6J77YXG",
+      "image_url": "https://m.media-amazon.com/images/I/71xtA6OndZL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B009IO5AKO",
+      "name": "W WIDMANN MILANO Party Fashion - Venezianische Augenmaske mit Glitzer | Maske für Damen & Herren, Accessoire für Maskenb",
+      "price": 12.42,
+      "reviews": 4,
+      "rating": 4.1,
+      "rank": 28,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "4 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B009IO5AKO",
+      "image_url": "https://m.media-amazon.com/images/I/81G-NIdx7YL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FR4MGZXJ",
+      "name": "JewelryWe Venezianische Maske Spitzenmaske mit Schmetterlingen Damen Spitze Schmetterling Maskerade Maske mit Strass 192",
+      "price": 8.77,
+      "reviews": 11,
+      "rating": 3.1,
+      "rank": 29,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "11 Bewertungen, 3.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0FR4MGZXJ",
+      "image_url": "https://m.media-amazon.com/images/I/71Iw0LJsnJL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H2MNVC8V",
+      "name": "Kinesgsg Maskerade Maske, Venezianische Maske Kunststoffmaterial, Maskenball Maskes Silbergrau mit Federn, Maskerade Mas",
+      "price": 7.55,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 30,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0H2MNVC8V",
+      "image_url": "https://m.media-amazon.com/images/I/61-HitmyfML._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HMCJG8CD",
+      "name": "3 Pcs Faschingsmasken Set, Maskenball Masken für Gruppen | Schwarze Halbmaske mit Blumen und Bändern, elegantes Kostüm A",
+      "price": 8.39,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 31,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HMCJG8CD",
+      "image_url": "https://m.media-amazon.com/images/I/71Zp5r7GupL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CTKMKBWY",
+      "name": "JewelryWe Schmuck 2/4/6/10 Stück Maskerade Maske Venezianische Spitze Augenmaske Spitzenmaske Gesicht Kostüm für Hallowe",
+      "price": 15.95,
+      "reviews": 5,
+      "rating": 3.0,
+      "rank": 32,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "5 Bewertungen, 3.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0CTKMKBWY",
+      "image_url": "https://m.media-amazon.com/images/I/71LGmOp2QAL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0F9XCBQ9Z",
+      "name": "GONNCZ Venezianische Vogelmaske für Damen und Herren – Halbgesichtsmaske Halloween, Karneval & Cosplay – Phönix Eule Krä",
+      "price": 7.55,
+      "reviews": 24,
+      "rating": 4.1,
+      "rank": 33,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "24 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0F9XCBQ9Z",
+      "image_url": "https://m.media-amazon.com/images/I/81sdQYNQ5mL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HCMRZ9DV",
+      "name": "Horolam Maskerade Vollgesichtsmaske für Damen und Herren | Venezianischen Maskerade Silber Gold Metallic Cosplay Maske f",
+      "price": 15.96,
+      "reviews": 46,
+      "rating": 4.1,
+      "rank": 34,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "46 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0HCMRZ9DV",
+      "image_url": "https://m.media-amazon.com/images/I/71JfY1oR+qL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FJ8DQVHQ",
+      "name": "CWENDANER Elegante Vogelmaske mit Federn 5 Farben Halbgesichtsmaske für Karneval, Maskenbälle & Fasching (Bunt, für Mott",
+      "price": 8.39,
+      "reviews": 36,
+      "rating": 4.4,
+      "rank": 35,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "36 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0FJ8DQVHQ",
+      "image_url": "https://m.media-amazon.com/images/I/81uyzZrvWKL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H6J2C61Z",
+      "name": "FLAVNTEL 3er Set Venezianische Halbmaske Damen Schwarz Weiß Silber mit Spitze & Strass – Matt Luxus Maskenball Maske für",
+      "price": 7.64,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 36,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0H6J2C61Z",
+      "image_url": "https://m.media-amazon.com/images/I/71+2tPV6EuL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0DNZ8HBR1",
+      "name": "HSSPYY Vogelmaske Halbgesicht – Hochwertige PU-Federoptik Maske für Damen & Herren – Robust & Wetterfest – Ideal für Got",
+      "price": 8.39,
+      "reviews": 111,
+      "rating": 4.2,
+      "rank": 37,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "111 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0DNZ8HBR1",
+      "image_url": "https://m.media-amazon.com/images/I/61XD7GNMAgL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HFJNW91W",
+      "name": "Qedugabot Venezianische Maske, Feder Maske, Verkleidung, Halloween | Feder Spitzenmaske, Venezianische Maske Damen Für M",
+      "price": 7.55,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 38,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HFJNW91W",
+      "image_url": "https://m.media-amazon.com/images/I/71rhAzKcTQL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GDXQ1J5L",
+      "name": "CUEMOON Maskerade Maske, Karneval Dekorationen Venezianische Masken für Frauen, für Halloween Karneval Party Kostüm",
+      "price": 9.14,
+      "reviews": 6,
+      "rating": 4.8,
+      "rank": 39,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "6 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0GDXQ1J5L",
+      "image_url": "https://m.media-amazon.com/images/I/61PG43doq8L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FTGKZVN4",
+      "name": "W WIDMANN MILANO Party Fashion - Venezianische Augenmaske mit Glitzer | Maske für Damen & Herren, Accessoire für Maskenb",
+      "price": 10.21,
+      "reviews": 7,
+      "rating": 3.9,
+      "rank": 40,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "7 Bewertungen, 3.9★",
+      "amazon_url": "https://www.amazon.de/dp/B0FTGKZVN4",
+      "image_url": "https://m.media-amazon.com/images/I/81pCNOoTDdL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0F9L6F1JH",
+      "name": "Prasacco Maskerade Maske, Schwarze Maskenball Spitzenmaske 22,5 x 14 cm Lace Augenmaske mit Verstellbaren Trägern für Ma",
+      "price": 3.34,
+      "reviews": 38,
+      "rating": 4.2,
+      "rank": 41,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "38 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0F9L6F1JH",
+      "image_url": "https://m.media-amazon.com/images/I/71zC8QwQgSL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HBW5B3GD",
+      "name": "3 Stück Maskenball Maske, Venezianische Maske Damen, Maske Gesicht Kostüm | Vintage Lace Augenmaske für Halloween Karnev",
+      "price": 4.95,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 43,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HBW5B3GD",
+      "image_url": "https://m.media-amazon.com/images/I/71tL7Q98U4L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H97F5R79",
+      "name": "Spitzenmaske, Venezianische Maske Damen Spitze, Maskenball Maske Damen Schwarz, Schwarze Augenmaske Kostüm, Venezianisch",
+      "price": 4.19,
+      "reviews": 2,
+      "rating": 5.0,
+      "rank": 44,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "2 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0H97F5R79",
+      "image_url": "https://m.media-amazon.com/images/I/71t2no3NSAL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H98D2YM8",
+      "name": "Hpmjz 2 Stück Spitze Maske Damen Schwarz Sexy Lace Augenmaske für Halloween | Maskenball-Augenmaske aus Spitze, Hallowee",
+      "price": 4.7,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 45,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0H98D2YM8",
+      "image_url": "https://m.media-amazon.com/images/I/71X27GJ+2nL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0DHK97L22",
+      "name": "Lufdegim Maskerade Maske, Venezianische Maske Damen Metall Venezianische Maskenball Maske Metall Augenmaske, Karneval De",
+      "price": 13.44,
+      "reviews": 6,
+      "rating": 4.2,
+      "rank": 46,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "6 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0DHK97L22",
+      "image_url": "https://m.media-amazon.com/images/I/717XN77s00L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H682XN4Z",
+      "name": "FOMIYES Handmaske mit Griff, Karnevalsmaske für Damen, Cosplay-party, Abschlussball Und Tanzparty, Silber, Halloween- Un",
+      "price": 10.49,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 47,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0H682XN4Z",
+      "image_url": "https://m.media-amazon.com/images/I/81GQeqcctjL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FWR8PPFV",
+      "name": "flintronic Federboa, Bunte Feder Boas mit randlosen Sonnenbrillen, 2M Flauschige Federboa für Damen Kostümzubehör, Feder",
+      "price": 5.79,
+      "reviews": 2,
+      "rating": 3.1,
+      "rank": 1,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "2 Bewertungen, 3.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0FWR8PPFV",
+      "image_url": "https://m.media-amazon.com/images/I/51C-+mZXjWL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Federboa 3er Set Karneval Fasching Feder Schal 180 cm",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FJRSKPYY",
+      "name": "Federboa Schwarz, 3er Set Party Accessoires Mit Federboa, Herz Sonnenbrille Schwarz Und Schal, Halloween Kostüm Frauen, ",
+      "price": 5.87,
+      "reviews": 4,
+      "rating": 1.7,
+      "rank": 3,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "4 Bewertungen, 1.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0FJRSKPYY",
+      "image_url": "https://m.media-amazon.com/images/I/71d-bxFh7YL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Federboa 3er Set Karneval Fasching Feder Schal 180 cm",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B000WNOP6A",
+      "name": "Boland - Federboa, ca.180 cm, Accessoire, Showgirl Kostüm, Karneval, Mottoparty, Mottoparty",
+      "price": 11.07,
+      "reviews": 87,
+      "rating": 3.5,
+      "rank": 5,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "87 Bewertungen, 3.5★",
+      "amazon_url": "https://www.amazon.de/dp/B000WNOP6A",
+      "image_url": "https://m.media-amazon.com/images/I/61D5p2Hs47L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Federboa 3er Set Karneval Fasching Feder Schal 180 cm",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CL4PTLP3",
+      "name": "Cindeer 8 Stück Federboas Set Künstliche Flauschige Boas Dekoration für Damen Kostüm Kleid Mädchen Tee Party",
+      "price": 15.12,
+      "reviews": 30,
+      "rating": 3.9,
+      "rank": 6,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "30 Bewertungen, 3.9★",
+      "amazon_url": "https://www.amazon.de/dp/B0CL4PTLP3",
+      "image_url": "https://m.media-amazon.com/images/I/81BdTXSLN8L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Federboa 3er Set Karneval Fasching Feder Schal 180 cm",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    }
+  ]
+}

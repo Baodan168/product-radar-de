@@ -1,0 +1,223 @@
+{
+  "category_scores": {
+    "car": 54,
+    "beauty": 26,
+    "crafts": 100,
+    "cleaning": 9,
+    "storage": 28,
+    "sports": 32,
+    "eco": 72,
+    "kitchen": 41,
+    "pets": 72,
+    "phone": 9,
+    "home decor": 45,
+    "seasonal": 37,
+    "office": 41,
+    "travel": 9,
+    "lighting": 45,
+    "garden": 9,
+    "bathroom": 4
+  },
+  "category_evidence": {
+    "car": [
+      "car",
+      "motor"
+    ],
+    "beauty": [
+      "skincare",
+      "makeup",
+      "hair",
+      "brush"
+    ],
+    "crafts": [
+      "art",
+      "paint",
+      "craft",
+      "brush"
+    ],
+    "cleaning": [
+      "cleaning",
+      "brush"
+    ],
+    "storage": [
+      "basket",
+      "box"
+    ],
+    "sports": [
+      "fitness",
+      "sport"
+    ],
+    "eco": [
+      "eco"
+    ],
+    "kitchen": [
+      "gadget",
+      "cup"
+    ],
+    "pets": [
+      "cat",
+      "toy",
+      "collar",
+      "pet"
+    ],
+    "phone": [
+      "stand",
+      "phone"
+    ],
+    "home decor": [
+      "decor",
+      "frame"
+    ],
+    "seasonal": [
+      "gift",
+      "christmas"
+    ],
+    "office": [
+      "pen",
+      "stationery",
+      "office"
+    ],
+    "travel": [
+      "travel"
+    ],
+    "lighting": [
+      "light",
+      "lamp",
+      "led"
+    ],
+    "garden": [
+      "garden"
+    ],
+    "bathroom": [
+      "toilet"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "car": 2,
+      "beauty": 5,
+      "crafts": 2,
+      "cleaning": 1,
+      "storage": 1,
+      "sports": 1
+    },
+    "dealabs": {
+      "crafts": 3,
+      "eco": 1,
+      "kitchen": 1,
+      "car": 1,
+      "pets": 1,
+      "phone": 1
+    },
+    "temu": {
+      "sports": 2,
+      "crafts": 5,
+      "home decor": 4,
+      "eco": 3,
+      "car": 1,
+      "pets": 1
+    },
+    "etsy": {
+      "pets": 1,
+      "crafts": 3,
+      "home decor": 1,
+      "eco": 1,
+      "car": 1,
+      "storage": 1,
+      "seasonal": 1
+    },
+    "youtube": {
+      "kitchen": 3,
+      "crafts": 1,
+      "eco": 1,
+      "cleaning": 1,
+      "pets": 2,
+      "office": 1,
+      "travel": 1,
+      "beauty": 1,
+      "seasonal": 2
+    },
+    "google_trends": {
+      "car": 2,
+      "lighting": 2,
+      "pets": 4,
+      "crafts": 3,
+      "phone": 1,
+      "eco": 2,
+      "office": 2,
+      "garden": 1,
+      "home decor": 1
+    },
+    "reddit": {
+      "kitchen": 1,
+      "office": 3,
+      "lighting": 2,
+      "crafts": 3,
+      "eco": 2,
+      "pets": 2,
+      "bathroom": 1,
+      "car": 1,
+      "travel": 1,
+      "seasonal": 1
+    },
+    "market_intel": {
+      "kitchen": 1,
+      "pets": 2,
+      "sports": 1,
+      "crafts": 3,
+      "eco": 3,
+      "garden": 1,
+      "car": 1,
+      "lighting": 2,
+      "storage": 1
+    }
+  },
+  "cross_validated": {
+    "car": 7,
+    "crafts": 8,
+    "storage": 3,
+    "sports": 3,
+    "eco": 7,
+    "kitchen": 4,
+    "pets": 7,
+    "home decor": 3,
+    "seasonal": 3,
+    "office": 3,
+    "lighting": 3
+  },
+  "demand_keywords": [
+    "accessoire d",
+    "accessoires de lingerie femme",
+    "accessoires pour la maison",
+    "alternatives to",
+    "amazon plans to invest more",
+    "archives des actualit",
+    "are these",
+    "avec des v",
+    "best selling trends",
+    "bon plan",
+    "bons plans",
+    "clothes to wear in winter",
+    "consumer trends in e",
+    "dans les coulisses des achats",
+    "ecommerce in",
+    "french e",
+    "gift ideas trending now",
+    "handmade products for home decor",
+    "jardin d'hiver",
+    "jardinage en",
+    "jardins d",
+    "le service de commerce en",
+    "le top des produits",
+    "lecteurs et accessoires",
+    "les articles les plus populaires",
+    "les meilleures ventes",
+    "les voil",
+    "meilleure vente en",
+    "need product recommendations to order",
+    "notre collection d"
+  ],
+  "season": "winter",
+  "total_queries": 24,
+  "total_results_chars": 64504
+}

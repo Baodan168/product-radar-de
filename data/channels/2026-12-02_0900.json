@@ -1,0 +1,790 @@
+{
+  "scan_date": "2026-12-02",
+  "scan_time": "09:00",
+  "scan_ts": "2026-12-02_0900",
+  "stats": {
+    "total_scanned": 129,
+    "passed_filter": 4,
+    "rejected": 122,
+    "channels": {
+      "keyword_search": 4,
+      "multi_source": 4,
+      "event_product": 2
+    },
+    "detail_reject": {},
+    "theme_trimmed": [
+      {
+        "asin": "B0DHK97L22",
+        "name": "Lufdegim Maskerade Maske, Venezianische Maske Damen Metall Venezianische Maskenball Maske Metall Augenmaske, Karneval De"
+      },
+      {
+        "asin": "B009IO5AKO",
+        "name": "W WIDMANN MILANO Party Fashion - Venezianische Augenmaske mit Glitzer | Maske für Damen & Herren, Accessoire für Maskenb"
+      },
+      {
+        "asin": "B0G3PR4T9N",
+        "name": "IHLOOTD Venezianische Maske Damen Federn Maskenball Maske Damen Elegant Masquerade Mask Venezianisch Masken für Karneval"
+      }
+    ],
+    "trend_categories": {
+      "crafts": 100,
+      "eco": 72,
+      "pets": 72,
+      "car": 54,
+      "home decor": 45,
+      "lighting": 45
+    },
+    "supply_demand": {
+      "pets": {
+        "ratio": 5.4,
+        "demand": 72,
+        "supply": 600491,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "office": {
+        "ratio": 4.5,
+        "demand": 41,
+        "supply": 8305,
+        "label": "💧 浅蓝海",
+        "level": "light_blue"
+      },
+      "kitchen": {
+        "ratio": 3.3,
+        "demand": 41,
+        "supply": 217371,
+        "label": "💧 浅蓝海",
+        "level": "light_blue"
+      },
+      "sports": {
+        "ratio": 2.7,
+        "demand": 32,
+        "supply": 124701,
+        "label": "⚖️ 平衡",
+        "level": "balanced"
+      },
+      "car": {
+        "ratio": 0,
+        "demand": 54,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "beauty": {
+        "ratio": 0,
+        "demand": 26,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "crafts": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "cleaning": {
+        "ratio": 0,
+        "demand": 9,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      }
+    },
+    "divergences": {
+      "car": {
+        "current_heat": 68,
+        "previous_heat": 56,
+        "heat_change_pct": 21.4,
+        "direction": "stable",
+        "dates": [
+          "2026-11-30_0900",
+          "2026-12-01_0900"
+        ]
+      },
+      "beauty": {
+        "current_heat": 24,
+        "previous_heat": 12,
+        "heat_change_pct": 100.0,
+        "direction": "rising",
+        "dates": [
+          "2026-11-30_0900",
+          "2026-12-01_0900"
+        ]
+      },
+      "office": {
+        "current_heat": 68,
+        "previous_heat": 68,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-11-30_0900",
+          "2026-12-01_0900"
+        ]
+      },
+      "crafts": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-11-30_0900",
+          "2026-12-01_0900"
+        ]
+      },
+      "eco": {
+        "current_heat": 80,
+        "previous_heat": 68,
+        "heat_change_pct": 17.6,
+        "direction": "stable",
+        "dates": [
+          "2026-11-30_0900",
+          "2026-12-01_0900"
+        ]
+      },
+      "seasonal": {
+        "current_heat": 44,
+        "previous_heat": 33,
+        "heat_change_pct": 33.3,
+        "direction": "rising",
+        "dates": [
+          "2026-11-30_0900",
+          "2026-12-01_0900"
+        ]
+      },
+      "kitchen": {
+        "current_heat": 50,
+        "previous_heat": 68,
+        "heat_change_pct": -26.5,
+        "direction": "falling",
+        "dates": [
+          "2026-11-30_0900",
+          "2026-12-01_0900"
+        ]
+      },
+      "cleaning": {
+        "current_heat": 39,
+        "previous_heat": 12,
+        "heat_change_pct": 225.0,
+        "direction": "rising",
+        "dates": [
+          "2026-11-30_0900",
+          "2026-12-01_0900"
+        ]
+      },
+      "storage": {
+        "current_heat": 6,
+        "previous_heat": 6,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-11-30_0900",
+          "2026-12-01_0900"
+        ]
+      },
+      "lighting": {
+        "current_heat": 56,
+        "previous_heat": 35,
+        "heat_change_pct": 60.0,
+        "direction": "rising",
+        "dates": [
+          "2026-11-30_0900",
+          "2026-12-01_0900"
+        ]
+      },
+      "pets": {
+        "current_heat": 62,
+        "previous_heat": 91,
+        "heat_change_pct": -31.9,
+        "direction": "falling",
+        "dates": [
+          "2026-11-30_0900",
+          "2026-12-01_0900"
+        ]
+      },
+      "home decor": {
+        "current_heat": 50,
+        "previous_heat": 33,
+        "heat_change_pct": 51.5,
+        "direction": "rising",
+        "dates": [
+          "2026-11-30_0900",
+          "2026-12-01_0900"
+        ]
+      },
+      "sports": {
+        "current_heat": 6,
+        "previous_heat": 6,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-11-30_0900",
+          "2026-12-01_0900"
+        ]
+      },
+      "garden": {
+        "current_heat": 33,
+        "previous_heat": 12,
+        "heat_change_pct": 175.0,
+        "direction": "rising",
+        "dates": [
+          "2026-11-30_0900",
+          "2026-12-01_0900"
+        ]
+      },
+      "phone": {
+        "current_heat": 6,
+        "previous_heat": 6,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-11-30_0900",
+          "2026-12-01_0900"
+        ]
+      },
+      "travel": {
+        "current_heat": 6,
+        "previous_heat": 6,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-11-30_0900",
+          "2026-12-01_0900"
+        ]
+      }
+    },
+    "gap_opportunities": 6
+  },
+  "products": [
+    {
+      "asin": "B0GDXQ1J5L",
+      "name": "CUEMOON Maskerade Maske, Karneval Dekorationen Venezianische Masken für Frauen, für Halloween Karneval Party Kostüm",
+      "price": 9.14,
+      "reviews": 6,
+      "rating": 4.8,
+      "rank": 39,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "6 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0GDXQ1J5L",
+      "image_url": "https://m.media-amazon.com/images/I/61PG43doq8L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.202,
+      "net_profit": 1.84,
+      "cost_breakdown": {
+        "vat": 1.83,
+        "commission": 1.37,
+        "fba": 2.2,
+        "ads": 0.91,
+        "returns": 0.18,
+        "sourcing": 0.8,
+        "total_cost": 7.3
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 45,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(crafts)": 23,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类较多": -5,
+        "✨ 新发现": 10
+      },
+      "stars": 2,
+      "is_new": true,
+      "first_seen": "2026-12-02",
+      "is_multi": true,
+      "is_event": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source",
+        "event_product"
+      ]
+    },
+    {
+      "asin": "B0FTGKZVN4",
+      "name": "W WIDMANN MILANO Party Fashion - Venezianische Augenmaske mit Glitzer | Maske für Damen & Herren, Accessoire für Maskenb",
+      "price": 10.21,
+      "reviews": 7,
+      "rating": 3.9,
+      "rank": 40,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "7 Bewertungen, 3.9★",
+      "amazon_url": "https://www.amazon.de/dp/B0FTGKZVN4",
+      "image_url": "https://m.media-amazon.com/images/I/81pCNOoTDdL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.236,
+      "net_profit": 2.41,
+      "cost_breakdown": {
+        "vat": 2.04,
+        "commission": 1.53,
+        "fba": 2.2,
+        "ads": 1.02,
+        "returns": 0.2,
+        "sourcing": 0.8,
+        "total_cost": 7.8
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 30,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(crafts)": 23,
+        "🌊 蓝海": 15,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类较多": -5,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-02",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0CB3WST6N",
+      "name": "NICEYEA Damen Federmaske Venezianische Halloween Karneval Kostüme Party Ball Abschlussball Maske Frauen Feder Maske Cosp",
+      "price": 12.6,
+      "reviews": 6,
+      "rating": 4.8,
+      "rank": 19,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "6 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0CB3WST6N",
+      "image_url": "https://m.media-amazon.com/images/I/71UKY6M6s7L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.292,
+      "net_profit": 3.68,
+      "cost_breakdown": {
+        "vat": 2.52,
+        "commission": 1.89,
+        "fba": 2.2,
+        "ads": 1.26,
+        "returns": 0.25,
+        "sourcing": 0.8,
+        "total_cost": 8.92
+      },
+      "off_season": true,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 19,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(crafts)": 23,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "❄️ 过季降权": -20,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类较多": -5,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-02",
+      "is_multi": true,
+      "is_event": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source",
+        "event_product"
+      ]
+    },
+    {
+      "asin": "B000WNOP6A",
+      "name": "Boland - Federboa, ca.180 cm, Accessoire, Showgirl Kostüm, Karneval, Mottoparty, Mottoparty",
+      "price": 11.07,
+      "reviews": 87,
+      "rating": 3.5,
+      "rank": 5,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "87 Bewertungen, 3.5★",
+      "amazon_url": "https://www.amazon.de/dp/B000WNOP6A",
+      "image_url": "https://m.media-amazon.com/images/I/61D5p2Hs47L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Federboa 3er Set Karneval Fasching Feder Schal 180 cm",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.259,
+      "net_profit": 2.87,
+      "cost_breakdown": {
+        "vat": 2.21,
+        "commission": 1.66,
+        "fba": 2.2,
+        "ads": 1.11,
+        "returns": 0.22,
+        "sourcing": 0.8,
+        "total_cost": 8.2
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 24,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(crafts)": 23,
+        "🟡 中等竞争": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类较多": -5,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-02",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "keyword": "crafts",
+      "category": "crafts",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "art",
+        "paint",
+        "craft",
+        "brush"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "art supplies",
+        "paint set",
+        "drawing kit",
+        "acrylic paint set",
+        "paint brush set",
+        "paint by numbers",
+        "craft knife",
+        "craft supplies"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=art+supplies",
+      "url_google": "https://trends.google.com/trends/explore?q=art+supplies&geo=GB"
+    },
+    {
+      "keyword": "eco",
+      "category": "eco",
+      "heat": 72,
+      "score": 69,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "eco"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "eco products",
+        "reusable bag",
+        "bamboo products"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 72,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=eco+products",
+      "url_google": "https://trends.google.com/trends/explore?q=eco+products&geo=GB"
+    },
+    {
+      "keyword": "car",
+      "category": "car",
+      "heat": 54,
+      "score": 63,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "car",
+        "motor"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "car accessories",
+        "car organizer",
+        "car phone holder",
+        "motorcycle accessories",
+        "motorcycle cover"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 54,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=car+accessories",
+      "url_google": "https://trends.google.com/trends/explore?q=car+accessories&geo=GB"
+    },
+    {
+      "keyword": "home decor",
+      "category": "home decor",
+      "heat": 45,
+      "score": 60,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "decor",
+        "frame"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 3,
+      "suggestions": [
+        "home decor",
+        "room decor",
+        "table decor",
+        "photo frame",
+        "picture frame",
+        "wall frame"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 45,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=home+decor",
+      "url_google": "https://trends.google.com/trends/explore?q=home+decor&geo=GB"
+    },
+    {
+      "keyword": "lighting",
+      "category": "lighting",
+      "heat": 45,
+      "score": 60,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "light",
+        "lamp",
+        "led"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 3,
+      "suggestions": [
+        "LED light",
+        "fairy lights",
+        "string lights",
+        "desk lamp",
+        "night light",
+        "table lamp",
+        "LED bulb",
+        "LED panel"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 45,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=LED+light",
+      "url_google": "https://trends.google.com/trends/explore?q=LED+light&geo=GB"
+    },
+    {
+      "keyword": "kitchen",
+      "category": "kitchen",
+      "heat": 41,
+      "score": 28,
+      "gap_level": "weak",
+      "amazon_count": 6,
+      "amazon_reviews": 217371,
+      "evidence": [
+        "gadget",
+        "cup"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "gadget"
+      ],
+      "sd_info": {
+        "ratio": 3.3,
+        "demand": 41,
+        "supply": 217371,
+        "label": "💧 浅蓝海",
+        "level": "light_blue"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=gadget",
+      "url_google": "https://trends.google.com/trends/explore?q=gadget&geo=GB"
+    }
+  ],
+  "trend_summary": {
+    "top_categories": [
+      [
+        "crafts",
+        100
+      ],
+      [
+        "eco",
+        72
+      ],
+      [
+        "pets",
+        72
+      ],
+      [
+        "car",
+        54
+      ],
+      [
+        "home decor",
+        45
+      ],
+      [
+        "lighting",
+        45
+      ]
+    ],
+    "cross_validated": [
+      "car",
+      "crafts",
+      "storage",
+      "sports",
+      "eco",
+      "kitchen",
+      "pets",
+      "home decor",
+      "seasonal",
+      "office",
+      "lighting"
+    ],
+    "demand_keywords": [
+      "accessoire d",
+      "accessoires de lingerie femme",
+      "accessoires pour la maison",
+      "alternatives to",
+      "amazon plans to invest more",
+      "archives des actualit",
+      "are these",
+      "avec des v",
+      "best selling trends",
+      "bon plan"
+    ],
+    "season": "winter",
+    "sources_scanned": [
+      "tiktok",
+      "dealabs",
+      "temu",
+      "etsy",
+      "youtube",
+      "google_trends",
+      "reddit",
+      "market_intel"
+    ]
+  }
+}
