@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-02",
+  "updated_at": "2026-12-02T08:45:00+08:00",
+  "scan_date": "2026-12-02",
+  "scan_time": "08:45",
+  "summary": "本次扫描4个机会（4 buy / 0 watch），0个复扫。方向聚焦两条线：①德国冬季即时需求（Eiskratzer除冰铲，SISTRIX实证1月单款月售1.8万件）②Karneval 2027早布局（Weiberfastnacht 2/4→Rosenmontag 2/8，2026年1月Verkleiden子类210万单实证，空运死线12/21）。另有1个TikTok德区viral常青款（洗衣机宠物毛球）利润率29%达标。已避让近14天已推品类：圣诞装饰/厨房硅胶/清洁抹布/宠物梳/派对纸屑等。Silvester派对用品空运死线已过（12/02下单赶不上除夕采购峰），本轮不推。",
+  "insights": [
+    {
+      "keyword": "Waschball Haarfänger",
+      "keyword_cn": "洗衣机宠物毛发过滤球（网袋式/陀螺式）",
+      "amazon_keyword": "Waschmaschine Haarfänger Wäscheball Filter für Tierhaare Wäsche",
+      "search_1688": "洗衣机过滤网袋 洗衣球除毛器 宠物毛发 陀螺过滤网",
+      "demand_signals": [
+        "TikTok德区viral：宠物毛发清理类内容持续霸榜，ignix.social 11月TikTok热门榜显示pethairremoval/laundryhack标签百万级播放",
+        "merkur.de 2026-08专文报道：洗衣球品类（PAPOIYA 8er €8.49）为TikTok病毒款，同文引述德区Tierhaarentferner bestseller 10万+评佐证宠物毛清理需求规模",
+        "Amazon.de同类在售€8.49持续动销（merkur.de引述月售数据）， TokConnect TikTok Shop DE黑五周宠物/家居类增长强劲",
+        "德国家庭宠物渗透率高，冬季室内纺织物粘毛问题加重，洗衣机清洗频次上升，需求为全年常青+冬季加强"
+      ],
+      "trend_score": 78,
+      "trend_direction": "rising",
+      "reason": "TikTok德区viral+德国主流媒体背书的双信号常青款。1688采购¥0.85-1.5/个，4个装采购成本约€0.87，€8.99定价下净利率约29%（含广告）。轻小合规（每球约20-40g，4个装<200g，盒装<30×21×6cm）。差异化空间：4个混色装+独立小袋包装（对打PAPOIYA 8个装€8.49用差异化SKU数+质感包装）。注意1688部分款自称专利（多为国内实用新型），选常规陀螺款、listing不得声称专利设计。",
+      "action": "落店110（家居清洁类承接）。定价€8.99（4个混色装，1688采购词：洗衣机过滤网袋 陀螺式）。节奏：小批量空运试单300套，12/05前询价下单，12/20-25到仓入FBA，赶1月新年整理季+冬季洗涤高峰；1月中旬复盘单量决定是否补500-800套。",
+      "competition": "中低。同类PAPOIYA等通用品牌在售€8.49档，review规模中等（百级），品牌高度分散无垄断头部；10万+评的头部流量在Tierhaarentferner粘毛器（不同品类）。切入门槛低，需避开纯网袋底价款。",
+      "signal_scores": {
+        "trend": 78,
+        "gap": 70,
+        "profit": 82,
+        "final": 77
+      },
+      "recommendation": "buy"
+    },
+    {
+      "keyword": "Eiskratzer",
+      "keyword_cn": "迷你汽车除冰铲/雪铲（EVA+PP轻款，2个装）",
+      "amazon_keyword": "Eiskratzer Auto 2er Set Mini Scheibenkratzer EVA Winter",
+      "search_1688": "汽车除雪铲 冰刮板 EVA雪铲 批发",
+      "demand_signals": [
+        "SISTRIX 2026年1月Amazon.de月报：Eiskratzer（Lyvanas）月售18,320件，环比+127.5%，进月度涨幅榜top10——德区冬季硬刚需实证",
+        "nordbayern.de 2026-11-26冬汽必备品专文：未来数日DE部分区域霜冻降雪预警，Eiskratzer列为第一刚需品，黑五期折扣畅销",
+        "similarweb Autozubehör 2026-11：Eiskratzer子类日均约100单且环比+9.32%，Winterartikel子类环比+19.37%，冬季汽配线整体上行",
+        "1688现货¥1.6-2.2/件（EVA海绵+PP，单件约50g，27×10.8cm，包装27×11×3.5cm），一件起批72h发货，供给即时可下单"
+      ],
+      "trend_score": 85,
+      "trend_direction": "rising",
+      "reason": "全榜单里季节性最硬的品：SISTRIX数据显示去年1月（寒潮月）单款爆发1.8万件，今年11月汽配冬季子类已环比上行，12月-1月霜冻期是自然放量窗口。迷你2个装卡€7.99避开€9.99-15.99长柄头部价位，EVA软刃主打不伤玻璃。合规性极佳：单件50g、2个装<200g、包装27×11×3.5cm全部达标。风险：头部品牌集中，需靠2个装低客单+petite包装差异化；寒潮晚到会延后爆发（去年数据在1月）。利润测算：€7.99-FBA€2.2-佣金€1.2-采购€0.46-头程€0.9-广告€0.8-退货摊销€0.16≈净利€2.27≈28%。",
+      "action": "落店130（汽配+节令承接）。定价€7.99（2个装EVA+PP迷你款，1688采购词：汽车除雪铲 EVA 冰刮板）。节奏：12/05-12/10空运下单500套（约5天采购+10-15天空运=12/25-30到仓），主吃1月上中旬寒潮第二波+1月峰值；1月中旬补货视天气加单。广告预算偏晚投放，重点12月底-1月。",
+      "competition": "高。LYVANAS €9.99/6,920评+AstroAI 31,301评+L&P Murska 6,131评占据前列，品牌集中度高；但迷你低价段（APA €1.84款1,383评）无强品牌卡位，2个装€7.99为新切入位。广告成本预计高于品类均值，需预留ACOS容忍度（测品期买数据逻辑）。",
+      "signal_scores": {
+        "trend": 85,
+        "gap": 55,
+        "profit": 74,
+        "final": 72
+      },
+      "recommendation": "buy"
+    },
+    {
+      "keyword": "Halbmaske Karneval",
+      "keyword_cn": "Karneval半脸面具（威尼斯羽毛款/通用动物款，非IP）",
+      "amazon_keyword": "Halbmaske Karneval Feder Maske Venezianisch Damen Fasching",
+      "search_1688": "威尼斯半脸面具 羽毛面具 化妆舞会面具 批发",
+      "demand_signals": [
+        "SISTRIX 2026年1月Amazon.de月报：Karneval品牌暴涨——W Widmann Milano月售95,269件(+198%)、Spooktacular Creations(+800%)、Boland(+182%)，Verkleiden子类1月210万单（环比+91%）",
+        "Amazon.de同类定价验证：GONNCZ威尼斯羽毛面具€9.99（2025-05上架，仅23评4.1星仍持续动销）=€9.99价位段成立且门槛极低；Boland毛绒半脸€20.83/142评4.2星卡位高端",
+        "Masken für Erwachsene类目单品review普遍<200，2026年Karneval窗口Weiberfastnacht 2/4→Rosenmontag 2/8，1月中下旬起放量",
+        "1688半脸面具¥2-6/个货源充足，羽毛+纸浆/塑料款轻小（约50-90g）合规，空运友好"
+      ],
+      "trend_score": 82,
+      "trend_direction": "rising",
+      "reason": "Karneval是德国第二大节令爆发窗口，2026年1月实证品牌销量暴涨198-800%，且配件类（非整装）review门槛极低（<200评）。€9.99定价已被同类新品验证，采购¥4.5≈€0.58，测算净利率约38%（9.99-FBA2.2-佣金1.5-采购0.58-头程0.7-广告1.0-退货0.2≈€3.81）。侵权红线：只做通用款（威尼斯花色/羽毛/动物半脸），严禁Disney角色/电影IP/球星形象；标题用Halbmaske Karneval Venezianisch等品类词，不用IP词。玩具类目禁词规避：类目放Kostümzubehör/Party配件，标题不出现Spielzeug/toy。",
+      "action": "落店130（节令配件承接）。定价€9.99（羽毛威尼斯款或双面绒动物款2款SKU，1688采购词：威尼斯半脸面具 羽毛）。节奏：空运死线12/21（Karneval放量窗口1/11开始，倒推3周）——12/15前下单300-500个，12/25-1/5到仓，1月上架蓄权重，1月下旬起广告放量至2/8。",
+      "competition": "低。类目单品review<200，头部Boland(142评)走高端€20.83+，€9.99段仅GONNCZ新品(23评)。品牌集中在Boland/Widmann但单品护城河浅，节令流量红利期入口大。风险：节令过季即滞销，必须卡死12/21下单死线+2月中清仓预案。",
+      "signal_scores": {
+        "trend": 82,
+        "gap": 75,
+        "profit": 86,
+        "final": 80
+      },
+      "recommendation": "buy"
+    },
+    {
+      "keyword": "Federboa",
+      "keyword_cn": "羽毛围巾/羽毛披肩（加粗双绞线不脱落款，3条混色装）",
+      "amazon_keyword": "Federboa 3er Set Karneval Fasching Feder Schal 180 cm",
+      "search_1688": "羽毛围巾 加粗 舞会羽毛披肩 舞台演出",
+      "demand_signals": [
+        "Amazon.de竞品痛点明确：头部event-kauf €4.29仅81评且3.7星、allaroundprofi24 €2.99仅7评2.8星，listing自述掉毛/掉色/需用力抖动——质量差评即升级机会",
+        "SISTRIX 2026年1月：Karneval配件品牌全面暴涨（W Widmann+198%、Boland+182%），Boas为Kostümzubehör核心SKU",
+        "价格带空位：在售€2.99-4.29均为35g轻薄单条装，180cm加粗3条混色装在€9.99段无直接卡位",
+        "1688羽毛围巾¥3-6/条货源充足，单条约35-70g，3条装<200g合规"
+      ],
+      "trend_score": 72,
+      "trend_direction": "rising",
+      "reason": "低分竞品（2.8-3.7星）+无加厚多条装卡位=教科书式质量差异化机会。3条混色装€9.99：采购¥15≈€1.9，测算9.99-FBA2.2-佣金1.5-采购1.9-头程1.0-广告1.0-退货0.2≈净利€2.19≈22%达标（单条装€4.29算不达标，必须做多条装）。主打卖点：加粗双绞线不掉毛+3色搭配（异色派对组合）。风险：羽毛品类德区有 animal welfare 议价情绪，listing描述用真实羽毛(Feder)须如实标注；纯色低配€2.99价格战不参与。",
+      "action": "落店3002（节令爆发款测单承接）。定价€9.99（180cm加粗3条混色装，1688采购词：羽毛围巾 加粗 演出）。节奏：同Karneval死线12/21——12/15前空运下单200-300套，1月上架，1月中下旬随Karneval流量起量，2月中未清完转Passionswoche前后派对场景降价清仓。",
+      "competition": "极低。头部仅81评（3.7星）且价位€2.99-4.29，无品牌集中度可言，review门槛<100。是4个品里竞争最小的，代价是品类盘子小于Maske/Eiskratzer，天花板有限。",
+      "signal_scores": {
+        "trend": 72,
+        "gap": 82,
+        "profit": 62,
+        "final": 71
+      },
+      "recommendation": "buy"
+    }
+  ],
+  "trend_forecast": "未来4-8周（2026/12/02-2027/01/30）德国需求窗口预测：①【12月上中旬（即日起-12/21）：冬季霜冻即时窗口】德国气象面12月进入霜冻/降雪季，SISTRIX数据显示去年12月→1月Eiskratzer类销量环比+127%、Schneefräse/Steigeisen等冬季工具爆发万件级。驱动事件=寒潮预警+圣诞自驾返乡。品类方向=除冰铲/雪铲/挡风玻璃防雪罩等汽配小件+门窗防风密封类余温。空运10-15天口径：12/05-12/12下单可赶上12月中下旬第一波寒潮，死线12/12；再晚只能吃1月第二波。②【12/21死线后的元旦期：Silvester窗口已关闭】Silvester（12/31）派对用品采购高峰在11月底-12月初，12/02下单最快12/17-20到仓，叠加黑五后FBA入仓忙季延迟3-7天，赶不上除夕采购峰——本轮已明确不投，已推过的Konfetti等品类勿再追。替代方向=新年整理季（1月第一周德区Aufräumen搜索回升，家居收纳小件轻量款可吃1月Vorsätze自律月流量）。③【1月11日-2月8日：Karneval 2027主窗口】Weiberfastnacht 2/4→Rosenmontag 2/8为峰值，1月中下旬起配件放量。SISTRIX实证：2026年1月Verkleiden子类210万单（环比+91%），W Widmann单品牌月售9.5万件。品类方向=半脸面具/羽毛围巾/派对配件（避开Disney/电影IP，只做通用款）。最晚空运下单死线12/21（窗口开始1/11倒推3周）；2/8后即为过线窗口，3月不再投Karneval，库存须2月中预案清仓。④【1月中下旬：Ostern复活节前瞻布局期】2027年复活节为3/28（比2026年提前），Ostern烘焙模具/Eierwärmer蛋托/Osterdeko桌面小物的备货流量1月下旬-2月初启动。12月不投；1/20-1/31扫描期关注。空运死线=窗口开始3/1倒推3周，即死线2/8，届时再决策。⑤【贯穿期：1月健康/整理月常青线】德区1月为Vorsätze（新年决心）月，跳绳/阻力带等轻小健身配件（非电子无电池款）+收纳整理小件为常青补充方向，可作1月扫描的备选池。综合节奏：本轮4品中3品卡12/12-12/21双死线下单，1月上旬复盘后视Karneval流量与寒潮强度决定1月第二单。"
+}
