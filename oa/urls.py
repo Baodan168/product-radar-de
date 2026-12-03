@@ -21,6 +21,8 @@ ALLOWED_HOSTS = {
     # Amazon UK — 产品链接与搜索
     'amazon.co.uk': True,
     'www.amazon.co.uk': False,
+    # Amazon DE — DE站产品链接全是 amazon.de（2026-12-03 审计：缺失=OA卡片空href）
+    'amazon.de': True,
     # Amazon 图片 CDN
     'm.media-amazon.com': False,
     'images-na.ssl-images-amazon.com': False,

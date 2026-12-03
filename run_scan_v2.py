@@ -456,8 +456,13 @@ def main():
     # 注意：超时后工作线程仍在后台跑（Python 没法强杀线程），
     # 但它是 daemon 线程，不会拖住进程退出，且结果会被丢弃。
     KEYWORD_SCAN_TIMEOUT = 120
-    with concurrent.futures.ThreadPoolExecutor(
-            max_workers=1, thread_name_prefix='keyword-scan') as _pool:
+    # 2026-12-03 修复：不能用 with 包 ThreadPoolExecutor —— __exit__ 会再调
+    # shutdown(wait=True)，卡在网络上的扫描线程把进程挂死到 600s 被 timeout
+    # 杀掉，当日已抓到的 Amazon 产品全部丢失（11-30~12-02 下午扫描连挂3天根因）。
+    # 手动建池 + finally shutdown(wait=False, cancel_futures=True)（同 detail_verifier 教训）。
+    _pool = concurrent.futures.ThreadPoolExecutor(
+            max_workers=1, thread_name_prefix='keyword-scan')
+    try:
         _future = _pool.submit(
             run_keyword_scan,
             max_discovery_kws=5, max_festival_kws=5, max_products_per_kw=10,
@@ -471,9 +476,10 @@ def main():
         except concurrent.futures.TimeoutError:
             print(f"  ⏰ 关键词扫描超时（>{KEYWORD_SCAN_TIMEOUT}s），跳过", file=sys.stderr)
             _future.cancel()
-            _pool.shutdown(wait=False)
         except Exception as e:
             print(f"  ⚠️ 关键词扫描失败，跳过: {e}", file=sys.stderr)
+    finally:
+        _pool.shutdown(wait=False, cancel_futures=True)
 
     # 2. AnySearch trends (TikTok+HotUKDeals+Temu+Etsy+YouTube+Google+Reddit)
     # ⚠️ 2026-08-07 加固：21 个查询同步跑，_run_anysearch 的 subprocess timeout=30

@@ -48,6 +48,8 @@ def build_search_index():
                 continue
             try:
                 data = json.loads(f.read_text(encoding="utf-8"))
+                if not isinstance(data, dict):
+                    continue
                 scan_date = data.get("scan_date", "")
                 if scan_date in seen_dates:
                     continue

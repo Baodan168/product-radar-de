@@ -40,6 +40,8 @@ def calculate_metrics():
         for f in sorted(disc_dir.glob("*.json")):
             try:
                 data = json.loads(f.read_text(encoding="utf-8"))
+                if not isinstance(data, dict):
+                    continue
                 insights = data.get("insights", [])
                 metrics["discovery_count"] += len(insights)
                 for ins in insights:
@@ -68,6 +70,8 @@ def calculate_metrics():
                 continue
             try:
                 data = json.loads(f.read_text(encoding="utf-8"))
+                if not isinstance(data, dict):
+                    continue
                 stats = data.get("stats", {})
                 metrics["radar_total_scanned"] += stats.get("total_scanned", 0)
                 metrics["radar_total_passed"] += stats.get("passed_filter", 0)

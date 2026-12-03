@@ -377,7 +377,7 @@ def fetch(max_per_channel=3):
     rotation_file.parent.mkdir(parents=True, exist_ok=True)
     rotation_file.write_text(json.dumps(last_cats))
     
-    print(f"🇫🇷 开始扫描Amazon DE... ({len(picked)} 个类别)", file=sys.stderr)
+    print(f"🇩🇪 开始扫描Amazon DE... ({len(picked)} 个类别)", file=sys.stderr)
     
     for key in picked:
         cat, channel = key.split("|")

@@ -494,7 +494,7 @@ def generate_festival_html(festivals):
                     
                     # Amazon 关键词链接（显示全部，最多4个）
                     keywords_html = "".join(
-                        f'<a class="kw-link amazon" href="https://www.amazon.co.uk/s?k={urllib.parse.quote(kw)}" target="_blank">🛒 {kw}</a>'
+                        f'<a class="kw-link amazon" href="https://www.amazon.de/s?k={urllib.parse.quote(kw)}" target="_blank">🛒 {kw}</a>'
                         for kw in p.get('keywords', [])[:4]
                     )
                     
