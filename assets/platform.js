@@ -459,7 +459,8 @@ function renderKanban() {
 
   // Source 2: Discovery keywords
   let discCount = 0;
-  if (_doInject) Object.entries(DISC_ALL || {}).forEach(([date, dd]) => {
+  // 2026-12-03 修：按日期新→旧遍历（UK/AU 09-15 同款修复），最新发现优先进收件箱
+  if (_doInject) Object.keys(DISC_ALL || {}).sort().reverse().forEach(date => { const dd = DISC_ALL[date];
     (dd.insights || []).forEach(ins => {
       if (discCount >= INJECT_CFG.discovery.max_keywords) return;
       const kw = ins.keyword || '';
@@ -489,7 +490,7 @@ function renderKanban() {
 
   // Source 3: Radar products (only new)
   let radarCount = 0;
-  if (_doInject) Object.entries(RADAR_ALL || {}).forEach(([date, rd]) => {
+  if (_doInject) Object.keys(RADAR_ALL || {}).sort().reverse().forEach(date => { const rd = RADAR_ALL[date];
     (rd.products || []).forEach(p => {
       if (radarCount >= INJECT_CFG.radar.max_products) return;
       if (!p.asin || (INJECT_CFG.radar.new_only && p.is_new === false)) return;
