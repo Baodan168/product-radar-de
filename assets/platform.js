@@ -136,7 +136,7 @@ function esc(s){const d=document.createElement('div');d.textContent=s||'';return
 function escAttr(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){
   return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];})}
 // 外链统一过白名单，挡住 javascript: / data: 和任意第三方域
-var URL_HOSTS=[/^([a-z0-9-]+\.)*amazon\.co\.uk$/,/^([a-z0-9-]+\.)*media-amazon\.com$/,
+var URL_HOSTS=[/^([a-z0-9-]+\.)*amazon\.de$/,/^([a-z0-9-]+\.)*amazon\.co\.uk$/,/^([a-z0-9-]+\.)*media-amazon\.com$/,
   /^([a-z0-9-]+\.)*ssl-images-amazon\.com$/,/^([a-z0-9-]+\.)*1688\.com$/,
   /^trends\.google\.(com|co\.uk)$/,/^Baodan168\.github\.io$/];
 function safeUrl(u){
@@ -247,12 +247,12 @@ function renderDiscovery() {
 
     // Amazon search URL
     const amzKw = ins.amazon_keyword || ins.keyword || '';
-    const amzUrl = ins.amazon_search_url || `https://www.amazon.co.uk/s?k=${encodeURIComponent(amzKw)}&i=kitchen`;
+    const amzUrl = ins.amazon_search_url || `https://www.amazon.de/s?k=${encodeURIComponent(amzKw)}&i=kitchen`;
     // 1688 search
     const aliKw = ins.search_1688 || ins.keyword_cn || ins.keyword || '';
     const aliUrl = ins.search_1688_url || `https://s.1688.com/selloffer/offer_search.htm?keywords=${encodeURIComponent(aliKw)}`;
     // Google Trends
-    const gtUrl = `https://trends.google.com/trends/explore?geo=GB&q=${encodeURIComponent(amzKw)}`;
+    const gtUrl = `https://trends.google.com/trends/explore?geo=DE&q=${encodeURIComponent(amzKw)}`;
 
     // Competition summary
     const compHtml = ins.competition ? `<div class="comp-box"><div class="label">📊 竞争格局</div><div class="text">${esc(ins.competition)}</div></div>` : '';
@@ -305,7 +305,7 @@ function renderDiscovery() {
         ${compHtml}
         ${radarHtml}
         <div class="search-btns">
-          <a class="btn-search amazon" href="${safeUrl(amzUrl)}" target="_blank" rel="noopener noreferrer">🛒 Amazon UK 搜索「${esc(amzKw)}」</a>
+          <a class="btn-search amazon" href="${safeUrl(amzUrl)}" target="_blank" rel="noopener noreferrer">🛒 Amazon DE 搜索「${esc(amzKw)}」</a>
           <a class="btn-search alibaba" href="${safeUrl(aliUrl)}" target="_blank" rel="noopener noreferrer">🏭 1688 搜索「${esc(aliKw)}」</a>
           <a class="btn-search google" href="${safeUrl(gtUrl)}" target="_blank" rel="noopener noreferrer">📊 Google Trends</a>
         </div>
@@ -506,7 +506,7 @@ function renderKanban() {
         score: p.score || 0,
         profit: p.profit_margin ? (p.profit_margin * 100).toFixed(0) + '%' : '',
         amazonKw: '',
-        amazonUrl: p.amazon_url || 'https://www.amazon.co.uk/dp/' + p.asin,
+        amazonUrl: p.amazon_url || 'https://www.amazon.de/dp/' + p.asin,
         aliKw: '',
         aliUrl: '',
         date: date,
@@ -561,7 +561,7 @@ function renderKanban() {
     if (item.gapLevel) metricsHtml += `<span class="kc-tag gap">${item.gapLevel}</span>`;
 
     // URLs
-    const amazonUrl = item.amazonUrl || (item.amazonKw ? 'https://www.amazon.co.uk/s?k=' + encodeURIComponent(item.amazonKw) : '');
+    const amazonUrl = item.amazonUrl || (item.amazonKw ? 'https://www.amazon.de/s?k=' + encodeURIComponent(item.amazonKw) : '');
     const aliUrl = item.aliUrl || '';
 
     // Action buttons (different per column)
