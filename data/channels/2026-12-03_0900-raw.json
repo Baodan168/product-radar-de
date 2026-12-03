@@ -1,0 +1,701 @@
+{
+  "scan_date": "2026-12-03",
+  "scan_time": "09:00",
+  "scan_ts": "2026-12-03_0900",
+  "stats": {
+    "total_scanned": 36,
+    "passed": 0,
+    "sources": [
+      "amazon",
+      "amazon_de",
+      "keyword",
+      "tiktok"
+    ]
+  },
+  "products": [
+    {
+      "asin": "B0BCQNN2LG",
+      "name": "LYVANAS Eiskratzer Auto TESTSIEGER 2026* - Ergonomisch, schnell & stark | Profi Scheibenkratzer - Effizienter & sicherer",
+      "price": 1299.0,
+      "reviews": 6973,
+      "rating": 4.4,
+      "rank": 1,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "6973 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0BCQNN2LG",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71Aa5tTlg4L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08JKHDR2Y",
+      "name": "NIGRIN Scheiben Frostschutz Fertigmix ENERGIZER | 5 Liter | wirksam bis -18°C | Reinigungszusatz für Autoscheiben und Sc",
+      "price": 888.0,
+      "reviews": 2743,
+      "rating": 4.6,
+      "rank": 2,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2743 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B08JKHDR2Y",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71RlQSOZz0L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0C813PVBZ",
+      "name": "Castrol Edge 5W-30 LL Motoröl, 5 Liter",
+      "price": 6995.0,
+      "reviews": 18451,
+      "rating": 4.8,
+      "rank": 3,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "18451 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0C813PVBZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81HwaxSMtaL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GSRZT2TY",
+      "name": "OOONO P-DISC NO4 – Elektronische Parkscheibe im kompakten Design mit automatischer Zeiteinstellung, Hochkontrast-Display",
+      "price": 3495.0,
+      "reviews": 1253,
+      "rating": 4.6,
+      "rank": 4,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1253 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0GSRZT2TY",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61vZTP09qhL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CD7PRLM6",
+      "name": "LYVANAS Eiskratzer Auto mit Besen TESTSIEGER 2026* - schnell & stark | Ergonomischer Profi Schneebesen Auto - Langlebige",
+      "price": 1599.0,
+      "reviews": 2446,
+      "rating": 4.3,
+      "rank": 5,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2446 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0CD7PRLM6",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71JcBqF4b6L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0F98R4MY5",
+      "name": "Miracase Handyhalterung Auto [Stabilere Doppelhaken] für Lüftung Universale | Halterung für Navigationsgeräte，360 Grad V",
+      "price": 10.08,
+      "reviews": 23637,
+      "rating": 4.6,
+      "rank": 6,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "23637 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0F98R4MY5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81qH3MI2q6L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00DEID79G",
+      "name": "CTEK MXS 5.0 Batterieladegerät 12V, 5A, Auto & Motorrad mit AGM-Modus | Temperaturkompensation, Rekonditionierungs- & AG",
+      "price": 6766.0,
+      "reviews": 12,
+      "rating": 4.8,
+      "rank": 7,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "12 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B00DEID79G",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81aqUf5Ns3L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08144X7H6",
+      "name": "SONAX FelgenBeast (1 Liter) Felgenreiniger | Felgenreiniger für alle polierten, verchromten und matten Stahl- & Leichtme",
+      "price": 895.0,
+      "reviews": 13279,
+      "rating": 4.7,
+      "rank": 8,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "13279 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B08144X7H6",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61dCEohScAL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B09GVNLD83",
+      "name": "OOONO P-DISC NO1 - Elektronische Parkscheibe mit Zulassung fürs Auto - Automatische Digitale Parkscheibe Elektrisch mit ",
+      "price": 2295.0,
+      "reviews": 29082,
+      "rating": 4.5,
+      "rank": 9,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "29082 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B09GVNLD83",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81EZlfOjqHL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B01N7RVVEE",
+      "name": "Pingi Luftentfeuchter Auto - Auto Entfeuchter Beutel, Wiederverwendbar | Nimmt Feuchtigkeit & Kondenswasser auf, gegen b",
+      "price": 19.32,
+      "reviews": 34486,
+      "rating": 4.3,
+      "rank": 10,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "34486 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B01N7RVVEE",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/816XDRTNEsL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00FZWPO5Y",
+      "name": "Bosch Aerotwin A 863 S Front-Scheibenwischer - 2 Wischblätter | Set mit 2 Ersatz-Scheibenwischern und vormontiertem Adap",
+      "price": 1426.0,
+      "reviews": 26277,
+      "rating": 4.7,
+      "rank": 11,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "26277 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B00FZWPO5Y",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51rGGbKbejL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CS3B7MD8",
+      "name": "AstroAI Kabellose Elektrische Luftpumpe, Tragbare Akku Fahrradpumpe | mit alle ventile LED-Licht, Wiederaufladbare Reife",
+      "price": 3099.0,
+      "reviews": 20748,
+      "rating": 4.5,
+      "rank": 12,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "20748 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0CS3B7MD8",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/716H7mjw+1L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0BCQ8VYCS",
+      "name": "LYVANAS Eiskratzer Auto mit Handschuh TESTSIEGER 2026* mit 100% Komfort | “Eismonster” Profi Scheibenkratzer Auto trifft",
+      "price": 1499.0,
+      "reviews": 1985,
+      "rating": 4.4,
+      "rank": 13,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1985 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0BCQ8VYCS",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71sh2tZ1O-L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B077RQ6WKQ",
+      "name": "Tevlaphee Frontscheibenabdeckung, Windschutzscheibenabdeckung, Autoscheibenabdeckung, Scheibenabdeckung Auto Frontscheib",
+      "price": 2799.0,
+      "reviews": 10571,
+      "rating": 4.5,
+      "rank": 14,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "10571 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B077RQ6WKQ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71n3D5vEyZL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0F9W71RQQ",
+      "name": "Lyiazsoy Handstaubsauger Akku ,Mini Kabellos auto staubsauger stark 27000Pa | Aufladbar Tragbar Leicht Auto Staubsaug St",
+      "price": 4359.0,
+      "reviews": 2289,
+      "rating": 4.3,
+      "rank": 15,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2289 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0F9W71RQQ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71f9ErI1--L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B01MTNYWUR",
+      "name": "Eiskratzer Auto [2 Stück] - Messing - TESTSIEGER 2024* Scheibenkratzer Auto | schnell, mühelos & schonend - Murska - eff",
+      "price": 1699.0,
+      "reviews": 6158,
+      "rating": 4.5,
+      "rank": 16,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "6158 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B01MTNYWUR",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71BYrV9wtkL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0D845VTG7",
+      "name": "OSRAM Cool Blue Intense H7, Auto/LKW, +100% More Brightness, up to 5,000K, Halogen Headlight Lamp, LED Look (2 Lamps)",
+      "price": 1023.0,
+      "reviews": 3409,
+      "rating": 4.3,
+      "rank": 17,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3409 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0D845VTG7",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71rhOVkGCBL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CT3S695D",
+      "name": "OSRAM NIGHT BREAKER LED W5W, universelles Standlicht/Positionslicht/Innenraumlicht mit Straßenzulassung, für alle Fahrze",
+      "price": 1463.0,
+      "reviews": 2935,
+      "rating": 4.5,
+      "rank": 18,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2935 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0CT3S695D",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71gGQHO1jZL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B002NF2S6E",
+      "name": "Nigrin 73803 Anti-Beschlag-Schwamm, für Auto Innenscheiben, beseitigt Kondenswasser-Beschläge, verhindert erneutes Besch",
+      "price": 2.06,
+      "reviews": 2458,
+      "rating": 4.3,
+      "rank": 19,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2458 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B002NF2S6E",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51p428KejcL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HLPZ84DH",
+      "name": "LEGAMI - Gelschreiber mit dekorativem Tier Lovely Friends, rollt nicht, abnehmbares und wiederverwendbares Tier, 0,5 mm ",
+      "price": 5.71,
+      "reviews": 79,
+      "rating": 4.8,
+      "rank": 1,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "79 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HLPZ84DH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61po4BQRSJL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HHN1GJ86",
+      "name": "Demotivierender Tischkalender 2027 | 52 Wochen mit 52 unmotivierendenden Sprüchen als Witzige Geschenkidee für Büro Deko",
+      "price": 15.12,
+      "reviews": 49,
+      "rating": 4.8,
+      "rank": 2,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "49 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HHN1GJ86",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71OH+834WvL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GXHS5T6R",
+      "name": "Abreißkalender 2027 täglich von Lebenskompass® – Achtsamkeitskalender | 384 Seiten beidseitig gestaltet – Atemtechniken,",
+      "price": 1699.0,
+      "reviews": 769,
+      "rating": 4.6,
+      "rank": 3,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "769 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0GXHS5T6R",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61q52KvMOQL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HLPNVTKN",
+      "name": "Legami – Kawaii 2-in-1 Eisbärenbeutel, Silikon | Kawaii Dual-Use-Tasche, Stifthalter, Eisbär, Weihnachts-2026 Limited Ed",
+      "price": 10.88,
+      "reviews": 66,
+      "rating": 4.6,
+      "rank": 4,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "66 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HLPNVTKN",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/614+Rxm3giL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HLPKKRZZ",
+      "name": "Legami - Set mit Löschbaren Gelstiften - Xmas 2026 | Set aus 5 Dream Peaks Mini Erasable Gel-Stiften, limitierte Edition",
+      "price": 1699.0,
+      "reviews": 335,
+      "rating": 4.8,
+      "rank": 5,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "335 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HLPKKRZZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71WnCNlBOQL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HR9PC8H4",
+      "name": "Set mit fünf löschbaren Mini-Weihnachtsstiften – Dream Peaks Limited Edition",
+      "price": 2000.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 6,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HR9PC8H4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61Kwp675mDL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPCZ3RF5",
+      "name": "LEGAMI Löschbarer Gelstift Koala „Sleeping la Vida Loca“ - Erasable Pen",
+      "price": 3.94,
+      "reviews": 13,
+      "rating": 4.2,
+      "rank": 7,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "13 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPCZ3RF5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/41cACuEkj0L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "3440184404",
+      "name": "Kosmos Himmelsjahr 2027: Sonne, Mond und Sterne im Jahreslauf – Astronomie-Jahrbuch mit digitalem Astrokalender, Planete",
+      "price": 2200.0,
+      "reviews": 32,
+      "rating": 5.0,
+      "rank": 8,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "32 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/3440184404",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71iMNU7Hz2L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HQ6RMHF3",
+      "name": "Saatgut Kalender 2027 mit Samen, 12 Monatskarten und Holzständer | 12 pflanzbare Monatskarten mit Blumenmotiven und Holz",
+      "price": 899.0,
+      "reviews": 5,
+      "rating": 3.9,
+      "rank": 9,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "5 Bewertungen, 3.9★",
+      "amazon_url": "https://www.amazon.de/dp/B0HQ6RMHF3",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71DhuaMuNrL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FSDC953S",
+      "name": "Kander Kugelschreiber hochwertig, 12 Stück Kugelschreiber mit Touchpen | 2-in-1 Ergonomische Druckkugelschreiber 1.0mm S",
+      "price": 8.39,
+      "reviews": 188,
+      "rating": 4.6,
+      "rank": 10,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "188 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0FSDC953S",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71rpzJfskJL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPL3D22S",
+      "name": "Blumtal Geschenkpapier Aufbewahrung - Geschenkpapier Organizer Grau | geräumige Aufbewahrung Geschenkpapier Box mit vers",
+      "price": 1999.0,
+      "reviews": 13,
+      "rating": 4.8,
+      "rank": 11,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "13 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPL3D22S",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81LbJoTbOwL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HHJ5C6DJ",
+      "name": "Fotokalender 2027 zum selbstgestalten (Bastelkalender 2027 im A4 Format) - DIY Kalender zum selber gestalten von Januar ",
+      "price": 699.0,
+      "reviews": 308,
+      "rating": 4.4,
+      "rank": 12,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "308 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0HHJ5C6DJ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71UGcHTDBmL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0G5P9D6J5",
+      "name": "Gaoyong 100 Stück Papiertüten Klein 15x8x21cm Braune Geschenktüten Papier | Papiertüten Mit Henkel Paper Bags zum Tasche",
+      "price": 16.63,
+      "reviews": 3132,
+      "rating": 4.6,
+      "rank": 13,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "3132 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0G5P9D6J5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61627Kk-nnL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H9YQGTPF",
+      "name": "WLUSEAXI 24 Adventskalender Tüten Zum Befüllen, Papiertüten Adventskalender | Weihnachtskalender Selbst Befüllen – DIY-K",
+      "price": 4.19,
+      "reviews": 55,
+      "rating": 4.6,
+      "rank": 14,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "55 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0H9YQGTPF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81+82-TRT6L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07PHJHFJ4",
+      "name": "Pelikan Combino Buntstifte, 12 Farben, dicke Dreikantstifte, Tiermotive | Kombinierbare Tiermotive und praktisches Namen",
+      "price": 6.51,
+      "reviews": 5930,
+      "rating": 4.7,
+      "rank": 15,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "5930 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B07PHJHFJ4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61v5n-noXcL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HRQRDB2W",
+      "name": "CraftWerk Familienkalender 2027 - Wandkalender mit 3 Spalten Kalender mit Feiertagen und Schulferien für 2 bis 3 Persone",
+      "price": 3.35,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 16,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HRQRDB2W",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81L6imz6PYL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HK8C58H3",
+      "name": "EBERHARD FABER - Radierbare Gelschreiber Animal Erase It Winter Edition | 3 radierbare Gelschreiber mit blauer Tinte, 0,",
+      "price": 7.52,
+      "reviews": 2,
+      "rating": 5.0,
+      "rank": 17,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "2 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HK8C58H3",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/719DDvdDnCL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    }
+  ]
+}
