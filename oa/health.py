@@ -34,13 +34,10 @@ SOURCES = [
     {'key': 'platform', 'label': '趋势发现', 'kind': 'scan',
      'dir': 'data/discovery', 'pattern': '*.json', 'stale_h': 48, 'dead_h': 96,
      'fallback_js': 'disc-all.js'},
-    {'key': 'analysis', 'label': '补货跟进', 'kind': 'restock',
-     'stale_h': 120, 'dead_h': 240},
 ]
 
 DATE_IN_NAME = re.compile(r'(\d{4}-\d{2}-\d{2})')
 DATE_IN_DATA_JS = re.compile(r'"(\d{4}-\d{2}-\d{2})"')
-RESTOCK_DATE = re.compile(r'分析日期[:：]\s*(\d{4}-\d{2}-\d{2})(?:\s+(\d{2}:\d{2}))?')
 
 
 def _parse(date_str, time_str=None):
@@ -100,22 +97,6 @@ def _latest_date_in_data_js(filename: str):
     return newest
 
 
-def _restock_date():
-    """补货页的分析日期，从页面文案里取。"""
-    path = OUTPUT_DIR / 'analysis' / 'index.html'
-    if not path.exists():
-        return None
-    try:
-        raw = path.read_text(encoding='utf-8')
-    except OSError:
-        return None
-    # FR 站补货数据源未接入（占位页）——不是「取不到日期」，如实标注
-    if 'data-restock-status="empty"' in raw:
-        return 'NOT_CONNECTED'
-    m = RESTOCK_DATE.search(raw)
-    return _parse(m.group(1), m.group(2)) if m else None
-
-
 def _humanize(hours: float) -> str:
     if hours < 1:
         return '刚刚'
@@ -131,18 +112,9 @@ def collect_freshness(now=None) -> CardData:
     rank = {'ok': 0, 'warn': 1, 'unknown': 1, 'error': 2}
 
     for src in SOURCES:
-        if src['kind'] == 'restock':
-            stamp = _restock_date()
-            if stamp == 'NOT_CONNECTED':
-                rows.append({'label': src['label'], 'module': src['key'],
-                             'health': 'unknown', 'detail': '数据源未接入'})
-                if rank['unknown'] > rank[worst]:
-                    worst = 'unknown'
-                continue
-        else:
-            stamp = _latest_scan_date(src['dir'], src['pattern'])
-            if stamp is None and src.get('fallback_js'):
-                stamp = _latest_date_in_data_js(src['fallback_js'])
+        stamp = _latest_scan_date(src['dir'], src['pattern'])
+        if stamp is None and src.get('fallback_js'):
+            stamp = _latest_date_in_data_js(src['fallback_js'])
 
         if stamp is None:
             rows.append({'label': src['label'], 'module': src['key'],
