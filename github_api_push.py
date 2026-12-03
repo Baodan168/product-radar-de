@@ -195,6 +195,20 @@ if __name__ == '__main__':
         if os.path.exists(fp):
             files.append((f, fp))
 
+    # 2026-11-25 DE Pages 降级为 Deploy from branch：GitHub Actions 的 artifact
+    # 服务对本仓库故障（上传成功但 run 内列表恒为 0，deploy-pages 连挂 7 次，
+    # 见 actions/deploy-pages#418）。生成产物改为本机推入仓库树，由 Pages 的
+    # legacy 构建直接上线。GitHub 修复后切回 workflow 模式，可删除本段。
+    for rel, out in (('index.html', 'output/index.html'),
+                     ('platform.html', 'output/platform.html'),
+                     ('data/disc-all.js', 'output/data/disc-all.js'),
+                     ('data/radar-all.js', 'output/data/radar-all.js'),
+                     ('data/festivals.js', 'output/data/festivals.js'),
+                     ('data/search-index.js', 'output/data/search-index.js')):
+        fp = os.path.join(base, out)
+        if os.path.exists(fp):
+            files.append((rel, fp))
+
     # （2026-08-29 移除 output/shared/oa-theme.css 漏推 hack：
     #   那是 legacy Pages 服务仓库根目录时代的产物；workflow 部署下
     #   pages.yml 把仓库根 shared/ 拷进 artifact，模板的相对引用自然命中。）
@@ -206,6 +220,16 @@ if __name__ == '__main__':
             files.append((doc, fp))
 
     msg = sys.argv[1] if len(sys.argv) > 1 else 'auto-push'
+
+    # 发布门禁（原 CI pages.yml 的 desensitize 步，2026-11-25 部署降级到本机后收编）：
+    # 补货详情页若带毛利率/销量等敏感字段，直接中止推送。
+    import subprocess
+    chk = subprocess.run([sys.executable, os.path.join(base, 'desensitize_analysis.py'), '--check'],
+                         capture_output=True, text=True, timeout=60)
+    if chk.returncode != 0:
+        print('❌ desensitize --check 未通过，中止推送：')
+        print(chk.stdout[-500:], chk.stderr[-500:])
+        sys.exit(1)
 
     # --delete-file <path>：删除单个远端文件（可多次出现）
     if '--delete-file' in sys.argv:
