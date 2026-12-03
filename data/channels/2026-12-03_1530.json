@@ -1,0 +1,940 @@
+{
+  "scan_date": "2026-12-03",
+  "scan_time": "15:30",
+  "scan_ts": "2026-12-03_1530",
+  "stats": {
+    "total_scanned": 107,
+    "passed_filter": 4,
+    "rejected": 97,
+    "channels": {
+      "event_product": 2,
+      "keyword_search": 4,
+      "multi_source": 4
+    },
+    "detail_reject": {},
+    "theme_trimmed": [
+      {
+        "asin": "B0HN1JCVTZ",
+        "name": "5 Stück Vokuhila Perücke Herren, Kostüm Zubehör Retro für Karneval Fasching | Perücke Leinen Goldbraun Locken mit Sonnen"
+      },
+      {
+        "asin": "B0DN1LFGLV",
+        "name": "Lufdegim 4 Stück Disco Accessoires, Spiegel Discokugel Set, Disco Stirnband 1970s Vintage Disco Outfits 70er jahre Kostü"
+      },
+      {
+        "asin": "B0DCZQCJPD",
+        "name": "ACWOO 20er Jahre Kostüm Herren Accessoires, Mafia Kostüm Herren, 20er Herren Kostüm set mit Gangster Panamahut Hosenträg"
+      },
+      {
+        "asin": "B0DSP66Z4K",
+        "name": "8 Stück Zuhälter Kostüm, 80er 90er Jahre Outfit Herren Hip Hop Kostüm, Rapper Zubehör Hip Hop Dollar Halskette Goldring "
+      },
+      {
+        "asin": "B0G1T1XYX7",
+        "name": "Piratenkostüm Damen Zubehör 10-Teilig – Piratin Kostüm Damen Accessoires Set Mit Kopftuch, Augenklappe, Halsketten, Gürt"
+      }
+    ],
+    "trend_categories": {
+      "crafts": 100,
+      "pets": 93,
+      "kitchen": 72,
+      "car": 67,
+      "eco": 58,
+      "lighting": 54
+    },
+    "supply_demand": {
+      "office": {
+        "ratio": 3.4,
+        "demand": 41,
+        "supply": 186114,
+        "label": "💧 浅蓝海",
+        "level": "light_blue"
+      },
+      "kitchen": {
+        "ratio": 0,
+        "demand": 72,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "lighting": {
+        "ratio": 0,
+        "demand": 54,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "crafts": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "phone": {
+        "ratio": 0,
+        "demand": 9,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "car": {
+        "ratio": 0,
+        "demand": 67,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "storage": {
+        "ratio": 0,
+        "demand": 45,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "pets": {
+        "ratio": 0,
+        "demand": 93,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      }
+    },
+    "divergences": {
+      "kitchen": {
+        "current_heat": 50,
+        "previous_heat": 41,
+        "heat_change_pct": 22.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-02_0900",
+          "2026-12-03_0900"
+        ]
+      },
+      "crafts": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-02_0900",
+          "2026-12-03_0900"
+        ]
+      },
+      "car": {
+        "current_heat": 60,
+        "previous_heat": 54,
+        "heat_change_pct": 11.1,
+        "direction": "stable",
+        "dates": [
+          "2026-12-02_0900",
+          "2026-12-03_0900"
+        ]
+      },
+      "lighting": {
+        "current_heat": 60,
+        "previous_heat": 45,
+        "heat_change_pct": 33.3,
+        "direction": "rising",
+        "dates": [
+          "2026-12-02_0900",
+          "2026-12-03_0900"
+        ]
+      },
+      "pets": {
+        "current_heat": 100,
+        "previous_heat": 72,
+        "heat_change_pct": 38.9,
+        "direction": "rising",
+        "dates": [
+          "2026-12-02_0900",
+          "2026-12-03_0900"
+        ]
+      },
+      "phone": {
+        "current_heat": 10,
+        "previous_heat": 9,
+        "heat_change_pct": 11.1,
+        "direction": "stable",
+        "dates": [
+          "2026-12-02_0900",
+          "2026-12-03_0900"
+        ]
+      },
+      "beauty": {
+        "current_heat": 20,
+        "previous_heat": 26,
+        "heat_change_pct": -23.1,
+        "direction": "falling",
+        "dates": [
+          "2026-12-02_0900",
+          "2026-12-03_0900"
+        ]
+      },
+      "storage": {
+        "current_heat": 30,
+        "previous_heat": 28,
+        "heat_change_pct": 7.1,
+        "direction": "stable",
+        "dates": [
+          "2026-12-02_0900",
+          "2026-12-03_0900"
+        ]
+      },
+      "eco": {
+        "current_heat": 55,
+        "previous_heat": 72,
+        "heat_change_pct": -23.6,
+        "direction": "falling",
+        "dates": [
+          "2026-12-02_0900",
+          "2026-12-03_0900"
+        ]
+      },
+      "office": {
+        "current_heat": 50,
+        "previous_heat": 41,
+        "heat_change_pct": 22.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-02_0900",
+          "2026-12-03_0900"
+        ]
+      },
+      "sports": {
+        "current_heat": 10,
+        "previous_heat": 32,
+        "heat_change_pct": -68.8,
+        "direction": "falling",
+        "dates": [
+          "2026-12-02_0900",
+          "2026-12-03_0900"
+        ]
+      },
+      "home decor": {
+        "current_heat": 5,
+        "previous_heat": 45,
+        "heat_change_pct": -88.9,
+        "direction": "falling",
+        "dates": [
+          "2026-12-02_0900",
+          "2026-12-03_0900"
+        ]
+      },
+      "seasonal": {
+        "current_heat": 15,
+        "previous_heat": 37,
+        "heat_change_pct": -59.5,
+        "direction": "falling",
+        "dates": [
+          "2026-12-02_0900",
+          "2026-12-03_0900"
+        ]
+      },
+      "travel": {
+        "current_heat": 15,
+        "previous_heat": 9,
+        "heat_change_pct": 66.7,
+        "direction": "rising",
+        "dates": [
+          "2026-12-02_0900",
+          "2026-12-03_0900"
+        ]
+      },
+      "garden": {
+        "current_heat": 15,
+        "previous_heat": 9,
+        "heat_change_pct": 66.7,
+        "direction": "rising",
+        "dates": [
+          "2026-12-02_0900",
+          "2026-12-03_0900"
+        ]
+      }
+    },
+    "gap_opportunities": 10
+  },
+  "products": [
+    {
+      "asin": "B0DKFRYSHS",
+      "name": "KEELYY Erwachsene Kostüm Zubehör für Fasching Karneval Halloween Cosplay Party, 4-Teiliges Kostüm Set mit Brille, gelbe ",
+      "price": 12.6,
+      "reviews": 16,
+      "rating": 4.8,
+      "rank": 1,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "16 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0DKFRYSHS",
+      "image_url": "https://m.media-amazon.com/images/I/71KNxh3YsGL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "kostüm zubehör fasching",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": true,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.292,
+      "net_profit": 3.68,
+      "cost_breakdown": {
+        "vat": 2.52,
+        "commission": 1.89,
+        "fba": 2.2,
+        "ads": 1.26,
+        "returns": 0.25,
+        "sourcing": 0.8,
+        "total_cost": 8.92
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 34,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(crafts)": 23,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-11-28",
+      "is_multi": true,
+      "channel_tags": [
+        "event_product",
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0HBK538HT",
+      "name": "Arabisches Scheich Kostüm Herren, 11 Stück Araber Accessories | Zubehör für Cosplay Karneval Fasching und Halloween Part",
+      "price": 12.6,
+      "reviews": 5,
+      "rating": 4.7,
+      "rank": 15,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "5 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0HBK538HT",
+      "image_url": "https://m.media-amazon.com/images/I/71qpocdeIwL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "kostüm zubehör fasching",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": true,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.292,
+      "net_profit": 3.68,
+      "cost_breakdown": {
+        "vat": 2.52,
+        "commission": 1.89,
+        "fba": 2.2,
+        "ads": 1.26,
+        "returns": 0.25,
+        "sourcing": 0.8,
+        "total_cost": 8.92
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 34,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(crafts)": 23,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-11-28",
+      "is_multi": true,
+      "channel_tags": [
+        "event_product",
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0GXG1JBL6",
+      "name": "Pailletten Party Kostüm Set für Herren & Damen – Disco Outfit für Karneval | Glitzer Hut, Fliege, Hosenträger & Handschu",
+      "price": 10.92,
+      "reviews": 6,
+      "rating": 3.8,
+      "rank": 14,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "6 Bewertungen, 3.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0GXG1JBL6",
+      "image_url": "https://m.media-amazon.com/images/I/711HawEtrfL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "kostüm zubehör fasching",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.255,
+      "net_profit": 2.79,
+      "cost_breakdown": {
+        "vat": 2.18,
+        "commission": 1.64,
+        "fba": 2.2,
+        "ads": 1.09,
+        "returns": 0.22,
+        "sourcing": 0.8,
+        "total_cost": 8.13
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 29,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(crafts)": 23,
+        "🌊 蓝海": 15,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-03",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0F6CTMZ53",
+      "name": "QIUMING clownsnasen rot Clown Nase Erwachsene Clown noses (PVC,8) | rote clownsnasen Clown Nase rot Mit elastischem Seil",
+      "price": 10.92,
+      "reviews": 7,
+      "rating": 3.5,
+      "rank": 25,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "7 Bewertungen, 3.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0F6CTMZ53",
+      "image_url": "https://m.media-amazon.com/images/I/71FCzsJ8OdL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "clownsnase karneval",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.255,
+      "net_profit": 2.79,
+      "cost_breakdown": {
+        "vat": 2.18,
+        "commission": 1.64,
+        "fba": 2.2,
+        "ads": 1.09,
+        "returns": 0.22,
+        "sourcing": 0.8,
+        "total_cost": 8.13
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": -4,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🌊 蓝海": 15,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-11-27",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "keyword": "crafts",
+      "category": "crafts",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "art",
+        "craft"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "art supplies",
+        "paint set",
+        "drawing kit",
+        "craft knife",
+        "craft supplies",
+        "DIY craft kit"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=art+supplies",
+      "url_google": "https://trends.google.com/trends/explore?q=art+supplies&geo=GB"
+    },
+    {
+      "keyword": "pets",
+      "category": "pets",
+      "heat": 93,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "cat",
+        "pet",
+        "bed",
+        "toy"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "cat toy",
+        "cat bed",
+        "cat collar",
+        "cat scratcher",
+        "pet grooming",
+        "pet bed",
+        "pet feeder",
+        "dog bed"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 93,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=cat+toy",
+      "url_google": "https://trends.google.com/trends/explore?q=cat+toy&geo=GB"
+    },
+    {
+      "keyword": "kitchen",
+      "category": "kitchen",
+      "heat": 72,
+      "score": 69,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "utensil",
+        "cup",
+        "kitchen",
+        "gadget"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "utensil",
+        "kitchen",
+        "gadget"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 72,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=utensil",
+      "url_google": "https://trends.google.com/trends/explore?q=utensil&geo=GB"
+    },
+    {
+      "keyword": "car",
+      "category": "car",
+      "heat": 67,
+      "score": 67,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "motor",
+        "car",
+        "vehicle"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "motorcycle accessories",
+        "motorcycle cover",
+        "car accessories",
+        "car organizer",
+        "car phone holder",
+        "vehicle"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 67,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=motorcycle+accessories",
+      "url_google": "https://trends.google.com/trends/explore?q=motorcycle+accessories&geo=GB"
+    },
+    {
+      "keyword": "eco",
+      "category": "eco",
+      "heat": 58,
+      "score": 64,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "eco"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "eco products",
+        "reusable bag",
+        "bamboo products"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 58,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=eco+products",
+      "url_google": "https://trends.google.com/trends/explore?q=eco+products&geo=GB"
+    },
+    {
+      "keyword": "lighting",
+      "category": "lighting",
+      "heat": 54,
+      "score": 63,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "led",
+        "light",
+        "lamp"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "LED bulb",
+        "LED light",
+        "LED panel",
+        "fairy lights",
+        "string lights",
+        "desk lamp",
+        "night light",
+        "table lamp"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 54,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=LED+bulb",
+      "url_google": "https://trends.google.com/trends/explore?q=LED+bulb&geo=GB"
+    },
+    {
+      "keyword": "garden",
+      "category": "garden",
+      "heat": 50,
+      "score": 61,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "garden",
+        "plant",
+        "flower",
+        "patio",
+        "outdoor"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "garden tool set",
+        "garden light",
+        "garden decor",
+        "plant pot",
+        "plant stand",
+        "plant hanger",
+        "flower",
+        "patio"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 50,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=garden+tool+set",
+      "url_google": "https://trends.google.com/trends/explore?q=garden+tool+set&geo=GB"
+    },
+    {
+      "keyword": "storage",
+      "category": "storage",
+      "heat": 45,
+      "score": 60,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "box",
+        "basket",
+        "storage"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "basket",
+        "food storage",
+        "kitchen storage",
+        "container set"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 45,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=basket",
+      "url_google": "https://trends.google.com/trends/explore?q=basket&geo=GB"
+    },
+    {
+      "keyword": "home decor",
+      "category": "home decor",
+      "heat": 41,
+      "score": 58,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "frame",
+        "decor"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "photo frame",
+        "picture frame",
+        "wall frame",
+        "home decor",
+        "room decor",
+        "table decor"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 41,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=photo+frame",
+      "url_google": "https://trends.google.com/trends/explore?q=photo+frame&geo=GB"
+    },
+    {
+      "keyword": "seasonal",
+      "category": "seasonal",
+      "heat": 41,
+      "score": 58,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "christmas",
+        "gift"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "christmas decoration",
+        "christmas gift",
+        "christmas stocking",
+        "gift ideas",
+        "gift set",
+        "gift box"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 41,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=christmas+decoration",
+      "url_google": "https://trends.google.com/trends/explore?q=christmas+decoration&geo=GB"
+    }
+  ],
+  "trend_summary": {
+    "top_categories": [
+      [
+        "crafts",
+        100
+      ],
+      [
+        "pets",
+        93
+      ],
+      [
+        "kitchen",
+        72
+      ],
+      [
+        "car",
+        67
+      ],
+      [
+        "eco",
+        58
+      ],
+      [
+        "lighting",
+        54
+      ]
+    ],
+    "cross_validated": [
+      "kitchen",
+      "lighting",
+      "crafts",
+      "car",
+      "storage",
+      "pets",
+      "eco",
+      "office",
+      "home decor",
+      "garden",
+      "seasonal"
+    ],
+    "demand_keywords": [
+      "accessoire d",
+      "accessoires de lingerie femme",
+      "amazon d",
+      "amazon va concurrencer temu",
+      "avec des v",
+      "best selling trends",
+      "bonnes affaires sur amazon",
+      "bons plans",
+      "bons plans en",
+      "cap sur"
+    ],
+    "season": "winter",
+    "sources_scanned": [
+      "tiktok",
+      "dealabs",
+      "temu",
+      "etsy",
+      "youtube",
+      "google_trends",
+      "reddit",
+      "market_intel"
+    ]
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "category_scores": {
+    "kitchen": 72,
+    "lighting": 54,
+    "crafts": 100,
+    "phone": 9,
+    "car": 67,
+    "storage": 45,
+    "pets": 93,
+    "beauty": 9,
+    "eco": 58,
+    "office": 41,
+    "sports": 13,
+    "home decor": 41,
+    "garden": 50,
+    "bedding": 4,
+    "seasonal": 41
+  },
+  "category_evidence": {
+    "kitchen": [
+      "utensil",
+      "cup",
+      "kitchen",
+      "gadget"
+    ],
+    "lighting": [
+      "led",
+      "light",
+      "lamp"
+    ],
+    "crafts": [
+      "art",
+      "craft"
+    ],
+    "phone": [
+      "phone",
+      "stand"
+    ],
+    "car": [
+      "motor",
+      "car",
+      "vehicle"
+    ],
+    "storage": [
+      "box",
+      "basket",
+      "storage"
+    ],
+    "pets": [
+      "cat",
+      "pet",
+      "bed",
+      "toy"
+    ],
+    "beauty": [
+      "skincare",
+      "hair"
+    ],
+    "eco": [
+      "eco"
+    ],
+    "office": [
+      "pen"
+    ],
+    "sports": [
+      "sport"
+    ],
+    "home decor": [
+      "frame",
+      "decor"
+    ],
+    "garden": [
+      "garden",
+      "plant",
+      "flower",
+      "patio",
+      "outdoor"
+    ],
+    "bedding": [
+      "cushion"
+    ],
+    "seasonal": [
+      "christmas",
+      "gift"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "kitchen": 1,
+      "lighting": 3,
+      "crafts": 3,
+      "phone": 2,
+      "car": 2,
+      "storage": 1,
+      "pets": 1,
+      "beauty": 2,
+      "eco": 1
+    },
+    "dealabs": {
+      "storage": 2,
+      "pets": 3,
+      "crafts": 3,
+      "eco": 1,
+      "kitchen": 1,
+      "car": 2
+    },
+    "temu": {
+      "office": 1,
+      "pets": 2,
+      "sports": 2,
+      "crafts": 3,
+      "kitchen": 2,
+      "car": 1,
+      "home decor": 1,
+      "eco": 1,
+      "garden": 1
+    },
+    "etsy": {
+      "lighting": 1,
+      "crafts": 4,
+      "bedding": 1,
+      "home decor": 2,
+      "seasonal": 2,
+      "kitchen": 1,
+      "pets": 1,
+      "eco": 1,
+      "garden": 1,
+      "car": 1
+    },
+    "youtube": {
+      "kitchen": 3,
+      "storage": 2,
+      "crafts": 3,
+      "home decor": 1,
+      "eco": 1,
+      "seasonal": 1,
+      "car": 1,
+      "pets": 3
+    },
+    "google_trends": {
+      "kitchen": 1,
+      "car": 2,
+      "office": 3,
+      "storage": 1,
+      "pets": 4,
+      "crafts": 2,
+      "eco": 2,
+      "garden": 5,
+      "lighting": 1,
+      "home decor": 1,
+      "seasonal": 1
+    },
+    "reddit": {
+      "car": 1,
+      "crafts": 2,
+      "eco": 1,
+      "office": 1,
+      "pets": 2,
+      "kitchen": 2,
+      "sports": 1
+    },
+    "market_intel": {
+      "kitchen": 2,
+      "storage": 1,
+      "pets": 2,
+      "crafts": 3,
+      "eco": 2,
+      "seasonal": 1,
+      "garden": 1,
+      "car": 2,
+      "office": 1,
+      "lighting": 2
+    }
+  },
+  "cross_validated": {
+    "kitchen": 8,
+    "lighting": 4,
+    "crafts": 8,
+    "car": 8,
+    "storage": 5,
+    "pets": 8,
+    "eco": 8,
+    "office": 4,
+    "home decor": 4,
+    "garden": 4,
+    "seasonal": 4
+  },
+  "demand_keywords": [
+    "accessoire d",
+    "accessoires de lingerie femme",
+    "amazon d",
+    "amazon va concurrencer temu",
+    "avec des v",
+    "best selling trends",
+    "bonnes affaires sur amazon",
+    "bons plans",
+    "bons plans en",
+    "cap sur",
+    "clothes to wear in winter",
+    "code promo",
+    "codes promo",
+    "comment est",
+    "comment vendre sur",
+    "conseils frugaux sur",
+    "des coupons",
+    "des produits de",
+    "des produits low cost venus",
+    "gift ideas trending now",
+    "good deals on amazon",
+    "handmade home decor kitchen and",
+    "handmade products for home decor",
+    "hobbies",
+    "inspiration lingerie",
+    "jardinage en",
+    "je suis r",
+    "la communaut",
+    "la consommation des m",
+    "le meilleur bon plan pour"
+  ],
+  "season": "winter",
+  "total_queries": 24,
+  "total_results_chars": 81257
+}
