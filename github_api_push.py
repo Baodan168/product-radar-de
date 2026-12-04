@@ -204,7 +204,8 @@ if __name__ == '__main__':
                      ('data/disc-all.js', 'output/data/disc-all.js'),
                      ('data/radar-all.js', 'output/data/radar-all.js'),
                      ('data/festivals.js', 'output/data/festivals.js'),
-                     ('data/search-index.js', 'output/data/search-index.js')):
+                     ('data/search-index.js', 'output/data/search-index.js'),
+                     ('data/festival-tab.html', 'output/data/festival-tab.html')):
         fp = os.path.join(base, out)
         if os.path.exists(fp):
             files.append((rel, fp))
