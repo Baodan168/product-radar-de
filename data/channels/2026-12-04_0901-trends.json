@@ -1,0 +1,231 @@
+{
+  "category_scores": {
+    "kitchen": 40,
+    "garden": 50,
+    "pets": 100,
+    "crafts": 100,
+    "car": 60,
+    "phone": 10,
+    "beauty": 20,
+    "cleaning": 10,
+    "storage": 40,
+    "eco": 70,
+    "office": 60,
+    "baby": 10,
+    "sports": 10,
+    "travel": 30,
+    "home decor": 10,
+    "seasonal": 10,
+    "lighting": 10,
+    "bathroom": 5
+  },
+  "category_evidence": {
+    "kitchen": [
+      "gadget",
+      "cup"
+    ],
+    "garden": [
+      "garden",
+      "patio",
+      "bird",
+      "plant",
+      "grill"
+    ],
+    "pets": [
+      "pet",
+      "toy",
+      "cat",
+      "bed"
+    ],
+    "crafts": [
+      "brush",
+      "craft",
+      "art"
+    ],
+    "car": [
+      "vehicle",
+      "car"
+    ],
+    "phone": [
+      "phone",
+      "earbuds"
+    ],
+    "beauty": [
+      "brush",
+      "nail",
+      "hair",
+      "skincare"
+    ],
+    "cleaning": [
+      "brush",
+      "cleaning"
+    ],
+    "storage": [
+      "basket",
+      "storage",
+      "box"
+    ],
+    "eco": [
+      "eco"
+    ],
+    "office": [
+      "office",
+      "pen",
+      "laptop"
+    ],
+    "baby": [
+      "baby",
+      "kids"
+    ],
+    "sports": [
+      "sport"
+    ],
+    "travel": [
+      "travel",
+      "packing"
+    ],
+    "home decor": [
+      "decor"
+    ],
+    "seasonal": [
+      "gift"
+    ],
+    "lighting": [
+      "led",
+      "light"
+    ],
+    "bathroom": [
+      "toilet"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "kitchen": 2,
+      "garden": 1,
+      "pets": 2,
+      "crafts": 3,
+      "car": 1,
+      "phone": 1,
+      "beauty": 4,
+      "cleaning": 1,
+      "storage": 1,
+      "eco": 1
+    },
+    "dealabs": {
+      "crafts": 2,
+      "eco": 1,
+      "office": 2,
+      "pets": 2,
+      "kitchen": 1,
+      "garden": 1,
+      "car": 2,
+      "storage": 1,
+      "phone": 1,
+      "baby": 1
+    },
+    "temu": {
+      "pets": 2,
+      "sports": 2,
+      "crafts": 4,
+      "travel": 1,
+      "home decor": 1,
+      "eco": 2,
+      "storage": 1
+    },
+    "etsy": {
+      "pets": 2,
+      "crafts": 3,
+      "home decor": 1,
+      "eco": 1,
+      "car": 1,
+      "seasonal": 1
+    },
+    "youtube": {
+      "storage": 1,
+      "pets": 4,
+      "crafts": 2,
+      "kitchen": 1,
+      "cleaning": 1,
+      "car": 1,
+      "office": 1,
+      "lighting": 1
+    },
+    "google_trends": {
+      "kitchen": 1,
+      "office": 2,
+      "storage": 1,
+      "pets": 1,
+      "crafts": 2,
+      "eco": 2,
+      "car": 1,
+      "garden": 3
+    },
+    "reddit": {
+      "office": 2,
+      "eco": 1,
+      "bathroom": 1,
+      "pets": 2,
+      "car": 1,
+      "crafts": 1,
+      "travel": 1,
+      "seasonal": 1
+    },
+    "market_intel": {
+      "car": 2,
+      "office": 2,
+      "pets": 2,
+      "crafts": 3,
+      "baby": 1,
+      "eco": 3,
+      "garden": 2,
+      "lighting": 1,
+      "travel": 1
+    }
+  },
+  "cross_validated": {
+    "kitchen": 4,
+    "garden": 4,
+    "pets": 8,
+    "crafts": 8,
+    "car": 7,
+    "storage": 5,
+    "eco": 7,
+    "office": 5,
+    "travel": 3
+  },
+  "demand_keywords": [
+    "accessoire d",
+    "accessoires pour la maison",
+    "alternatives to",
+    "amazon un",
+    "annonces officielles",
+    "are these",
+    "avec des v",
+    "best selling items",
+    "bons plans",
+    "ces tendances sont divis",
+    "clothes to wear in winter",
+    "codes promo",
+    "des coupons",
+    "et revenus passifs",
+    "every link is below",
+    "gift ideas trending now",
+    "going to",
+    "good deals on amazon",
+    "handmade products for home decor",
+    "how are shoppers",
+    "jardin d",
+    "jardinage en",
+    "je suis r",
+    "je vous balance des bons",
+    "la consommation des m",
+    "la demande",
+    "le deal parfait avec",
+    "le top des produits",
+    "les articles les plus populaires",
+    "les jardineries perdent"
+  ],
+  "season": "winter",
+  "total_queries": 24,
+  "total_results_chars": 67720
+}
