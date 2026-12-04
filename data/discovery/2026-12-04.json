@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-04",
+  "updated_at": "2026-12-04T08:50:00+08:00",
+  "scan_date": "2026-12-04",
+  "scan_time": "08:40",
+  "summary": "周五方向=节日前瞻+旅游。本批共扫描Amazon.de(Bestseller旅行收纳/Foam Rollers榜)+TikTok德国趋势+1688/义乌供货价，筛出4条候选，全部为14天内未推新品类（11-20至12-03已推厨房/清洁/派对/健身/珠宝/文具/园艺/汽车等，本批头部名词无重复：Gepäckgurt、Faszienball、Karnevalskette、Fensterbilder）。1条强买（1月健身季窗口）、2条推荐（旅行+嘉年华前瞻）、1条观察（圣诞末端流量）。价格带全部落在€6.99-13.99，重量/包装合规（≤200g、≤30×21×6cm），无液体膏体、无电子/电池。利润按1688采购价+FBA+佣金实算，2条超20%目标。",
+  "insights": [
+    {
+      "keyword": "Gepäckgurt",
+      "keyword_cn": "行李箱打包固定带",
+      "amazon_keyword": "Gepäckgurt Kofferriemen 2er Set Reise",
+      "search_1688": "行李箱打包带 行李固定带",
+      "demand_signals": [
+        "Amazon.de旅行收纳类目Bestseller榜头部listing 4,000-44,000条review，行旅收纳为持续强需求品类（来源：Amazon.de Best Sellers Packing Organisers，2026-12-04检索）",
+        "Weihnachtsferien+Skiurlaub季（12月下旬-2月中旬）为德国出行采购高峰，1月滑雪假是行李配件第二波（来源：德国旅行日历与TikTok 2026-12冬季趋势）",
+        "义乌购旅行箱包打包带货源欧洲为主要下游市场、跨境专供款库存近10万条，供应链成熟稳定（来源：义乌购 H998 货源页）"
+      ],
+      "trend_score": 82,
+      "trend_direction": "up",
+      "reason": "旅行整理类目需求长青且12月-2月为出行双峰；打包带细分头部竞争稀疏（多数listing仅数百至数千review），无品牌垄断，2件套差异化低价可切入。货物超轻（约90g/件）、包装扁平，空运成本极低，1688义乌购¥3.2-3.5/条成本扎实，€8.99定价净利率约31%。",
+      "action": "落店3002，定价€8.99，1688采购词「行李箱打包带」，首批20件，死线12/10前空运下单（赶1月滑雪出行第二波，空运10-15天+FBA上架约3-5天）。",
+      "competition": "诚实标注：该细分头部review集中在100-3,000区间，品牌高度分散、以中国卖家为主，无大牌垄断，但需避开带TSA锁/电子扣的高价变体，全部做基础款。",
+      "signal_scores": {
+        "trend": 82,
+        "gap": 80,
+        "profit": 80,
+        "final": 81
+      },
+      "recommendation": "buy"
+    },
+    {
+      "keyword": "Faszienball",
+      "keyword_cn": "筋膜球/按摩球三件套",
+      "amazon_keyword": "Faszienball Massageball 3er Set Fitness",
+      "search_1688": "筋膜球 EVA按摩球 健身",
+      "demand_signals": [
+        "Amazon.de BLACKROLL Ball 08（8cm筋膜球）11,042条review、周销300+、€8.72获Amazon's Choice，单球需求已被验证（来源：Amazon.de ASIN B00EQ4PZHY，2026-12-04）",
+        "Faszienrolle类目Bestseller榜整体热销，BLACKROLL Mini €10.90有5,876条review，小尺寸健身滚轮/球为细分高动销（来源：Amazon.de Foam Rollers Best Sellers，2026-12-04）",
+        "德国1月新年健身决心季（Neujahrsvorsätze）为健身小器材全年首个销售峰，头部评价显示1月底高频使用（来源：Amazon.de BLACKROLL评价页2026-01-31评论及品类季节规律）"
+      ],
+      "trend_score": 88,
+      "trend_direction": "up",
+      "reason": "头部品牌（BLACKROLL、Liebscher&Bracht）定价集中€14.95以上，€12.99以下3球/多球组合套装存在明确价格带空档，可用组合+附图/视频教学差异切入。8cm球单套约60g、盒装20×15×6cm合规，1688 EVA球原料与成品货源充足，€12.99净利率实算约43%，为本批最强候选。",
+      "action": "落店130，定价€12.99，1688采购词「筋膜球 EVA按摩球」，首批30件，死线12/11前空运下单（1月健身季窗口1/1启动，空运10-15天）。",
+      "competition": "诚实标注：品牌集中度高（BLACKROLL/Liebscher&Bracht主导类目），但其价格全部≥€14.95；≤€12.99组合套装竞争相对宽松，需差异化包装与卖点，不可正面打单球价格战。",
+      "signal_scores": {
+        "trend": 88,
+        "gap": 78,
+        "profit": 92,
+        "final": 88
+      },
+      "recommendation": "strong_buy"
+    },
+    {
+      "keyword": "Karnevalskette",
+      "keyword_cn": "派对/嘉年华彩珠项链",
+      "amazon_keyword": "Partykette Karnevalskette 6er Set Fasching",
+      "search_1688": "派对彩珠链 节日珠链",
+      "demand_signals": [
+        "Karneval季（11.11启动，2027-02-08 Rosenmontag为高峰）派对服饰配件进入零售预热期，本雷达2026-12-02已推面具/羽毛披肩且需求活跃，同季品类连带起量（来源：本雷达历史发现2026-12-02）",
+        "Amazon.de Neujahr/Silvester派对用品多品牌活跃铺货（DPKOW等101件套月动销稳定），节庆派对耗材需求确定（来源：Amazon.de ASIN B0CH84HMBB等，2026-12-04）",
+        "TikTok德国12月以圣诞+派对内容为主导，派对装备类内容持续爆量，验证节庆派对耗材的内容侧需求（来源：transclipper.ai TikTok Trending 2026-12）"
+      ],
+      "trend_score": 76,
+      "trend_direction": "up",
+      "reason": "Karneval为德国2027年2月确定性事件，1月中旬起派对装备加购；彩珠链轻小（6条约120g）、成本极低，适合走量卡位。利润模型按€8.99测算净利率约21%达标，但天花板低于前两条，属季节性前瞻布局。",
+      "action": "落店110，定价€8.99，1688采购词「派对彩珠链 节日珠链」，首批25件，死线12/20前空运下单（Karneval零售1月中旬起量，空运10-15天留足上架缓冲）。",
+      "competition": "诚实标注：Karneval配件为传统红海，头部listing review集中在1-2,000且每年集中补货，品牌集中度低但同质化严重；靠6件套组合、颜色差异化与提前占位取胜，售价不宜上探。",
+      "signal_scores": {
+        "trend": 76,
+        "gap": 70,
+        "profit": 72,
+        "final": 74
+      },
+      "recommendation": "buy"
+    },
+    {
+      "keyword": "Fensterbilder",
+      "keyword_cn": "圣诞静电窗贴",
+      "amazon_keyword": "Weihnachts Fensterbilder Klebestreifen Set Advent",
+      "search_1688": "圣诞窗贴 静电贴",
+      "demand_signals": [
+        "TikTok德国12月窗面圣诞装饰内容爆量（Christmas door lights 1.9M views、Window fairy lights 118K views），窗面装饰需求被内容侧充分验证，无灯款合规替代（来源：transclipper.ai TikTok Trending 2026-12）",
+        "德国家庭12月窗户装饰为节庆标配，Advent至Heiligabend（12/24）为完整销售期，电商末端流量集中（来源：playfulmedia TikTok Trends Dezember 2026文化日历）",
+        "Amazon.de圣诞装饰大类在12月持续高动销，窗贴为其中轻小、无电合规细分（来源：Amazon.de 2026-12-04品类检索）"
+      ],
+      "trend_score": 70,
+      "trend_direction": "up",
+      "reason": "需求真实且时效强，但存在窗口风险：今日下单空运10-15天，FBA上架后仅剩12/20-24约一周末端流量，叠加圣诞后即滞销（需留仓等明年）。利润模型€9.99净利率约33%为优，但风险收益不对称，按观察处理，仅小批量试探。",
+      "action": "落店3002，定价€9.99，1688采购词「圣诞窗贴 静电贴」，首批仅15件试探，死线12/10前空运下单；若12/20前动销不足即降价清仓，不留滞销库存。",
+      "competition": "诚实标注：季节性短爆品类，12月大量店铺集中铺货，头部review多在数百至数千，无品牌壁垒，拼上架速度与详情页氛围感；节后流量断崖式下跌。",
+      "signal_scores": {
+        "trend": 78,
+        "gap": 68,
+        "profit": 84,
+        "final": 72
+      },
+      "recommendation": "watch"
+    }
+  ],
+  "trend_forecast": "未来4-8周（2026-12-04至2027-01月底）德国需求窗口预测：①1月健身决心季（窗口1月1日启动）：驱动事件为Neujahrsvorsätze新年健身决心，德国每年1月健身小器材（筋膜球、按摩球、迷你滚轮、握力器）出现全年首个销售峰，12月中下旬搜索与加购即启动。品类方向：无电健身小件、按摩球组合、迷你筋膜滚轮；禁做瑜伽垫大件与电子计数款。最晚空运下单死线：窗口开始1/1倒推3周=死线12/11，12月11日后下单基本赶不上1月主峰，只能吃尾巴。②Karneval嘉年华季（窗口1月中旬启动）：驱动事件为2027年2月8日Rosenmontag及2月4日Weiberfastnacht，派对服饰配件1月中旬进入零售预热，为全年最确定的季节事件之一。品类方向：彩珠链/派对项链、面具配件、节日珠串等轻小派对耗材；避开已推面具、羽毛披肩等同头部名词。最晚空运下单死线：1月中旬起量倒推3周=死线12/20。③冬季出行第二波（窗口12月下旬-2月中旬）：驱动事件为Weihnachtsferien（12/25起）与Skiurlaub滑雪假期（1月中旬-2月），旅行整理配件在出行前一周为采购高峰。品类方向：行李打包带、行李牌、旅行收纳小件等轻小旅行配件；大件收纳套装因超重禁做。最晚空运下单死线：滑雪假1月中旬启动倒推3周=死线12/24，赶不上则转入通用旅行长销品按常销补货节奏执行。④情人节预热（窗口1月中旬预售、2月中旬峰值）：驱动事件为2月14日Valentinstag，1月17日起即有补货与预售流量，属本预测窗口尾端机会。品类方向：轻小礼赠配件（心形钥匙扣、礼盒挂饰等），须避开液体膏体与美妆；本批已评估价值有限，仅列趋势供后续轮换参考。最晚空运下单死线：1月中旬预热倒推3周=死线12/30。⑤1月办公组织季（窗口1月1日启动）：驱动事件为新年规划与返工，桌面小件与整理类需求回升。品类方向：桌面小整理、标签类轻小件；注意避开14天内已推的Schreibtisch Organizer同类头部名词，需换细分。最晚空运下单死线=死线12/11。已过线不写：Silvester（12/31）派对装饰的常规铺货死线（约12/10）已过，今日下单空运+FBA上架已赶不上末端销售，本批不再推荐新铺，避免误导采购。"
+}
