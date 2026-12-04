@@ -1,0 +1,771 @@
+{
+  "scan_date": "2026-12-04",
+  "scan_time": "15:31",
+  "scan_ts": "2026-12-04_1531",
+  "stats": {
+    "total_scanned": 92,
+    "passed_filter": 3,
+    "rejected": 84,
+    "channels": {
+      "keyword_search": 3,
+      "event_product": 1,
+      "multi_source": 3
+    },
+    "detail_reject": {},
+    "theme_trimmed": [
+      {
+        "asin": "B07Y8Z3PVT",
+        "name": "UV FLOOR - Neonfarbene Blumenkette - Premium-Qualität - Neonfarbenes Zubehör - Party - Kostüm - 12er-Set"
+      },
+      {
+        "asin": "B0DKTN1SRY",
+        "name": "Gesponserte Anzeige – Dollar Kette Set,Zuhälter Kostüm Goldkette Fasching,Rapper Gangster Hip Hop Kostüm,80er 90er Jahre"
+      },
+      {
+        "asin": "B0F4MT8CLT",
+        "name": "7 Stück Zuhälter Kostüm Goldkette Fasching, 80s 90s Hip Hop Rapper Accessories, Dollar Kette/Große Goldene Kette/Dollar "
+      },
+      {
+        "asin": "B0D1CJTVQW",
+        "name": "Gesponserte Anzeige – 8 Stück Zuhälter Kostüm Goldkette Fasching, Hip Hop Rapper Kostüm, 80er/90er Jahre Outfit Herren, "
+      },
+      {
+        "asin": "B0BMLDHMC6",
+        "name": "5St Halskette Dollar Ring Goldkette Armband 80er 90er Jahre Rapper Accessoires für Männer Zuhälter Kostüm Set Fasching K"
+      }
+    ],
+    "trend_categories": {
+      "crafts": 100,
+      "pets": 79,
+      "lighting": 60,
+      "eco": 56,
+      "office": 51,
+      "kitchen": 47
+    },
+    "supply_demand": {
+      "kitchen": {
+        "ratio": 0,
+        "demand": 47,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "pets": {
+        "ratio": 0,
+        "demand": 79,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "crafts": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "phone": {
+        "ratio": 0,
+        "demand": 29,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "beauty": {
+        "ratio": 0,
+        "demand": 9,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "cleaning": {
+        "ratio": 0,
+        "demand": 29,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "storage": {
+        "ratio": 0,
+        "demand": 9,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "lighting": {
+        "ratio": 0,
+        "demand": 60,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      }
+    },
+    "divergences": {
+      "kitchen": {
+        "current_heat": 40,
+        "previous_heat": 72,
+        "heat_change_pct": -44.4,
+        "direction": "falling",
+        "dates": [
+          "2026-12-03_1530",
+          "2026-12-04_0901"
+        ]
+      },
+      "garden": {
+        "current_heat": 50,
+        "previous_heat": 50,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-03_1530",
+          "2026-12-04_0901"
+        ]
+      },
+      "pets": {
+        "current_heat": 100,
+        "previous_heat": 93,
+        "heat_change_pct": 7.5,
+        "direction": "stable",
+        "dates": [
+          "2026-12-03_1530",
+          "2026-12-04_0901"
+        ]
+      },
+      "crafts": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-03_1530",
+          "2026-12-04_0901"
+        ]
+      },
+      "car": {
+        "current_heat": 60,
+        "previous_heat": 67,
+        "heat_change_pct": -10.4,
+        "direction": "stable",
+        "dates": [
+          "2026-12-03_1530",
+          "2026-12-04_0901"
+        ]
+      },
+      "phone": {
+        "current_heat": 10,
+        "previous_heat": 9,
+        "heat_change_pct": 11.1,
+        "direction": "stable",
+        "dates": [
+          "2026-12-03_1530",
+          "2026-12-04_0901"
+        ]
+      },
+      "beauty": {
+        "current_heat": 20,
+        "previous_heat": 9,
+        "heat_change_pct": 122.2,
+        "direction": "rising",
+        "dates": [
+          "2026-12-03_1530",
+          "2026-12-04_0901"
+        ]
+      },
+      "storage": {
+        "current_heat": 40,
+        "previous_heat": 45,
+        "heat_change_pct": -11.1,
+        "direction": "stable",
+        "dates": [
+          "2026-12-03_1530",
+          "2026-12-04_0901"
+        ]
+      },
+      "eco": {
+        "current_heat": 70,
+        "previous_heat": 58,
+        "heat_change_pct": 20.7,
+        "direction": "stable",
+        "dates": [
+          "2026-12-03_1530",
+          "2026-12-04_0901"
+        ]
+      },
+      "office": {
+        "current_heat": 60,
+        "previous_heat": 41,
+        "heat_change_pct": 46.3,
+        "direction": "rising",
+        "dates": [
+          "2026-12-03_1530",
+          "2026-12-04_0901"
+        ]
+      },
+      "sports": {
+        "current_heat": 10,
+        "previous_heat": 13,
+        "heat_change_pct": -23.1,
+        "direction": "falling",
+        "dates": [
+          "2026-12-03_1530",
+          "2026-12-04_0901"
+        ]
+      },
+      "home decor": {
+        "current_heat": 10,
+        "previous_heat": 41,
+        "heat_change_pct": -75.6,
+        "direction": "falling",
+        "dates": [
+          "2026-12-03_1530",
+          "2026-12-04_0901"
+        ]
+      },
+      "seasonal": {
+        "current_heat": 10,
+        "previous_heat": 41,
+        "heat_change_pct": -75.6,
+        "direction": "falling",
+        "dates": [
+          "2026-12-03_1530",
+          "2026-12-04_0901"
+        ]
+      },
+      "lighting": {
+        "current_heat": 10,
+        "previous_heat": 54,
+        "heat_change_pct": -81.5,
+        "direction": "falling",
+        "dates": [
+          "2026-12-03_1530",
+          "2026-12-04_0901"
+        ]
+      }
+    },
+    "gap_opportunities": 8
+  },
+  "products": [
+    {
+      "asin": "B0DQFZMD6K",
+      "name": "Gesponserte Anzeige – 6 Stk Hip-Hop Zuhälter Kostüm Gold Digger Kostüm für Karneval, Halloween | Dollar Kette,Goldfarben",
+      "price": 10.92,
+      "reviews": 5,
+      "rating": 4.3,
+      "rank": 3,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "5 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0DQFZMD6K",
+      "image_url": "https://m.media-amazon.com/images/I/71MzTqQ6q5L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Partykette Karnevalskette 6er Set Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.255,
+      "net_profit": 2.79,
+      "cost_breakdown": {
+        "vat": 2.18,
+        "commission": 1.64,
+        "fba": 2.2,
+        "ads": 1.09,
+        "returns": 0.22,
+        "sourcing": 0.8,
+        "total_cost": 8.13
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 16,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🌊 蓝海": 15,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-04",
+      "is_multi": true,
+      "is_event": true,
+      "channel_tags": [
+        "keyword_search",
+        "event_product",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0D8BKVGCJ",
+      "name": "Gesponserte Anzeige – RoserRose 8er-Set Zuhälter Kostüm, 80er 90er Jahre Accessoires Herren, Hip Hop Rapper Kostüm Kette",
+      "price": 12.5,
+      "reviews": 8,
+      "rating": 4.8,
+      "rank": 5,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "8 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0D8BKVGCJ",
+      "image_url": "https://m.media-amazon.com/images/I/81bwCyCYxoL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Partykette Karnevalskette 6er Set Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.29,
+      "net_profit": 3.62,
+      "cost_breakdown": {
+        "vat": 2.5,
+        "commission": 1.88,
+        "fba": 2.2,
+        "ads": 1.25,
+        "returns": 0.25,
+        "sourcing": 0.8,
+        "total_cost": 8.88
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 11,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-04",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0DPVD6X3D",
+      "name": "Gesponserte Anzeige – SLshiBo Hip Hop Kostüm Zubehör Set Herren 9-teilig für 80er 90er Rapper | Dollar Halskette, Sonnen",
+      "price": 13.44,
+      "reviews": 14,
+      "rating": 4.3,
+      "rank": 13,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "14 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0DPVD6X3D",
+      "image_url": "https://m.media-amazon.com/images/I/71v080dwMnL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Partykette Karnevalskette 6er Set Fasching",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.307,
+      "net_profit": 4.12,
+      "cost_breakdown": {
+        "vat": 2.69,
+        "commission": 2.02,
+        "fba": 2.2,
+        "ads": 1.34,
+        "returns": 0.27,
+        "sourcing": 0.8,
+        "total_cost": 9.32
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 10,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🌊 蓝海": 15,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-04",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "keyword": "crafts",
+      "category": "crafts",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "craft",
+        "art"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "craft knife",
+        "craft supplies",
+        "DIY craft kit",
+        "art supplies",
+        "paint set",
+        "drawing kit"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=craft+knife",
+      "url_google": "https://trends.google.com/trends/explore?q=craft+knife&geo=GB"
+    },
+    {
+      "keyword": "pets",
+      "category": "pets",
+      "heat": 79,
+      "score": 71,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "bed",
+        "pet",
+        "cat"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "cat bed",
+        "dog bed",
+        "pet cushion",
+        "pet grooming",
+        "pet bed",
+        "pet feeder",
+        "cat toy",
+        "cat collar"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 79,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=cat+bed",
+      "url_google": "https://trends.google.com/trends/explore?q=cat+bed&geo=GB"
+    },
+    {
+      "keyword": "lighting",
+      "category": "lighting",
+      "heat": 60,
+      "score": 65,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "led",
+        "light",
+        "solar light",
+        "lamp"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "LED bulb",
+        "LED light",
+        "LED panel",
+        "fairy lights",
+        "string lights",
+        "solar light",
+        "desk lamp",
+        "night light"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 60,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=LED+bulb",
+      "url_google": "https://trends.google.com/trends/explore?q=LED+bulb&geo=GB"
+    },
+    {
+      "keyword": "eco",
+      "category": "eco",
+      "heat": 56,
+      "score": 63,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "eco"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "eco products",
+        "reusable bag",
+        "bamboo products"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 56,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=eco+products",
+      "url_google": "https://trends.google.com/trends/explore?q=eco+products&geo=GB"
+    },
+    {
+      "keyword": "office",
+      "category": "office",
+      "heat": 51,
+      "score": 62,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "office",
+        "pen"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "office supplies",
+        "desk organizer",
+        "pen holder",
+        "pen set",
+        "fountain pen"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 51,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=office+supplies",
+      "url_google": "https://trends.google.com/trends/explore?q=office+supplies&geo=GB"
+    },
+    {
+      "keyword": "kitchen",
+      "category": "kitchen",
+      "heat": 47,
+      "score": 60,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "spice",
+        "gadget"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "spice rack",
+        "spice jar set",
+        "spice organizer",
+        "gadget"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 47,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=spice+rack",
+      "url_google": "https://trends.google.com/trends/explore?q=spice+rack&geo=GB"
+    },
+    {
+      "keyword": "car",
+      "category": "car",
+      "heat": 42,
+      "score": 59,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "car"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "car accessories",
+        "car organizer",
+        "car phone holder"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 42,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=car+accessories",
+      "url_google": "https://trends.google.com/trends/explore?q=car+accessories&geo=GB"
+    },
+    {
+      "keyword": "home decor",
+      "category": "home decor",
+      "heat": 42,
+      "score": 59,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "decor",
+        "vase"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 3,
+      "suggestions": [
+        "home decor",
+        "room decor",
+        "table decor",
+        "flower vase",
+        "decorative vase"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 42,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=home+decor",
+      "url_google": "https://trends.google.com/trends/explore?q=home+decor&geo=GB"
+    }
+  ],
+  "trend_summary": {
+    "top_categories": [
+      [
+        "crafts",
+        100
+      ],
+      [
+        "pets",
+        79
+      ],
+      [
+        "lighting",
+        60
+      ],
+      [
+        "eco",
+        56
+      ],
+      [
+        "office",
+        51
+      ],
+      [
+        "kitchen",
+        47
+      ]
+    ],
+    "cross_validated": [
+      "kitchen",
+      "pets",
+      "crafts",
+      "phone",
+      "cleaning",
+      "lighting",
+      "office",
+      "car",
+      "home decor",
+      "eco"
+    ],
+    "demand_keywords": [
+      "amazon contre",
+      "amazon gonfle les prix de",
+      "amazon se diversifie dans le",
+      "amazon un",
+      "annonces officielles",
+      "avec des v",
+      "black friday",
+      "bon plan",
+      "bonnes affaires sur amazon",
+      "bons plans"
+    ],
+    "season": "winter",
+    "sources_scanned": [
+      "tiktok",
+      "dealabs",
+      "temu",
+      "etsy",
+      "youtube",
+      "google_trends",
+      "reddit",
+      "market_intel"
+    ]
+  }
+}

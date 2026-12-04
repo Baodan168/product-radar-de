@@ -1,0 +1,215 @@
+{
+  "category_scores": {
+    "kitchen": 47,
+    "pets": 79,
+    "crafts": 100,
+    "phone": 29,
+    "beauty": 9,
+    "cleaning": 29,
+    "storage": 9,
+    "lighting": 60,
+    "office": 51,
+    "seasonal": 14,
+    "car": 42,
+    "home decor": 42,
+    "eco": 56,
+    "garden": 14,
+    "bathroom": 5,
+    "travel": 5,
+    "sports": 5
+  },
+  "category_evidence": {
+    "kitchen": [
+      "spice",
+      "gadget"
+    ],
+    "pets": [
+      "bed",
+      "pet",
+      "cat"
+    ],
+    "crafts": [
+      "craft",
+      "art"
+    ],
+    "phone": [
+      "phone",
+      "case"
+    ],
+    "beauty": [
+      "nail",
+      "makeup"
+    ],
+    "cleaning": [
+      "duster",
+      "mop",
+      "cleaning"
+    ],
+    "storage": [
+      "box"
+    ],
+    "lighting": [
+      "led",
+      "light",
+      "solar light",
+      "lamp"
+    ],
+    "office": [
+      "office",
+      "pen"
+    ],
+    "seasonal": [
+      "gift"
+    ],
+    "car": [
+      "car"
+    ],
+    "home decor": [
+      "decor",
+      "vase"
+    ],
+    "eco": [
+      "eco"
+    ],
+    "garden": [
+      "solar",
+      "garden",
+      "outdoor"
+    ],
+    "bathroom": [
+      "toilet"
+    ],
+    "travel": [
+      "travel"
+    ],
+    "sports": [
+      "sport"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "kitchen": 2,
+      "pets": 2,
+      "crafts": 3,
+      "phone": 1,
+      "beauty": 1,
+      "cleaning": 1,
+      "storage": 1,
+      "lighting": 1
+    },
+    "dealabs": {
+      "crafts": 2,
+      "office": 1,
+      "pets": 1,
+      "seasonal": 1,
+      "kitchen": 1,
+      "phone": 1
+    },
+    "temu": {
+      "car": 2,
+      "office": 2,
+      "pets": 3,
+      "crafts": 5,
+      "home decor": 2,
+      "eco": 3
+    },
+    "etsy": {
+      "kitchen": 1,
+      "crafts": 3,
+      "beauty": 1,
+      "seasonal": 2,
+      "pets": 1,
+      "home decor": 2,
+      "eco": 1,
+      "car": 1
+    },
+    "youtube": {
+      "storage": 1,
+      "crafts": 2,
+      "kitchen": 1,
+      "garden": 2,
+      "cleaning": 1,
+      "car": 1,
+      "lighting": 3,
+      "pets": 1
+    },
+    "google_trends": {
+      "cleaning": 1,
+      "lighting": 3,
+      "pets": 2,
+      "crafts": 3,
+      "eco": 2,
+      "office": 1,
+      "car": 1,
+      "phone": 1,
+      "home decor": 1
+    },
+    "reddit": {
+      "office": 2,
+      "eco": 2,
+      "kitchen": 1,
+      "bathroom": 1,
+      "pets": 2,
+      "crafts": 2,
+      "car": 1,
+      "lighting": 1,
+      "travel": 1
+    },
+    "market_intel": {
+      "kitchen": 1,
+      "office": 2,
+      "pets": 2,
+      "sports": 1,
+      "crafts": 2,
+      "garden": 1,
+      "eco": 1
+    }
+  },
+  "cross_validated": {
+    "kitchen": 6,
+    "pets": 8,
+    "crafts": 8,
+    "phone": 3,
+    "cleaning": 3,
+    "lighting": 4,
+    "office": 5,
+    "car": 5,
+    "home decor": 3,
+    "eco": 5
+  },
+  "demand_keywords": [
+    "amazon contre",
+    "amazon gonfle les prix de",
+    "amazon se diversifie dans le",
+    "amazon un",
+    "annonces officielles",
+    "avec des v",
+    "black friday",
+    "bon plan",
+    "bonnes affaires sur amazon",
+    "bons plans",
+    "clothes to wear in winter",
+    "code promo",
+    "codes promo",
+    "cummerbunds date",
+    "dans les coulisses des achats",
+    "dealabs devient un r",
+    "des achats peu co",
+    "fait main d",
+    "french e",
+    "french style clothing sold on",
+    "gift ideas trending now",
+    "good deals on amazon",
+    "il est moins cher en",
+    "jardin d'hiver",
+    "jardinage en",
+    "je vous balance des bons",
+    "la communaut",
+    "la consommation des m",
+    "la meilleure fa",
+    "le top des produits"
+  ],
+  "season": "winter",
+  "total_queries": 24,
+  "total_results_chars": 71759
+}
