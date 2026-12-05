@@ -58,7 +58,10 @@ def _latest_scan_date(subdir: str, pattern: str):
         return None
     newest = None
     for f in sorted(d.glob(pattern)):
-        if '-rejected' in f.name or '-trends' in f.name or '-raw' in f.name:
+        if '-rejected' in f.name or '-trends' in f.name or '-raw' in f.name \
+                or f.name.startswith('bsr'):
+            # bsr_data.json 是 BSR 原始数据(2026-08-26)：不是扫描结果，跳过；
+            # isinstance 守卫兜底其余非 dict JSON，双保险防 AttributeError 炸门户生成。
             continue
         stamp = None
         try:
