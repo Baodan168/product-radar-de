@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05T09:45:00+08:00",
+  "scan_date": "2026-12-05",
+  "scan_time": "09:30",
+  "summary": "周六自由方向。本批扫描Amazon.de(Bestseller厨房/文具/Toothbrush Cases/Hot New Releases)+TikTok德国区趋势+1688供货价，筛出4条候选，覆盖手工DIY笔/厨房工具/笔记本/浴室配件4个主品类，头部名词与14天内已推（Fensterbilder、Faszienball、Gepäckgurt、Bastelset、Taschenkalender、Konfetti等）无重复。1条强买（3D膨化笔新品榜#1+#4双listing爆发）、2条推荐（开罐器长青+A5点阵本新年季）、1条观察（牙刷头保护盖高竞争）。全部合规：非液体膏体、非电子无电池、重量≤200g、包装≤30×21×6cm。利润按1688采购价+FBA €2.20小件费+佣金15%实算，4条均超20%目标（37%-45%）。规避项：瑜伽砖（包装高7.5cm超6cm限制）、密封条/冰刮/圣诞装饰（14天内已推或窗口已过）。",
+  "insights": [
+    {
+      "keyword": "3D Popcorn Pens",
+      "keyword_cn": "3D立体浮雕笔/膨化勾线笔12支装",
+      "amazon_keyword": "3D Popcorn Stift Set 12 Farben DIY Basteln",
+      "search_1688": "3D膨化笔 立体勾线笔 12支装 批发",
+      "demand_signals": [
+        "Amazon.de Home & Kitchen Hot New Releases #1（3D Popcorn Pens 12支装€9.99）与#4（12支装€12.98）双listing同时上榜，类目正处新品爆发早期（来源：Amazon.de Hot New Releases kitchen，2026-12-05检索）",
+        "TikTok德国12月圣诞贺卡DIY与手账内容为确定性旺季场景，圣诞卡片手写/手工为节日文化标配，内容侧需求充分（来源：transclipper.ai TikTok Trending 2026-12、playfulmedia TikTok Trends Dezember 2026）",
+        "1688勾线笔/立体笔类目批发价¥0.11-2.38/支，12支套装综合成本约¥3-6，义乌/金华文具货源充足、跨境专供成熟（来源：1688/wiki.1688.com文具批发频道，2026-12-05检索）"
+      ],
+      "trend_score": 85,
+      "trend_direction": "up",
+      "reason": "新品榜#1+#4双listing集中上榜说明品类处上升早期，头部review极少（新品榜listing多为个位数至数十条），无品牌垄断、拼上架速度。产品轻小（12支约100-150g）、无电、无液体，无禁词无IP风险（通用文具，无动画角色图案）。€9.99定价按1688成本¥5+FBA€2.2+佣金15%实算净利率约45%，为4条候选中窗口最紧、机会最明确的一条。",
+      "action": "落店130，定价€9.99，1688采购词「3D膨化笔 立体勾线笔 12支装」，首批25件，死线12/08前空运下单（赶圣诞贺卡DIY末端两周流量+1月手账季衔接，空运10-15天+FBA上架3-5天；12/08后不再追圣诞窗口）。",
+      "competition": "诚实标注：上榜listing均为新品、review个位数至数十条，竞争空白但需求未经长期验证；同款多为中国卖家generic铺货，无品牌壁垒；风险为单品热度生命周期短，必须先小批量测款、动销验证后再放量。",
+      "signal_scores": {
+        "trend": 85,
+        "gap": 82,
+        "profit": 82,
+        "final": 83,
+        "recommendation": "strong_buy"
+      }
+    },
+    {
+      "keyword": "Dosenöffner Manuell",
+      "keyword_cn": "手动开罐器（不锈钢ergonomisch款）",
+      "amazon_keyword": "Dosenöffner Manuell Edelstahl Ergonomisch Küchenhelfer",
+      "search_1688": "不锈钢手动开罐器 批发",
+      "demand_signals": [
+        "Amazon.de Manual Can Openers头部Zulay Kitchen €9.49、4.6星6,299条review，价格带与本项目€6.99-13.99完全重叠且常年稳定动销（来源：Amazon.de ASIN B0D8R9QRWL，2026-12-05检索）",
+        "高价段Kuhn Rikon €19.9 15,718条review、WMF €32.1 1,010条review，品类需求厚度充足，€9.49以下性价比段存在承接空间（来源：Amazon.de Dosenöffner品类检索，2026-12-05）",
+        "1688工业品开罐器/开桶器货源¥1-1.1/个起批，山东/义乌货源充足，不锈钢ergonomisch款综合成本约¥5-7（来源：1688工业品匠作工具页，2026-12-05检索）"
+      ],
+      "trend_score": 76,
+      "trend_direction": "up",
+      "reason": "厨房长青工具、全年稳定需求，无季节断崖风险；头部以品牌溢价为主（Zulay/Kuhn Rikon/WMF），€6.99-9.99不锈钢防滑2合1款可凭功能组合+场景图差异化切入。约120g、18×8×4cm包装合规无风险。€8.99定价按成本¥6实算净利率约43%。14天去重核对：厨房工具近期已推Knoblauchpresse/Kräuterschere/Gemüshobel等，但Dosenöffner为独立头部名词，无重复。",
+      "action": "落店110，定价€8.99，1688采购词「不锈钢手动开罐器 批发」，首批20件，死线12/15前空运下单（长青常销无季节死线压力，1月居家烹饪季前上架即可）。",
+      "competition": "诚实标注：Zulay(6,299条)、Kuhn Rikon(15,718条)头部review壁垒高，品牌集中度中等；新listing爬坡预期较慢，需避开正面价格战，靠2合1功能、大旋钮防滑卖点与详情页场景图差异化，不可做塑料低价款拉低客单。",
+      "signal_scores": {
+        "trend": 76,
+        "gap": 62,
+        "profit": 80,
+        "final": 73,
+        "recommendation": "buy"
+      }
+    },
+    {
+      "keyword": "A5 Dotted Notizbuch",
+      "keyword_cn": "A5点阵硬壳手账本（Journal）",
+      "amazon_keyword": "A5 Dotted Notizbuch Hardcover Journal Geschenk",
+      "search_1688": "A5点阵手账本 硬壳笔记本 批发",
+      "demand_signals": [
+        "Amazon.de Notebooks Best Seller榜：STATIONERY ISLAND Bullet Dotted Journal A5 €10.99 1,254条review、ipoul Floral Journal €9.99 536条、Notebook A5 Dotted 192页 €9.99 362条，€9.99-10.99为密集成交带（来源：Amazon.de Best Sellers Notebooks，2026-12-05检索）",
+        "Calendars & Personal Organisers榜2027款全线在售（Häfft Familienplaner €10.99、Desk Calendar 2027 €9.99等多款千评），2027计划本/手账12月起进入新年季采购通道（来源：Amazon.de Best Sellers Calendars & Organisers，2026-12-05）",
+        "1688/义乌手账本货源：A5记事本¥6.8-10/本、裸装手账本¥7.2（单店已售3.8万+本），跨境专供供应链成熟、支持封面定制（来源：1688 smart.1688.com办公文教频道，2026-12-05检索）"
+      ],
+      "trend_score": 80,
+      "trend_direction": "up",
+      "reason": "新年计划季（12月底-2月）为文具全年首个销售峰，点阵Journal为德国手账主流格式，需求确定性强。头部为中国卖家generic款（review 362-1,254），品牌集中度低，封面设计差异化空间大，可与高价品牌款（6-Minute Diary €18.99+）错位竞争。须选≤160页轻量款控重在200g内（约180g），21×15×2cm包装合规。€10.99定价按成本¥9实算净利率约42%。14天去重核对：Taschenkalender（11-12，窗外）与Tagebuch Aufkleber（12-01贴纸）均为不同头部名词，无重复。",
+      "action": "落店3002，定价€10.99，1688采购词「A5点阵手账本 硬壳 批发」，首批25件（2-3款封面各8-9件测款），死线12/11前空运下单（新年计划季窗口1/01启动倒推3周=死线12/11，空运10-15天+FBA上架3-5天）。",
+      "competition": "诚实标注：类目generic款密集（362-1,254条review量级），品牌集中度低但同质化严重，封面/内页设计是唯一差异杠杆；6-Minute Diary等高客单品牌盘踞€18以上与其无直接重叠；需避开带IP图案封面（侵权红线）。",
+      "signal_scores": {
+        "trend": 80,
+        "gap": 72,
+        "profit": 78,
+        "final": 77,
+        "recommendation": "buy"
+      }
+    },
+    {
+      "keyword": "Zahnbürstenkopf Schutzkappen",
+      "keyword_cn": "电动牙刷头保护盖（6件套）",
+      "amazon_keyword": "Zahnbürstenkopf Schutzkappen Hüllen 6er Set",
+      "search_1688": "牙刷头保护盖 电动牙刷收纳盖 批发",
+      "demand_signals": [
+        "Amazon.de Toothbrush Cases & Covers榜：Mspan牙刷头保护盖€6.99 22,879条review、seplouis 6件装€4.99 4,477条、LOPHE 8只€3.89 1,340条，细分需求已被大规模验证（来源：Amazon.de Best Sellers Toothbrush Cases & Covers，2026-12-05检索）",
+        "头部全部为中国卖家generic款、无品牌溢价，€4.99-6.99为成交主价格带，与本项目下限€6.99重叠（来源：同上，2026-12-05）",
+        "圣诞假期（12/25起Weihnachtsferien）+1月出行季为牙刷旅行配件采购小高峰，牙科护理配件同时具备全年长销属性（来源：德国假期日历；品类常销规律）"
+      ],
+      "trend_score": 72,
+      "trend_direction": "up",
+      "reason": "超轻小（6只约40g）、成本极低（¥2-3/6只）、无液体无电子、合规干净，€6.99定价净利率约37%达标。但头部竞争极度拥挤（Mspan 22,879条review），只宜低价小批量试水验证，不投入主推资源，故按watch处理。",
+      "action": "落店110，定价€6.99，1688采购词「牙刷头保护盖 电动牙刷收纳盖 批发」，首批20件试探，死线12/12前空运下单（赶圣诞出行季小高峰；无强季节死线，试不动销即停）。",
+      "competition": "诚实标注：Mspan 22,879条review为绝对头部，品牌集中度中高、同质化严重；差异化仅剩多只组合配色与便携收纳盒包装两个杠杆，预期动销一般，按watch小量试错，不追高。",
+      "signal_scores": {
+        "trend": 72,
+        "gap": 45,
+        "profit": 75,
+        "final": 58,
+        "recommendation": "watch"
+      }
+    }
+  ],
+  "trend_forecast": "未来4-8周（2026-12-05至2027-02月初）德国需求窗口预测：①圣诞贺卡/手账末端季（窗口12/06-12/24进行中）：驱动事件为圣诞贺卡手写高峰（德国贺卡/明信片文化，12月中旬为寄件截止）与圣诞假期亲子手工内容季；品类方向：3D立体浮雕笔、贺卡制作套件、手账贴纸等轻小文具，禁做带IP图案款；最晚空运下单死线12/08（今日下单空运10-15天+FBA上架3-5天刚好赶上末端两周流量，12/08后放弃追赶圣诞窗口）。②新年计划季（窗口1/01-2/15）：驱动事件为Neujahr新年决心与2027年计划本/手账全品类换新，1月第一周为文具全年首个采购峰，12月下旬搜索与加购即启动；品类方向：A5点阵Journal、计划本、桌面书写小件、便利贴组合；最晚空运下单死线12/11（窗口开始1/01倒推3周=死线12/11，之后下单只能吃1月尾段）。③1月居家烹饪/厨房换新季（窗口1/05-2/28）：驱动事件为新年居家饮食健康化（气炸锅/烤箱配件连带消费）与冬季家庭聚餐，厨房手动工具为常青承接品类；品类方向：手动开罐器、削皮器类、食品收纳小件，禁做电子款与刀具类；最晚空运下单死线12/15（窗口1/05倒推3周）。④冬季出行第二波（窗口12/28-2/10）：驱动事件为Weihnachtsferien假期出行与1月中旬Skiurlaub滑雪假，旅行洗漱与便携配件为购物车加购热点；品类方向：牙刷头保护盖、便携洗漱收纳、行李小配件，禁做大件超重收纳套装；最晚空运下单死线12/07（窗口12/28倒推3周）。⑤Karneval前哨（窗口1/25-2/08 Rosenmontag峰值）：2027年2月8日Rosenmontag为确定性节日，1月底起派对配件零售放量；本雷达14天内已推面具/羽毛披肩/彩珠链同类头部名词，新入局须换细分方向（如节日腰带配件类轻小件）；最晚空运下单死线1/04（窗口1/25倒推3周）。已过线不写：圣诞装饰（Fensterbilder等）铺货死线12/04已过不再推荐；Silvester（12/31）派对耗材14天内已推Konfetti/Luftschlangen，本预测不再重复引导采购，避免误导。"
+}
