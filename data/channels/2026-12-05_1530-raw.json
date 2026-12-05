@@ -1,0 +1,226 @@
+{
+  "scan_date": "2026-12-05",
+  "scan_time": "15:30",
+  "scan_ts": "2026-12-05_1530",
+  "stats": {
+    "total_scanned": 11,
+    "passed": 0,
+    "sources": [
+      "amazon",
+      "amazon_de",
+      "keyword",
+      "tiktok"
+    ]
+  },
+  "products": [
+    {
+      "asin": "B08Z8C9D42",
+      "name": "Sigg - Edelstahl Trinkflasche - Shield ONE - Einwandig & federleicht - Für kohlensäurehaltige Getränke geeignet - Auslau",
+      "price": 16.55,
+      "reviews": 3983,
+      "rating": 4.1,
+      "rank": 1,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3983 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B08Z8C9D42",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61i58vgeXvL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B01F2OGJQM",
+      "name": "Fitgriff® Zughilfen (gepolstert) für Krafttraining, Bodybuilding, Fitness - Kreuzheben Gurte - Lifting Straps - für Frau",
+      "price": 8.39,
+      "reviews": 24233,
+      "rating": 4.6,
+      "rank": 2,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "24233 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B01F2OGJQM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81ZDizb0wEL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B078XXP3RH",
+      "name": "Amazon Basics Neopren Hanteln Gewichte, Hantelset, 2er-Set, 1–5kg, Sechseckig, für Krafttraining und Fitnesskurse",
+      "price": 8.82,
+      "reviews": 33123,
+      "rating": 4.8,
+      "rank": 3,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "33123 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B078XXP3RH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81NlaW85aBL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07KH5YC1T",
+      "name": "ATNKE LED Beleuchtete Mütze,Wiederaufladbare USB Laufmütze mit Licht Extrem Heller 4 LED Lampe Winter Warme Stirnlampe f",
+      "price": 11.76,
+      "reviews": 17149,
+      "rating": 4.6,
+      "rank": 4,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "17149 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B07KH5YC1T",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61FVnIjKaHL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07113WZ15",
+      "name": "Fit-Flip Fitness Handtuch aus Mikrofaser kompakt und schnelltrocknend | mit Magnet und Reißverschluss Tasche, Fitnesshan",
+      "price": 19.32,
+      "reviews": 4408,
+      "rating": 4.5,
+      "rank": 5,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4408 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B07113WZ15",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/714DapP0gFL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FS785WWX",
+      "name": "FISCHER Fahrrad Beleuchtung-Set Square, 90 Lumen, 40/20 Lux, Front- und Rückleuchte, Fahrradlicht mit USB-Ladefunktion, ",
+      "price": 12.18,
+      "reviews": 478,
+      "rating": 4.4,
+      "rank": 6,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "478 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0FS785WWX",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/715rckiOpQL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H3V3ST69",
+      "name": "Gaiatop Handwärmer Elektrisch, 2er-Pack 3 Heizmodi Magnetisch Tragbar Taschenwärmer Wiederverwendbar, Outdoor Camping Ha",
+      "price": 16.8,
+      "reviews": 2322,
+      "rating": 4.6,
+      "rank": 7,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2322 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0H3V3ST69",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51Roc7y8EIL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07BJG2XKZ",
+      "name": "Sparrow Trinkflasche 500ml/750ml/1L - Tritan Wasserflasche 1-Klick | Sportflasche, Auslaufsicher, Leicht, Spülmaschinenf",
+      "price": 10.92,
+      "reviews": 43851,
+      "rating": 4.5,
+      "rank": 8,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "43851 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B07BJG2XKZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/712KRHYehiL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GRK9KZ2P",
+      "name": "Oura Ring 5 Smart Ring - Gold - Gr. 8 - Schlaf & Fitness-Tracker | Größe mit Größenset prüfen| Weltweit kompaktester Sma",
+      "price": 380.71,
+      "reviews": 2830,
+      "rating": 4.5,
+      "rank": 9,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2830 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0GRK9KZ2P",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/612D0Ayd+1L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HCBWVKKK",
+      "name": "Handwärmer Elektrisch 2er-Pack, 36 Std. Laufzeit Magnetisch Taschenwärmer | Wiederverwendbar/Reusable Hand Warmer Auflad",
+      "price": 16.79,
+      "reviews": 18,
+      "rating": 4.8,
+      "rank": 10,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "18 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HCBWVKKK",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71t9fxWFDwL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B09S5SZBY5",
+      "name": "Reusch Torwarthandschuhe Kinder | sicherer Grip & stabile Passform | für Training & Spiel, für Kunstrasen, Naturrasen & ",
+      "price": 15.12,
+      "reviews": 2742,
+      "rating": 4.4,
+      "rank": 11,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2742 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B09S5SZBY5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81jmQI+unML._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    }
+  ]
+}

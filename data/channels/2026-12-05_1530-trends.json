@@ -1,0 +1,218 @@
+{
+  "category_scores": {
+    "kitchen": 82,
+    "pets": 98,
+    "crafts": 100,
+    "car": 48,
+    "lighting": 17,
+    "phone": 11,
+    "beauty": 48,
+    "cleaning": 32,
+    "storage": 37,
+    "office": 59,
+    "baby": 6,
+    "garden": 32,
+    "travel": 6,
+    "home decor": 43,
+    "eco": 59,
+    "seasonal": 65,
+    "sports": 11
+  },
+  "category_evidence": {
+    "kitchen": [
+      "spice",
+      "utensil",
+      "kitchen",
+      "gadget"
+    ],
+    "pets": [
+      "toy",
+      "pet",
+      "cat"
+    ],
+    "crafts": [
+      "art"
+    ],
+    "car": [
+      "car"
+    ],
+    "lighting": [
+      "led",
+      "light"
+    ],
+    "phone": [
+      "phone"
+    ],
+    "beauty": [
+      "hair",
+      "skincare",
+      "makeup"
+    ],
+    "cleaning": [
+      "cleaning",
+      "mop"
+    ],
+    "storage": [
+      "storage",
+      "basket",
+      "box"
+    ],
+    "office": [
+      "pen",
+      "laptop"
+    ],
+    "baby": [
+      "kids"
+    ],
+    "garden": [
+      "plant",
+      "outdoor"
+    ],
+    "travel": [
+      "travel"
+    ],
+    "home decor": [
+      "decor"
+    ],
+    "eco": [
+      "eco"
+    ],
+    "seasonal": [
+      "halloween",
+      "gift",
+      "christmas"
+    ],
+    "sports": [
+      "yoga",
+      "sport"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "kitchen": 2,
+      "pets": 3,
+      "crafts": 3,
+      "car": 1,
+      "lighting": 2,
+      "phone": 1,
+      "beauty": 4,
+      "cleaning": 1,
+      "storage": 1
+    },
+    "dealabs": {
+      "crafts": 2,
+      "office": 2,
+      "kitchen": 1,
+      "car": 1,
+      "storage": 1,
+      "lighting": 1,
+      "baby": 1
+    },
+    "temu": {
+      "pets": 5,
+      "beauty": 1,
+      "kitchen": 2,
+      "crafts": 2,
+      "garden": 1
+    },
+    "etsy": {
+      "kitchen": 1,
+      "office": 2,
+      "crafts": 3,
+      "travel": 1,
+      "home decor": 2,
+      "eco": 2,
+      "seasonal": 4,
+      "pets": 2,
+      "car": 1
+    },
+    "youtube": {
+      "kitchen": 4,
+      "seasonal": 2,
+      "cleaning": 1,
+      "pets": 1,
+      "office": 1,
+      "beauty": 1
+    },
+    "google_trends": {
+      "car": 1,
+      "storage": 1,
+      "pets": 1,
+      "sports": 2,
+      "crafts": 2,
+      "eco": 2,
+      "seasonal": 1,
+      "garden": 1,
+      "home decor": 1
+    },
+    "reddit": {
+      "car": 1,
+      "crafts": 3,
+      "eco": 1,
+      "office": 2,
+      "pets": 1,
+      "cleaning": 1
+    },
+    "market_intel": {
+      "kitchen": 2,
+      "pets": 2,
+      "crafts": 3,
+      "phone": 1,
+      "home decor": 1,
+      "eco": 3,
+      "garden": 1,
+      "car": 1,
+      "office": 1,
+      "storage": 1
+    }
+  },
+  "cross_validated": {
+    "kitchen": 6,
+    "pets": 7,
+    "crafts": 7,
+    "car": 6,
+    "beauty": 3,
+    "cleaning": 3,
+    "storage": 4,
+    "office": 5,
+    "garden": 3,
+    "home decor": 3,
+    "eco": 4,
+    "seasonal": 3
+  },
+  "demand_keywords": [
+    "absolute best chic clothing pieces",
+    "accessoire d",
+    "accessoires d",
+    "amazon black friday",
+    "annonces officielles",
+    "are these",
+    "avec des v",
+    "best selling items",
+    "bijoux et",
+    "bonnes affaires sur amazon",
+    "bons plans",
+    "bons plans en",
+    "clothes to wear in winter",
+    "code promo",
+    "comment vendre sur",
+    "des coupons",
+    "dopamine decor accessories",
+    "déco extérieur",
+    "ecommerce in",
+    "explore trending products",
+    "french e",
+    "gift ideas trending now",
+    "good deals on amazon",
+    "handmade products for home decor",
+    "how is",
+    "jardin d",
+    "jardin d'hiver",
+    "jardin en hivers",
+    "je vous balance des bons",
+    "la consommation des m"
+  ],
+  "season": "winter",
+  "total_queries": 24,
+  "total_results_chars": 69740
+}
