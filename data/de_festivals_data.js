@@ -5,6 +5,7 @@
 // 无电子带电/灯具蜡烛本体/液体膏体/食品/化妆品/儿童成品玩具/≥5件套装。
 // 数据来源：Feiertage 2026/2027（schulferien.org）+ SISTRIX Amazon.de 月度品类报告
 // （Karneval 2月 Verkleiden 类目 +195%、Adventskalender 年搜索 790万次等实证）
+// 2026-12-05 覆盖巡检补齐：新增 2027 年 01/04/06/07/11 月缺口条目（Neujahr/Walpurgisnacht/Sommeranfang/PrimeDay/Sommerferien/11.11/BlackFriday）
 const FESTIVALS = [
  {
   "id": "halloween-2026",
@@ -1065,6 +1066,581 @@ const FESTIVALS = [
      "verpackung weihnachten"
     ],
     "sourcing": "1688: 卷筒包装纸+丝带"
+   }
+  ]
+ },
+
+ {
+  "id": "neujahr-2027",
+  "name": "新年（Neujahr）",
+  "nameEn": "New Year's Day Germany",
+  "icon": "🎉",
+  "date": "2027-01-01",
+  "month": 1,
+  "importance": "A",
+  "category": "festival",
+  "themeColor": "#f59e0b",
+  "deBackground": "德国跨年（Silvester）家庭聚会传统深厚，Neujahrs-Deko（新年装饰）与 Sekt（香槟）场景消费稳定；1月也是 Jahrespvorsätze（新年计划）相关品类窗口",
+  "products": [
+   {
+    "sku": "新年派对横幅装饰",
+    "skuEn": "New Year Banner Set",
+    "category": "decor",
+    "costRange": "¥5-10",
+    "priceRange": "€6.99-8.99",
+    "margin": "约50-60%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "riskNote": "跨年派对装饰；无烟火类",
+    "keywords": [
+     "neujahrsdeko",
+     "silvester deko",
+     "party banner"
+    ],
+    "sourcing": "1688: 派对横幅"
+   },
+   {
+    "sku": "塑料香槟杯（派对款）",
+    "skuEn": "Plastic Sekt Glasses",
+    "category": "home",
+    "costRange": "¥5-12",
+    "priceRange": "€6.99-8.99",
+    "margin": "约50-60%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "riskNote": "Silvester 必备；安全不易碎",
+    "keywords": [
+     "sektkelche plastik",
+     "partybecher",
+     "champagner glas plastik"
+    ],
+    "sourcing": "1688: 塑料香槟杯"
+   },
+   {
+    "sku": "2027主题派对眼镜",
+    "skuEn": "2027 Party Glasses",
+    "category": "apparel",
+    "costRange": "¥3-6",
+    "priceRange": "€5.99-7.99",
+    "margin": "约55-65%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "riskNote": "年份时效性强；轻小件",
+    "keywords": [
+     "party brille 2027",
+     "neujahr brille",
+     "silvester accessoires"
+    ],
+    "sourcing": "1688: 派对眼镜"
+   },
+   {
+    "sku": "新年愿望记录本",
+    "skuEn": "New Year Resolution Notebook",
+    "category": "gift",
+    "costRange": "¥5-12",
+    "priceRange": "€6.99-8.99",
+    "margin": "约50-60%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "riskNote": "Jahresvorsätze 新年计划场景",
+    "keywords": [
+     "notizbuch 2027",
+     "jahresplaner",
+     "tagebuch"
+    ],
+    "sourcing": "1688: 计划本"
+   }
+  ]
+ },
+ {
+  "id": "walpurgisnacht-2027",
+  "name": "瓦尔普吉斯之夜",
+  "nameEn": "Walpurgis Night / Hexenfeuer",
+  "icon": "🧙",
+  "date": "2027-04-30",
+  "month": 4,
+  "importance": "B",
+  "category": "festival",
+  "themeColor": "#7c3aed",
+  "deBackground": "德国南部传统「魔女之夜」，Hexenfeuer（篝火）与化装（Verkleidung）习俗集中在巴符州/巴伐利亚等地区；春季户外聚会场景与 Karneval 化装品类部分重叠",
+  "products": [
+   {
+    "sku": "巫女尖帽（毛毡款）",
+    "skuEn": "Witch Hat Felt",
+    "category": "apparel",
+    "costRange": "¥3-8",
+    "priceRange": "€5.99-7.99",
+    "margin": "约55-65%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "riskNote": "化装核心单品；一顶装非套装",
+    "keywords": [
+     "hexenhut",
+     "hexen kostüm accessoires",
+     "walpurgisnacht verkleidung"
+    ],
+    "sourcing": "1688: 巫女帽"
+   },
+   {
+    "sku": "化装派对面具",
+    "skuEn": "Masquerade Face Mask",
+    "category": "apparel",
+    "costRange": "¥3-8",
+    "priceRange": "€5.99-7.99",
+    "margin": "约55-65%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "riskNote": "与2月 Karneval 品类共享库存",
+    "keywords": [
+     "maske verkleidung",
+     "faschingsmaske",
+     "party maske"
+    ],
+    "sourcing": "1688: 派对面具"
+   },
+   {
+    "sku": "披风斗篷（成人款）",
+    "skuEn": "Cloak Cape Costume",
+    "category": "apparel",
+    "costRange": "¥8-15",
+    "priceRange": "€8.99-11.99",
+    "margin": "约45-55%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "riskNote": "化装场景通用；万圣节可复用",
+    "keywords": [
+     "umhang",
+     "cape kostüm",
+     "hexenumhang"
+    ],
+    "sourcing": "1688: 斗篷"
+   },
+   {
+    "sku": "户外防潮野营毯",
+    "skuEn": "Outdoor Camping Blanket",
+    "category": "home",
+    "costRange": "¥10-18",
+    "priceRange": "€8.99-11.99",
+    "margin": "约40-50%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "riskNote": "夜间篝火围观场景",
+    "keywords": [
+     "picknickdecke",
+     "campingdecke",
+     "outdoor decke"
+    ],
+    "sourcing": "1688: 野营毯"
+   }
+  ]
+ },
+ {
+  "id": "sommeranfang-2027",
+  "name": "夏至&烧烤季启动",
+  "nameEn": "Summer Beginning & BBQ Season",
+  "icon": "☀️",
+  "date": "2027-06-21",
+  "month": 6,
+  "importance": "B",
+  "category": "seasonal",
+  "themeColor": "#f97316",
+  "deBackground": "德国夏季 Grill-Saison（烧烤季）6月起全面爆发，Balkon（阳台）与 Garten（花园）场景消费高峰；Grillzubehör（烧烤配件）是德亚夏季稳定大类",
+  "products": [
+   {
+    "sku": "烧烤工具叉铲组合(3件)",
+    "skuEn": "BBQ Tool Set (3pc)",
+    "category": "home",
+    "costRange": "¥8-15",
+    "priceRange": "€8.99-11.99",
+    "margin": "约45-55%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "riskNote": "≤4件组合合规；不锈钢材质",
+    "keywords": [
+     "grillbesteck",
+     "bbq zubehör",
+     "grill set klein"
+    ],
+    "sourcing": "1688: 烧烤工具"
+   },
+   {
+    "sku": "汉堡压肉模具",
+    "skuEn": "Burger Press Mold",
+    "category": "home",
+    "costRange": "¥5-10",
+    "priceRange": "€6.99-8.99",
+    "margin": "约50-60%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "riskNote": "Grill 场景爆品小件",
+    "keywords": [
+     "burgerpresse",
+     "hamburgerpresse",
+     "grill presse"
+    ],
+    "sourcing": "1688: 汉堡压模"
+   },
+   {
+    "sku": "保温冷藏野餐袋",
+    "skuEn": "Insulated Cooler Bag",
+    "category": "home",
+    "costRange": "¥10-18",
+    "priceRange": "€8.99-11.99",
+    "margin": "约40-50%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "riskNote": "夏日野餐/露营刚需",
+    "keywords": [
+     "kühltasche",
+     "kühlbox weich",
+     "picknick tasche"
+    ],
+    "sourcing": "1688: 保冷袋"
+   },
+   {
+    "sku": "户外防水野餐垫",
+    "skuEn": "Waterproof Picnic Blanket",
+    "category": "home",
+    "costRange": "¥10-18",
+    "priceRange": "€8.99-11.99",
+    "margin": "约40-50%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "riskNote": "公园草地场景；背带收纳",
+    "keywords": [
+     "picknickdecke wasserdicht",
+     "outdoor decke",
+     "stranddecke"
+    ],
+    "sourcing": "1688: 野餐垫"
+   }
+  ]
+ },
+ {
+  "id": "prime-day-de-2027",
+  "name": "亚马逊Prime Day",
+  "nameEn": "Amazon Prime Day 2027 (est)",
+  "icon": "⏰",
+  "date": "2027-07-13",
+  "month": 7,
+  "importance": "A",
+  "category": "activity",
+  "themeColor": "#f59e0b",
+  "deBackground": "德亚全年两大流量节点之一（7月 Prime Day + 11月黑五），Prime-Mitglieder 数量欧洲第一；非电子产品周边挂单蹭大促流量是轻小件卖家最优策略",
+  "products": [
+   {
+    "sku": "桌面整理收纳盒",
+    "skuEn": "Desktop Organizer Box",
+    "category": "home",
+    "costRange": "¥10-18",
+    "priceRange": "€8.99-11.99",
+    "margin": "约40-50%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "riskNote": "大促办公场景；不带电",
+    "keywords": [
+     "schreibtisch organizer",
+     "schreibtisch organizer box",
+     "desktop organizer"
+    ],
+    "sourcing": "1688: 桌面收纳"
+   },
+   {
+    "sku": "手机桌面支架",
+    "skuEn": "Phone Desk Stand",
+    "category": "home",
+    "costRange": "¥5-10",
+    "priceRange": "€6.49-8.49",
+    "margin": "约50-60%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "riskNote": "数码周边不带电",
+    "keywords": [
+     "handyhalter schreibtisch",
+     "phone stand",
+     "handyständer"
+    ],
+    "sourcing": "1688: 手机支架"
+   },
+   {
+    "sku": "加厚桌面桌垫",
+    "skuEn": "Extended Desk Mat",
+    "category": "home",
+    "costRange": "¥8-15",
+    "priceRange": "€7.99-9.99",
+    "margin": "约45-55%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "riskNote": "办公场景大促热品",
+    "keywords": [
+     "mauspad groß",
+     "schreibtischunterlage",
+     "desk mat"
+    ],
+    "sourcing": "1688: 桌垫"
+   },
+   {
+    "sku": "数码配件收纳包(3件)",
+    "skuEn": "Tech Organizer Pouch Set (3pc)",
+    "category": "home",
+    "costRange": "¥5-10",
+    "priceRange": "€6.99-8.99",
+    "margin": "约50-60%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "riskNote": "旅行+办公两用",
+    "keywords": [
+     "gadget organizer",
+     "tech tasche",
+     "reise organizer"
+    ],
+    "sourcing": "1688: 线材收纳"
+   }
+  ]
+ },
+ {
+  "id": "sommerferien-start-2027",
+  "name": "暑假开始&度假季",
+  "nameEn": "Summer Holidays & Travel Season (est)",
+  "icon": "🏖️",
+  "date": "2027-07-24",
+  "month": 7,
+  "importance": "B",
+  "category": "seasonal",
+  "themeColor": "#0ea5e9",
+  "deBackground": "德国各联邦州 Sommerferien 7月陆续开始（ Bayern/BW 较晚），Urlaub（度假）出行场景消费高峰；Reisezubehör（旅行配件）是德亚7-8月稳定品类",
+  "products": [
+   {
+    "sku": "旅行收纳包分装组(4件)",
+    "skuEn": "Travel Packing Cubes (4pc)",
+    "category": "home",
+    "costRange": "¥8-15",
+    "priceRange": "€8.99-11.99",
+    "margin": "约45-55%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "riskNote": "≤4件组合合规",
+    "keywords": [
+     "packwürfel",
+     "reise organizer",
+     "gepäck organizer"
+    ],
+    "sourcing": "1688: 旅行收纳"
+   },
+   {
+    "sku": "便携洗漱收纳包",
+    "skuEn": "Hanging Toiletry Bag",
+    "category": "home",
+    "costRange": "¥6-12",
+    "priceRange": "€7.99-9.99",
+    "margin": "约50-60%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "riskNote": "空袋不含液体",
+    "keywords": [
+     "kulturtasche",
+     "kulturtasche hängend",
+     "reise kulturtasche"
+    ],
+    "sourcing": "1688: 洗漱包"
+   },
+   {
+    "sku": "行李箱姓名牌",
+    "skuEn": "Luggage Tag",
+    "category": "gift",
+    "costRange": "¥3-6",
+    "priceRange": "€5.99-7.99",
+    "margin": "约55-65%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "riskNote": "旅行小件；可多色上车",
+    "keywords": [
+     "gepäckanhänger",
+     "kofferanhänger",
+     "luggage tag"
+    ],
+    "sourcing": "1688: 行李牌"
+   },
+   {
+    "sku": "汽车风窗遮阳挡(折叠)",
+    "skuEn": "Car Windshield Sun Shade",
+    "category": "home",
+    "costRange": "¥8-15",
+    "priceRange": "€8.99-11.99",
+    "margin": "约45-55%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "riskNote": "暑期自驾场景；大尺寸注意包装",
+    "keywords": [
+     "sonnenblende auto",
+     "auto sonnenschutz",
+     "windshield shade"
+    ],
+    "sourcing": "1688: 遮阳挡"
+   }
+  ]
+ },
+ {
+  "id": "singles-day-de-2027",
+  "name": "双十一（11.11）",
+  "nameEn": "Singles' Day Germany",
+  "icon": "🛍️",
+  "date": "2027-11-11",
+  "month": 11,
+  "importance": "B",
+  "category": "activity",
+  "themeColor": "#ef4444",
+  "deBackground": "11.11 在德国已从中国电商节点演变为泛欧大促，德亚 11.11 Deals 流量逐年增长；作为黑五前的热身节点，轻小件可提前卡位",
+  "products": [
+   {
+    "sku": "保温真空水杯",
+    "skuEn": "Insulated Water Bottle",
+    "category": "home",
+    "costRange": "¥10-18",
+    "priceRange": "€8.99-11.99",
+    "margin": "约40-50%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "riskNote": "大促通用礼品；食品级认证",
+    "keywords": [
+     "isolierte flasche",
+     "thermosflasche",
+     "trinkflasche stahl"
+    ],
+    "sourcing": "1688: 保温杯"
+   },
+   {
+    "sku": "礼盒包装袋(高档款)",
+    "skuEn": "Premium Gift Bags",
+    "category": "decor",
+    "costRange": "¥5-10",
+    "priceRange": "€5.99-7.99",
+    "margin": "约55-65%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "riskNote": "11月起礼品包装需求抬头",
+    "keywords": [
+     "geschenktüten groß",
+     "geschenkverpackung",
+     "gift bag"
+    ],
+    "sourcing": "1688: 礼品袋"
+   },
+   {
+    "sku": "桌面加厚桌垫",
+    "skuEn": "Extended Desk Mat",
+    "category": "home",
+    "costRange": "¥8-15",
+    "priceRange": "€7.99-9.99",
+    "margin": "约45-55%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "riskNote": "大促办公场景",
+    "keywords": [
+     "schreibtischunterlage",
+     "desk mat",
+     "mauspad groß"
+    ],
+    "sourcing": "1688: 桌垫"
+   },
+   {
+    "sku": "防摔透明手机壳",
+    "skuEn": "Shockproof Clear Phone Case",
+    "category": "gift",
+    "costRange": "¥5-10",
+    "priceRange": "€6.49-8.99",
+    "margin": "约50-60%",
+    "matchScore": 4,
+    "riskLevel": "中",
+    "riskNote": "3C周边大促流量大；注意机型外观专利",
+    "keywords": [
+     "handyhülle transparent",
+     "handyhülle schutz",
+     "clear phone case"
+    ],
+    "sourcing": "1688: 手机壳"
+   }
+  ]
+ },
+ {
+  "id": "black-friday-de-2027",
+  "name": "黑五&网一",
+  "nameEn": "Black Friday & Cyber Monday 2027",
+  "icon": "🖤",
+  "date": "2027-11-26",
+  "month": 11,
+  "importance": "A",
+  "category": "activity",
+  "themeColor": "#111827",
+  "deBackground": "德亚全年最大流量节点，Black Friday Week 从11月中下旬开始持续到 Cyber Monday；轻小件卖家在大促期间的核心策略是流量款+利润款分层",
+  "products": [
+   {
+    "sku": "旅行收纳包分装组(4件)",
+    "skuEn": "Travel Packing Cubes (4pc)",
+    "category": "home",
+    "costRange": "¥8-15",
+    "priceRange": "€8.99-11.99",
+    "margin": "约45-55%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "riskNote": "礼品型收纳；≤4件合规",
+    "keywords": [
+     "packwürfel",
+     "reise organizer",
+     "packing cubes"
+    ],
+    "sourcing": "1688: 旅行收纳"
+   },
+   {
+    "sku": "加厚桌面桌垫",
+    "skuEn": "Extended Desk Mat",
+    "category": "home",
+    "costRange": "¥8-15",
+    "priceRange": "€7.99-9.99",
+    "margin": "约45-55%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "riskNote": "Cyber Monday 办公场景",
+    "keywords": [
+     "schreibtischunterlage",
+     "desk mat groß",
+     "mauspad groß"
+    ],
+    "sourcing": "1688: 桌垫"
+   },
+   {
+    "sku": "防摔透明手机壳",
+    "skuEn": "Shockproof Clear Phone Case",
+    "category": "gift",
+    "costRange": "¥5-10",
+    "priceRange": "€6.49-8.99",
+    "margin": "约50-60%",
+    "matchScore": 4,
+    "riskLevel": "中",
+    "riskNote": "大促3C周边；外观专利排查",
+    "keywords": [
+     "handyhülle transparent",
+     "schutzhülle handy",
+     "clear case"
+    ],
+    "sourcing": "1688: 手机壳"
+   },
+   {
+    "sku": "车载座椅缝隙收纳盒",
+    "skuEn": "Car Gap Storage Box",
+    "category": "home",
+    "costRange": "¥6-12",
+    "priceRange": "€7.99-9.99",
+    "margin": "约50-60%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "riskNote": "汽车小件黑五常青款",
+    "keywords": [
+     "auto organizer",
+     "auto aufbewahrungsbox",
+     "car storage box"
+    ],
+    "sourcing": "1688: 车载收纳"
    }
   ]
  }
