@@ -1,6 +1,6 @@
 
     <div class="festival-header">
-      <h2>📅 Festival Planner 2026 Jul - 2027 Jun | 16 Events | 52 SKUs</h2>
+      <h2>📅 Festival Planner 2026 Jul - 2027 Jun | 23 Events | 80 SKUs</h2>
       <div class="countdown">
         今日 <strong>2026-12-05</strong>
         · 最近备货节点：<strong>🐣 复活节（Ostern）</strong>（2027-03-28）· 选品截止 <strong>2027-01-10</strong> · <span class="badge plan">🟢规划中</span>
@@ -9,7 +9,7 @@
     
     <div class="stat-cards">
       <div class="stat-card urgent" onclick="filterByUrgency('urgent')">
-        <div class="num">5</div>
+        <div class="num">6</div>
         <div class="label">🔴 紧急（已过截止）</div>
       </div>
       <div class="stat-card week" onclick="filterByUrgency('week')">
@@ -21,13 +21,13 @@
         <div class="label">🟡 本月需备货</div>
       </div>
       <div class="stat-card plan" onclick="filterByUrgency('plan')">
-        <div class="num">7</div>
+        <div class="num">13</div>
         <div class="label">🟢 规划观察中</div>
       </div>
     </div>
     
     <!-- 2026-08-28 季节选品面板 -->
-    <div class="season-nav"><button class="season-btn" data-season="spring" onclick="setSeason(this, 'spring')">🌸 春季(3-5月)</button> <button class="season-btn" data-season="summer" onclick="setSeason(this, 'summer')">☀️ 夏季(6-8月)</button> <button class="season-btn" data-season="autumn" onclick="setSeason(this, 'autumn')">🍂 秋季(9-11月)</button> <button class="season-btn season-btn-active" data-season="winter" onclick="setSeason(this, 'winter')">❄️ 冬季(12-2月)</button></div><div id="seasonPanelWrap">      <div class="season-panel" id="seasonPanel-spring" data-season="spring" style="display:none"><div class="season-panel-head"><span class="season-panel-title">🌸 春季选品推荐（3-5月）</span><span class="season-panel-meta">覆盖 3 个节日事件 · 24 个推荐方向</span></div><div class="season-panel-note">🔎 以下关键词已自动注入每日雷达扫描（与季节同步轮换），点击月份按钮查看该季节节日</div><div class="season-region-tags"><span class="region-tag">🇬🇧 UK全境: 标准春(3-5月)</span></div><div class="season-kw-list"><span class="season-kw">spring cleaning tools</span><span class="season-kw">garden tools</span><span class="season-kw">kitchen gadgets</span><span class="season-kw">home decor</span><span class="season-kw">storage solutions</span><span class="season-kw">mothers day gift</span><span class="season-kw">plant pots</span><span class="season-kw">garden gloves</span><span class="season-kw">lawn care starter kit</span><span class="season-kw">garden accessories</span><span class="season-kw">easter decoration</span><span class="season-kw">outdoor tools</span><span class="season-kw">party supplies</span><span class="season-kw">cleaning supplies</span><span class="season-kw">bird feeder</span><span class="season-kw">wildlife friendly garden</span><span class="season-kw">herb growing kit</span><span class="season-kw">BBQ accessories</span><span class="season-kw">garden decor</span><span class="season-kw">picnic items</span><span class="season-kw">outdoor cushions</span><span class="season-kw">garden lighting</span><span class="season-kw">outdoor storage box</span><span class="season-kw">patio heater cover</span></div>      </div>      <div class="season-panel" id="seasonPanel-summer" data-season="summer" style="display:none"><div class="season-panel-head"><span class="season-panel-title">☀️ 夏季选品推荐（6-8月）</span><span class="season-panel-meta">覆盖 1 个节日事件 · 25 个推荐方向</span></div><div class="season-panel-note">🔎 以下关键词已自动注入每日雷达扫描（与季节同步轮换），点击月份按钮查看该季节节日</div><div class="season-region-tags"><span class="region-tag">🇬🇧 UK全境: 标准夏(6-8月)</span></div><div class="season-kw-list"><span class="season-kw">travel accessories</span><span class="season-kw">car cleaning</span><span class="season-kw">outdoor gadgets</span><span class="season-kw">water bottle</span><span class="season-kw">picnic set</span><span class="season-kw">camping accessories</span><span class="season-kw">fathers day gift</span><span class="season-kw">garden hose</span><span class="season-kw">outdoor rug</span><span class="season-kw">outdoor accessories</span><span class="season-kw">BBQ tools</span><span class="season-kw">travel gadgets</span><span class="season-kw">car accessories</span><span class="season-kw">camping gear</span><span class="season-kw">beach accessories</span><span class="season-kw">prime day deals</span><span class="season-kw">portable fan</span><span class="season-kw">shade sail</span><span class="season-kw">back to school stationery</span><span class="season-kw">lunch box</span><span class="season-kw">desk organiser</span><span class="season-kw">storage</span><span class="season-kw">outdoor cooling</span><span class="season-kw">garden storage box</span><span class="season-kw">outdoor cushions storage</span></div>      </div>      <div class="season-panel" id="seasonPanel-autumn" data-season="autumn" style="display:none"><div class="season-panel-head"><span class="season-panel-title">🍂 秋季选品推荐（9-11月）</span><span class="season-panel-meta">覆盖 6 个节日事件 · 23 个推荐方向</span></div><div class="season-panel-note">🔎 以下关键词已自动注入每日雷达扫描（与季节同步轮换），点击月份按钮查看该季节节日</div><div class="season-region-tags"><span class="region-tag">🇬🇧 UK全境: 标准秋(9-11月)</span></div><div class="season-kw-list"><span class="season-kw">kitchen gadgets</span><span class="season-kw">autumn decor</span><span class="season-kw">desk accessories</span><span class="season-kw">storage organiser</span><span class="season-kw">candles</span><span class="season-kw">university essentials</span><span class="season-kw">leaf blower accessory</span><span class="season-kw">garden tool organiser</span><span class="season-kw">halloween decoration</span><span class="season-kw">autumn garden tools</span><span class="season-kw">party supplies</span><span class="season-kw">bird feeder</span><span class="season-kw">bird accessories</span><span class="season-kw">greenhouse heater</span><span class="season-kw">plant covers</span><span class="season-kw">garden waste bags</span><span class="season-kw">christmas decoration</span><span class="season-kw">gift ideas</span><span class="season-kw">tinsel garlands</span><span class="season-kw">blanket throw</span><span class="season-kw">black friday deals</span><span class="season-kw">outdoor christmas lighting</span><span class="season-kw">christmas tree accessories</span></div>      </div>      <div class="season-panel" id="seasonPanel-winter" data-season="winter" style="display:block"><div class="season-panel-head"><span class="season-panel-title">❄️ 冬季选品推荐（12-2月） <span class="season-cur-tag">当前</span></span><span class="season-panel-meta">覆盖 6 个节日事件 · 24 个推荐方向</span></div><div class="season-panel-note">🔎 以下关键词已自动注入每日雷达扫描（与季节同步轮换），点击月份按钮查看该季节节日</div><div class="season-deadline-bar">🌸 春季空运截止: 2027-01-13（还剩 39 天）📋</div><div class="season-region-tags"><span class="region-tag">🇬🇧 UK全境: 标准冬(12-2月)</span></div><div class="season-kw-list"><span class="season-kw">christmas gifts</span><span class="season-kw">party supplies</span><span class="season-kw">storage organiser</span><span class="season-kw">kitchen gadgets</span><span class="season-kw">travel accessories</span><span class="season-kw">home decor</span><span class="season-kw">heated throws</span><span class="season-kw">winter garden care</span><span class="season-kw">fire pit accessories</span><span class="season-kw">desk accessories</span><span class="season-kw">meal prep containers</span><span class="season-kw">cleaning tools</span><span class="season-kw">kitchen gadgets new year</span><span class="season-kw">thermal gloves</span><span class="season-kw">heated blanket</span><span class="season-kw">door draft stopper</span><span class="season-kw">winter warmers</span><span class="season-kw">valentine gift ideas</span><span class="season-kw">romantic gift</span><span class="season-kw">decorative items</span><span class="season-kw">gift packaging</span><span class="season-kw">garden storage</span><span class="season-kw">outdoor furniture covers</span><span class="season-kw">window boxes</span></div>      </div></div>
+    <div class="season-nav"><button class="season-btn" data-season="spring" onclick="setSeason(this, 'spring')">🌸 春季(3-5月)</button> <button class="season-btn" data-season="summer" onclick="setSeason(this, 'summer')">☀️ 夏季(6-8月)</button> <button class="season-btn" data-season="autumn" onclick="setSeason(this, 'autumn')">🍂 秋季(9-11月)</button> <button class="season-btn season-btn-active" data-season="winter" onclick="setSeason(this, 'winter')">❄️ 冬季(12-2月)</button></div><div id="seasonPanelWrap">      <div class="season-panel" id="seasonPanel-spring" data-season="spring" style="display:none"><div class="season-panel-head"><span class="season-panel-title">🌸 春季选品推荐（3-5月）</span><span class="season-panel-meta">覆盖 4 个节日事件 · 24 个推荐方向</span></div><div class="season-panel-note">🔎 以下关键词已自动注入每日雷达扫描（与季节同步轮换），点击月份按钮查看该季节节日</div><div class="season-region-tags"><span class="region-tag">🇬🇧 UK全境: 标准春(3-5月)</span></div><div class="season-kw-list"><span class="season-kw">spring cleaning tools</span><span class="season-kw">garden tools</span><span class="season-kw">kitchen gadgets</span><span class="season-kw">home decor</span><span class="season-kw">storage solutions</span><span class="season-kw">mothers day gift</span><span class="season-kw">plant pots</span><span class="season-kw">garden gloves</span><span class="season-kw">lawn care starter kit</span><span class="season-kw">garden accessories</span><span class="season-kw">easter decoration</span><span class="season-kw">outdoor tools</span><span class="season-kw">party supplies</span><span class="season-kw">cleaning supplies</span><span class="season-kw">bird feeder</span><span class="season-kw">wildlife friendly garden</span><span class="season-kw">herb growing kit</span><span class="season-kw">BBQ accessories</span><span class="season-kw">garden decor</span><span class="season-kw">picnic items</span><span class="season-kw">outdoor cushions</span><span class="season-kw">garden lighting</span><span class="season-kw">outdoor storage box</span><span class="season-kw">patio heater cover</span></div>      </div>      <div class="season-panel" id="seasonPanel-summer" data-season="summer" style="display:none"><div class="season-panel-head"><span class="season-panel-title">☀️ 夏季选品推荐（6-8月）</span><span class="season-panel-meta">覆盖 4 个节日事件 · 25 个推荐方向</span></div><div class="season-panel-note">🔎 以下关键词已自动注入每日雷达扫描（与季节同步轮换），点击月份按钮查看该季节节日</div><div class="season-region-tags"><span class="region-tag">🇬🇧 UK全境: 标准夏(6-8月)</span></div><div class="season-kw-list"><span class="season-kw">travel accessories</span><span class="season-kw">car cleaning</span><span class="season-kw">outdoor gadgets</span><span class="season-kw">water bottle</span><span class="season-kw">picnic set</span><span class="season-kw">camping accessories</span><span class="season-kw">fathers day gift</span><span class="season-kw">garden hose</span><span class="season-kw">outdoor rug</span><span class="season-kw">outdoor accessories</span><span class="season-kw">BBQ tools</span><span class="season-kw">travel gadgets</span><span class="season-kw">car accessories</span><span class="season-kw">camping gear</span><span class="season-kw">beach accessories</span><span class="season-kw">prime day deals</span><span class="season-kw">portable fan</span><span class="season-kw">shade sail</span><span class="season-kw">back to school stationery</span><span class="season-kw">lunch box</span><span class="season-kw">desk organiser</span><span class="season-kw">storage</span><span class="season-kw">outdoor cooling</span><span class="season-kw">garden storage box</span><span class="season-kw">outdoor cushions storage</span></div>      </div>      <div class="season-panel" id="seasonPanel-autumn" data-season="autumn" style="display:none"><div class="season-panel-head"><span class="season-panel-title">🍂 秋季选品推荐（9-11月）</span><span class="season-panel-meta">覆盖 8 个节日事件 · 23 个推荐方向</span></div><div class="season-panel-note">🔎 以下关键词已自动注入每日雷达扫描（与季节同步轮换），点击月份按钮查看该季节节日</div><div class="season-region-tags"><span class="region-tag">🇬🇧 UK全境: 标准秋(9-11月)</span></div><div class="season-kw-list"><span class="season-kw">kitchen gadgets</span><span class="season-kw">autumn decor</span><span class="season-kw">desk accessories</span><span class="season-kw">storage organiser</span><span class="season-kw">candles</span><span class="season-kw">university essentials</span><span class="season-kw">leaf blower accessory</span><span class="season-kw">garden tool organiser</span><span class="season-kw">halloween decoration</span><span class="season-kw">autumn garden tools</span><span class="season-kw">party supplies</span><span class="season-kw">bird feeder</span><span class="season-kw">bird accessories</span><span class="season-kw">greenhouse heater</span><span class="season-kw">plant covers</span><span class="season-kw">garden waste bags</span><span class="season-kw">christmas decoration</span><span class="season-kw">gift ideas</span><span class="season-kw">tinsel garlands</span><span class="season-kw">blanket throw</span><span class="season-kw">black friday deals</span><span class="season-kw">outdoor christmas lighting</span><span class="season-kw">christmas tree accessories</span></div>      </div>      <div class="season-panel" id="seasonPanel-winter" data-season="winter" style="display:block"><div class="season-panel-head"><span class="season-panel-title">❄️ 冬季选品推荐（12-2月） <span class="season-cur-tag">当前</span></span><span class="season-panel-meta">覆盖 7 个节日事件 · 24 个推荐方向</span></div><div class="season-panel-note">🔎 以下关键词已自动注入每日雷达扫描（与季节同步轮换），点击月份按钮查看该季节节日</div><div class="season-deadline-bar">🌸 春季空运截止: 2027-01-13（还剩 39 天）📋</div><div class="season-region-tags"><span class="region-tag">🇬🇧 UK全境: 标准冬(12-2月)</span></div><div class="season-kw-list"><span class="season-kw">christmas gifts</span><span class="season-kw">party supplies</span><span class="season-kw">storage organiser</span><span class="season-kw">kitchen gadgets</span><span class="season-kw">travel accessories</span><span class="season-kw">home decor</span><span class="season-kw">heated throws</span><span class="season-kw">winter garden care</span><span class="season-kw">fire pit accessories</span><span class="season-kw">desk accessories</span><span class="season-kw">meal prep containers</span><span class="season-kw">cleaning tools</span><span class="season-kw">kitchen gadgets new year</span><span class="season-kw">thermal gloves</span><span class="season-kw">heated blanket</span><span class="season-kw">door draft stopper</span><span class="season-kw">winter warmers</span><span class="season-kw">valentine gift ideas</span><span class="season-kw">romantic gift</span><span class="season-kw">decorative items</span><span class="season-kw">gift packaging</span><span class="season-kw">garden storage</span><span class="season-kw">outdoor furniture covers</span><span class="season-kw">window boxes</span></div>      </div></div>
 
     <div class="month-nav">
       <a href="#month-1" onclick="scrollToMonth(1)">1月</a><a href="#month-2" onclick="scrollToMonth(2)">2月</a><a href="#month-3" onclick="scrollToMonth(3)">3月</a><a href="#month-4" onclick="scrollToMonth(4)">4月</a><a href="#month-5" onclick="scrollToMonth(5)">5月</a><a href="#month-6" onclick="scrollToMonth(6)">6月</a><a href="#month-7" onclick="scrollToMonth(7)">7月</a><a href="#month-8" onclick="scrollToMonth(8)">8月</a><a href="#month-9" onclick="scrollToMonth(9)">9月</a><a href="#month-10" onclick="scrollToMonth(10)">10月</a><a href="#month-11" onclick="scrollToMonth(11)">11月</a><a href="#month-12" onclick="scrollToMonth(12)">12月</a>
@@ -76,6 +76,126 @@
     
     <div class="festival-list">
     
+      <div class="month-section" id="month-1" data-month="1">
+        <h2>1月 (1)</h2>
+        <div class="festival-cards">
+        
+      <div class="festival-card" id="festival-neujahr-2027" data-urgency="urgent" data-category="festival" data-month="1" style="border-left-color:#f59e0b">
+        <div class="card-header" onclick="this.parentElement.classList.toggle('expanded')">
+          <div class="card-left">
+            <span class="festival-icon">🎉</span>
+            <div class="card-info">
+              <div class="card-title">
+                <span class="name-cn">新年（Neujahr）</span>
+                <span class="name-en">New Year's Day Germany</span>
+                
+              </div>
+              <div class="card-meta">
+                2027-01-01 · 4 SKUs · ✈️ 空运 截止 2026-12-02 · 🚆 卡航/快铁 截止 2026-11-15 · 🚢 海运 截止 2026-10-16
+              </div>
+            </div>
+          </div>
+          <span class="urgency-tag urgent">⚠️ 🔴紧急</span>
+        </div>
+        <div class="card-body">
+          
+      <div class="products-section">
+        <div class="products-header">
+          <h4>📦 选品建议</h4>
+          <span class="cat-tabs-inline"><button class="cat-pill active" onclick="filterProductCat(this, '')">全部 (4)</button><button class="cat-pill" onclick="filterProductCat(this, 'decor')">🎀 装饰 (1)</button><button class="cat-pill" onclick="filterProductCat(this, 'home')">🏠 家居 (1)</button><button class="cat-pill" onclick="filterProductCat(this, 'apparel')">👕 服饰 (1)</button><button class="cat-pill" onclick="filterProductCat(this, 'gift')">🎁 礼品 (1)</button></span>
+        </div>
+        <div class="product-table-wrap">
+          <table class="product-table">
+            <thead>
+              <tr>
+                <th>SKU</th>
+                <th>品类</th>
+                <th>成本</th>
+                <th>售价</th>
+                <th>毛利率</th>
+                <th>匹配度</th>
+                <th>风险</th>
+                <th>Amazon</th>
+                <th>1688</th>
+              </tr>
+            </thead>
+            <tbody>
+                
+              <tr data-cat="decor">
+                <td>
+                  <div class="sku-name">新年派对横幅装饰</div>
+                  <div class="sku-en">New Year Banner Set</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#8b5cf615;color:#8b5cf6">🎀 装饰</span></td>
+                <td class="cost">¥5-10</td>
+                <td class="price">€6.99-8.99</td>
+                <td class="margin">约50-60%</td>
+                <td class="match">★★★★☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=neujahrsdeko" target="_blank">🛒 neujahrsdeko</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=silvester%20deko" target="_blank">🛒 silvester deko</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=party%20banner" target="_blank">🛒 party banner</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%C5%C9%B6%D4%BA%E1%B7%F9" target="_blank">🏭 派对横幅</a></td>
+              </tr>
+                    
+              <tr data-cat="home">
+                <td>
+                  <div class="sku-name">塑料香槟杯（派对款）</div>
+                  <div class="sku-en">Plastic Sekt Glasses</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#10b98115;color:#10b981">🏠 家居</span></td>
+                <td class="cost">¥5-12</td>
+                <td class="price">€6.99-8.99</td>
+                <td class="margin">约50-60%</td>
+                <td class="match">★★★★☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=sektkelche%20plastik" target="_blank">🛒 sektkelche plastik</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=partybecher" target="_blank">🛒 partybecher</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=champagner%20glas%20plastik" target="_blank">🛒 champagner glas plastik</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%CB%DC%C1%CF%CF%E3%E9%C4%B1%AD" target="_blank">🏭 塑料香槟杯</a></td>
+              </tr>
+                    
+              <tr data-cat="apparel">
+                <td>
+                  <div class="sku-name">2027主题派对眼镜</div>
+                  <div class="sku-en">2027 Party Glasses</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#3b82f615;color:#3b82f6">👕 服饰</span></td>
+                <td class="cost">¥3-6</td>
+                <td class="price">€5.99-7.99</td>
+                <td class="margin">约55-65%</td>
+                <td class="match">★★★★☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=party%20brille%202027" target="_blank">🛒 party brille 2027</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=neujahr%20brille" target="_blank">🛒 neujahr brille</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=silvester%20accessoires" target="_blank">🛒 silvester accessoires</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%C5%C9%B6%D4%D1%DB%BE%B5" target="_blank">🏭 派对眼镜</a></td>
+              </tr>
+                    
+              <tr data-cat="gift">
+                <td>
+                  <div class="sku-name">新年愿望记录本</div>
+                  <div class="sku-en">New Year Resolution Notebook</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#ec489915;color:#ec4899">🎁 礼品</span></td>
+                <td class="cost">¥5-12</td>
+                <td class="price">€6.99-8.99</td>
+                <td class="margin">约50-60%</td>
+                <td class="match">★★★☆☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=notizbuch%202027" target="_blank">🛒 notizbuch 2027</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=jahresplaner" target="_blank">🛒 jahresplaner</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=tagebuch" target="_blank">🛒 tagebuch</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%BC%C6%BB%AE%B1%BE" target="_blank">🏭 计划本</a></td>
+              </tr>
+                    
+            </tbody>
+          </table>
+        </div>
+      </div>
+                
+        </div>
+      </div>
+            
+        </div>
+      </div>
+        
       <div class="month-section" id="month-2" data-month="2">
         <h2>2月 (2)</h2>
         <div class="festival-cards">
@@ -413,6 +533,126 @@
         </div>
       </div>
         
+      <div class="month-section" id="month-4" data-month="4">
+        <h2>4月 (1)</h2>
+        <div class="festival-cards">
+        
+      <div class="festival-card" id="festival-walpurgisnacht-2027" data-urgency="plan" data-category="festival" data-month="4" style="border-left-color:#7c3aed">
+        <div class="card-header" onclick="this.parentElement.classList.toggle('expanded')">
+          <div class="card-left">
+            <span class="festival-icon">🧙</span>
+            <div class="card-info">
+              <div class="card-title">
+                <span class="name-cn">瓦尔普吉斯之夜</span>
+                <span class="name-en">Walpurgis Night / Hexenfeuer</span>
+                
+              </div>
+              <div class="card-meta">
+                2027-04-30 · 4 SKUs · ✈️ 空运 截止 2027-03-31 · 🚆 卡航/快铁 截止 2027-03-14 · 🚢 海运 截止 2027-02-12
+              </div>
+            </div>
+          </div>
+          <span class="urgency-tag plan">✅ 🟢规划中</span>
+        </div>
+        <div class="card-body">
+          
+      <div class="products-section">
+        <div class="products-header">
+          <h4>📦 选品建议</h4>
+          <span class="cat-tabs-inline"><button class="cat-pill active" onclick="filterProductCat(this, '')">全部 (4)</button><button class="cat-pill" onclick="filterProductCat(this, 'apparel')">👕 服饰 (3)</button><button class="cat-pill" onclick="filterProductCat(this, 'home')">🏠 家居 (1)</button></span>
+        </div>
+        <div class="product-table-wrap">
+          <table class="product-table">
+            <thead>
+              <tr>
+                <th>SKU</th>
+                <th>品类</th>
+                <th>成本</th>
+                <th>售价</th>
+                <th>毛利率</th>
+                <th>匹配度</th>
+                <th>风险</th>
+                <th>Amazon</th>
+                <th>1688</th>
+              </tr>
+            </thead>
+            <tbody>
+                
+              <tr data-cat="apparel">
+                <td>
+                  <div class="sku-name">巫女尖帽（毛毡款）</div>
+                  <div class="sku-en">Witch Hat Felt</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#3b82f615;color:#3b82f6">👕 服饰</span></td>
+                <td class="cost">¥3-8</td>
+                <td class="price">€5.99-7.99</td>
+                <td class="margin">约55-65%</td>
+                <td class="match">★★★★☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=hexenhut" target="_blank">🛒 hexenhut</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=hexen%20kost%C3%BCm%20accessoires" target="_blank">🛒 hexen kostüm accessoires</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=walpurgisnacht%20verkleidung" target="_blank">🛒 walpurgisnacht verkleidung</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%CE%D7%C5%AE%C3%B1" target="_blank">🏭 巫女帽</a></td>
+              </tr>
+                    
+              <tr data-cat="apparel">
+                <td>
+                  <div class="sku-name">化装派对面具</div>
+                  <div class="sku-en">Masquerade Face Mask</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#3b82f615;color:#3b82f6">👕 服饰</span></td>
+                <td class="cost">¥3-8</td>
+                <td class="price">€5.99-7.99</td>
+                <td class="margin">约55-65%</td>
+                <td class="match">★★★★☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=maske%20verkleidung" target="_blank">🛒 maske verkleidung</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=faschingsmaske" target="_blank">🛒 faschingsmaske</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=party%20maske" target="_blank">🛒 party maske</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%C5%C9%B6%D4%C3%E6%BE%DF" target="_blank">🏭 派对面具</a></td>
+              </tr>
+                    
+              <tr data-cat="apparel">
+                <td>
+                  <div class="sku-name">披风斗篷（成人款）</div>
+                  <div class="sku-en">Cloak Cape Costume</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#3b82f615;color:#3b82f6">👕 服饰</span></td>
+                <td class="cost">¥8-15</td>
+                <td class="price">€8.99-11.99</td>
+                <td class="margin">约45-55%</td>
+                <td class="match">★★★☆☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=umhang" target="_blank">🛒 umhang</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=cape%20kost%C3%BCm" target="_blank">🛒 cape kostüm</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=hexenumhang" target="_blank">🛒 hexenumhang</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%B6%B7%C5%F1" target="_blank">🏭 斗篷</a></td>
+              </tr>
+                    
+              <tr data-cat="home">
+                <td>
+                  <div class="sku-name">户外防潮野营毯</div>
+                  <div class="sku-en">Outdoor Camping Blanket</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#10b98115;color:#10b981">🏠 家居</span></td>
+                <td class="cost">¥10-18</td>
+                <td class="price">€8.99-11.99</td>
+                <td class="margin">约40-50%</td>
+                <td class="match">★★★☆☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=picknickdecke" target="_blank">🛒 picknickdecke</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=campingdecke" target="_blank">🛒 campingdecke</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=outdoor%20decke" target="_blank">🛒 outdoor decke</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%D2%B0%D3%AA%CC%BA" target="_blank">🏭 野营毯</a></td>
+              </tr>
+                    
+            </tbody>
+          </table>
+        </div>
+      </div>
+                
+        </div>
+      </div>
+            
+        </div>
+      </div>
+        
       <div class="month-section" id="month-5" data-month="5">
         <h2>5月 (2)</h2>
         <div class="festival-cards">
@@ -601,6 +841,359 @@
                 <td><span class="risk risk-low">低</span></td>
                 <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=blumenbox%20tragbar" target="_blank">🛒 blumenbox tragbar</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=blumen%20geschenkbox" target="_blank">🛒 blumen geschenkbox</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=blumenhalter%20auto" target="_blank">🛒 blumenhalter auto</a></td>
                 <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%C5%A3%C6%A4%CA%D6%CC%E1%BB%A8%BA%D0" target="_blank">🏭 牛皮手提花盒</a></td>
+              </tr>
+                    
+            </tbody>
+          </table>
+        </div>
+      </div>
+                
+        </div>
+      </div>
+            
+        </div>
+      </div>
+        
+      <div class="month-section" id="month-6" data-month="6">
+        <h2>6月 (1)</h2>
+        <div class="festival-cards">
+        
+      <div class="festival-card" id="festival-sommeranfang-2027" data-urgency="plan" data-category="seasonal" data-month="6" style="border-left-color:#f97316">
+        <div class="card-header" onclick="this.parentElement.classList.toggle('expanded')">
+          <div class="card-left">
+            <span class="festival-icon">☀️</span>
+            <div class="card-info">
+              <div class="card-title">
+                <span class="name-cn">夏至&烧烤季启动</span>
+                <span class="name-en">Summer Beginning & BBQ Season</span>
+                
+              </div>
+              <div class="card-meta">
+                2027-06-21 · 4 SKUs · ✈️ 空运 截止 2027-05-22 · 🚆 卡航/快铁 截止 2027-05-05 · 🚢 海运 截止 2027-04-05
+              </div>
+            </div>
+          </div>
+          <span class="urgency-tag plan">✅ 🟢规划中</span>
+        </div>
+        <div class="card-body">
+          
+      <div class="products-section">
+        <div class="products-header">
+          <h4>📦 选品建议</h4>
+          <span class="cat-tabs-inline"><button class="cat-pill active" onclick="filterProductCat(this, '')">全部 (4)</button><button class="cat-pill" onclick="filterProductCat(this, 'home')">🏠 家居 (4)</button></span>
+        </div>
+        <div class="product-table-wrap">
+          <table class="product-table">
+            <thead>
+              <tr>
+                <th>SKU</th>
+                <th>品类</th>
+                <th>成本</th>
+                <th>售价</th>
+                <th>毛利率</th>
+                <th>匹配度</th>
+                <th>风险</th>
+                <th>Amazon</th>
+                <th>1688</th>
+              </tr>
+            </thead>
+            <tbody>
+                
+              <tr data-cat="home">
+                <td>
+                  <div class="sku-name">烧烤工具叉铲组合(3件)</div>
+                  <div class="sku-en">BBQ Tool Set (3pc)</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#10b98115;color:#10b981">🏠 家居</span></td>
+                <td class="cost">¥8-15</td>
+                <td class="price">€8.99-11.99</td>
+                <td class="margin">约45-55%</td>
+                <td class="match">★★★★☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=grillbesteck" target="_blank">🛒 grillbesteck</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=bbq%20zubeh%C3%B6r" target="_blank">🛒 bbq zubehör</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=grill%20set%20klein" target="_blank">🛒 grill set klein</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%C9%D5%BF%BE%B9%A4%BE%DF" target="_blank">🏭 烧烤工具</a></td>
+              </tr>
+                    
+              <tr data-cat="home">
+                <td>
+                  <div class="sku-name">汉堡压肉模具</div>
+                  <div class="sku-en">Burger Press Mold</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#10b98115;color:#10b981">🏠 家居</span></td>
+                <td class="cost">¥5-10</td>
+                <td class="price">€6.99-8.99</td>
+                <td class="margin">约50-60%</td>
+                <td class="match">★★★★☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=burgerpresse" target="_blank">🛒 burgerpresse</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=hamburgerpresse" target="_blank">🛒 hamburgerpresse</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=grill%20presse" target="_blank">🛒 grill presse</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%BA%BA%B1%A4%D1%B9%C4%A3" target="_blank">🏭 汉堡压模</a></td>
+              </tr>
+                    
+              <tr data-cat="home">
+                <td>
+                  <div class="sku-name">保温冷藏野餐袋</div>
+                  <div class="sku-en">Insulated Cooler Bag</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#10b98115;color:#10b981">🏠 家居</span></td>
+                <td class="cost">¥10-18</td>
+                <td class="price">€8.99-11.99</td>
+                <td class="margin">约40-50%</td>
+                <td class="match">★★★★☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=k%C3%BChltasche" target="_blank">🛒 kühltasche</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=k%C3%BChlbox%20weich" target="_blank">🛒 kühlbox weich</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=picknick%20tasche" target="_blank">🛒 picknick tasche</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%B1%A3%C0%E4%B4%FC" target="_blank">🏭 保冷袋</a></td>
+              </tr>
+                    
+              <tr data-cat="home">
+                <td>
+                  <div class="sku-name">户外防水野餐垫</div>
+                  <div class="sku-en">Waterproof Picnic Blanket</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#10b98115;color:#10b981">🏠 家居</span></td>
+                <td class="cost">¥10-18</td>
+                <td class="price">€8.99-11.99</td>
+                <td class="margin">约40-50%</td>
+                <td class="match">★★★★☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=picknickdecke%20wasserdicht" target="_blank">🛒 picknickdecke wasserdicht</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=outdoor%20decke" target="_blank">🛒 outdoor decke</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=stranddecke" target="_blank">🛒 stranddecke</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%D2%B0%B2%CD%B5%E6" target="_blank">🏭 野餐垫</a></td>
+              </tr>
+                    
+            </tbody>
+          </table>
+        </div>
+      </div>
+                
+        </div>
+      </div>
+            
+        </div>
+      </div>
+        
+      <div class="month-section" id="month-7" data-month="7">
+        <h2>7月 (2)</h2>
+        <div class="festival-cards">
+        
+      <div class="festival-card" id="festival-prime-day-de-2027" data-urgency="plan" data-category="activity" data-month="7" style="border-left-color:#f59e0b">
+        <div class="card-header" onclick="this.parentElement.classList.toggle('expanded')">
+          <div class="card-left">
+            <span class="festival-icon">⏰</span>
+            <div class="card-info">
+              <div class="card-title">
+                <span class="name-cn">亚马逊Prime Day</span>
+                <span class="name-en">Amazon Prime Day 2027 (est)</span>
+                
+              </div>
+              <div class="card-meta">
+                2027-07-13 · 4 SKUs · ✈️ 空运 截止 2027-06-13 · 🚆 卡航/快铁 截止 2027-05-27 · 🚢 海运 截止 2027-04-27
+              </div>
+            </div>
+          </div>
+          <span class="urgency-tag plan">✅ 🟢规划中</span>
+        </div>
+        <div class="card-body">
+          
+      <div class="products-section">
+        <div class="products-header">
+          <h4>📦 选品建议</h4>
+          <span class="cat-tabs-inline"><button class="cat-pill active" onclick="filterProductCat(this, '')">全部 (4)</button><button class="cat-pill" onclick="filterProductCat(this, 'home')">🏠 家居 (4)</button></span>
+        </div>
+        <div class="product-table-wrap">
+          <table class="product-table">
+            <thead>
+              <tr>
+                <th>SKU</th>
+                <th>品类</th>
+                <th>成本</th>
+                <th>售价</th>
+                <th>毛利率</th>
+                <th>匹配度</th>
+                <th>风险</th>
+                <th>Amazon</th>
+                <th>1688</th>
+              </tr>
+            </thead>
+            <tbody>
+                
+              <tr data-cat="home">
+                <td>
+                  <div class="sku-name">桌面整理收纳盒</div>
+                  <div class="sku-en">Desktop Organizer Box</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#10b98115;color:#10b981">🏠 家居</span></td>
+                <td class="cost">¥10-18</td>
+                <td class="price">€8.99-11.99</td>
+                <td class="margin">约40-50%</td>
+                <td class="match">★★★★☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=schreibtisch%20organizer" target="_blank">🛒 schreibtisch organizer</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=schreibtisch%20organizer%20box" target="_blank">🛒 schreibtisch organizer box</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=desktop%20organizer" target="_blank">🛒 desktop organizer</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%D7%C0%C3%E6%CA%D5%C4%C9" target="_blank">🏭 桌面收纳</a></td>
+              </tr>
+                    
+              <tr data-cat="home">
+                <td>
+                  <div class="sku-name">手机桌面支架</div>
+                  <div class="sku-en">Phone Desk Stand</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#10b98115;color:#10b981">🏠 家居</span></td>
+                <td class="cost">¥5-10</td>
+                <td class="price">€6.49-8.49</td>
+                <td class="margin">约50-60%</td>
+                <td class="match">★★★★☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=handyhalter%20schreibtisch" target="_blank">🛒 handyhalter schreibtisch</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=phone%20stand" target="_blank">🛒 phone stand</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=handyst%C3%A4nder" target="_blank">🛒 handyständer</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%CA%D6%BB%FA%D6%A7%BC%DC" target="_blank">🏭 手机支架</a></td>
+              </tr>
+                    
+              <tr data-cat="home">
+                <td>
+                  <div class="sku-name">加厚桌面桌垫</div>
+                  <div class="sku-en">Extended Desk Mat</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#10b98115;color:#10b981">🏠 家居</span></td>
+                <td class="cost">¥8-15</td>
+                <td class="price">€7.99-9.99</td>
+                <td class="margin">约45-55%</td>
+                <td class="match">★★★★☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=mauspad%20gro%C3%9F" target="_blank">🛒 mauspad groß</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=schreibtischunterlage" target="_blank">🛒 schreibtischunterlage</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=desk%20mat" target="_blank">🛒 desk mat</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%D7%C0%B5%E6" target="_blank">🏭 桌垫</a></td>
+              </tr>
+                    
+              <tr data-cat="home">
+                <td>
+                  <div class="sku-name">数码配件收纳包(3件)</div>
+                  <div class="sku-en">Tech Organizer Pouch Set (3pc)</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#10b98115;color:#10b981">🏠 家居</span></td>
+                <td class="cost">¥5-10</td>
+                <td class="price">€6.99-8.99</td>
+                <td class="margin">约50-60%</td>
+                <td class="match">★★★★☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=gadget%20organizer" target="_blank">🛒 gadget organizer</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=tech%20tasche" target="_blank">🛒 tech tasche</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=reise%20organizer" target="_blank">🛒 reise organizer</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%CF%DF%B2%C4%CA%D5%C4%C9" target="_blank">🏭 线材收纳</a></td>
+              </tr>
+                    
+            </tbody>
+          </table>
+        </div>
+      </div>
+                
+        </div>
+      </div>
+            
+      <div class="festival-card" id="festival-sommerferien-start-2027" data-urgency="plan" data-category="seasonal" data-month="7" style="border-left-color:#0ea5e9">
+        <div class="card-header" onclick="this.parentElement.classList.toggle('expanded')">
+          <div class="card-left">
+            <span class="festival-icon">🏖️</span>
+            <div class="card-info">
+              <div class="card-title">
+                <span class="name-cn">暑假开始&度假季</span>
+                <span class="name-en">Summer Holidays & Travel Season (est)</span>
+                
+              </div>
+              <div class="card-meta">
+                2027-07-24 · 4 SKUs · ✈️ 空运 截止 2027-06-24 · 🚆 卡航/快铁 截止 2027-06-07 · 🚢 海运 截止 2027-05-08
+              </div>
+            </div>
+          </div>
+          <span class="urgency-tag plan">✅ 🟢规划中</span>
+        </div>
+        <div class="card-body">
+          
+      <div class="products-section">
+        <div class="products-header">
+          <h4>📦 选品建议</h4>
+          <span class="cat-tabs-inline"><button class="cat-pill active" onclick="filterProductCat(this, '')">全部 (4)</button><button class="cat-pill" onclick="filterProductCat(this, 'home')">🏠 家居 (3)</button><button class="cat-pill" onclick="filterProductCat(this, 'gift')">🎁 礼品 (1)</button></span>
+        </div>
+        <div class="product-table-wrap">
+          <table class="product-table">
+            <thead>
+              <tr>
+                <th>SKU</th>
+                <th>品类</th>
+                <th>成本</th>
+                <th>售价</th>
+                <th>毛利率</th>
+                <th>匹配度</th>
+                <th>风险</th>
+                <th>Amazon</th>
+                <th>1688</th>
+              </tr>
+            </thead>
+            <tbody>
+                
+              <tr data-cat="home">
+                <td>
+                  <div class="sku-name">旅行收纳包分装组(4件)</div>
+                  <div class="sku-en">Travel Packing Cubes (4pc)</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#10b98115;color:#10b981">🏠 家居</span></td>
+                <td class="cost">¥8-15</td>
+                <td class="price">€8.99-11.99</td>
+                <td class="margin">约45-55%</td>
+                <td class="match">★★★★☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=packw%C3%BCrfel" target="_blank">🛒 packwürfel</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=reise%20organizer" target="_blank">🛒 reise organizer</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=gep%C3%A4ck%20organizer" target="_blank">🛒 gepäck organizer</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%C2%C3%D0%D0%CA%D5%C4%C9" target="_blank">🏭 旅行收纳</a></td>
+              </tr>
+                    
+              <tr data-cat="home">
+                <td>
+                  <div class="sku-name">便携洗漱收纳包</div>
+                  <div class="sku-en">Hanging Toiletry Bag</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#10b98115;color:#10b981">🏠 家居</span></td>
+                <td class="cost">¥6-12</td>
+                <td class="price">€7.99-9.99</td>
+                <td class="margin">约50-60%</td>
+                <td class="match">★★★★☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=kulturtasche" target="_blank">🛒 kulturtasche</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=kulturtasche%20h%C3%A4ngend" target="_blank">🛒 kulturtasche hängend</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=reise%20kulturtasche" target="_blank">🛒 reise kulturtasche</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%CF%B4%CA%FE%B0%FC" target="_blank">🏭 洗漱包</a></td>
+              </tr>
+                    
+              <tr data-cat="gift">
+                <td>
+                  <div class="sku-name">行李箱姓名牌</div>
+                  <div class="sku-en">Luggage Tag</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#ec489915;color:#ec4899">🎁 礼品</span></td>
+                <td class="cost">¥3-6</td>
+                <td class="price">€5.99-7.99</td>
+                <td class="margin">约55-65%</td>
+                <td class="match">★★★☆☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=gep%C3%A4ckanh%C3%A4nger" target="_blank">🛒 gepäckanhänger</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=kofferanh%C3%A4nger" target="_blank">🛒 kofferanhänger</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=luggage%20tag" target="_blank">🛒 luggage tag</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%D0%D0%C0%EE%C5%C6" target="_blank">🏭 行李牌</a></td>
+              </tr>
+                    
+              <tr data-cat="home">
+                <td>
+                  <div class="sku-name">汽车风窗遮阳挡(折叠)</div>
+                  <div class="sku-en">Car Windshield Sun Shade</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#10b98115;color:#10b981">🏠 家居</span></td>
+                <td class="cost">¥8-15</td>
+                <td class="price">€8.99-11.99</td>
+                <td class="margin">约45-55%</td>
+                <td class="match">★★★☆☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=sonnenblende%20auto" target="_blank">🛒 sonnenblende auto</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=auto%20sonnenschutz" target="_blank">🛒 auto sonnenschutz</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=windshield%20shade" target="_blank">🛒 windshield shade</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%D5%DA%D1%F4%B5%B2" target="_blank">🏭 遮阳挡</a></td>
               </tr>
                     
             </tbody>
@@ -1024,7 +1617,7 @@
       </div>
         
       <div class="month-section" id="month-11" data-month="11">
-        <h2>11月 (3)</h2>
+        <h2>11月 (5)</h2>
         <div class="festival-cards">
         
       <div class="festival-card" id="festival-st-martin-2026" data-urgency="past" data-category="kids" data-month="11" style="border-left-color:#f59e0b">
@@ -1324,6 +1917,232 @@
                 <td><span class="risk risk-low">低</span></td>
                 <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=tischl%C3%A4ufer%20weihnachten" target="_blank">🛒 tischläufer weihnachten</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=adventstisch%20deko" target="_blank">🛒 adventstisch deko</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=mitteltisch%20decke%20festlich" target="_blank">🛒 mitteltisch decke festlich</a></td>
                 <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%C2%E9%B2%BC%D3%A1%BB%A8%D7%C0%C6%EC" target="_blank">🏭 麻布印花桌旗</a></td>
+              </tr>
+                    
+            </tbody>
+          </table>
+        </div>
+      </div>
+                
+        </div>
+      </div>
+            
+      <div class="festival-card" id="festival-singles-day-de-2027" data-urgency="plan" data-category="activity" data-month="11" style="border-left-color:#ef4444">
+        <div class="card-header" onclick="this.parentElement.classList.toggle('expanded')">
+          <div class="card-left">
+            <span class="festival-icon">🛍️</span>
+            <div class="card-info">
+              <div class="card-title">
+                <span class="name-cn">双十一（11.11）</span>
+                <span class="name-en">Singles' Day Germany</span>
+                
+              </div>
+              <div class="card-meta">
+                2027-11-11 · 4 SKUs · ✈️ 空运 截止 2027-10-12 · 🚆 卡航/快铁 截止 2027-09-25 · 🚢 海运 截止 2027-08-26
+              </div>
+            </div>
+          </div>
+          <span class="urgency-tag plan">✅ 🟢规划中</span>
+        </div>
+        <div class="card-body">
+          
+      <div class="products-section">
+        <div class="products-header">
+          <h4>📦 选品建议</h4>
+          <span class="cat-tabs-inline"><button class="cat-pill active" onclick="filterProductCat(this, '')">全部 (4)</button><button class="cat-pill" onclick="filterProductCat(this, 'home')">🏠 家居 (2)</button><button class="cat-pill" onclick="filterProductCat(this, 'decor')">🎀 装饰 (1)</button><button class="cat-pill" onclick="filterProductCat(this, 'gift')">🎁 礼品 (1)</button></span>
+        </div>
+        <div class="product-table-wrap">
+          <table class="product-table">
+            <thead>
+              <tr>
+                <th>SKU</th>
+                <th>品类</th>
+                <th>成本</th>
+                <th>售价</th>
+                <th>毛利率</th>
+                <th>匹配度</th>
+                <th>风险</th>
+                <th>Amazon</th>
+                <th>1688</th>
+              </tr>
+            </thead>
+            <tbody>
+                
+              <tr data-cat="home">
+                <td>
+                  <div class="sku-name">保温真空水杯</div>
+                  <div class="sku-en">Insulated Water Bottle</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#10b98115;color:#10b981">🏠 家居</span></td>
+                <td class="cost">¥10-18</td>
+                <td class="price">€8.99-11.99</td>
+                <td class="margin">约40-50%</td>
+                <td class="match">★★★★☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=isolierte%20flasche" target="_blank">🛒 isolierte flasche</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=thermosflasche" target="_blank">🛒 thermosflasche</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=trinkflasche%20stahl" target="_blank">🛒 trinkflasche stahl</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%B1%A3%CE%C2%B1%AD" target="_blank">🏭 保温杯</a></td>
+              </tr>
+                    
+              <tr data-cat="decor">
+                <td>
+                  <div class="sku-name">礼盒包装袋(高档款)</div>
+                  <div class="sku-en">Premium Gift Bags</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#8b5cf615;color:#8b5cf6">🎀 装饰</span></td>
+                <td class="cost">¥5-10</td>
+                <td class="price">€5.99-7.99</td>
+                <td class="margin">约55-65%</td>
+                <td class="match">★★★☆☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=geschenkt%C3%BCten%20gro%C3%9F" target="_blank">🛒 geschenktüten groß</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=geschenkverpackung" target="_blank">🛒 geschenkverpackung</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=gift%20bag" target="_blank">🛒 gift bag</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%C0%F1%C6%B7%B4%FC" target="_blank">🏭 礼品袋</a></td>
+              </tr>
+                    
+              <tr data-cat="home">
+                <td>
+                  <div class="sku-name">桌面加厚桌垫</div>
+                  <div class="sku-en">Extended Desk Mat</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#10b98115;color:#10b981">🏠 家居</span></td>
+                <td class="cost">¥8-15</td>
+                <td class="price">€7.99-9.99</td>
+                <td class="margin">约45-55%</td>
+                <td class="match">★★★★☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=schreibtischunterlage" target="_blank">🛒 schreibtischunterlage</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=desk%20mat" target="_blank">🛒 desk mat</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=mauspad%20gro%C3%9F" target="_blank">🛒 mauspad groß</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%D7%C0%B5%E6" target="_blank">🏭 桌垫</a></td>
+              </tr>
+                    
+              <tr data-cat="gift">
+                <td>
+                  <div class="sku-name">防摔透明手机壳</div>
+                  <div class="sku-en">Shockproof Clear Phone Case</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#ec489915;color:#ec4899">🎁 礼品</span></td>
+                <td class="cost">¥5-10</td>
+                <td class="price">€6.49-8.99</td>
+                <td class="margin">约50-60%</td>
+                <td class="match">★★★★☆</td>
+                <td><span class="risk risk-mid">中</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=handyh%C3%BClle%20transparent" target="_blank">🛒 handyhülle transparent</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=handyh%C3%BClle%20schutz" target="_blank">🛒 handyhülle schutz</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=clear%20phone%20case" target="_blank">🛒 clear phone case</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%CA%D6%BB%FA%BF%C7" target="_blank">🏭 手机壳</a></td>
+              </tr>
+                    
+            </tbody>
+          </table>
+        </div>
+      </div>
+                
+        </div>
+      </div>
+            
+      <div class="festival-card" id="festival-black-friday-de-2027" data-urgency="plan" data-category="activity" data-month="11" style="border-left-color:#111827">
+        <div class="card-header" onclick="this.parentElement.classList.toggle('expanded')">
+          <div class="card-left">
+            <span class="festival-icon">🖤</span>
+            <div class="card-info">
+              <div class="card-title">
+                <span class="name-cn">黑五&网一</span>
+                <span class="name-en">Black Friday & Cyber Monday 2027</span>
+                
+              </div>
+              <div class="card-meta">
+                2027-11-26 · 4 SKUs · ✈️ 空运 截止 2027-10-27 · 🚆 卡航/快铁 截止 2027-10-10 · 🚢 海运 截止 2027-09-10
+              </div>
+            </div>
+          </div>
+          <span class="urgency-tag plan">✅ 🟢规划中</span>
+        </div>
+        <div class="card-body">
+          
+      <div class="products-section">
+        <div class="products-header">
+          <h4>📦 选品建议</h4>
+          <span class="cat-tabs-inline"><button class="cat-pill active" onclick="filterProductCat(this, '')">全部 (4)</button><button class="cat-pill" onclick="filterProductCat(this, 'home')">🏠 家居 (3)</button><button class="cat-pill" onclick="filterProductCat(this, 'gift')">🎁 礼品 (1)</button></span>
+        </div>
+        <div class="product-table-wrap">
+          <table class="product-table">
+            <thead>
+              <tr>
+                <th>SKU</th>
+                <th>品类</th>
+                <th>成本</th>
+                <th>售价</th>
+                <th>毛利率</th>
+                <th>匹配度</th>
+                <th>风险</th>
+                <th>Amazon</th>
+                <th>1688</th>
+              </tr>
+            </thead>
+            <tbody>
+                
+              <tr data-cat="home">
+                <td>
+                  <div class="sku-name">旅行收纳包分装组(4件)</div>
+                  <div class="sku-en">Travel Packing Cubes (4pc)</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#10b98115;color:#10b981">🏠 家居</span></td>
+                <td class="cost">¥8-15</td>
+                <td class="price">€8.99-11.99</td>
+                <td class="margin">约45-55%</td>
+                <td class="match">★★★★☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=packw%C3%BCrfel" target="_blank">🛒 packwürfel</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=reise%20organizer" target="_blank">🛒 reise organizer</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=packing%20cubes" target="_blank">🛒 packing cubes</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%C2%C3%D0%D0%CA%D5%C4%C9" target="_blank">🏭 旅行收纳</a></td>
+              </tr>
+                    
+              <tr data-cat="home">
+                <td>
+                  <div class="sku-name">加厚桌面桌垫</div>
+                  <div class="sku-en">Extended Desk Mat</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#10b98115;color:#10b981">🏠 家居</span></td>
+                <td class="cost">¥8-15</td>
+                <td class="price">€7.99-9.99</td>
+                <td class="margin">约45-55%</td>
+                <td class="match">★★★★☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=schreibtischunterlage" target="_blank">🛒 schreibtischunterlage</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=desk%20mat%20gro%C3%9F" target="_blank">🛒 desk mat groß</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=mauspad%20gro%C3%9F" target="_blank">🛒 mauspad groß</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%D7%C0%B5%E6" target="_blank">🏭 桌垫</a></td>
+              </tr>
+                    
+              <tr data-cat="gift">
+                <td>
+                  <div class="sku-name">防摔透明手机壳</div>
+                  <div class="sku-en">Shockproof Clear Phone Case</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#ec489915;color:#ec4899">🎁 礼品</span></td>
+                <td class="cost">¥5-10</td>
+                <td class="price">€6.49-8.99</td>
+                <td class="margin">约50-60%</td>
+                <td class="match">★★★★☆</td>
+                <td><span class="risk risk-mid">中</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=handyh%C3%BClle%20transparent" target="_blank">🛒 handyhülle transparent</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=schutzh%C3%BClle%20handy" target="_blank">🛒 schutzhülle handy</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=clear%20case" target="_blank">🛒 clear case</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%CA%D6%BB%FA%BF%C7" target="_blank">🏭 手机壳</a></td>
+              </tr>
+                    
+              <tr data-cat="home">
+                <td>
+                  <div class="sku-name">车载座椅缝隙收纳盒</div>
+                  <div class="sku-en">Car Gap Storage Box</div>
+                  
+                </td>
+                <td><span class="cat-tag" style="background:#10b98115;color:#10b981">🏠 家居</span></td>
+                <td class="cost">¥6-12</td>
+                <td class="price">€7.99-9.99</td>
+                <td class="margin">约50-60%</td>
+                <td class="match">★★★☆☆</td>
+                <td><span class="risk risk-low">低</span></td>
+                <td class="links"><a class="kw-link amazon" href="https://www.amazon.de/s?k=auto%20organizer" target="_blank">🛒 auto organizer</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=auto%20aufbewahrungsbox" target="_blank">🛒 auto aufbewahrungsbox</a><a class="kw-link amazon" href="https://www.amazon.de/s?k=car%20storage%20box" target="_blank">🛒 car storage box</a></td>
+                <td class="links"><a class="kw-link ali" rel="noopener noreferrer" href="https://s.1688.com/selloffer/offer_search.htm?keywords=%B3%B5%D4%D8%CA%D5%C4%C9" target="_blank">🏭 车载收纳</a></td>
               </tr>
                     
             </tbody>
