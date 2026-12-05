@@ -26,7 +26,7 @@ from .health import collect_freshness
 from .urls import safe_url
 
 # 价格符号跟站点走（config.json currency: EUR→€ / GBP→£），不再硬编码
-_CURRENCY_SYMBOL = {'EUR': '€', 'GBP': '£', 'USD': '$', 'AUD': 'A$'}
+_CURRENCY_SYMBOL = {'EUR': '€', 'GBP': '£', 'USD': '$', 'AUD': 'A$'}  # site-check: allow 货币映射表本身含全币种
 
 
 def _currency_symbol() -> str:
