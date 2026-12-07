@@ -1,0 +1,229 @@
+{
+  "category_scores": {
+    "kitchen": 57,
+    "pets": 100,
+    "car": 68,
+    "lighting": 73,
+    "beauty": 32,
+    "cleaning": 16,
+    "storage": 47,
+    "crafts": 99,
+    "seasonal": 41,
+    "home decor": 41,
+    "eco": 62,
+    "phone": 36,
+    "office": 47,
+    "travel": 31,
+    "baby": 5,
+    "garden": 11,
+    "sports": 5
+  },
+  "category_evidence": {
+    "kitchen": [
+      "mug",
+      "kitchen",
+      "gadget"
+    ],
+    "pets": [
+      "cat",
+      "bed",
+      "toy",
+      "pet"
+    ],
+    "car": [
+      "car"
+    ],
+    "lighting": [
+      "light",
+      "led",
+      "lamp"
+    ],
+    "beauty": [
+      "skincare",
+      "brush",
+      "hair"
+    ],
+    "cleaning": [
+      "brush",
+      "cleaning"
+    ],
+    "storage": [
+      "storage",
+      "box",
+      "basket"
+    ],
+    "crafts": [
+      "art",
+      "brush",
+      "craft"
+    ],
+    "seasonal": [
+      "gift",
+      "christmas"
+    ],
+    "home decor": [
+      "decor",
+      "candle"
+    ],
+    "eco": [
+      "eco"
+    ],
+    "phone": [
+      "phone",
+      "stand"
+    ],
+    "office": [
+      "pen",
+      "stationery"
+    ],
+    "travel": [
+      "travel"
+    ],
+    "baby": [
+      "kids"
+    ],
+    "garden": [
+      "patio",
+      "garden"
+    ],
+    "sports": [
+      "sport"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "kitchen": 2,
+      "pets": 3,
+      "car": 1,
+      "lighting": 2,
+      "beauty": 4,
+      "cleaning": 1,
+      "storage": 1,
+      "crafts": 1,
+      "seasonal": 1
+    },
+    "dealabs": {
+      "storage": 1,
+      "pets": 2,
+      "crafts": 2,
+      "lighting": 1,
+      "home decor": 1,
+      "eco": 2,
+      "kitchen": 1,
+      "car": 1,
+      "phone": 1
+    },
+    "temu": {
+      "office": 3,
+      "pets": 3,
+      "storage": 1,
+      "crafts": 2,
+      "lighting": 1,
+      "phone": 1,
+      "eco": 1
+    },
+    "etsy": {
+      "kitchen": 2,
+      "pets": 2,
+      "crafts": 3,
+      "home decor": 2,
+      "eco": 1,
+      "car": 1,
+      "lighting": 2,
+      "travel": 1,
+      "phone": 1,
+      "baby": 1,
+      "seasonal": 2
+    },
+    "youtube": {
+      "kitchen": 2,
+      "car": 2,
+      "crafts": 2,
+      "beauty": 2,
+      "eco": 1,
+      "cleaning": 2,
+      "storage": 1,
+      "pets": 1,
+      "garden": 1,
+      "travel": 1
+    },
+    "google_trends": {
+      "car": 3,
+      "office": 1,
+      "storage": 1,
+      "pets": 4,
+      "crafts": 2,
+      "eco": 2,
+      "seasonal": 1,
+      "lighting": 1,
+      "home decor": 1
+    },
+    "reddit": {
+      "office": 2,
+      "crafts": 2,
+      "pets": 2,
+      "kitchen": 1,
+      "travel": 1
+    },
+    "market_intel": {
+      "car": 2,
+      "storage": 1,
+      "pets": 2,
+      "sports": 1,
+      "crafts": 2,
+      "phone": 1,
+      "garden": 1,
+      "lighting": 2,
+      "eco": 2
+    }
+  },
+  "cross_validated": {
+    "kitchen": 5,
+    "pets": 8,
+    "car": 6,
+    "lighting": 6,
+    "storage": 6,
+    "crafts": 8,
+    "seasonal": 3,
+    "home decor": 3,
+    "eco": 6,
+    "phone": 4,
+    "office": 3,
+    "travel": 3
+  },
+  "demand_keywords": [
+    "accessoire d",
+    "amazon lance",
+    "amazon ne perd pas de",
+    "amazon prime",
+    "amazon vs",
+    "any thread for best",
+    "apple i",
+    "au jardin",
+    "best selling trends",
+    "bons plans",
+    "cadeau francais",
+    "cette saison finale conclut l",
+    "clothes to wear in winter",
+    "cocotte en fonte",
+    "code promo",
+    "des produits de",
+    "en ce mois de d",
+    "french e",
+    "handmade home decor kitchen and",
+    "handmade products for home decor",
+    "inspiration lingerie",
+    "jardin d'hiver",
+    "jardinage en",
+    "jeu de soci",
+    "jouets fantaisie et",
+    "la consommation des m",
+    "la meilleure fa",
+    "la mode",
+    "le meilleur bon plan pour",
+    "le top des produits"
+  ],
+  "season": "winter",
+  "total_queries": 24,
+  "total_results_chars": 76593
+}

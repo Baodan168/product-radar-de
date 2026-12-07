@@ -1,0 +1,216 @@
+{
+  "category_scores": {
+    "kitchen": 83,
+    "lighting": 62,
+    "pets": 94,
+    "eco": 73,
+    "car": 52,
+    "sports": 5,
+    "crafts": 100,
+    "phone": 5,
+    "beauty": 21,
+    "storage": 47,
+    "home decor": 52,
+    "seasonal": 41,
+    "office": 62,
+    "travel": 11,
+    "baby": 5,
+    "garden": 11
+  },
+  "category_evidence": {
+    "kitchen": [
+      "kitchen",
+      "spice",
+      "gadget",
+      "cup"
+    ],
+    "lighting": [
+      "light",
+      "led",
+      "lamp"
+    ],
+    "pets": [
+      "cat",
+      "toy",
+      "pet",
+      "collar"
+    ],
+    "eco": [
+      "eco"
+    ],
+    "car": [
+      "car"
+    ],
+    "sports": [
+      "fitness"
+    ],
+    "crafts": [
+      "craft",
+      "art"
+    ],
+    "phone": [
+      "case"
+    ],
+    "beauty": [
+      "hair",
+      "makeup",
+      "skincare"
+    ],
+    "storage": [
+      "basket",
+      "box",
+      "storage"
+    ],
+    "home decor": [
+      "decor",
+      "wall art"
+    ],
+    "seasonal": [
+      "christmas",
+      "gift"
+    ],
+    "office": [
+      "office",
+      "pen"
+    ],
+    "travel": [
+      "travel"
+    ],
+    "baby": [
+      "baby"
+    ],
+    "garden": [
+      "garden"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "kitchen": 3,
+      "lighting": 1,
+      "pets": 2,
+      "eco": 1,
+      "car": 1,
+      "sports": 1,
+      "crafts": 2,
+      "phone": 1,
+      "beauty": 2,
+      "storage": 1
+    },
+    "dealabs": {
+      "crafts": 2,
+      "lighting": 1,
+      "pets": 1,
+      "home decor": 1,
+      "eco": 1,
+      "kitchen": 1,
+      "car": 1,
+      "seasonal": 1
+    },
+    "temu": {
+      "car": 1,
+      "office": 3,
+      "pets": 4,
+      "crafts": 3,
+      "home decor": 1,
+      "eco": 3,
+      "storage": 2
+    },
+    "etsy": {
+      "kitchen": 2,
+      "crafts": 3,
+      "travel": 1,
+      "home decor": 3,
+      "eco": 2,
+      "seasonal": 2,
+      "pets": 1,
+      "car": 1
+    },
+    "youtube": {
+      "kitchen": 3,
+      "eco": 1,
+      "crafts": 1,
+      "beauty": 2,
+      "baby": 1,
+      "office": 1,
+      "storage": 1,
+      "pets": 1
+    },
+    "google_trends": {
+      "crafts": 2,
+      "car": 2,
+      "pets": 1,
+      "seasonal": 1,
+      "garden": 1,
+      "lighting": 1,
+      "home decor": 1,
+      "eco": 1
+    },
+    "reddit": {
+      "kitchen": 3,
+      "office": 3,
+      "crafts": 3,
+      "eco": 1,
+      "pets": 2,
+      "lighting": 1,
+      "travel": 1
+    },
+    "market_intel": {
+      "kitchen": 1,
+      "office": 2,
+      "storage": 2,
+      "pets": 3,
+      "crafts": 3,
+      "garden": 1,
+      "car": 1,
+      "lighting": 3,
+      "eco": 1
+    }
+  },
+  "cross_validated": {
+    "kitchen": 6,
+    "lighting": 5,
+    "pets": 8,
+    "eco": 8,
+    "car": 6,
+    "crafts": 8,
+    "storage": 4,
+    "home decor": 4,
+    "seasonal": 3,
+    "office": 4
+  },
+  "demand_keywords": [
+    "accessoire d",
+    "acheter toutes les cat",
+    "alternatives to",
+    "amazon se diversifie dans le",
+    "are these",
+    "artisanat fait en france",
+    "audience e",
+    "best selling trends",
+    "bon plan",
+    "bons plans",
+    "clothes to wear in winter",
+    "code promo",
+    "comment puis",
+    "digne d",
+    "ecommerce in",
+    "fait main d",
+    "french e",
+    "gift ideas trending now",
+    "handmade decor items",
+    "handmade home decor kitchen and",
+    "handmade products for home decor",
+    "il teste des objets",
+    "jardinage en",
+    "la consommation des m",
+    "la mode",
+    "le meilleur bon plan pour",
+    "le top des produits",
+    "leading trends for",
+    "les articles les plus populaires",
+    "les meilleures ventes"
+  ],
+  "season": "winter",
+  "total_queries": 24,
+  "total_results_chars": 78974
+}

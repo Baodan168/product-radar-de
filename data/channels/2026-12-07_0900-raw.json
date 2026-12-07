@@ -1,0 +1,511 @@
+{
+  "scan_date": "2026-12-07",
+  "scan_time": "09:00",
+  "scan_ts": "2026-12-07_0900",
+  "stats": {
+    "total_scanned": 26,
+    "passed": 0,
+    "sources": [
+      "amazon",
+      "amazon_de",
+      "keyword",
+      "tiktok"
+    ]
+  },
+  "products": [
+    {
+      "asin": "B0HSRVP9RY",
+      "name": "Interaktiv Projektionsspielzeug Für Hunde Katzen, Bodenprojektion Spielzeug | USB Betrieben Interaktives Hunde Katzen Pr",
+      "price": 2199.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 1,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HSRVP9RY",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71ZXcXK5Z9L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSRFRCXW",
+      "name": "Engelsflügel Drachenflügel Projektionslicht LED für Hunde, Haustierlicht | Hundehalsband Hund Weihnachten Kostüm Feenflü",
+      "price": 1989.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 2,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HSRFRCXW",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71tFumR2FLL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0G588L7SC",
+      "name": "Ziswin Fliegende Untertasse Ball,Leuchten Fliegend Untertasse Ball Spielzeug,Interaktives Hund Espielzeug Frisbee für Hu",
+      "price": 1499.0,
+      "reviews": 1,
+      "rating": 5.0,
+      "rank": 3,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0G588L7SC",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61vGOa17mPL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTF5MWCF",
+      "name": "Interaktiv Projektionsspielzeug Für Hunde Katzen, Bodenprojektion Spielzeug | USB Betrieben Mausprojektor Für Katzen, Pl",
+      "price": 1599.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 4,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HTF5MWCF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71TLAEF6p6L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HRZN5PZZ",
+      "name": "Elastischer Hunde Gehörschutz mit Schalldämmung, Verstellbare Ohrenschützer zur Stressreduktion bei Feuerwerk & Donner, ",
+      "price": 1699.0,
+      "reviews": 4,
+      "rating": 5.0,
+      "rank": 5,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "4 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HRZN5PZZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61yl6LRqqGL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HT8X368L",
+      "name": "Springball füR Hunde, Flugball füR Hunde, Magic Bouncing Ball, 2-In-1, Dual-Form Frei Umschaltbar, FüR Innen & AußEn Spi",
+      "price": 999.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 6,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HT8X368L",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61xlBs9iLJL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HT15BNNH",
+      "name": "Interaktives Hundespielzeug Ball, Selbstrollender und Springender Hundeball mit LED-Licht, Smart-Sensor, USB-C Aufladbar",
+      "price": 998.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 7,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HT15BNNH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71Z7i4wsbFL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSVB2V6N",
+      "name": "Gevvine Interaktives Katzenspielzeug Projektionsspielzeug für Katzen #B | Lichtprojektor für Katzen in Verschiedenen Aus",
+      "price": 3728.0,
+      "reviews": 4,
+      "rating": 5.0,
+      "rank": 8,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "4 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HSVB2V6N",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61KyWLpei5L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HS47XSBK",
+      "name": "Hundespielzeug mit Hüpfball | Wiederaufladbarer interaktiver Hüpfball mit Musik, Aufnahmemodus, abnehmbarem und waschbar",
+      "price": 1496.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 9,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HS47XSBK",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71ge81RR0HL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FQC2RMBL",
+      "name": "Ableckbarer Pfotenbalsam für Hunde & Katzen mit Kokosöl, 100 % Natürliche | Spendet Feuchtigkeit für trockene, rissige P",
+      "price": 14.28,
+      "reviews": 1717,
+      "rating": 4.6,
+      "rank": 10,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1717 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0FQC2RMBL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61W+yeJIddL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSW87VPJ",
+      "name": "Hüpfball Magic Ball 2 Stück Fliegend Untertasse Ball Hund Frisbee | Fliegende Untertassen-Hüpfbälle, Frisbee Hund frei u",
+      "price": 2888.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 11,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HSW87VPJ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/717X-GMtI1L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTJPLNKW",
+      "name": "Saucer Ball, Pop Up Hundeball, Magischer Hüpfball mit 6 Lichtern, Transformierbare Pop Up Magischer Springball, Zwei For",
+      "price": 1999.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 12,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HTJPLNKW",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71WAXmYYM9L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HKN4RQ52",
+      "name": "Sodbrennen Hund Pulver bei Gras und Kotfressen mit Ulmenrinde Hund | Tierärztlich entwickeltes Pulver als Mittel bei Hun",
+      "price": 4390.0,
+      "reviews": 37,
+      "rating": 4.7,
+      "rank": 13,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "37 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0HKN4RQ52",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71h5Sc2sLdL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSR9PM8T",
+      "name": "LED Hund Flügel Projektorlicht Feen & Drachen Flügel Schattenlicht Geschenk | LED Hundeflügel Projektionslicht, Projekti",
+      "price": 1969.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 14,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HSR9PM8T",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71tFumR2FLL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HT6WVVD5",
+      "name": "Haustiere Frisbee Ball, Magischer Hüpfball, Schwebender Spielball | Transformierbarer Fliegende Untertasse Ball, 2-In-1,",
+      "price": 1299.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 15,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HT6WVVD5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61xlBs9iLJL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HQJ3W3N3",
+      "name": "2er Pack Tierhaarentferner Handschuh, Fell Magnet für Hunde und Katzen | Waschbares Elektrostatisches Netzgewebe, Enthaa",
+      "price": 13.44,
+      "reviews": 152,
+      "rating": 4.7,
+      "rank": 16,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "152 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0HQJ3W3N3",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81nz8jxFrgL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0G4MQ64W9",
+      "name": "100x maneo Welpen Unterlagen 60x90cm, Trainingspads für Hunde 5-lagig | Welpen Unterlagen saugfähig, Hundeklo auslaufsic",
+      "price": 2699.0,
+      "reviews": 127,
+      "rating": 4.6,
+      "rank": 17,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "127 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0G4MQ64W9",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71Q49OMNC8L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GKQ5SCQ8",
+      "name": "Katzennapf Erhöht – 2 Edelstahl Katzennäpfe mit Spritzschutz, Erhöhter Futternapf Katze, geeignet für Wohnungskatzen & k",
+      "price": 934.0,
+      "reviews": 215,
+      "rating": 4.6,
+      "rank": 18,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "215 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0GKQ5SCQ8",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/716+fk+kjCL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSNXJ7WM",
+      "name": "Interaktives Hundespielzeug, Automatisch hüpfender und beweglicher Plüsch-Eichhörnchen mit Quietschenden Geräuschen, für",
+      "price": 1666.0,
+      "reviews": 1,
+      "rating": 5.0,
+      "rank": 19,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HSNXJ7WM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/711MTsmi0TL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTHQG2TD",
+      "name": "Interaktiver Pounce Beam Whack A Mouse Boden Projektor Katzen Spielzeug | Lustiges Whack A Mouse Katzen Projektor Spielz",
+      "price": 1949.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 20,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HTHQG2TD",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/710ZQlAwzKL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HT2XCWFT",
+      "name": "Katzen-Maus-Projektionsspielzeug für Wohnungskatzen, Automatisch，B | Bewegendes Mausmuster mit Zufälligem Lichtweg, Inte",
+      "price": 3599.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 21,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HT2XCWFT",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71FyFUGHDFL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSY6JNTS",
+      "name": "Generisch Interaktive Hundespielzeug, Tumble Turtle Springende Schildkröte Plüsch (Grün2)",
+      "price": 1799.0,
+      "reviews": 1,
+      "rating": 1.0,
+      "rank": 22,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1 Bewertungen, 1.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HSY6JNTS",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71CpmtAjTvL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSTTC1LF",
+      "name": "LED Hund Flügel Projektorlicht, Flügel Dekorative Projektion für Geschenk | LED AngelWings Hundehalsband Katzen Weihnach",
+      "price": 1789.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 23,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HSTTC1LF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71tFumR2FLL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HK1BM834",
+      "name": "PET VIOLET Tofu Katzenstreu Natur 10 kg 24 L, Klumpstreu staubarm & spülbar | Pflanzenbasiert & unparfümiert; 4 Vakuumbe",
+      "price": 2295.0,
+      "reviews": 11,
+      "rating": 4.1,
+      "rank": 24,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "11 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0HK1BM834",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81ByYzdAn3L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSCJGJMS",
+      "name": "Interaktives Eichhörnchen-Hundespielzeug – Beweglicher Plüschball für aktive Spielstunden und jede Menge Hundespaß, Aufl",
+      "price": 1399.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 25,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HSCJGJMS",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61bR28ZhjvL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSVK7P26",
+      "name": "Saucer Ball, Pop Up Hundeball, Magischer Hüpfball mit 6 LED-Lichtern, Transformierbare Pop Up Magischer Springball, zwei",
+      "price": 1855.0,
+      "reviews": 1,
+      "rating": 5.0,
+      "rank": 26,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HSVK7P26",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71p7fEhHh4L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    }
+  ]
+}
