@@ -1,0 +1,1265 @@
+{
+  "scan_date": "2026-12-07",
+  "scan_time": "15:30",
+  "scan_ts": "2026-12-07_1530",
+  "stats": {
+    "total_scanned": 176,
+    "passed_filter": 10,
+    "rejected": 160,
+    "channels": {
+      "keyword_search": 10,
+      "multi_source": 10,
+      "event_product": 1
+    },
+    "detail_reject": {},
+    "theme_trimmed": [
+      {
+        "asin": "B0FK9QFQFK",
+        "name": "wokdsbl 18 Stück Radierbare Gelstifte Tiermotiv mit Radiergummi | 0,5 mm Gelschreiber für Glattes Schreiben, Ideal für S"
+      },
+      {
+        "asin": "B0F5HQLNGW",
+        "name": "Tgsedr 6 Stück Bunte Federboas mit 6 Rahmenlosen Sonnenbrillen Künstliche Flauschige Boas für Damen Mädchen 2 m Federboa"
+      },
+      {
+        "asin": "B0DYX2NC7R",
+        "name": "4 Stück Clown Kostüm,Lockenperücke Kinder mit Clown Perücke Accessoires | Clownsnase + Bunte Fliege + Handschuhen, Hallo"
+      },
+      {
+        "asin": "B0GXXXP14Q",
+        "name": "18 Stück Radierbare Gelstifte mit Tiermotiven, Gelschreiber Radierbar 0,5 mm Spitze, Radierbarer Kugelschreiber für Schu"
+      },
+      {
+        "asin": "B0HKCK9VNQ",
+        "name": "Radierbarer Gelschreiber Set mit thermoempfindlicher (12 Weihnachten B) | Verschiedene Tintenfarben, Löschbare Tinte, Me"
+      },
+      {
+        "asin": "B0G1S9PR1P",
+        "name": "VEGCOO 18 Stück Set Radierbare Gelstifte mit Thermoempfindlicher Radiertinte, Radierbarer Kugelschreiber,Wischfester Kug"
+      }
+    ],
+    "trend_categories": {
+      "crafts": 100,
+      "pets": 87,
+      "office": 87,
+      "kitchen": 76,
+      "car": 65,
+      "eco": 59
+    },
+    "supply_demand": {
+      "pets": {
+        "ratio": 6.5,
+        "demand": 87,
+        "supply": 591260,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "kitchen": {
+        "ratio": 6.1,
+        "demand": 76,
+        "supply": 247012,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "car": {
+        "ratio": 0,
+        "demand": 65,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "lighting": {
+        "ratio": 0,
+        "demand": 54,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "phone": {
+        "ratio": 0,
+        "demand": 37,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "beauty": {
+        "ratio": 0,
+        "demand": 54,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "office": {
+        "ratio": 0,
+        "demand": 87,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "sports": {
+        "ratio": 0,
+        "demand": 32,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      }
+    },
+    "divergences": {
+      "kitchen": {
+        "current_heat": 83,
+        "previous_heat": 57,
+        "heat_change_pct": 45.6,
+        "direction": "rising",
+        "dates": [
+          "2026-12-07_0900",
+          "2026-12-07_0918"
+        ]
+      },
+      "lighting": {
+        "current_heat": 62,
+        "previous_heat": 73,
+        "heat_change_pct": -15.1,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0900",
+          "2026-12-07_0918"
+        ]
+      },
+      "pets": {
+        "current_heat": 94,
+        "previous_heat": 100,
+        "heat_change_pct": -6.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0900",
+          "2026-12-07_0918"
+        ]
+      },
+      "eco": {
+        "current_heat": 73,
+        "previous_heat": 62,
+        "heat_change_pct": 17.7,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0900",
+          "2026-12-07_0918"
+        ]
+      },
+      "car": {
+        "current_heat": 52,
+        "previous_heat": 68,
+        "heat_change_pct": -23.5,
+        "direction": "falling",
+        "dates": [
+          "2026-12-07_0900",
+          "2026-12-07_0918"
+        ]
+      },
+      "sports": {
+        "current_heat": 5,
+        "previous_heat": 5,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0900",
+          "2026-12-07_0918"
+        ]
+      },
+      "crafts": {
+        "current_heat": 100,
+        "previous_heat": 99,
+        "heat_change_pct": 1.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0900",
+          "2026-12-07_0918"
+        ]
+      },
+      "phone": {
+        "current_heat": 5,
+        "previous_heat": 36,
+        "heat_change_pct": -86.1,
+        "direction": "falling",
+        "dates": [
+          "2026-12-07_0900",
+          "2026-12-07_0918"
+        ]
+      },
+      "beauty": {
+        "current_heat": 21,
+        "previous_heat": 32,
+        "heat_change_pct": -34.4,
+        "direction": "falling",
+        "dates": [
+          "2026-12-07_0900",
+          "2026-12-07_0918"
+        ]
+      },
+      "storage": {
+        "current_heat": 47,
+        "previous_heat": 47,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0900",
+          "2026-12-07_0918"
+        ]
+      },
+      "home decor": {
+        "current_heat": 52,
+        "previous_heat": 41,
+        "heat_change_pct": 26.8,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0900",
+          "2026-12-07_0918"
+        ]
+      },
+      "seasonal": {
+        "current_heat": 41,
+        "previous_heat": 41,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0900",
+          "2026-12-07_0918"
+        ]
+      },
+      "office": {
+        "current_heat": 62,
+        "previous_heat": 47,
+        "heat_change_pct": 31.9,
+        "direction": "rising",
+        "dates": [
+          "2026-12-07_0900",
+          "2026-12-07_0918"
+        ]
+      },
+      "travel": {
+        "current_heat": 11,
+        "previous_heat": 31,
+        "heat_change_pct": -64.5,
+        "direction": "falling",
+        "dates": [
+          "2026-12-07_0900",
+          "2026-12-07_0918"
+        ]
+      },
+      "baby": {
+        "current_heat": 5,
+        "previous_heat": 5,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0900",
+          "2026-12-07_0918"
+        ]
+      },
+      "garden": {
+        "current_heat": 11,
+        "previous_heat": 11,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0900",
+          "2026-12-07_0918"
+        ]
+      }
+    },
+    "gap_opportunities": 8
+  },
+  "products": [
+    {
+      "asin": "B0H1G92Q9C",
+      "name": "BOBPPOP 5 Stück Bunte Künstliche Federboas mit 5 Paar Herz-Sonnenbrillen, Flauschige Party Accessoires für Damen für Kar",
+      "price": 13.44,
+      "reviews": 5,
+      "rating": 4.6,
+      "rank": 24,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "5 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0H1G92Q9C",
+      "image_url": "https://m.media-amazon.com/images/I/81p1JK1FAQL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "federboa karneval",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.307,
+      "net_profit": 4.12,
+      "cost_breakdown": {
+        "vat": 2.69,
+        "commission": 2.02,
+        "fba": 2.2,
+        "ads": 1.34,
+        "returns": 0.27,
+        "sourcing": 0.8,
+        "total_cost": 9.32
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 28,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(crafts)": 23,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-12-01",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0F6CTMZ53",
+      "name": "QIUMING clownsnasen rot Clown Nase Erwachsene Clown noses (PVC,8) | rote clownsnasen Clown Nase rot Mit elastischem Seil",
+      "price": 10.92,
+      "reviews": 7,
+      "rating": 3.5,
+      "rank": 14,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "7 Bewertungen, 3.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0F6CTMZ53",
+      "image_url": "https://m.media-amazon.com/images/I/71FCzsJ8OdL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "clownsnase karneval",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.255,
+      "net_profit": 2.79,
+      "cost_breakdown": {
+        "vat": 2.18,
+        "commission": 1.64,
+        "fba": 2.2,
+        "ads": 1.09,
+        "returns": 0.22,
+        "sourcing": 0.8,
+        "total_cost": 8.13
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 14,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🌊 蓝海": 15,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "📈 排名上升": 10,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-12-03",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0HGQYQW91",
+      "name": "KRONEXOR Radierbares Gelstift-Set mit 18 verschiedenen Tintenfarben | 0,7 mm Spitze,mit thermoempfindlicher Radiertinte,",
+      "price": 12.6,
+      "reviews": 22,
+      "rating": 4.1,
+      "rank": 33,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "22 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0HGQYQW91",
+      "image_url": "https://m.media-amazon.com/images/I/81qUB0V17xL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Radierbare Gelstifte Set 12 Farben Tiermotive",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.292,
+      "net_profit": 3.68,
+      "cost_breakdown": {
+        "vat": 2.52,
+        "commission": 1.89,
+        "fba": 2.2,
+        "ads": 1.26,
+        "returns": 0.25,
+        "sourcing": 0.8,
+        "total_cost": 8.92
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 9,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🟢 低竞争": 10,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-07",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0DLKML597",
+      "name": "Dmnnlp Feder Manschetten, Federn Bunt Manschetten, Karneval Regenbogen Kostüm Accessoires, Bunte Federstulpen für Karnev",
+      "price": 9.24,
+      "reviews": 12,
+      "rating": 4.2,
+      "rank": 33,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "12 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0DLKML597",
+      "image_url": "https://m.media-amazon.com/images/I/71PFVSG20DL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "federboa karneval",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.205,
+      "net_profit": 1.9,
+      "cost_breakdown": {
+        "vat": 1.85,
+        "commission": 1.39,
+        "fba": 2.2,
+        "ads": 0.92,
+        "returns": 0.18,
+        "sourcing": 0.8,
+        "total_cost": 7.34
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 15,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(office)": 23,
+        "🌊 蓝海": 15,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-12-01",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0GJSPR3XX",
+      "name": "LEIIERUY Rosenrot Damen Kostüm Set – 2m Federboa & Kunststoff Brille – Party Zubehör für Karneval, Hochzeit, Cosplay & F",
+      "price": 9.58,
+      "reviews": 4,
+      "rating": 3.8,
+      "rank": 38,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "4 Bewertungen, 3.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0GJSPR3XX",
+      "image_url": "https://m.media-amazon.com/images/I/71UtpIc6JOL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "federboa karneval",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.217,
+      "net_profit": 2.08,
+      "cost_breakdown": {
+        "vat": 1.92,
+        "commission": 1.44,
+        "fba": 2.2,
+        "ads": 0.96,
+        "returns": 0.19,
+        "sourcing": 0.8,
+        "total_cost": 7.5
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "_degraded": true,
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": -8,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(crafts)": 23,
+        "⏳ 评论偏少": -8,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-12-01",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0CRGV149Y",
+      "name": "Luntfeiy 60 StüCk Rote Clown Nasen Cosplay Nasen Schaumstoff Nasen für Halloween Weihnachten Karneval KostüM Dress Up",
+      "price": 11.76,
+      "reviews": 4,
+      "rating": 4.4,
+      "rank": 34,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "4 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0CRGV149Y",
+      "image_url": "https://m.media-amazon.com/images/I/81SUIia7lLL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "clownsnase karneval",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": true,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.275,
+      "net_profit": 3.23,
+      "cost_breakdown": {
+        "vat": 2.35,
+        "commission": 1.76,
+        "fba": 2.2,
+        "ads": 1.18,
+        "returns": 0.24,
+        "sourcing": 0.8,
+        "total_cost": 8.53
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": -17,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "⏳ 评论偏少": -8,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-12-05",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source",
+        "event_product"
+      ]
+    },
+    {
+      "asin": "B0FJMBBFSD",
+      "name": "28 Stück Radierbare Gelstiften,Set Von 28 LöSchbaren GelStiften Cartoon Kugelschreiber Stifte Set,Zweifarbige Gedrückte",
+      "price": 12.6,
+      "reviews": 6,
+      "rating": 3.8,
+      "rank": 6,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "6 Bewertungen, 3.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0FJMBBFSD",
+      "image_url": "https://m.media-amazon.com/images/I/71IMMm2uPKL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Radierbare Gelstifte Set 12 Farben Tiermotive",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.292,
+      "net_profit": 3.68,
+      "cost_breakdown": {
+        "vat": 2.52,
+        "commission": 1.89,
+        "fba": 2.2,
+        "ads": 1.26,
+        "returns": 0.25,
+        "sourcing": 0.8,
+        "total_cost": 8.92
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 14,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "📈 趋势(car)": 8,
+        "🌊 蓝海": 15,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-07",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0GCD9N6JS",
+      "name": "DUULEMANG 12 Farben Radierbarer Tintenroller, radierbare Gelstifte 0,7 mm Bunt Kugelschreiber-Set lassen Fehler verschwi",
+      "price": 9.24,
+      "reviews": 10,
+      "rating": 3.8,
+      "rank": 8,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "10 Bewertungen, 3.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0GCD9N6JS",
+      "image_url": "https://m.media-amazon.com/images/I/71eIHZx6AjL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Radierbare Gelstifte Set 12 Farben Tiermotive",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.205,
+      "net_profit": 1.9,
+      "cost_breakdown": {
+        "vat": 1.85,
+        "commission": 1.39,
+        "fba": 2.2,
+        "ads": 0.92,
+        "returns": 0.18,
+        "sourcing": 0.8,
+        "total_cost": 7.34
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 2,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🌊 蓝海": 15,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-07",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0H2GS38KM",
+      "name": "AUAUY 16er Set Radierbare Gelstifte, 0.7MM, Thermoempfindlicher Radiertinte | 0.7MM Spitze Radierbarer Kugelschreiber, T",
+      "price": 10.08,
+      "reviews": 7,
+      "rating": 3.6,
+      "rank": 35,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "7 Bewertungen, 3.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0H2GS38KM",
+      "image_url": "https://m.media-amazon.com/images/I/71izBt1kSbL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Radierbare Gelstifte Set 12 Farben Tiermotive",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.232,
+      "net_profit": 2.34,
+      "cost_breakdown": {
+        "vat": 2.02,
+        "commission": 1.51,
+        "fba": 2.2,
+        "ads": 1.01,
+        "returns": 0.2,
+        "sourcing": 0.8,
+        "total_cost": 7.74
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 2,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🌊 蓝海": 15,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-07",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0DHH6Z4KG",
+      "name": "Anevous 2m Boa zum Basteln, Einfarbig Federboa, Flauschige Federschal, Federstreifen Hochzeit Dekorationen für Nähen Kun",
+      "price": 9.82,
+      "reviews": 10,
+      "rating": 3.5,
+      "rank": 45,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "10 Bewertungen, 3.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0DHH6Z4KG",
+      "image_url": "https://m.media-amazon.com/images/I/51oo0SnCc3L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "federboa karneval",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.225,
+      "net_profit": 2.2,
+      "cost_breakdown": {
+        "vat": 1.96,
+        "commission": 1.47,
+        "fba": 2.2,
+        "ads": 0.98,
+        "returns": 0.2,
+        "sourcing": 0.8,
+        "total_cost": 7.62
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 2,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🌊 蓝海": 15,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-07",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "keyword": "crafts",
+      "category": "crafts",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "art"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "art supplies",
+        "paint set",
+        "drawing kit"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=art+supplies",
+      "url_google": "https://trends.google.com/trends/explore?q=art+supplies&geo=GB"
+    },
+    {
+      "keyword": "office",
+      "category": "office",
+      "heat": 87,
+      "score": 74,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "mouse",
+        "office",
+        "pen"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "mouse",
+        "office supplies",
+        "desk organizer",
+        "pen holder",
+        "pen set",
+        "fountain pen"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 87,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=mouse",
+      "url_google": "https://trends.google.com/trends/explore?q=mouse&geo=GB"
+    },
+    {
+      "keyword": "car",
+      "category": "car",
+      "heat": 65,
+      "score": 66,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "car"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "car accessories",
+        "car organizer",
+        "car phone holder"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 65,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=car+accessories",
+      "url_google": "https://trends.google.com/trends/explore?q=car+accessories&geo=GB"
+    },
+    {
+      "keyword": "eco",
+      "category": "eco",
+      "heat": 59,
+      "score": 64,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "eco"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "eco products",
+        "reusable bag",
+        "bamboo products"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 59,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=eco+products",
+      "url_google": "https://trends.google.com/trends/explore?q=eco+products&geo=GB"
+    },
+    {
+      "keyword": "lighting",
+      "category": "lighting",
+      "heat": 54,
+      "score": 63,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "strip",
+        "lamp",
+        "led",
+        "light"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 3,
+      "suggestions": [
+        "LED strip",
+        "LED strip light",
+        "RGB strip",
+        "desk lamp",
+        "night light",
+        "table lamp",
+        "LED bulb",
+        "LED light"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 54,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=LED+strip",
+      "url_google": "https://trends.google.com/trends/explore?q=LED+strip&geo=GB"
+    },
+    {
+      "keyword": "beauty",
+      "category": "beauty",
+      "heat": 54,
+      "score": 63,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "nail",
+        "skincare",
+        "hair",
+        "makeup"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 3,
+      "suggestions": [
+        "nail art kit",
+        "nail tools",
+        "nail stickers",
+        "face roller",
+        "gua sha",
+        "face mask",
+        "hair clip",
+        "hair accessories"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 54,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=nail+art+kit",
+      "url_google": "https://trends.google.com/trends/explore?q=nail+art+kit&geo=GB"
+    },
+    {
+      "keyword": "seasonal",
+      "category": "seasonal",
+      "heat": 43,
+      "score": 59,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "gift"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "gift ideas",
+        "gift set",
+        "gift box"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 43,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=gift+ideas",
+      "url_google": "https://trends.google.com/trends/explore?q=gift+ideas&geo=GB"
+    },
+    {
+      "keyword": "kitchen",
+      "category": "kitchen",
+      "heat": 76,
+      "score": 50,
+      "gap_level": "weak",
+      "amazon_count": 7,
+      "amazon_reviews": 247012,
+      "evidence": [
+        "mug",
+        "cup",
+        "gadget",
+        "kitchen",
+        "spice"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "gadget",
+        "kitchen",
+        "spice rack",
+        "spice jar set",
+        "spice organizer"
+      ],
+      "sd_info": {
+        "ratio": 6.1,
+        "demand": 76,
+        "supply": 247012,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=gadget",
+      "url_google": "https://trends.google.com/trends/explore?q=gadget&geo=GB"
+    }
+  ],
+  "trend_summary": {
+    "top_categories": [
+      [
+        "crafts",
+        100
+      ],
+      [
+        "pets",
+        87
+      ],
+      [
+        "office",
+        87
+      ],
+      [
+        "kitchen",
+        76
+      ],
+      [
+        "car",
+        65
+      ],
+      [
+        "eco",
+        59
+      ]
+    ],
+    "cross_validated": [
+      "kitchen",
+      "pets",
+      "car",
+      "lighting",
+      "phone",
+      "beauty",
+      "office",
+      "sports",
+      "crafts",
+      "eco",
+      "seasonal",
+      "travel",
+      "garden"
+    ],
+    "demand_keywords": [
+      "accessoire d",
+      "accessoire tendance indispensable",
+      "alternatives to",
+      "amazon un",
+      "are these",
+      "artisanat fait en france",
+      "bon plan",
+      "buy and",
+      "cette saison finale conclut l",
+      "clothes to wear in winter"
+    ],
+    "season": "winter",
+    "sources_scanned": [
+      "tiktok",
+      "dealabs",
+      "temu",
+      "etsy",
+      "youtube",
+      "google_trends",
+      "reddit",
+      "market_intel"
+    ]
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "category_scores": {
+    "kitchen": 76,
+    "pets": 87,
+    "car": 65,
+    "lighting": 54,
+    "phone": 37,
+    "beauty": 54,
+    "office": 87,
+    "sports": 32,
+    "crafts": 100,
+    "eco": 59,
+    "seasonal": 43,
+    "bedding": 11,
+    "travel": 37,
+    "home decor": 6,
+    "garden": 37,
+    "storage": 11,
+    "cleaning": 11
+  },
+  "category_evidence": {
+    "kitchen": [
+      "mug",
+      "cup",
+      "gadget",
+      "kitchen",
+      "spice"
+    ],
+    "pets": [
+      "pet",
+      "toy",
+      "cat"
+    ],
+    "car": [
+      "car"
+    ],
+    "lighting": [
+      "strip",
+      "lamp",
+      "led",
+      "light"
+    ],
+    "phone": [
+      "phone",
+      "case"
+    ],
+    "beauty": [
+      "nail",
+      "skincare",
+      "hair",
+      "makeup"
+    ],
+    "office": [
+      "mouse",
+      "office",
+      "pen"
+    ],
+    "sports": [
+      "sport",
+      "fitness"
+    ],
+    "crafts": [
+      "art"
+    ],
+    "eco": [
+      "eco"
+    ],
+    "seasonal": [
+      "gift"
+    ],
+    "bedding": [
+      "pillow",
+      "cushion"
+    ],
+    "travel": [
+      "travel",
+      "luggage"
+    ],
+    "home decor": [
+      "decor"
+    ],
+    "garden": [
+      "outdoor",
+      "garden",
+      "plant"
+    ],
+    "storage": [
+      "box"
+    ],
+    "cleaning": [
+      "cleaning",
+      "mop"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "kitchen": 2,
+      "pets": 3,
+      "car": 2,
+      "lighting": 3,
+      "phone": 1,
+      "beauty": 5,
+      "office": 1,
+      "sports": 1,
+      "crafts": 1,
+      "eco": 1,
+      "seasonal": 1
+    },
+    "dealabs": {
+      "office": 2,
+      "crafts": 3,
+      "eco": 2,
+      "car": 1,
+      "pets": 1,
+      "kitchen": 1,
+      "phone": 1
+    },
+    "temu": {
+      "sports": 1,
+      "crafts": 3,
+      "kitchen": 1,
+      "office": 3,
+      "lighting": 1,
+      "bedding": 1,
+      "eco": 1,
+      "pets": 1
+    },
+    "etsy": {
+      "kitchen": 1,
+      "crafts": 3,
+      "travel": 1,
+      "beauty": 1,
+      "pets": 1,
+      "home decor": 1,
+      "eco": 1,
+      "garden": 1,
+      "car": 1,
+      "sports": 1,
+      "phone": 1,
+      "seasonal": 1
+    },
+    "youtube": {
+      "storage": 1,
+      "crafts": 2,
+      "bedding": 1,
+      "travel": 2,
+      "phone": 1,
+      "beauty": 1,
+      "kitchen": 2,
+      "cleaning": 1,
+      "office": 1,
+      "pets": 1,
+      "car": 1,
+      "seasonal": 1
+    },
+    "google_trends": {
+      "kitchen": 1,
+      "cleaning": 1,
+      "car": 2,
+      "office": 2,
+      "pets": 1,
+      "crafts": 1,
+      "eco": 2,
+      "garden": 2
+    },
+    "reddit": {
+      "kitchen": 2,
+      "office": 2,
+      "crafts": 3,
+      "pets": 2,
+      "car": 1,
+      "travel": 1,
+      "seasonal": 1
+    },
+    "market_intel": {
+      "kitchen": 1,
+      "office": 2,
+      "storage": 1,
+      "pets": 3,
+      "crafts": 2,
+      "garden": 1,
+      "car": 1,
+      "lighting": 2,
+      "eco": 1
+    }
+  },
+  "cross_validated": {
+    "kitchen": 8,
+    "pets": 8,
+    "car": 7,
+    "lighting": 3,
+    "phone": 4,
+    "beauty": 3,
+    "office": 7,
+    "sports": 3,
+    "crafts": 8,
+    "eco": 6,
+    "seasonal": 4,
+    "travel": 3,
+    "garden": 3
+  },
+  "demand_keywords": [
+    "accessoire d",
+    "accessoire tendance indispensable",
+    "alternatives to",
+    "amazon un",
+    "are these",
+    "artisanat fait en france",
+    "bon plan",
+    "buy and",
+    "cette saison finale conclut l",
+    "clothes to wear in winter",
+    "digne d",
+    "fait main d",
+    "gift ideas trending now",
+    "going to",
+    "handmade decor items",
+    "handmade products for home decor",
+    "identical",
+    "inspiration lingerie",
+    "jardinage en",
+    "la livraison gratuite",
+    "la mode",
+    "les articles les plus populaires",
+    "les bons d",
+    "les jardineries perdent",
+    "les meilleures ventes",
+    "les offres de remboursement et",
+    "les offres ou",
+    "lisez les avis marchands de",
+    "maxton hall",
+    "meilleurs sites de bons plans"
+  ],
+  "season": "winter",
+  "total_queries": 24,
+  "total_results_chars": 73762
+}
