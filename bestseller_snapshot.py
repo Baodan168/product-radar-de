@@ -95,30 +95,62 @@ def main():
     today_str = today.strftime("%Y-%m-%d")
     SNAP_DIR.mkdir(parents=True, exist_ok=True)
 
+    # 会话预热抓取：首次访问 amazon.de 首页建 cookie，后续类目复用同一 Session
+    # （原实现每类目都是冷请求，无 cookie 延续，2026-12-07 加——反爬更容易认冷请求）
+    _sess_state = {"sess": None, "dead": False}
+
+    def _fetch_cat(url):
+        if _sess_state["sess"] is None and not _sess_state["dead"]:
+            try:
+                from curl_cffi import requests as cffi_req
+                sess = cffi_req.Session(impersonate="chrome")
+                sess.headers.update({"Accept-Language": "de-DE,de;q=0.9,en;q=0.8",
+                                     "Cookie": "lc-main=de_DE; i18n-prefs=EUR"})
+                sess.get("https://www.amazon.de", timeout=20)  # 预热
+                _sess_state["sess"] = sess
+                print("  🔥 会话已预热", file=sys.stderr)
+            except Exception as e:
+                _sess_state["dead"] = True
+                print(f"  🔥 会话预热失败，退回冷请求: {str(e)[:60]}", file=sys.stderr)
+        if _sess_state["sess"]:
+            try:
+                r = _sess_state["sess"].get(url, timeout=20)
+                if r.status_code == 200 and len(r.text) > 5000:
+                    return r.text
+            except Exception:
+                pass
+        return _fetch_page(url)  # 原有通道兜底
+
     # 只抓畅销榜（bsr）渠道
     cats_to_fetch = {k: v for k, v in AMAZON_DE_URLS.items() if k.endswith("|bsr")}
     snapshot = {"date": today_str, "fetched_at": today.isoformat(timespec="seconds"), "categories": {}}
     print(f"📸 DE 榜单快照 {today_str}（{len(cats_to_fetch)} 个类目）...")
-    import time
+    import time, random
+    # 2026-12-07: 间隔加大+随机抖动——Amazon 限流按短窗口频率触发，8页挤在1分钟内
+    # 等于自报家门；类目间 25-45s 随机、重试 20-30s 随机，480s 总预算仍留足发现任务前的窗口
+    deadline = time.time() + 480
     for key, url in cats_to_fetch.items():
+        if time.time() > deadline:
+            print(f"  ⏱️ 时间预算用尽，剩余类目次日补：{len(cats_to_fetch) - len(snapshot['categories'])} 个")
+            break
         cat = key.split("|")[0]
         items = []
         # curl_cffi 对 DE 榜单页被拦率高（文档实测 5/6），每个类目最多 3 次尝试，
-        # 尝试间隔 8s 拉开节奏，类目间 3s——低频日频不触发升级封锁
+        # 尝试间隔 20-30s 随机，类目间 25-45s 随机——低频日频不触发升级封锁
         for attempt in range(3):
-            html = _fetch_page(url)
+            html = _fetch_cat(url)
             if html:
                 items = parse_bestsellers(html)
                 if items:
                     break
             if attempt < 2:
-                time.sleep(8)
+                time.sleep(random.uniform(20, 30))
         snapshot["categories"][cat] = [{"rank": r, "asin": a, "title": t} for r, a, t in items]
         if items:
             print(f"  ✅ {cat}: {len(items)} 个 ASIN")
         else:
             print(f"  ⚠️ {cat}: 3 次尝试均失败（反爬/网络），次日重试")
-        time.sleep(3)
+        time.sleep(random.uniform(25, 45))
 
     fn = SNAP_DIR / f"{today_str}.json"
     fn.write_text(json.dumps(snapshot, ensure_ascii=False), encoding="utf-8")
