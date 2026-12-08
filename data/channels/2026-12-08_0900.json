@@ -1,0 +1,1769 @@
+{
+  "scan_date": "2026-12-08",
+  "scan_time": "09:00",
+  "scan_ts": "2026-12-08_0900",
+  "stats": {
+    "total_scanned": 249,
+    "passed_filter": 11,
+    "rejected": 228,
+    "channels": {
+      "youtube_review": 2,
+      "multi_source": 9,
+      "temu_trending": 2,
+      "etsy_trending": 2,
+      "new_releases": 3,
+      "tiktok_verified": 2,
+      "google_trends": 1,
+      "keyword_search": 8,
+      "event_product": 1
+    },
+    "detail_reject": {},
+    "theme_trimmed": [
+      {
+        "asin": "B0GHYKRZTG",
+        "name": "Zynaxir 2 Stück Snackbox mit 4 Fächern Bento Box Edelstahl Brotdose für Kinder & Erwachsene Auslaufsicher Lunchbox mit D"
+      },
+      {
+        "asin": "B0F6CTMZ53",
+        "name": "QIUMING clownsnasen rot Clown Nase Erwachsene Clown noses (PVC,8) | rote clownsnasen Clown Nase rot Mit elastischem Seil"
+      },
+      {
+        "asin": "B09VXJWL1S",
+        "name": "VIVAGLORY Hundeleine Kurz Closelyt Kurzführer Hund, 61cm, Grau | Hundeleine Leine mit Gepolstertem Griff & Schlaufe für "
+      },
+      {
+        "asin": "B0F5HQLNGW",
+        "name": "Tgsedr 6 Stück Bunte Federboas mit 6 Rahmenlosen Sonnenbrillen Künstliche Flauschige Boas für Damen Mädchen 2 m Federboa"
+      },
+      {
+        "asin": "B0DYX2NC7R",
+        "name": "4 Stück Clown Kostüm,Lockenperücke Kinder mit Clown Perücke Accessoires | Clownsnase + Bunte Fliege + Handschuhen, Hallo"
+      },
+      {
+        "asin": "B0GWM5STG6",
+        "name": "varkda Vakuumbeutel für Kleidung mit kabelloser Pumpe, 9 Stück | Wiederverwendbare Vakuumbeutel als Platzsparer für Klei"
+      },
+      {
+        "asin": "B0GSQDKFLC",
+        "name": "Olcyren Taktische Hundeleine mit 2 Gepolsterten Griffen, 115cm-175cm Bungee Hundeleine Reflektierend, Elastische Ruckdäm"
+      },
+      {
+        "asin": "B0GVKD289Z",
+        "name": "2 Stück Snackteller mit Deckel Snackbox mit Fächern Edelstahl Snackdose | Auslaufsicher, Brotdose für Frische Snacks Sal"
+      },
+      {
+        "asin": "B0H8386Q13",
+        "name": "2 Stück Edelstahl Bento Box mit 3 und 4 Fächern, Leckdichte Brotdose | Wiederverwendbare Lunchbox mit Silikondichtung fü"
+      },
+      {
+        "asin": "B08ZDS2KHS",
+        "name": "2 Stück 5 FT Hundeleine Reflektierenden Haustierleine Verhedderungsfreie | mit Bequemen Gepolsterten Griff für Kleine Mi"
+      }
+    ],
+    "trend_categories": {
+      "lighting": 100,
+      "pets": 100,
+      "crafts": 100,
+      "phone": 95,
+      "office": 87,
+      "garden": 77
+    },
+    "supply_demand": {
+      "kitchen": {
+        "ratio": 0,
+        "demand": 74,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "garden": {
+        "ratio": 0,
+        "demand": 77,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "car": {
+        "ratio": 0,
+        "demand": 74,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "office": {
+        "ratio": 0,
+        "demand": 87,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "lighting": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "pets": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "sports": {
+        "ratio": 0,
+        "demand": 56,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "crafts": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      }
+    },
+    "divergences": {
+      "kitchen": {
+        "current_heat": 76,
+        "previous_heat": 83,
+        "heat_change_pct": -8.4,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0918",
+          "2026-12-07_1530"
+        ]
+      },
+      "pets": {
+        "current_heat": 87,
+        "previous_heat": 94,
+        "heat_change_pct": -7.4,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0918",
+          "2026-12-07_1530"
+        ]
+      },
+      "car": {
+        "current_heat": 65,
+        "previous_heat": 52,
+        "heat_change_pct": 25.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0918",
+          "2026-12-07_1530"
+        ]
+      },
+      "lighting": {
+        "current_heat": 54,
+        "previous_heat": 62,
+        "heat_change_pct": -12.9,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0918",
+          "2026-12-07_1530"
+        ]
+      },
+      "phone": {
+        "current_heat": 37,
+        "previous_heat": 5,
+        "heat_change_pct": 640.0,
+        "direction": "rising",
+        "dates": [
+          "2026-12-07_0918",
+          "2026-12-07_1530"
+        ]
+      },
+      "beauty": {
+        "current_heat": 54,
+        "previous_heat": 21,
+        "heat_change_pct": 157.1,
+        "direction": "rising",
+        "dates": [
+          "2026-12-07_0918",
+          "2026-12-07_1530"
+        ]
+      },
+      "office": {
+        "current_heat": 87,
+        "previous_heat": 62,
+        "heat_change_pct": 40.3,
+        "direction": "rising",
+        "dates": [
+          "2026-12-07_0918",
+          "2026-12-07_1530"
+        ]
+      },
+      "sports": {
+        "current_heat": 32,
+        "previous_heat": 5,
+        "heat_change_pct": 540.0,
+        "direction": "rising",
+        "dates": [
+          "2026-12-07_0918",
+          "2026-12-07_1530"
+        ]
+      },
+      "crafts": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0918",
+          "2026-12-07_1530"
+        ]
+      },
+      "eco": {
+        "current_heat": 59,
+        "previous_heat": 73,
+        "heat_change_pct": -19.2,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0918",
+          "2026-12-07_1530"
+        ]
+      },
+      "seasonal": {
+        "current_heat": 43,
+        "previous_heat": 41,
+        "heat_change_pct": 4.9,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0918",
+          "2026-12-07_1530"
+        ]
+      },
+      "travel": {
+        "current_heat": 37,
+        "previous_heat": 11,
+        "heat_change_pct": 236.4,
+        "direction": "rising",
+        "dates": [
+          "2026-12-07_0918",
+          "2026-12-07_1530"
+        ]
+      },
+      "home decor": {
+        "current_heat": 6,
+        "previous_heat": 52,
+        "heat_change_pct": -88.5,
+        "direction": "falling",
+        "dates": [
+          "2026-12-07_0918",
+          "2026-12-07_1530"
+        ]
+      },
+      "garden": {
+        "current_heat": 37,
+        "previous_heat": 11,
+        "heat_change_pct": 236.4,
+        "direction": "rising",
+        "dates": [
+          "2026-12-07_0918",
+          "2026-12-07_1530"
+        ]
+      },
+      "storage": {
+        "current_heat": 11,
+        "previous_heat": 47,
+        "heat_change_pct": -76.6,
+        "direction": "falling",
+        "dates": [
+          "2026-12-07_0918",
+          "2026-12-07_1530"
+        ]
+      }
+    },
+    "gap_opportunities": 17
+  },
+  "products": [
+    {
+      "asin": "B0H8P23GD1",
+      "name": "BIRDDIE 148x110cm Frontscheibenabdeckung Winter Auto Frostschutz Abdeckung | Mit Rückspiegelabdeckung Frostabdeckung Son",
+      "price": 13.41,
+      "reviews": 107,
+      "rating": 4.4,
+      "rank": 10,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "107 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0H8P23GD1",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81dPu14NBcL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品",
+        "mydeals热帖",
+        "Etsy趋势",
+        "TikTok趋势",
+        "Temu热销",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.306,
+      "net_profit": 4.11,
+      "cost_breakdown": {
+        "vat": 2.68,
+        "commission": 2.01,
+        "fba": 2.2,
+        "ads": 1.34,
+        "returns": 0.27,
+        "sourcing": 0.8,
+        "total_cost": 9.3
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [
+        "新品榜"
+      ],
+      "score": 152,
+      "score_breakdown": {
+        "🆕 新品榜": 20,
+        "🎵 TikTok": 20,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(garden)": 23,
+        "🟡 中等竞争": 5,
+        "💰 高利润": 8,
+        "❓ 品类不符": -10,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8,
+        "✨ 新发现": 10
+      },
+      "stars": 5,
+      "is_new": true,
+      "first_seen": "2026-12-08",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "youtube_review",
+        "multi_source",
+        "temu_trending",
+        "etsy_trending",
+        "new_releases",
+        "tiktok_verified"
+      ]
+    },
+    {
+      "asin": "B0G6KPF1HV",
+      "name": "Reichstadt Pets Hundeleine 25RSP084 Purple 1,5m | Weiches Nylon mit EVA-Griff, reflektierend, drehbarer Metallhaken | ro",
+      "price": 12.9,
+      "reviews": 12,
+      "rating": 4.8,
+      "rank": 30,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "12 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0G6KPF1HV",
+      "image_url": "https://m.media-amazon.com/images/I/817LrUJprZL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Reflektierende Hundeleine Gepolsterter Griff 1,5 m",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品",
+        "Google趋势"
+      ],
+      "google_trend": "rising",
+      "profit_margin": 0.297,
+      "net_profit": 3.84,
+      "cost_breakdown": {
+        "vat": 2.58,
+        "commission": 1.94,
+        "fba": 2.2,
+        "ads": 1.29,
+        "returns": 0.26,
+        "sourcing": 0.8,
+        "total_cost": 9.06
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "weak",
+      "signal_label": "🟡 弱信号",
+      "external_sources": [
+        "Google"
+      ],
+      "internal_sources": [],
+      "score": 79,
+      "score_breakdown": {
+        "📊 Google↑": 15,
+        "🔥 多源热门(pets)": 23,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 3,
+      "is_new": true,
+      "first_seen": "2026-12-08",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "google_trends",
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0H1G92Q9C",
+      "name": "BOBPPOP 5 Stück Bunte Künstliche Federboas mit 5 Paar Herz-Sonnenbrillen, Flauschige Party Accessoires für Damen für Kar",
+      "price": 13.44,
+      "reviews": 5,
+      "rating": 4.6,
+      "rank": 21,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "5 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0H1G92Q9C",
+      "image_url": "https://m.media-amazon.com/images/I/81p1JK1FAQL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "federboa karneval",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.307,
+      "net_profit": 4.12,
+      "cost_breakdown": {
+        "vat": 2.69,
+        "commission": 2.02,
+        "fba": 2.2,
+        "ads": 1.34,
+        "returns": 0.27,
+        "sourcing": 0.8,
+        "total_cost": 9.32
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 28,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(crafts)": 23,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-12-07",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0HC292YS5",
+      "name": "Frontscheibenabdeckung Auto Winter - Beidseitig Wasserdicht, 2 zusätzliche Gurte zur Stabilisierung | Windschutzscheiben",
+      "price": 9.24,
+      "reviews": 10,
+      "rating": 4.4,
+      "rank": 12,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "10 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0HC292YS5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71nHD29JxZL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.205,
+      "net_profit": 1.9,
+      "cost_breakdown": {
+        "vat": 1.85,
+        "commission": 1.39,
+        "fba": 2.2,
+        "ads": 0.92,
+        "returns": 0.18,
+        "sourcing": 0.8,
+        "total_cost": 7.34
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 仅Amazon",
+      "external_sources": [],
+      "internal_sources": [
+        "新品榜"
+      ],
+      "score": 32,
+      "score_breakdown": {
+        "🆕 新品榜": 20,
+        "⚪ 仅Amazon": -10,
+        "🌊 蓝海": 15,
+        "❓ 品类不符": -10,
+        "📉 无需求信号": -15,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-12-04",
+      "is_event": false,
+      "channel_tags": [
+        "new_releases"
+      ]
+    },
+    {
+      "asin": "B0H55MHX5H",
+      "name": "Bowagn Frontscheibenabdeckung Auto Winter,Frostschutz Auto Frontscheibe | Schützt vor Eis und Schnee,Schützt vor Frost,S",
+      "price": 12.99,
+      "reviews": 41,
+      "rating": 4.2,
+      "rank": 18,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "41 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0H55MHX5H",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81Qd1+62PRL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.299,
+      "net_profit": 3.88,
+      "cost_breakdown": {
+        "vat": 2.6,
+        "commission": 1.95,
+        "fba": 2.2,
+        "ads": 1.3,
+        "returns": 0.26,
+        "sourcing": 0.8,
+        "total_cost": 9.11
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 仅Amazon",
+      "external_sources": [],
+      "internal_sources": [
+        "新品榜"
+      ],
+      "score": 31,
+      "score_breakdown": {
+        "🆕 新品榜": 20,
+        "⚪ 仅Amazon": -10,
+        "🟢 低竞争": 10,
+        "💰 较好利润": 4,
+        "❓ 品类不符": -10,
+        "📉 无需求信号": -15,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-12-04",
+      "is_event": false,
+      "channel_tags": [
+        "new_releases"
+      ]
+    },
+    {
+      "asin": "B0GHLV1WXX",
+      "name": "JoyCat Vorplatzierte Gesichtssteine für Kinder | Selbstklebende Gesichtsschmuck Steine, Nagelaufkleber & Glitzer für Hal",
+      "price": 11.76,
+      "reviews": 34,
+      "rating": 4.6,
+      "rank": 39,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "34 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0GHLV1WXX",
+      "image_url": "https://m.media-amazon.com/images/I/81Av0qcfcXL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "face gems fasching",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.275,
+      "net_profit": 3.23,
+      "cost_breakdown": {
+        "vat": 2.35,
+        "commission": 1.76,
+        "fba": 2.2,
+        "ads": 1.18,
+        "returns": 0.24,
+        "sourcing": 0.8,
+        "total_cost": 8.53
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 29,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(pets)": 23,
+        "🟢 低竞争": 10,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-08",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0G3P87SSG",
+      "name": "Oiomniv Tattoo Stifte Kinder, 15 Stück Glitzer Tattoo Set Dual-End | 78 Tattoo Schablonen 2 Gesicht Edelstein, Tattoos M",
+      "price": 11.42,
+      "reviews": 109,
+      "rating": 4.4,
+      "rank": 48,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "109 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0G3P87SSG",
+      "image_url": "https://m.media-amazon.com/images/I/81+-NUTrRxL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "karneval gesicht tattoo",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.267,
+      "net_profit": 3.05,
+      "cost_breakdown": {
+        "vat": 2.28,
+        "commission": 1.71,
+        "fba": 2.2,
+        "ads": 1.14,
+        "returns": 0.23,
+        "sourcing": 0.8,
+        "total_cost": 8.37
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": -4,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🟡 中等竞争": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-08",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0CRGV149Y",
+      "name": "Luntfeiy 60 StüCk Rote Clown Nasen Cosplay Nasen Schaumstoff Nasen für Halloween Weihnachten Karneval KostüM Dress Up",
+      "price": 11.76,
+      "reviews": 4,
+      "rating": 4.4,
+      "rank": 33,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "4 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0CRGV149Y",
+      "image_url": "https://m.media-amazon.com/images/I/81SUIia7lLL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "clownsnase karneval",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": true,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品",
+        "mydeals热帖",
+        "Etsy趋势",
+        "TikTok趋势",
+        "Temu热销",
+        "YouTube种草"
+      ],
+      "profit_margin": 0.275,
+      "net_profit": 3.23,
+      "cost_breakdown": {
+        "vat": 2.35,
+        "commission": 1.76,
+        "fba": 2.2,
+        "ads": 1.18,
+        "returns": 0.24,
+        "sourcing": 0.8,
+        "total_cost": 8.53
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [],
+      "score": 85,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "📈 趋势(seasonal)": 8,
+        "⏳ 评论偏少": -8,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 4,
+      "is_new": false,
+      "first_seen": "2026-12-05",
+      "is_multi": true,
+      "channel_tags": [
+        "youtube_review",
+        "multi_source",
+        "keyword_search",
+        "event_product",
+        "temu_trending",
+        "etsy_trending",
+        "tiktok_verified"
+      ]
+    },
+    {
+      "asin": "B0DLKML597",
+      "name": "Dmnnlp Feder Manschetten, Federn Bunt Manschetten, Karneval Regenbogen Kostüm Accessoires, Bunte Federstulpen für Karnev",
+      "price": 9.24,
+      "reviews": 12,
+      "rating": 4.2,
+      "rank": 38,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "12 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0DLKML597",
+      "image_url": "https://m.media-amazon.com/images/I/71PFVSG20DL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "federboa karneval",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.205,
+      "net_profit": 1.9,
+      "cost_breakdown": {
+        "vat": 1.85,
+        "commission": 1.39,
+        "fba": 2.2,
+        "ads": 0.92,
+        "returns": 0.18,
+        "sourcing": 0.8,
+        "total_cost": 7.34
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 15,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(office)": 23,
+        "🌊 蓝海": 15,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-12-07",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0GJSPR3XX",
+      "name": "LEIIERUY Rosenrot Damen Kostüm Set – 2m Federboa & Kunststoff Brille – Party Zubehör für Karneval, Hochzeit, Cosplay & F",
+      "price": 9.58,
+      "reviews": 4,
+      "rating": 3.8,
+      "rank": 41,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "4 Bewertungen, 3.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0GJSPR3XX",
+      "image_url": "https://m.media-amazon.com/images/I/71UtpIc6JOL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "federboa karneval",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.217,
+      "net_profit": 2.08,
+      "cost_breakdown": {
+        "vat": 1.92,
+        "commission": 1.44,
+        "fba": 2.2,
+        "ads": 0.96,
+        "returns": 0.19,
+        "sourcing": 0.8,
+        "total_cost": 7.5
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": -8,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(crafts)": 23,
+        "⏳ 评论偏少": -8,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-12-07",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0H9Y5X779",
+      "name": "4 Stück Glitzersteine Gesicht Festival Selbstklebend Festival Gesichtsschmuck Strasssteine Gesicht Face Gems für Hallowe",
+      "price": 12.6,
+      "reviews": 4,
+      "rating": 3.9,
+      "rank": 33,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "4 Bewertungen, 3.9★",
+      "amazon_url": "https://www.amazon.de/dp/B0H9Y5X779",
+      "image_url": "https://m.media-amazon.com/images/I/81TwAhQ5ocL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "face gems fasching",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.292,
+      "net_profit": 3.68,
+      "cost_breakdown": {
+        "vat": 2.52,
+        "commission": 1.89,
+        "fba": 2.2,
+        "ads": 1.26,
+        "returns": 0.25,
+        "sourcing": 0.8,
+        "total_cost": 8.92
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": -8,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "⏳ 评论偏少": -8,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-08",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "keyword": "lighting",
+      "category": "lighting",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "fairy",
+        "night light",
+        "led",
+        "light",
+        "strip"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "fairy lights",
+        "fairy light curtain",
+        "night light",
+        "LED bulb",
+        "LED light",
+        "LED panel",
+        "string lights",
+        "LED strip"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=fairy+lights",
+      "url_google": "https://trends.google.com/trends/explore?q=fairy+lights&geo=GB"
+    },
+    {
+      "keyword": "pets",
+      "category": "pets",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "bed",
+        "dog",
+        "pet",
+        "collar",
+        "cat"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "cat bed",
+        "dog bed",
+        "pet cushion",
+        "pet grooming",
+        "pet bed",
+        "pet feeder",
+        "dog collar",
+        "cat collar"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=cat+bed",
+      "url_google": "https://trends.google.com/trends/explore?q=cat+bed&geo=GB"
+    },
+    {
+      "keyword": "crafts",
+      "category": "crafts",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "craft",
+        "brush",
+        "tape",
+        "sewing",
+        "art"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "craft knife",
+        "craft supplies",
+        "DIY craft kit",
+        "brush",
+        "washi tape",
+        "decorative tape",
+        "masking tape",
+        "sewing"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=craft+knife",
+      "url_google": "https://trends.google.com/trends/explore?q=craft+knife&geo=GB"
+    },
+    {
+      "keyword": "phone",
+      "category": "phone",
+      "heat": 95,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "case",
+        "stand",
+        "cable",
+        "phone",
+        "earbuds"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "case",
+        "stand",
+        "charging cable",
+        "USB cable",
+        "phone cable",
+        "phone case",
+        "phone holder",
+        "phone stand"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 95,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=case",
+      "url_google": "https://trends.google.com/trends/explore?q=case&geo=GB"
+    },
+    {
+      "keyword": "office",
+      "category": "office",
+      "heat": 87,
+      "score": 74,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "pen",
+        "office",
+        "laptop",
+        "desk",
+        "organiser"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "pen holder",
+        "pen set",
+        "fountain pen",
+        "office supplies",
+        "desk organizer",
+        "laptop stand",
+        "laptop sleeve",
+        "laptop cooler"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 87,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=pen+holder",
+      "url_google": "https://trends.google.com/trends/explore?q=pen+holder&geo=GB"
+    },
+    {
+      "keyword": "garden",
+      "category": "garden",
+      "heat": 77,
+      "score": 70,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "bird",
+        "patio",
+        "plant",
+        "flower",
+        "grill"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "bird feeder",
+        "bird bath",
+        "bird house",
+        "patio",
+        "plant pot",
+        "plant stand",
+        "plant hanger",
+        "flower"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 77,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=bird+feeder",
+      "url_google": "https://trends.google.com/trends/explore?q=bird+feeder&geo=GB"
+    },
+    {
+      "keyword": "kitchen",
+      "category": "kitchen",
+      "heat": 74,
+      "score": 69,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "mug",
+        "kitchen",
+        "baking",
+        "gadget",
+        "organiser"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "kitchen",
+        "baking set",
+        "baking tray",
+        "cake mould",
+        "gadget",
+        "organiser",
+        "cooking"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 74,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=kitchen",
+      "url_google": "https://trends.google.com/trends/explore?q=kitchen&geo=GB"
+    },
+    {
+      "keyword": "car",
+      "category": "car",
+      "heat": 74,
+      "score": 69,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "dashboard",
+        "phone holder",
+        "organiser",
+        "vehicle",
+        "automotive"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "dashboard",
+        "phone holder",
+        "organiser",
+        "vehicle",
+        "automotive",
+        "car accessories",
+        "car organizer",
+        "car phone holder"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 74,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=dashboard",
+      "url_google": "https://trends.google.com/trends/explore?q=dashboard&geo=GB"
+    },
+    {
+      "keyword": "eco",
+      "category": "eco",
+      "heat": 67,
+      "score": 67,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "organic",
+        "sustainable",
+        "eco",
+        "reusable"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "organic products",
+        "organic cotton",
+        "sustainable products",
+        "eco friendly",
+        "eco products",
+        "reusable bag",
+        "bamboo products",
+        "reusable food wrap"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 67,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=organic+products",
+      "url_google": "https://trends.google.com/trends/explore?q=organic+products&geo=GB"
+    },
+    {
+      "keyword": "seasonal",
+      "category": "seasonal",
+      "heat": 67,
+      "score": 67,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "gift",
+        "birthday",
+        "valentine",
+        "halloween",
+        "christmas"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "gift ideas",
+        "gift set",
+        "gift box",
+        "birthday gift",
+        "birthday decoration",
+        "birthday card",
+        "valentine gift",
+        "valentine card"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 67,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=gift+ideas",
+      "url_google": "https://trends.google.com/trends/explore?q=gift+ideas&geo=GB"
+    },
+    {
+      "keyword": "home decor",
+      "category": "home decor",
+      "heat": 63,
+      "score": 66,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "frame",
+        "decor",
+        "candle",
+        "vase",
+        "clock"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "photo frame",
+        "picture frame",
+        "wall frame",
+        "home decor",
+        "room decor",
+        "table decor",
+        "candle holder",
+        "scented candle"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 63,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=photo+frame",
+      "url_google": "https://trends.google.com/trends/explore?q=photo+frame&geo=GB"
+    },
+    {
+      "keyword": "storage",
+      "category": "storage",
+      "heat": 61,
+      "score": 65,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "shelf",
+        "basket",
+        "box",
+        "storage",
+        "organiser"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "floating shelf",
+        "wall shelf",
+        "corner shelf",
+        "basket",
+        "food storage",
+        "kitchen storage",
+        "container set",
+        "organiser"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 61,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=floating+shelf",
+      "url_google": "https://trends.google.com/trends/explore?q=floating+shelf&geo=GB"
+    },
+    {
+      "keyword": "beauty",
+      "category": "beauty",
+      "heat": 58,
+      "score": 64,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "nail",
+        "skincare",
+        "organiser",
+        "brush",
+        "hair"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "nail art kit",
+        "nail tools",
+        "nail stickers",
+        "face roller",
+        "gua sha",
+        "face mask",
+        "organiser",
+        "brush"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 58,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=nail+art+kit",
+      "url_google": "https://trends.google.com/trends/explore?q=nail+art+kit&geo=GB"
+    },
+    {
+      "keyword": "sports",
+      "category": "sports",
+      "heat": 56,
+      "score": 63,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "gym",
+        "water bottle",
+        "sport",
+        "yoga",
+        "exercise"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "gym bag",
+        "gym gloves",
+        "gym towel",
+        "water bottle",
+        "sport",
+        "yoga mat",
+        "yoga block",
+        "yoga strap"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 56,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=gym+bag",
+      "url_google": "https://trends.google.com/trends/explore?q=gym+bag&geo=GB"
+    },
+    {
+      "keyword": "bedding",
+      "category": "bedding",
+      "heat": 54,
+      "score": 63,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "blanket",
+        "duvet",
+        "sheet",
+        "pillow",
+        "cushion"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "blanket",
+        "duvet",
+        "sheet",
+        "pillow",
+        "cushion",
+        "throw"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 54,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=blanket",
+      "url_google": "https://trends.google.com/trends/explore?q=blanket&geo=GB"
+    },
+    {
+      "keyword": "bathroom",
+      "category": "bathroom",
+      "heat": 40,
+      "score": 58,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "shower",
+        "bath",
+        "bathroom",
+        "soap",
+        "toilet"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "shower caddy",
+        "shower head",
+        "shower curtain",
+        "bath mat",
+        "bath caddy",
+        "bath pillow",
+        "bathroom",
+        "soap dispenser"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 40,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=shower+caddy",
+      "url_google": "https://trends.google.com/trends/explore?q=shower+caddy&geo=GB"
+    },
+    {
+      "keyword": "baby",
+      "category": "baby",
+      "heat": 41,
+      "score": 58,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "toddler",
+        "child",
+        "baby",
+        "kids"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "toddler",
+        "child",
+        "baby",
+        "kids"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 41,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=toddler",
+      "url_google": "https://trends.google.com/trends/explore?q=toddler&geo=GB"
+    }
+  ],
+  "trend_summary": {
+    "top_categories": [
+      [
+        "lighting",
+        100
+      ],
+      [
+        "pets",
+        100
+      ],
+      [
+        "crafts",
+        100
+      ],
+      [
+        "phone",
+        95
+      ],
+      [
+        "office",
+        87
+      ],
+      [
+        "garden",
+        77
+      ]
+    ],
+    "cross_validated": [
+      "kitchen",
+      "garden",
+      "car",
+      "office",
+      "lighting",
+      "pets",
+      "sports",
+      "crafts",
+      "phone",
+      "beauty",
+      "home decor",
+      "eco",
+      "bathroom",
+      "storage",
+      "seasonal",
+      "cleaning",
+      "bedding",
+      "travel",
+      "baby"
+    ],
+    "demand_keywords": [
+      ") 6 7# prepare the actor input 8run_input = {",
+      "+ run[",
+      ", a-t-il détaillé.",
+      "]) 15for item in client.dataset(run[",
+      "absolute best chic clothing pieces",
+      "accessoires de mode",
+      "accessoires de mode tendance",
+      "accessoires femme faits main en",
+      "accessoires pas cher sur",
+      "accessoires tablette"
+    ],
+    "season": "winter",
+    "sources_scanned": [
+      "tiktok",
+      "dealabs",
+      "temu",
+      "etsy",
+      "youtube",
+      "google_trends",
+      "reddit",
+      "market_intel"
+    ]
+  }
+}
