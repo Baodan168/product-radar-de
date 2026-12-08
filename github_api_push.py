@@ -202,6 +202,7 @@ if __name__ == '__main__':
     for rel, out in (('index.html', 'output/index.html'),
                      ('platform.html', 'output/platform.html'),
                      ('data/disc-all.js', 'output/data/disc-all.js'),
+                    ('data/snapshot-all.js', 'output/data/snapshot-all.js'),
                      ('data/radar-all.js', 'output/data/radar-all.js'),
                      ('data/festivals.js', 'output/data/festivals.js'),
                      ('data/search-index.js', 'output/data/search-index.js'),
