@@ -1,0 +1,1866 @@
+{
+  "scan_date": "2026-12-08",
+  "scan_time": "15:30",
+  "scan_ts": "2026-12-08_1530",
+  "stats": {
+    "total_scanned": 94,
+    "passed": 3,
+    "sources": [
+      "amazon",
+      "amazon_de",
+      "keyword",
+      "tiktok"
+    ]
+  },
+  "products": [
+    {
+      "asin": "B01FSGVN4M",
+      "name": "Amazon Basics Druckerpapier A4,80g/m², 2500 Blatt, 5er-Pack, Weiß",
+      "price": 18.48,
+      "reviews": 46738,
+      "rating": 4.6,
+      "rank": 1,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "46738 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B01FSGVN4M",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71xmc2j184L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HLPZ84DH",
+      "name": "LEGAMI - Gelschreiber mit dekorativem Tier Lovely Friends, rollt nicht, abnehmbares und wiederverwendbares Tier, 0,5 mm ",
+      "price": 5.71,
+      "reviews": 127,
+      "rating": 4.6,
+      "rank": 2,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "127 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HLPZ84DH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61po4BQRSJL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GV69Q3QZ",
+      "name": "Superplaner Farbenfroh - 4 Spalten 2027: bunter Familienkalender 22x45 cm mit 4 Spalten, Schulferien, Feiertagen & Notiz",
+      "price": 1312.0,
+      "reviews": 103,
+      "rating": 4.9,
+      "rank": 3,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "103 Bewertungen, 4.9★",
+      "amazon_url": "https://www.amazon.de/dp/B0GV69Q3QZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71Dq5O16HnL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00H8NUBY2",
+      "name": "Pelikan Tintenlöscher Super Pirat, Strichstärke B (breit), 6 Stück | Tintenkiller zum Löschen und Überschreiben",
+      "price": 5.2,
+      "reviews": 11905,
+      "rating": 4.7,
+      "rank": 4,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "11905 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B00H8NUBY2",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/712mV9U4EfL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GGHH4VC5",
+      "name": "Häfft Familienplaner 2027 mit 5 Spalten - Wandkalender \"Blattgold\" | Mit Stickern, Feiertagen, Ferienterminen & Zusatzin",
+      "price": 9.24,
+      "reviews": 345,
+      "rating": 4.6,
+      "rank": 5,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "345 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0GGHH4VC5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/710LMGPXwAL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CB18K7B4",
+      "name": "YSAGi Schreibtischunterlage, Premium PU Leder Mauspad, Beige, 80x40cm | Rutschfeste Schreibtisch Unterlage, Tischunterla",
+      "price": 12.6,
+      "reviews": 27540,
+      "rating": 4.6,
+      "rank": 6,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "27540 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0CB18K7B4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61Ywx2jYLKL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B000MQHDKM",
+      "name": "STABILO - Buntstift, Wasserfarbe & Wachsmalkreide - woody 3 in 1 | 10er Pack",
+      "price": 10.84,
+      "reviews": 6887,
+      "rating": 4.8,
+      "rank": 7,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "6887 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B000MQHDKM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81Gd613ZDRL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HLPKKRZZ",
+      "name": "Legami - Set mit Löschbaren Gelstiften - Xmas 2026 | Set aus 5 Dream Peaks Mini Erasable Gel-Stiften, limitierte Edition",
+      "price": 1899.0,
+      "reviews": 427,
+      "rating": 4.8,
+      "rank": 8,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "427 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HLPKKRZZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71WnCNlBOQL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B09GS6RMTL",
+      "name": "100x Albyco Laminiertaschen - Format A4, 216x303mm - St. 2x80 (160) μm | Albyco Glänzende Laminierfolien - Für Papierfor",
+      "price": 11.44,
+      "reviews": 8903,
+      "rating": 4.8,
+      "rank": 9,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "8903 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B09GS6RMTL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71QD3Z7UAnL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CJYFR9TQ",
+      "name": "FairToner Kopierpapier 2500 Blatt DIN-A4 80g, Weiß | 5 x 500 Blatt / 5er Pack, Universal Druckerpapier, Für Laserdrucker",
+      "price": 1990.0,
+      "reviews": 2504,
+      "rating": 4.8,
+      "rank": 10,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2504 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0CJYFR9TQ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71lBRz9y1iL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B016KYO2BM",
+      "name": "HP Home und Office, A4, Weiß, 5 Pakete mit 500 Blatt | HP Kopierpapier DIN A4, 500 Blatt, 80 g/m², weiß, Büro und Home O",
+      "price": 20.08,
+      "reviews": 19754,
+      "rating": 4.7,
+      "rank": 11,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "19754 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B016KYO2BM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61xD1VwX8kL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0DSW7R4VN",
+      "name": "WOLFBOX MegaFlow 50 Electric Air Duster, 110000 RPM, Cordless, 3-Gang | Mit Akku, für Computer, Tastatur, Haus, Outdoor,",
+      "price": 3599.0,
+      "reviews": 17662,
+      "rating": 4.6,
+      "rank": 12,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "17662 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0DSW7R4VN",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/713BEhBxXWL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00BI5H0PY",
+      "name": "Schneider Slider Rave XB Kugelschreiber, 5 Stück, Hellblau-Blau | Tinte: Blau, Viscoglide-Technologie für lange Texte oh",
+      "price": 15.22,
+      "reviews": 10006,
+      "rating": 4.8,
+      "rank": 13,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "10006 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B00BI5H0PY",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71PUNwiMB5L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HHN1GJ86",
+      "name": "Demotivierender Tischkalender 2027 | 52 Wochen mit 52 unmotivierendenden Sprüchen als Witzige Geschenkidee für Büro Deko",
+      "price": 12.85,
+      "reviews": 63,
+      "rating": 4.8,
+      "rank": 14,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "63 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HHN1GJ86",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71OH+834WvL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B000OZKBTG",
+      "name": "STABILO - Dreikant-Buntstift - Trio dick kurz | 12er Pack, Mini, kurzer Buntstift",
+      "price": 3.41,
+      "reviews": 7042,
+      "rating": 4.6,
+      "rank": 15,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "7042 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B000OZKBTG",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81wjjljUCkL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H2LR8826",
+      "name": "Legami - Kawaii 2-in-1 Schulmäppchen aus weichem Silikon, Tischstifthalter, Reißverschluss, Buntstifte, Marker",
+      "price": 12.21,
+      "reviews": 206,
+      "rating": 4.7,
+      "rank": 16,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "206 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0H2LR8826",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51OOGECnQqL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0B1ZNYY9B",
+      "name": "Japun - 50er Set Falt-Karten und Briefumschläge, DIN A6 / C6, weiß | Blanko Klapp-Karten aus 230 g/m² Papier zum Beschri",
+      "price": 1499.0,
+      "reviews": 1776,
+      "rating": 4.7,
+      "rank": 17,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1776 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0B1ZNYY9B",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61I57ArxruL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GV64TW98",
+      "name": "Familienplaner Tierzauber 2027: Familienkalender 22x45 cm mit 5 Spalten, liebevollen Tierillustrationen, Schulferien & S",
+      "price": 595.0,
+      "reviews": 147,
+      "rating": 4.6,
+      "rank": 18,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "147 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0GV64TW98",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71s-vktBSXL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0D1XXYNFS",
+      "name": "Dusor Geschenke für Männer Papa Kinder, Magnetic Fidget Pen Männergeschenke | Adventskalender Füllung Kinder, Weihnachts",
+      "price": 14.28,
+      "reviews": 1775,
+      "rating": 4.4,
+      "rank": 19,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1775 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0D1XXYNFS",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71-tEDujGkL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPCZ3RF5",
+      "name": "LEGAMI Löschbarer Gelstift Koala „Sleeping la Vida Loca“ - Erasable Pen",
+      "price": 279.0,
+      "reviews": 26,
+      "rating": 4.6,
+      "rank": 20,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "26 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPCZ3RF5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/41cACuEkj0L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H4M7DJ3X",
+      "name": "LEUCHTTURM1917 Wochenkalender 2027 Medium (A5) mit Notizbuch - Terminplaner Deutsch, Forest Green, Januar-Dezember 2027,",
+      "price": 23.09,
+      "reviews": 177,
+      "rating": 4.7,
+      "rank": 21,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "177 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0H4M7DJ3X",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61uNnVodt2L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07D4T5XVT",
+      "name": "MjAMjAM - Premium Nassfutter für Katzen - saftiges Huhn an leckeren Möhrchen, 6er Pack (6 x 400 g), getreidefrei mit ext",
+      "price": 2579.0,
+      "reviews": 4052,
+      "rating": 4.5,
+      "rank": 1,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4052 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B07D4T5XVT",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/715zaQl9iML._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07CPK4T22",
+      "name": "Biokat's Diamond Care Fresh Katzenstreu mit Babypuder-Duft - Feine Klumpstreu aus Bentonit mit Aktivkohle und Aloe Vera ",
+      "price": 9.66,
+      "reviews": 26941,
+      "rating": 4.5,
+      "rank": 2,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "26941 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B07CPK4T22",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61JZ0-J35cL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B01J57509O",
+      "name": "animonda Carny Adult Katzenfutter nass Kräftige Variation (12 x 400g) | getreidefreies Katzennassfutter ohne Zucker, für",
+      "price": 1749.0,
+      "reviews": 4853,
+      "rating": 4.4,
+      "rank": 3,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4853 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B01J57509O",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81orE2t7nGL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08HP7BH9B",
+      "name": "FELIX So gut wie es aussieht Nassfutter für Katzen Geschmacksvielfalt vom Land Vorteilspack, 44 praktische Portionsbeute",
+      "price": 2940.0,
+      "reviews": 6273,
+      "rating": 4.7,
+      "rank": 4,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "6273 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B08HP7BH9B",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/810nqdlF5kL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CP2G2SZ5",
+      "name": "SHEBA Adult Sauce Collection Mix Katzennassfutter in Sauce Schale 32 x 85g | 100% Qualität, Huhn, Thunfisch, Nahrung für",
+      "price": 1399.0,
+      "reviews": 1993,
+      "rating": 4.7,
+      "rank": 5,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1993 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0CP2G2SZ5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71avbjmhLTL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H2BD3XQX",
+      "name": "animonda Vom Feinsten Katzenfutter in Gelee Mix Land & Wasser (12 x 85 g) | Katzen Nassfutter in Gelee mit Taurin und Vi",
+      "price": 529.0,
+      "reviews": 105,
+      "rating": 4.8,
+      "rank": 6,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "105 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0H2BD3XQX",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/714k2yzTPtL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CTCFWBQC",
+      "name": "by Amazon weißes Ultra-Klumpstreu für Katzen 10L",
+      "price": 6.92,
+      "reviews": 5847,
+      "rating": 4.1,
+      "rank": 7,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "5847 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0CTCFWBQC",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61KZL8zBzHL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07CPDVRD9",
+      "name": "Biokat's Diamond Care Classic Katzenstreu ohne Duft - Feine Klumpstreu aus Bentonit mit Aktivkohle und Aloe Vera - 1 Sac",
+      "price": 9.66,
+      "reviews": 9967,
+      "rating": 4.5,
+      "rank": 8,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "9967 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B07CPDVRD9",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71BTCs+F4GL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B077GPYZYL",
+      "name": "SHEBA Adult Katzennassfutter Geflügel in Sauce 40 x 85g (40er-Pack) | Katzenfutter als vollwertiges Alleinfuttermittel m",
+      "price": 1499.0,
+      "reviews": 3687,
+      "rating": 4.7,
+      "rank": 9,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3687 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B077GPYZYL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71j-SX5ONnL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08LR5YBQJ",
+      "name": "Savlot Hundejacke Winterweste Jacken Hundemantel Hundepullover Haustier Skifahren Kostüm Ärmellose Baumwolle Gepolsterte",
+      "price": 23.96,
+      "reviews": 9222,
+      "rating": 4.5,
+      "rank": 10,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "9222 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B08LR5YBQJ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61xATUYSC7L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08HPMP2QF",
+      "name": "FELIX So gut wie es aussieht Nassfutter für Katzen Gemischte Vielfalt Vorteilspack, 44 praktische Portionsbeutel, zarte ",
+      "price": 1399.0,
+      "reviews": 4632,
+      "rating": 4.7,
+      "rank": 11,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4632 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B08HPMP2QF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81ExbQAi+2L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B001MZV3JO",
+      "name": "animonda GranCarno Adult Rind (6 x 800 g), Hundenassfutter für ausgewachsene Tiere, Nassfutter für Hunde mit 100 % frisc",
+      "price": 1199.0,
+      "reviews": 664,
+      "rating": 4.4,
+      "rank": 12,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "664 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B001MZV3JO",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81B4yIHTKrL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0F7LY2FSZ",
+      "name": "Vitakraft Liquid Snack, Katzen Leckerli, Mega Pack, feine Auswahl (48x 15g) | cremiger Katzensnack, kalorienarm, pur ode",
+      "price": 4025.0,
+      "reviews": 1641,
+      "rating": 4.8,
+      "rank": 13,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1641 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0F7LY2FSZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81Lwj0YlbIL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07D9W47J4",
+      "name": "Bactador Enzymreiniger Spray 750ml - Geruchsentferner & Fleckenentferner | Katzenurin Entferner & gegen Hundeurin, Mikro",
+      "price": 921.0,
+      "reviews": 13646,
+      "rating": 4.4,
+      "rank": 14,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "13646 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B07D9W47J4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/719B7ZbGpNL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08HPMP2QQ",
+      "name": "FELIX So gut wie es aussieht Senior 7+ Nassfutter für Katzen Gemischte Vielfalt Vorteilspack, 120 praktische Portionsbeu",
+      "price": 5280.0,
+      "reviews": 955,
+      "rating": 4.7,
+      "rank": 15,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "955 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B08HPMP2QQ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81ETm+35iuL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00NABTC8M",
+      "name": "Amazon Basics Hundekotbeutel mit Spender und Leinenclip, Unparfümiert, 300er-Pack, Schwarz",
+      "price": 9.03,
+      "reviews": 237539,
+      "rating": 4.8,
+      "rank": 16,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "237539 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B00NABTC8M",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71RhBxKwOWL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0BPD587DQ",
+      "name": "WHISKAS TASTY MIX Nassfutter in Sauce für Katzen 40 x 85g Chef’s Choice",
+      "price": 1395.0,
+      "reviews": 3087,
+      "rating": 4.7,
+      "rank": 17,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3087 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0BPD587DQ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71td-XIckaL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0079F3N12",
+      "name": "GOURMET Gold Feine Pastete, mit Thunfisch, 12 x 85g | Katzenfutter nass",
+      "price": 719.0,
+      "reviews": 935,
+      "rating": 4.7,
+      "rank": 18,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "935 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0079F3N12",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71IDFpBGaML._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B012H5THFO",
+      "name": "animonda Milkies Katzensnack Cups Selection Mixpack (20 Cups à 15 g) | leicht verdauliche Katzenmilch für erwachsene Kat",
+      "price": 599.0,
+      "reviews": 4387,
+      "rating": 4.6,
+      "rank": 19,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4387 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B012H5THFO",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71l3r9h+1jL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0932XH443",
+      "name": "GimCat Nutri Pockets Dental - Knuspriger Katzensnack mit cremiger Füllung und funktionalen Inhaltsstoffen - 1 Beutel (1 ",
+      "price": 119.0,
+      "reviews": 1660,
+      "rating": 4.7,
+      "rank": 20,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1660 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0932XH443",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71nU24AgGfL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00MW8G3YU",
+      "name": "Amazon Basics Welpen Unterlagen, Pipi Matten für Hunde, 5-lagiges Auslaufsicheres Design, 56cm x 56cm, 50 Stück, Blau",
+      "price": 10.53,
+      "reviews": 223728,
+      "rating": 4.6,
+      "rank": 21,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "223728 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B00MW8G3YU",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71hU8UqntLL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B001MZWQJ0",
+      "name": "animonda GranCarno Adult Multifleisch-Cocktail (6 x 800 g), Hundenassfutter für erwachsene Tiere, Nassfutter für Hunde m",
+      "price": 1199.0,
+      "reviews": 1589,
+      "rating": 4.6,
+      "rank": 22,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1589 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B001MZWQJ0",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81KyWcKgzaL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08GD94LQC",
+      "name": "by Amazon Nassfutter für Katzen, Pastete Gemischt, 100g, 32er-Pack",
+      "price": 1080.0,
+      "reviews": 6022,
+      "rating": 4.4,
+      "rank": 23,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "6022 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B08GD94LQC",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71+N4YMGzwL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B09P1WBRJM",
+      "name": "SHEBA Filets Katzennassfutter Huhn 16 x 60g (16er-Pack) | Ergänzendes Katzenfutter aus natürlichen Zutaten, ohne Farb- u",
+      "price": 1584.0,
+      "reviews": 1754,
+      "rating": 4.7,
+      "rank": 24,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1754 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B09P1WBRJM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71MZmlAtKsL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0DFCQ682Y",
+      "name": "Vitakraft Adventskalender 2026, Hundeleckerli, Vorweihnachtszeit (1x 244g) | 24 abwechslungsreiche herzhafte, fleischige",
+      "price": 499.0,
+      "reviews": 1113,
+      "rating": 4.6,
+      "rank": 25,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1113 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0DFCQ682Y",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/91MZ4zj9LgL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B01MFDF226",
+      "name": "Gourmet Perle Erlesene Streifen Katzenfutter nass, Sorten-Mix, 60er Pack (60 x 85g)",
+      "price": 2963.0,
+      "reviews": 7581,
+      "rating": 4.6,
+      "rank": 26,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "7581 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B01MFDF226",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71NcO-iw74L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0BPD4QFMT",
+      "name": "WHISKAS Pure Delight Nassfutter in Gelee 40 x 85g Geflügel Ragout | Katzenfutter mit Geflügel und saftigen Stücken, unte",
+      "price": 1395.0,
+      "reviews": 3140,
+      "rating": 4.6,
+      "rank": 27,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3140 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0BPD4QFMT",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71AIDzBcz-L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSRVP9RY",
+      "name": "Interaktiv Projektionsspielzeug Für Hunde Katzen, Bodenprojektion Spielzeug | USB Betrieben Interaktives Hunde Katzen Pr",
+      "price": 2299.0,
+      "reviews": 1,
+      "rating": 1.0,
+      "rank": 1,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1 Bewertungen, 1.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HSRVP9RY",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71ZXcXK5Z9L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTF5MWCF",
+      "name": "Interaktiv Projektionsspielzeug Für Hunde Katzen, Bodenprojektion Spielzeug | USB Betrieben Mausprojektor Für Katzen, Pl",
+      "price": 2025.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 2,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HTF5MWCF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71TLAEF6p6L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HRZN5PZZ",
+      "name": "Elastischer Hunde Gehörschutz mit Schalldämmung, Verstellbare Ohrenschützer zur Stressreduktion bei Feuerwerk & Donner, ",
+      "price": 1699.0,
+      "reviews": 4,
+      "rating": 5.0,
+      "rank": 3,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "4 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HRZN5PZZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61yl6LRqqGL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HT8X368L",
+      "name": "Springball füR Hunde, Flugball füR Hunde, Magic Bouncing Ball, 2-In-1, Dual-Form Frei Umschaltbar, FüR Innen & AußEn Spi",
+      "price": 999.0,
+      "reviews": 2,
+      "rating": 5.0,
+      "rank": 4,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "2 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HT8X368L",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61xlBs9iLJL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSRFRCXW",
+      "name": "Engelsflügel Drachenflügel Projektionslicht LED für Hunde, Haustierlicht | Hundehalsband Hund Weihnachten Kostüm Feenflü",
+      "price": 1989.0,
+      "reviews": 2,
+      "rating": 2.5,
+      "rank": 5,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "2 Bewertungen, 2.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HSRFRCXW",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71tFumR2FLL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0G588L7SC",
+      "name": "Ziswin Fliegende Untertasse Ball,Leuchten Fliegend Untertasse Ball Spielzeug,Interaktives Hund Espielzeug Frisbee für Hu",
+      "price": 1499.0,
+      "reviews": 1,
+      "rating": 5.0,
+      "rank": 6,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0G588L7SC",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61vGOa17mPL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HT15BNNH",
+      "name": "Interaktives Hundespielzeug Ball, Selbstrollender und Springender Hundeball mit LED-Licht, Smart-Sensor, USB-C Aufladbar",
+      "price": 998.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 7,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HT15BNNH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71Z7i4wsbFL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FQC2RMBL",
+      "name": "Ableckbarer Pfotenbalsam für Hunde & Katzen mit Kokosöl, 100 % Natürliche | Spendet Feuchtigkeit für trockene, rissige P",
+      "price": 14.28,
+      "reviews": 1730,
+      "rating": 4.6,
+      "rank": 8,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1730 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0FQC2RMBL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61W+yeJIddL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSVB2V6N",
+      "name": "Gevvine Interaktives Katzenspielzeug Projektionsspielzeug für Katzen #B | Lichtprojektor für Katzen in Verschiedenen Aus",
+      "price": 3728.0,
+      "reviews": 4,
+      "rating": 5.0,
+      "rank": 9,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "4 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HSVB2V6N",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61KyWLpei5L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSR9PM8T",
+      "name": "LED Hund Flügel Projektorlicht Feen & Drachen Flügel Schattenlicht Geschenk | LED Hundeflügel Projektionslicht, Projekti",
+      "price": 1969.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 10,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HSR9PM8T",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71tFumR2FLL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTHQG2TD",
+      "name": "Interaktiver Pounce Beam Whack A Mouse Boden Projektor Katzen Spielzeug | Lustiges Whack A Mouse Katzen Projektor Spielz",
+      "price": 1949.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 11,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HTHQG2TD",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/710ZQlAwzKL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HT6WVVD5",
+      "name": "Haustiere Frisbee Ball, Magischer Hüpfball, Schwebender Spielball | Transformierbarer Fliegende Untertasse Ball, 2-In-1,",
+      "price": 1299.0,
+      "reviews": 1,
+      "rating": 5.0,
+      "rank": 12,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HT6WVVD5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61xlBs9iLJL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTJPLNKW",
+      "name": "Saucer Ball, Pop Up Hundeball, Magischer Hüpfball mit 6 Lichtern, Transformierbare Pop Up Magischer Springball, Zwei For",
+      "price": 1999.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 13,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HTJPLNKW",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71WAXmYYM9L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HS47XSBK",
+      "name": "Hundespielzeug mit Hüpfball | Wiederaufladbarer interaktiver Hüpfball mit Musik, Aufnahmemodus, abnehmbarem und waschbar",
+      "price": 1496.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 14,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HS47XSBK",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71ge81RR0HL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HQJ3W3N3",
+      "name": "2er Pack Tierhaarentferner Handschuh, Fell Magnet für Hunde und Katzen | Waschbares Elektrostatisches Netzgewebe, Enthaa",
+      "price": 13.44,
+      "reviews": 157,
+      "rating": 4.7,
+      "rank": 15,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "157 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0HQJ3W3N3",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81nz8jxFrgL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GKQ5SCQ8",
+      "name": "Katzennapf Erhöht – 2 Edelstahl Katzennäpfe mit Spritzschutz, Erhöhter Futternapf Katze, geeignet für Wohnungskatzen & k",
+      "price": 934.0,
+      "reviews": 218,
+      "rating": 4.6,
+      "rank": 16,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "218 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0GKQ5SCQ8",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/716+fk+kjCL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0G4MQ64W9",
+      "name": "100x maneo Welpen Unterlagen 60x90cm, Trainingspads für Hunde 5-lagig | Welpen Unterlagen saugfähig, Hundeklo auslaufsic",
+      "price": 2699.0,
+      "reviews": 127,
+      "rating": 4.6,
+      "rank": 17,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "127 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0G4MQ64W9",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71Q49OMNC8L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HKN4RQ52",
+      "name": "Sodbrennen Hund Pulver bei Gras und Kotfressen mit Ulmenrinde Hund | Tierärztlich entwickeltes Pulver als Mittel bei Hun",
+      "price": 2882.0,
+      "reviews": 39,
+      "rating": 4.4,
+      "rank": 18,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "39 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0HKN4RQ52",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71h5Sc2sLdL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSW87VPJ",
+      "name": "Hüpfball Magic Ball 2 Stück Fliegend Untertasse Ball Hund Frisbee | Fliegende Untertassen-Hüpfbälle, Frisbee Hund frei u",
+      "price": 2888.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 19,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HSW87VPJ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/717X-GMtI1L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSCJGJMS",
+      "name": "Interaktives Eichhörnchen-Hundespielzeug – Beweglicher Plüschball für aktive Spielstunden und jede Menge Hundespaß, Aufl",
+      "price": 1399.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 20,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HSCJGJMS",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61bR28ZhjvL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0DQ17T335",
+      "name": "Katzenklo [inkl. Katzenschaufel] – Katzentoilette [offen & freier Einstieg] – Katzenklo aus robustem Kunststoff – Leicht",
+      "price": 1240.0,
+      "reviews": 184,
+      "rating": 4.2,
+      "rank": 21,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "184 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0DQ17T335",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51z+jUY6uoL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTFVKZR2",
+      "name": "Fliegender Springball für Hunde, Leuchten Pop Up Hundespielzeug Ball | 2-in-1 Transformierbare Pop Up Magischer Springba",
+      "price": 1999.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 22,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HTFVKZR2",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71WAXmYYM9L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTBC2YZL",
+      "name": "Interaktives Hundespielzeug, Automatisch hüpfender und beweglicher Plüsch-Eichhörnchen mit Quietschenden Geräuschen, für",
+      "price": 1398.0,
+      "reviews": 1,
+      "rating": 5.0,
+      "rank": 23,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HTBC2YZL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71cBJi2OCIL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSNXJ7WM",
+      "name": "Interaktives Hundespielzeug, Automatisch hüpfender und beweglicher Plüsch-Eichhörnchen mit Quietschenden Geräuschen, für",
+      "price": 1777.0,
+      "reviews": 1,
+      "rating": 5.0,
+      "rank": 24,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HSNXJ7WM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/711MTsmi0TL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HK1BM834",
+      "name": "PET VIOLET Tofu Katzenstreu Natur 10 kg 24 L, Klumpstreu staubarm & spülbar | Pflanzenbasiert & unparfümiert; 4 Vakuumbe",
+      "price": 1995.0,
+      "reviews": 12,
+      "rating": 4.1,
+      "rank": 25,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "12 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0HK1BM834",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81ByYzdAn3L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSTTC1LF",
+      "name": "LED Hund Flügel Projektorlicht, Flügel Dekorative Projektion für Geschenk | LED AngelWings Hundehalsband Katzen Weihnach",
+      "price": 1789.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 26,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HSTTC1LF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71tFumR2FLL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H5QH9CL1",
+      "name": "Vakuumbeutel für Kleidung 10er Set | Vacuum Storage Bags,vakuumbeutel für kleidung reise,Pack of(3x60x80cm/3x50x70cm/4x4",
+      "price": 8.39,
+      "reviews": 23,
+      "rating": 4.2,
+      "rank": 8,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "23 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0H5QH9CL1",
+      "image_url": "https://m.media-amazon.com/images/I/715h9gWqCML._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Vakuumbeutel Kleidung Pack Set Handpumpe",
+      "sources": [
+        "趋势发现",
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HNW8P9DL",
+      "name": "Vakuumbeutel für Kleidung mit Kabelloser Vakuumpumpe, 16 Stück (4X 60x80cm, 4X 40x60cm, 4X 50x60cm,4X 40x50cm), Kleiders",
+      "price": 16.8,
+      "reviews": 7,
+      "rating": 5.0,
+      "rank": 11,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "7 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HNW8P9DL",
+      "image_url": "https://m.media-amazon.com/images/I/710mU9bxjhL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Vakuumbeutel Kleidung Pack Set Handpumpe",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HCNLGWM2",
+      "name": "HOAMZ Vakuumbeutel für Kleidung mit Kabelloser Vakuumpumpe, 9 Stück (3x 40x50cm, 3x 40x60cm, 3x 50x60cm), Kleiderschrank",
+      "price": 15.12,
+      "reviews": 47,
+      "rating": 4.7,
+      "rank": 15,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "47 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0HCNLGWM2",
+      "image_url": "https://m.media-amazon.com/images/I/71XYrnUPKAL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Vakuumbeutel Kleidung Pack Set Handpumpe",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0F24R35C4",
+      "name": "12 Stück Vakuumbeutel für Kleidung und Bettdecken mit Elektrischer und Handpumpe (3 Jumbo/3 Groß/3 Mittel/3 Klein), Vacu",
+      "price": 10.99,
+      "reviews": 91,
+      "rating": 4.2,
+      "rank": 18,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "91 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0F24R35C4",
+      "image_url": "https://m.media-amazon.com/images/I/715a8CBo+mL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Vakuumbeutel Kleidung Pack Set Handpumpe",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H29D1X3S",
+      "name": "Vakuumbeutel für Kleidung mit 60000Pa Elektrischer Pumpe, 18 Stück (6x40x50cm, 6x40x60cm, 6x50x70cm), Extra Dicke Vakuum",
+      "price": 25.22,
+      "reviews": 116,
+      "rating": 4.3,
+      "rank": 20,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "116 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0H29D1X3S",
+      "image_url": "https://m.media-amazon.com/images/I/716U-1H6A+L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Vakuumbeutel Kleidung Pack Set Handpumpe",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HBQJQ24L",
+      "name": "Vakuumbeutel für Kleidung, 15er Set mit Akku-Pumpe für Reise und Koffer | Reise Vakuumbeutel mit -70 kPa Akku-Pumpe, dic",
+      "price": 28.49,
+      "reviews": 169,
+      "rating": 4.3,
+      "rank": 21,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "169 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0HBQJQ24L",
+      "image_url": "https://m.media-amazon.com/images/I/710CrXfjoWL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Vakuumbeutel Kleidung Pack Set Handpumpe",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H8YN8Z3G",
+      "name": "Vakuumbeutel für Kleidung Reise, 15 Stück, Vakuumbeutel mit Pumpe, kabellos und elektrisch, 3 Größen (je 5 S/M/L), wiede",
+      "price": 35.99,
+      "reviews": 73,
+      "rating": 5.0,
+      "rank": 23,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "73 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0H8YN8Z3G",
+      "image_url": "https://m.media-amazon.com/images/I/71wsGu-IspL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Vakuumbeutel Kleidung Pack Set Handpumpe",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FPD9HK97",
+      "name": "15er Set Vakuumbeutel – Vakuumbeutel für Kleidung & Vakuumbeutel für Bettdecken Mit Elektrischer Pumpe",
+      "price": 17.64,
+      "reviews": 46,
+      "rating": 4.3,
+      "rank": 24,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "46 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0FPD9HK97",
+      "image_url": "https://m.media-amazon.com/images/I/81e6PoyYDpL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Vakuumbeutel Kleidung Pack Set Handpumpe",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GQSZYDBW",
+      "name": "Vakuumbeutel für Kleidung mit Luftdichtem Ventil und Handpumpe – 12 Stück 4XL/4L/4M – Wiederverwendbar Vakuumbeutel für ",
+      "price": 12.6,
+      "reviews": 4,
+      "rating": 5.0,
+      "rank": 26,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "4 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0GQSZYDBW",
+      "image_url": "https://m.media-amazon.com/images/I/81pdWTyhZyL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Vakuumbeutel Kleidung Pack Set Handpumpe",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0F941JXYD",
+      "name": "UTOCLEC Vakuumbeutel für Kleidung, 12 Stück Vakuumbeutel für Bettdecken mit Handpumpe (4 * 80x60cm + 4 * 70x50cm + 4 * 6",
+      "price": 9.39,
+      "reviews": 103,
+      "rating": 4.2,
+      "rank": 29,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "103 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0F941JXYD",
+      "image_url": "https://m.media-amazon.com/images/I/71Yh1c7TuoL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Vakuumbeutel Kleidung Pack Set Handpumpe",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H5LKVG9N",
+      "name": "15 Stück Vakuumbeutel für Kleidung mit kabelloser Vakuumpumpe,3 Größen (5x40x50 cm,5x40x60 cm,5x50x60 cm), Vakuumbeutel ",
+      "price": 2.0,
+      "reviews": 43,
+      "rating": 4.5,
+      "rank": 30,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "43 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0H5LKVG9N",
+      "image_url": "https://m.media-amazon.com/images/I/81TcmEOl1dL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Vakuumbeutel Kleidung Pack Set Handpumpe",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GRY8GSR5",
+      "name": "Vakuumbeutel für Kleidung mit kabelloser Vakuumpumpe – 15er-Set wiederverwendbare, reißfeste Kompressionsbeutel in 3 Grö",
+      "price": 13.32,
+      "reviews": 14,
+      "rating": 4.1,
+      "rank": 31,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "14 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0GRY8GSR5",
+      "image_url": "https://m.media-amazon.com/images/I/71G611elvCL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Vakuumbeutel Kleidung Pack Set Handpumpe",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HGB193XQ",
+      "name": "12 Stück Vakuumbeutel für Kleidung mit 2 Vakuumpumpe（Elektrisch + Manuell） | Je 4 Beutel in 40×50, 40×60 und 50×60 cm; e",
+      "price": 19.99,
+      "reviews": 14,
+      "rating": 4.7,
+      "rank": 32,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "14 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0HGB193XQ",
+      "image_url": "https://m.media-amazon.com/images/I/81il6doNHiL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Vakuumbeutel Kleidung Pack Set Handpumpe",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GSFFH9F6",
+      "name": "ADTO Vakuumbeutel für Kleidung mit Kabelloser Vakuumpumpe, 15 Stück | Vacuum Storage Bags (5x 50x40cm,5x 60x40cm,5x 60x5",
+      "price": 1.16,
+      "reviews": 75,
+      "rating": 4.5,
+      "rank": 34,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "75 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0GSFFH9F6",
+      "image_url": "https://m.media-amazon.com/images/I/71WL7hD+ZyL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Vakuumbeutel Kleidung Pack Set Handpumpe",
+      "sources": [
+        "趋势发现",
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GWM5STG6",
+      "name": "varkda Vakuumbeutel für Kleidung mit kabelloser Pumpe, 9 Stück | Wiederverwendbare Vakuumbeutel als Platzsparer für Klei",
+      "price": 11.76,
+      "reviews": 102,
+      "rating": 4.6,
+      "rank": 35,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "102 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0GWM5STG6",
+      "image_url": "https://m.media-amazon.com/images/I/81coBU2jh9L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Vakuumbeutel Kleidung Pack Set Handpumpe",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FZT4XZ1G",
+      "name": "Vakuumbeutel für Kleidung mit Elektrischer Pumpe und Handpumpe,12 Stück (5 klein & 5 Mittelgroß & 2 Groß) Platzsparend V",
+      "price": 16.8,
+      "reviews": 24,
+      "rating": 3.8,
+      "rank": 36,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "24 Bewertungen, 3.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0FZT4XZ1G",
+      "image_url": "https://m.media-amazon.com/images/I/71Dyf2nXTRL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Vakuumbeutel Kleidung Pack Set Handpumpe",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FZT1BVHZ",
+      "name": "Vakuumbeutel für Kleidung mit Kabellose Vakuumpumpe, 12 Stück (4 Groß 60x50cm, 4 Mittel 60x40cm, 4 Kleine 50x40cm), Wied",
+      "price": 1.12,
+      "reviews": 180,
+      "rating": 4.5,
+      "rank": 41,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "180 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0FZT1BVHZ",
+      "image_url": "https://m.media-amazon.com/images/I/71ltDuxKAHL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Vakuumbeutel Kleidung Pack Set Handpumpe",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GZKDSWW7",
+      "name": "RunXinDa 8 Stück Vakuumbeutel 30 x 40 cm mit Handpumpe | Wiederverwendbar, platzsparend & luftdicht, mit Handpumpe, robu",
+      "price": 7.13,
+      "reviews": 8,
+      "rating": 4.3,
+      "rank": 42,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "8 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0GZKDSWW7",
+      "image_url": "https://m.media-amazon.com/images/I/71AtJyUK8VL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Vakuumbeutel Kleidung Pack Set Handpumpe",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CW6JDQB8",
+      "name": "Rejoma® Vakuumbeutel für Kleidung & Bettdecken – 12er Set mit Handpumpe – Platzsparende Aufbewahrungsbeutel/Vakuumtasche",
+      "price": 1.66,
+      "reviews": 126,
+      "rating": 4.2,
+      "rank": 43,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "126 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0CW6JDQB8",
+      "image_url": "https://m.media-amazon.com/images/I/71bz7bphmYL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Vakuumbeutel Kleidung Pack Set Handpumpe",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GVS4D3X6",
+      "name": "Hoikwo 12 Stück Vakuumbeutel für Kleidung mit kabelloser Pumpe | Größe: 3x 40x60cm, 3x 50x70cm, 3x 60x80cm, 3x 80x100cm,",
+      "price": 15.96,
+      "reviews": 27,
+      "rating": 3.9,
+      "rank": 44,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "27 Bewertungen, 3.9★",
+      "amazon_url": "https://www.amazon.de/dp/B0GVS4D3X6",
+      "image_url": "https://m.media-amazon.com/images/I/71WAu-l33NL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Vakuumbeutel Kleidung Pack Set Handpumpe",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ]
+    }
+  ]
+}
