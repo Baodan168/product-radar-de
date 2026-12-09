@@ -1,0 +1,252 @@
+{
+  "scan_date": "2026-12-09",
+  "scan_time": "15:30",
+  "scan_ts": "2026-12-09_1530",
+  "stats": {
+    "total_scanned": 12,
+    "passed": 7,
+    "sources": [
+      "amazon",
+      "amazon_de",
+      "keyword",
+      "tiktok"
+    ]
+  },
+  "products": [
+    {
+      "asin": "B07113WZ15",
+      "name": "Fit-Flip Fitness Handtuch aus Mikrofaser kompakt und schnelltrocknend | mit Magnet und Reißverschluss Tasche, Fitnesshan",
+      "price": 16.41,
+      "reviews": 4421,
+      "rating": 4.5,
+      "rank": 1,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4421 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B07113WZ15",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/714DapP0gFL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B01F2OGJQM",
+      "name": "Fitgriff® Zughilfen (gepolstert) für Krafttraining, Bodybuilding, Fitness - Kreuzheben Gurte - Lifting Straps - für Frau",
+      "price": 8.39,
+      "reviews": 24280,
+      "rating": 4.6,
+      "rank": 2,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "24280 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B01F2OGJQM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81ZDizb0wEL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B078XXP3RH",
+      "name": "Amazon Basics Neopren Hanteln Gewichte, Hantelset, 2er-Set, 1–5kg, Sechseckig, für Krafttraining und Fitnesskurse",
+      "price": 11.76,
+      "reviews": 33252,
+      "rating": 4.8,
+      "rank": 3,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "33252 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B078XXP3RH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81NlaW85aBL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07KH5YC1T",
+      "name": "ATNKE LED Beleuchtete Mütze,Wiederaufladbare USB Laufmütze mit Licht Extrem Heller 4 LED Lampe Winter Warme Stirnlampe f",
+      "price": 9.99,
+      "reviews": 17161,
+      "rating": 4.6,
+      "rank": 4,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "17161 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B07KH5YC1T",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61FVnIjKaHL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B076QDSYCH",
+      "name": "Amazon Basics Kettlebell - Gusseisen Widerstandstraining Gewicht mit Texturiertem Breitem Griff - Lackierte Oberfläche -",
+      "price": 27.05,
+      "reviews": 13398,
+      "rating": 4.7,
+      "rank": 5,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "13398 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B076QDSYCH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71swRJOYtoL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HCBWVKKK",
+      "name": "Handwärmer Elektrisch 2er-Pack, 36 Std. Laufzeit Magnetisch Taschenwärmer | Wiederverwendbar/Reusable Hand Warmer Auflad",
+      "price": 19.31,
+      "reviews": 27,
+      "rating": 4.0,
+      "rank": 6,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "27 Bewertungen, 4.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HCBWVKKK",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71t9fxWFDwL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07P8R34H7",
+      "name": "Fitgriff® Sporttasche & Reisetasche für Damen und Herren - mit Schuhfach & Nassfach - Tasche für Sport, Fitness & Reisen",
+      "price": 23.52,
+      "reviews": 14175,
+      "rating": 4.7,
+      "rank": 7,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "14175 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B07P8R34H7",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/819OqiJlbML._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H3V3ST69",
+      "name": "Gaiatop Handwärmer Elektrisch, 2er-Pack 3 Heizmodi Magnetisch Tragbar Taschenwärmer Wiederverwendbar, Outdoor Camping Ha",
+      "price": 18.48,
+      "reviews": 2333,
+      "rating": 4.6,
+      "rank": 8,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2333 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0H3V3ST69",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51Roc7y8EIL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0B943PD7Y",
+      "name": "Fit-Flip Mikrofaser Handtuch schnelltrocknend für Fitness, Sport & Sauna",
+      "price": 12.85,
+      "reviews": 32495,
+      "rating": 4.6,
+      "rank": 9,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "32495 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0B943PD7Y",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71PBYgXx6bL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08Z8C9D42",
+      "name": "Sigg - Edelstahl Trinkflasche - Shield ONE - Einwandig & federleicht - Für kohlensäurehaltige Getränke geeignet - Auslau",
+      "price": 16.55,
+      "reviews": 4002,
+      "rating": 4.0,
+      "rank": 10,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4002 Bewertungen, 4.0★",
+      "amazon_url": "https://www.amazon.de/dp/B08Z8C9D42",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61i58vgeXvL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FS785WWX",
+      "name": "FISCHER Fahrrad Beleuchtung-Set Square, 90 Lumen, 40/20 Lux, Front- und Rückleuchte, Fahrradlicht mit USB-Ladefunktion, ",
+      "price": 12.6,
+      "reviews": 493,
+      "rating": 4.4,
+      "rank": 11,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "493 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0FS785WWX",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/715rckiOpQL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07BJG2XKZ",
+      "name": "Sparrow Trinkflasche 500ml/750ml/1L - Tritan Wasserflasche 1-Klick | Sportflasche, Auslaufsicher, Leicht, Spülmaschinenf",
+      "price": 10.92,
+      "reviews": 43615,
+      "rating": 4.5,
+      "rank": 12,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "43615 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B07BJG2XKZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/712KRHYehiL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    }
+  ]
+}
