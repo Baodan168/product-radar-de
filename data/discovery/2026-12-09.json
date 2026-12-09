@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09 08:17:35",
+  "scan_date": "2026-12-09",
+  "scan_time": "2026-12-09 08:17:35",
+  "summary": "2026-12-09 DE选品发现：共验证4个候选，产出3个可执行机会（1个strong_buy、1个buy、1个watch）+1个pass（趋势极强但硬约束卡死）。品类覆盖4个不同主品类：冬季户外安全（Schuhspikes Eis）、文具办公（Taschenkalender 2027）、健身（Lifting Straps）、汽配（Luftentfeuchter Auto，仅记录）。新品3个：Schuhspikes Eis、Lifting Straps、Luftentfeuchter Auto（监测）；复扫1个：Taschenkalender 2027（11-12曾推，已出14天去重窗口，本轮trend_digest显示Office类目2027日历连续3天在榜、信号强化，属复扫确认）。14天去重说明：Eiskratzer被12-02记录拦截已弃用；Christbaumschmuck虽已出窗口但本轮未重复推荐。补搜说明：健身方向首轮用「Zughilfen Lifting Straps」验证为NO_DATA，按纪律换宽词「Lifting Straps」后PASS（月搜11520），保留为watch；汽配方向数据验证后因300g超重红线+Pingi品牌垄断转pass，其余3条已满足≥3个主品类覆盖，无需再补搜。全部候选已过keyword_validate.py验证，数据落盘data/keyword_validate/2026-12-09_validation.json。",
+  "trend_forecast": "① 新年健身决心季（窗口开始01/05）。驱动事件：德国1月新年健身计划启动，12月底至1月家庭训练与健身房小件需求集中爆发，ABA数据显示Lifting Straps月搜11520、购买率2.74%且排名环比稳定，季节性上行确定性高。品类方向：健身拉力带、弹力带、筋膜球、拉伸辅助等轻小训练配件，客单€7.99-13.99。最晚空运下单死线：死线12/15（按窗口开始日01/05倒推3周，空运时效10-15天，到货即可接1月上旬销售高峰）。② 冬季冰雪安全持续窗口（窗口开始01/10）。驱动事件：德国1-2月结冰期加深，雨雪后人行道与路面结冰，防滑安全类刚需延续至2月底；trend_digest显示Schuhspikes类连续3天在streak榜单，ALPIDEX单品3263评4.4星验证需求。品类方向：防滑冰爪鞋套、非液体类车用除冰工具、冬季出行安全小件。最晚空运下单死线：死线12/20（窗口开始01/10倒推3周，1月上旬到货，正好覆盖1月最冷时段）。③ 车内除湿与冬末保暖收尾（窗口开始01/20）。驱动事件：1-2月车内温差大、车窗结露高发，ABA口径Luftentfeuchter Auto月搜88709、购买率6.58%为本轮最高，需求延伸至2月底。品类方向：≤200g便携款车载除湿盒、车内防滑收纳小件；仅监测不重仓，因主流300g款超重量红线且Pingi品牌垄断，若1688出现合规便携款再切入。最晚空运下单死线：死线01/09（窗口开始01/20倒推3周）。④ Karneval狂欢节预热（窗口开始02/01）。驱动事件：德国Karneval季2月中旬进入高潮，2月初派对用品、装饰道具采购提前启动，TikTok德国区独有标签与#party类内容带动备货节奏。品类方向：狂欢节派对装饰、面具配件、派对纸制品等轻小件；注意12-02/12-04已推过羽毛围巾、半脸面具、派对链，本轮仅提示方向不重复铺货，采购聚焦未覆盖的派对场景。最晚空运下单死线：死线01/11（窗口开始02/01倒推3周）。备注：圣诞主窗口（12/25）采购死线11/24已过线，本轮不作为备货窗口，避免误导采购；上述四个窗口死线均在12/09之后，可正常安排空运，统一按10-15天时效倒排。",
+  "insights": [
+    {
+      "keyword": "Schuhspikes Eis",
+      "keyword_cn": "防滑冰爪鞋套",
+      "amazon_keyword": "Schuhspikes Eis für Schuhe Winter Anti Rutsch",
+      "search_1688": "防滑冰爪 鞋套 硅胶 批发",
+      "demand_signals": [
+        "Amazon.de竞品数据：ALPIDEX 3263评4.4星€14.99、EWENYS 579评€10.99、DITU 148评€9.99，价格带€9.99-14.99完全覆盖目标区间（来源：Amazon.de搜索结果 2026-12-09）",
+        "ABA验证：月搜索2407、购买率2.98%、排名环比+0.8%、均价€13.59（来源：keyword_validate.py DE站ABA 2026-12-09）",
+        "榜单趋势：Schuhspikes类连续3天在streak_top（ALPIDEX B07G46FRVR），且新上榜5款同类（来源：trend_digest.json 2026-12-09）",
+        "供应链：1688/义乌购8齿冰爪¥7-16/双，单双净重120-137g，包装OPP袋远小于尺寸上限（来源：1688/chinagoods 2026-12-09）"
+      ],
+      "trend_score": 85,
+      "trend_direction": "rising",
+      "reason": "德国1-2月结冰期安全刚需，复购与送礼双场景；Top3点击集中度仅24%说明无垄断品牌、白牌可切入；单双~130g轻小件完全符合重量与包装限制，非电子无电池合规。",
+      "action": "落店110；定价€10.99-12.99；1688采购词「防滑冰爪 鞋套 硅胶 批发」，选8-10齿+备用钉+收纳袋款、多尺码（S-XL）全铺；节奏：死线12/20前空运下单，1月上旬到货上架抢1月冰雪高峰。",
+      "competition": "头部ALPIDEX 3263评4.4星、EWENYS 579评、DITU 148评；品牌集中度中低（Top3点击集中度24%），多为跨境白牌直发，无专利/品牌壁垒，但需避开ALPIDEX外观专利风险，主图做差异化。",
+      "signal_scores": {
+        "trend": 85,
+        "gap": 75,
+        "profit": 85,
+        "final": 82
+      },
+      "recommendation": "strong_buy"
+    },
+    {
+      "keyword": "Taschenkalender 2027",
+      "keyword_cn": "2027口袋手账本",
+      "amazon_keyword": "Taschenkalender 2027 A6 Wochenplaner Terminkalender",
+      "search_1688": "手账本 定制 2027 批发 A6",
+      "demand_signals": [
+        "ABA验证：月搜索45820为本轮最高、均价€8.95、Top3点击集中度20%、购买率0.80%（来源：keyword_validate.py 2026-12-09）",
+        "榜单趋势：Office类目2027日历密集上榜——Häfft Familienplaner 2027、Abreißkalender 2027、Tischkalender 2027等连续3天在streak_top（来源：trend_digest.json 2026-12-09）",
+        "Amazon.de供给信号：LAMY、Legami、Tesa等大牌2027日历/文具新品集中上市，供给端同步确认需求（来源：Amazon.de搜索结果 2026-12-09）",
+        "TikTok DE年末规划内容热度：#adventskalender 92.7M浏览、#spotifywrapped 134.4M，年末规划与换新情绪带动日历类购买（来源：TokConnect德国周榜 2026-12-06）"
+      ],
+      "trend_score": 78,
+      "trend_direction": "rising",
+      "reason": "年度换新刚需品类，12月中-1月是2027日历销售主窗口；Top3点击集中度仅20%竞争最分散；A6尺寸约150g、远小于30×21×6cm包装上限，轻小件适配，利润率高（1688约¥3-4，毛利率40%+）。",
+      "action": "落店130；定价€7.99-8.99对齐ABA均价€8.95；1688采购词「手账本 定制 2027 批发 A6」，选周计划+软皮款、支持定制封面；节奏：死线12/15前空运下单，12月底到货，1月新年季主推。（11-12曾推同类，已出14天窗口，本轮为复扫确认）",
+      "competition": "竞争分散：Top3点击集中度仅20%，头部Häfft、Demotivierender等均为小众品牌；LAMY/Legami大牌单价€15+不直接冲突，€6.99-13.99平价白牌空间明确。",
+      "signal_scores": {
+        "trend": 78,
+        "gap": 70,
+        "profit": 80,
+        "final": 76
+      },
+      "recommendation": "buy"
+    },
+    {
+      "keyword": "Lifting Straps",
+      "keyword_cn": "健身拉力带（举重辅助带）",
+      "amazon_keyword": "Lifting Straps Fitness Zughilfen Krafttraining Handgelenk",
+      "search_1688": "健身拉力带 举重 批发 棉质",
+      "demand_signals": [
+        "ABA验证：月搜索11520、购买率2.74%、均价€13.56、排名环比+0.0%（来源：keyword_validate.py 2026-12-09，由Zughilfen窄词NO_DATA换宽词后通过）",
+        "Amazon.de：Fitgriff 24172评4.6星€9.99、Gymreapers 25754评4.7星€8.49、C.P.Sports 353评€3.99，需求巨大且价格带覆盖目标区间（来源：Amazon.de搜索结果 2026-12-09）",
+        "榜单趋势：Fitgriff Zughilfen B01F2OGJQM连续3天在streak_top（来源：trend_digest.json 2026-12-09）",
+        "季节驱动：1月新年健身决心季，德国健身小件1月搜索与购买季节性上行（来源：ABA排名数据+季节日历）"
+      ],
+      "trend_score": 70,
+      "trend_direction": "stable_rising",
+      "reason": "1月健身决心窗口确定性强、购买率健康、轻小件高毛利；但头部Fitgriff+Gymreapers合计近5万评、Top3点击集中度47%品牌集中度高，白牌需靠差异化（加宽衬垫、多色、女款S码、加长款）与价格切入，故列watch而非直接强推。",
+      "action": "落店3002稳定店试水；定价€8.99-9.99；1688采购词「健身拉力带 举重 批发 棉质」，选棉+尼龙衬垫、60cm长款、左右手对称款；节奏：死线12/15前空运下单，1月上旬到货，1月健身季上架，观察2周转化再决定补货。",
+      "competition": "品牌集中度高：Fitgriff 24172评4.6星、Gymreapers 25754评4.7星双寡头，Top3点击集中度47%；另有C.P.Sports等平价款€3.99压底，白牌夹在中间需差异化定位。",
+      "signal_scores": {
+        "trend": 70,
+        "gap": 45,
+        "profit": 80,
+        "final": 62
+      },
+      "recommendation": "watch"
+    },
+    {
+      "keyword": "Luftentfeuchter Auto",
+      "keyword_cn": "汽车除湿盒",
+      "amazon_keyword": "Luftentfeuchter Auto Beutel wiederverwendbar silica",
+      "search_1688": "汽车除湿盒 硅胶 批发 可再生",
+      "demand_signals": [
+        "ABA验证：月搜索88709为全候选最高、购买率6.58%最高、排名环比+0.9%、均价€18.99（来源：keyword_validate.py 2026-12-09）",
+        "Amazon.de：Pingi 34643评4.3星、6K+月购、Amazon's Choice，需求极强（来源：Amazon.de商品页 2026-12-09）",
+        "跨平台交叉验证：Kaufland在售€20.96-24.33、idealo比价€9.57起多商家——非Amazon独有流量，为真实需求（来源：bestekauf.de/idealo.de 2026-12-09）",
+        "榜单趋势：Pingi B01N7RVVEE连续3天在streak_top（来源：trend_digest.json 2026-12-09）"
+      ],
+      "trend_score": 92,
+      "trend_direction": "rising",
+      "reason": "冬季车窗结露刚需，德国雨雪冬需求窗口至2月底，跨平台验证真实；但硬约束卡死：主流300g款超200g重量红线、包装15×15×15cm超尺寸上限，且Pingi品牌垄断（34.6K评+Amazon自营+42%点击集中度），铺货无差异化空间，仅记录趋势不推荐。",
+      "action": "本轮不落店；仅监测：若1688出现≤200g便携款（如100g装）且无Pingi外观专利风险，可于死线01/09前空运试单落店3002，定价€6.99-8.99，小批量20件测品。",
+      "competition": "Pingi品牌垄断：34643评4.3星、Amazon's Choice、Top3点击集中度42%，多分销商跟卖，新入白牌几乎无自然流量空间。",
+      "signal_scores": {
+        "trend": 92,
+        "gap": 30,
+        "profit": 55,
+        "final": 45
+      },
+      "recommendation": "pass"
+    }
+  ]
+}
