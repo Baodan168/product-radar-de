@@ -1,0 +1,378 @@
+{
+  "scan_date": "2026-12-09",
+  "scan_time": "09:01",
+  "scan_ts": "2026-12-09_0901",
+  "stats": {
+    "total_scanned": 19,
+    "passed": 0,
+    "sources": [
+      "amazon",
+      "amazon_de",
+      "keyword",
+      "tiktok"
+    ]
+  },
+  "products": [
+    {
+      "asin": "B0HSNX8WKT",
+      "name": "12 Stück Popcorn Pens, Magische Puffy Paint Stifte,3D Relief Kunststift DIY Bastelstifte für Papier, Stoff, Glas & Kunst",
+      "price": 1268.0,
+      "reviews": 2,
+      "rating": 5.0,
+      "rank": 1,
+      "category": "Kitchen",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "2 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HSNX8WKT",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61KUy11PKdL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GJV2VWJW",
+      "name": "3 x Alu Cuttermesser Profi Set 18mm (Metall Gehäuse) - inkl. 13x SK5 Carbonstahl Klingen extra scharf - Cuttermesser Set",
+      "price": 1199.0,
+      "reviews": 1137,
+      "rating": 4.8,
+      "rank": 2,
+      "category": "Kitchen",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1137 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0GJV2VWJW",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81cSrO-5OqL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HLPZ84DH",
+      "name": "LEGAMI - Gelschreiber mit dekorativem Tier Lovely Friends, rollt nicht, abnehmbares und wiederverwendbares Tier, 0,5 mm ",
+      "price": 11.21,
+      "reviews": 128,
+      "rating": 4.7,
+      "rank": 1,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "128 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0HLPZ84DH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61po4BQRSJL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HHN1GJ86",
+      "name": "Demotivierender Tischkalender 2027 | 52 Wochen mit 52 unmotivierendenden Sprüchen als Witzige Geschenkidee für Büro Deko",
+      "price": 12.85,
+      "reviews": 68,
+      "rating": 4.8,
+      "rank": 2,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "68 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HHN1GJ86",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71OH+834WvL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HLPKKRZZ",
+      "name": "Legami - Set mit Löschbaren Gelstiften - Xmas 2026 | Set aus 5 Dream Peaks Mini Erasable Gel-Stiften, limitierte Edition",
+      "price": 2099.0,
+      "reviews": 428,
+      "rating": 4.8,
+      "rank": 3,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "428 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HLPKKRZZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71WnCNlBOQL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPCZ3RF5",
+      "name": "LEGAMI Löschbarer Gelstift Koala „Sleeping la Vida Loca“ - Erasable Pen",
+      "price": 279.0,
+      "reviews": 28,
+      "rating": 4.6,
+      "rank": 4,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "28 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPCZ3RF5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/41cACuEkj0L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HLPNVTKN",
+      "name": "Legami – Kawaii 2-in-1 Eisbärenbeutel, Silikon | Kawaii Dual-Use-Tasche, Stifthalter, Eisbär, Weihnachts-2026 Limited Ed",
+      "price": 10.88,
+      "reviews": 97,
+      "rating": 4.7,
+      "rank": 5,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "97 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0HLPNVTKN",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/614+Rxm3giL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "3440184404",
+      "name": "Kosmos Himmelsjahr 2027: Sonne, Mond und Sterne im Jahreslauf – Astronomie-Jahrbuch mit digitalem Astrokalender, Planete",
+      "price": 2200.0,
+      "reviews": 33,
+      "rating": 5.0,
+      "rank": 6,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "33 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/3440184404",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71iMNU7Hz2L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HRQRDB2W",
+      "name": "CraftWerk Familienkalender 2027 - Wandkalender mit 3 Spalten Kalender mit Feiertagen und Schulferien für 2 bis 3 Persone",
+      "price": 4.19,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 7,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HRQRDB2W",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81L6imz6PYL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H8YRQ9WB",
+      "name": "G2PLUS 100 Stück Braun Weiß Weihnachten Geschenkanhänger mit Schnur,5x10cm | 2 Verschiedene Formen, Groß Kraftpapier Wei",
+      "price": 4.78,
+      "reviews": 1578,
+      "rating": 4.6,
+      "rank": 8,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1578 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0H8YRQ9WB",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61UKvU3VoNL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HR9PC8H4",
+      "name": "Set mit fünf löschbaren Mini-Weihnachtsstiften – Dream Peaks Limited Edition",
+      "price": 1999.0,
+      "reviews": 4,
+      "rating": 4.4,
+      "rank": 9,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "4 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0HR9PC8H4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61Kwp675mDL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HK8C58H3",
+      "name": "EBERHARD FABER - Radierbare Gelschreiber Animal Erase It Winter Edition | 3 radierbare Gelschreiber mit blauer Tinte, 0,",
+      "price": 6.78,
+      "reviews": 2,
+      "rating": 5.0,
+      "rank": 10,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "2 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HK8C58H3",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/719DDvdDnCL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HRQY5XLL",
+      "name": "CraftWerk Wandkalender 2027 XXL, Gefalzt - Großer Jahresplaner als Urlaubsplaner - Ideal als Wandplaner für Büro oder Zu",
+      "price": 4.19,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 11,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HRQY5XLL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81vgdQ7au2L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FSDC953S",
+      "name": "Kander Kugelschreiber hochwertig, 12 Stück Kugelschreiber mit Touchpen | 2-in-1 Ergonomische Druckkugelschreiber 1.0mm S",
+      "price": 8.39,
+      "reviews": 190,
+      "rating": 4.6,
+      "rank": 12,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "190 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0FSDC953S",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71rpzJfskJL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0G5P9D6J5",
+      "name": "Gaoyong 100 Stück Papiertüten Klein 15x8x21cm Braune Geschenktüten Papier | Papiertüten Mit Henkel Paper Bags zum Tasche",
+      "price": 16.63,
+      "reviews": 3133,
+      "rating": 4.6,
+      "rank": 13,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "3133 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0G5P9D6J5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61627Kk-nnL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H9SJFNPT",
+      "name": "Geschenkpapier Schneider 2er Set – Paper Cutter mit 4 Klingen (2x2) | Ergonomischer Geschenkpapierschneider für Rollen u",
+      "price": 8.39,
+      "reviews": 3,
+      "rating": 5.0,
+      "rank": 14,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "3 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0H9SJFNPT",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71CzisSwOSL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H2Y4XGHJ",
+      "name": "Burymento Rotes Weihnachtsgeschenkpapier mit Lebkuchenmotiv für Weihnachten | 43 cm x 10 m, Metallic-Weihnachtsgeschenkp",
+      "price": 11.76,
+      "reviews": 42,
+      "rating": 4.7,
+      "rank": 15,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "42 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0H2Y4XGHJ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81x3baSYDJL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HB8YK23S",
+      "name": "12 Stück Geschenktüten Weihnachten groß, Kraftpapier Weihnachtstüten | 32 x 26 x 12cm Papiertüten Weihnachten Groß, 12 M",
+      "price": 10.92,
+      "reviews": 15,
+      "rating": 4.6,
+      "rank": 16,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "15 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HB8YK23S",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81476BCIQFL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GR8RTVPV",
+      "name": "Kraftpapier Rolle Set 25m x 43cm – 80g/m² Packpapier Braun mit 10m Juteschnur & 25 Stern Geschenkanhänger, Geschenkpapie",
+      "price": 14.28,
+      "reviews": 18,
+      "rating": 4.4,
+      "rank": 17,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "18 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0GR8RTVPV",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81pUJaezK+L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    }
+  ]
+}
