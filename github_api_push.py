@@ -195,21 +195,8 @@ if __name__ == '__main__':
         if os.path.exists(fp):
             files.append((f, fp))
 
-    # 2026-11-25 DE Pages 降级为 Deploy from branch：GitHub Actions 的 artifact
-    # 服务对本仓库故障（上传成功但 run 内列表恒为 0，deploy-pages 连挂 7 次，
-    # 见 actions/deploy-pages#418）。生成产物改为本机推入仓库树，由 Pages 的
-    # legacy 构建直接上线。GitHub 修复后切回 workflow 模式，可删除本段。
-    for rel, out in (('index.html', 'output/index.html'),
-                     ('platform.html', 'output/platform.html'),
-                     ('data/disc-all.js', 'output/data/disc-all.js'),
-                    ('data/snapshot-all.js', 'output/data/snapshot-all.js'),
-                     ('data/radar-all.js', 'output/data/radar-all.js'),
-                     ('data/festivals.js', 'output/data/festivals.js'),
-                     ('data/search-index.js', 'output/data/search-index.js'),
-                     ('data/festival-tab.html', 'output/data/festival-tab.html')):
-        fp = os.path.join(base, out)
-        if os.path.exists(fp):
-            files.append((rel, fp))
+    # （2026-12-10 回切完成：DE Pages 已切回 workflow 模式，legacy 降级段删除，
+    #  生成产物由 pages.yml 在 CI 现场生成。回切步骤与验证见 HANDOFF.md。）
 
     # （2026-08-29 移除 output/shared/oa-theme.css 漏推 hack：
     #   那是 legacy Pages 服务仓库根目录时代的产物；workflow 部署下
