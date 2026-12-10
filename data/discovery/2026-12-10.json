@@ -26,14 +26,14 @@
         "trend": 85,
         "gap": 75,
         "profit": 80,
-        "final": 82
-      },
-      "recommendation": "strong_buy"
+        "final": 82,
+        "recommendation": "strong_buy"
+      }
     },
     {
       "keyword": "Pfeifenreiniger",
       "keyword_cn": "手工毛根（扭扭棒/pipe cleaner）",
-      "amazon_keyword": "Pfeifenreiniger Bastelset 100 Stück",
+      "amazon_keyword": "Pfeifenreiniger 100 Stück Bastel Set",
       "search_1688": "毛根 扭扭棒 100支 手工DIY材料",
       "demand_signals": [
         "【类目库】Crafts类目 pfeifenreiniger 近3月搜索量57,363，mom 0.21，手工大类近3月总搜索1,103,519，基础盘稳固",
@@ -50,9 +50,9 @@
         "trend": 72,
         "gap": 65,
         "profit": 85,
-        "final": 76
-      },
-      "recommendation": "buy"
+        "final": 76,
+        "recommendation": "buy"
+      }
     },
     {
       "keyword": "Fitness Handtuch",
@@ -74,9 +74,9 @@
         "trend": 78,
         "gap": 60,
         "profit": 82,
-        "final": 75
-      },
-      "recommendation": "buy"
+        "final": 75,
+        "recommendation": "buy"
+      }
     },
     {
       "keyword": "Weihnachtsmütze",
@@ -98,9 +98,9 @@
         "trend": 88,
         "gap": 55,
         "profit": 78,
-        "final": 74
-      },
-      "recommendation": "buy"
+        "final": 74,
+        "recommendation": "buy"
+      }
     }
   ]
 }
