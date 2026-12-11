@@ -1,236 +1,614 @@
 {
- "date": "2026-12-08",
- "prev_date": "2026-12-07",
+ "date": "2026-12-11",
+ "prev_date": "2026-12-10",
  "new_entries": {
   "Kitchen": [
    {
-    "asin": "B0DJ35TYB9",
-    "title": "Severin Raclette-Grill, mit großer Grillplatte, für bis zu 8 Personen | Keramik- & Antihaftbeschichtung, 8 Raclette Pfännchen"
+    "asin": "B01BYTG0OA",
+    "title": "Jacobson Jersey Spannbettlaken Spannbetttuch Baumwolle Bettlaken (90x200-100x200 cm, Anthrazit)"
    },
    {
-    "asin": "B0BW8SR17S",
-    "title": "Emsa N20202 Travel Mug Classic Isolierbecher 0,36 Liter | neuer Komfort-Schraubverschluss | Edelstahl | 4h heiß und 8h kalt |"
+    "asin": "B0CX3ZJ5SZ",
+    "title": "Giftgarden Schwarz Bilderrahmen 50x70 cm - Aluminium Rahmen | für Fotos, Zertifikate und Poster - Großer Fotorahmen für Wohnz"
    },
    {
-    "asin": "B09886CTWD",
-    "title": "Buymax Spannbettlaken 140x200 cm Baumwolle Jersey Anthrazit-Grau | Jersey 140 g/m² · für Matratzen bis 25 cm Höhe · Rundumgum"
-   },
-   {
-    "asin": "B0G338TJ9F",
-    "title": "BEDSURE Kuscheldecke Flauschig Bubble Decke - Beige, 150x200 cm | Sofadecke, Dicke Fleecedecke, Tagesdecke für Zimmer Deko, W"
+    "asin": "B00560SG00",
+    "title": "RAYHER HOBBY Rayher 3699000 Raysin 200 Gießpulver 1kg, Gießmasse weiß, Reliefgießpulver, lufthärtend und geruchslos, 1 Kg"
    }
   ],
   "Sports": [
    {
-    "asin": "B09G6M8JLK",
-    "title": "Blukar LED Stirnlampe Aufladbar, Stufenlos Dimmbar Kopflampe mit Rotlicht | Superhell, 2000L, 8 Lichtmodi, Sensor, Leichtgewi"
+    "asin": "B0BLVT2Y9N",
+    "title": "Blukar LED Stirnlampe Wiederaufladbar, 2000L Kopflampe mit Rotlicht,2 Stück | Stufenlos Dimmbar, 8 Lichtmodi, Sensor, Leichtg"
    },
    {
-    "asin": "B0F9WGTY75",
-    "title": "THE HEAT COMPANY Handwärmer - 12 Stunden warme Hände - EXTRA WARM | 100% natürlich, sofort einsatzbereit, Taschenwärmer, luft"
+    "asin": "B0B9436MVY",
+    "title": "Fit-Flip Mikrofaser Handtuch schnelltrocknend für Fitness, Sport & Sauna"
    },
    {
-    "asin": "B07P8R34H7",
-    "title": "Fitgriff® Sporttasche & Reisetasche für Damen und Herren - mit Schuhfach & Nassfach - Tasche für Sport, Fitness & Reisen - Tr"
+    "asin": "B07QSJ2HZ9",
+    "title": "KHW | Lenkschlitten Snow Fox | 95 cm | inkl. Zugseil | ausgefeiltes Lenksystem | kälte- und lichtbeständiger Kunststoff | Mad"
    },
    {
-    "asin": "B07FF436N5",
-    "title": "Log Barn Natürliche Anzündwolle - 200 Stück, Öko Anzünder Holzwolle für Holzöfen, Pizzaöfen, offene Feuer, Kaminanzünder und"
-   },
-   {
-    "asin": "B0FNQRKPCZ",
-    "title": "Elektrischer Handwärmer 2er Set 8000mAh USB-C Wiederaufladbar"
-   },
-   {
-    "asin": "B005PUU5B4",
-    "title": "THERMOPAD Handwärmer - 5, 10 oder 30 Paar Wärmepads für 12 Stunden Wärme | Luftaktiviert - Sofort einsatzbereite Taschenwärme"
+    "asin": "B0FPGS4TZL",
+    "title": "Stanley 1913 Quencher H2.0 FlowState Trinkbecher 0.89L - Azure | Kühlt 9 Std. - 40 Std. eisgekühlt - Mit Strohhalm, Griff und"
    },
    {
     "asin": "B0GHSNQKXX",
     "title": "Fitbit Google Air - Screenless Activity Tracker with Fitness, Heart Rate, and Sleep Tracking - Personalized AI-Powered Coachi"
+   },
+   {
+    "asin": "B0H5HLSNLH",
+    "title": "Handwärmer Elektrisch 2er-Set, Taschenwärmer Wiederverwendbar | 1s Schnellheizung, 3 Stufen, 11h Wärme, 4000mAh Ultradünn Han"
+   },
+   {
+    "asin": "B07BJG2XKZ",
+    "title": "Super Sparrow Trinkflasche 500ml/750ml/1L - Tritan Wasserflasche 1-Klick | Sportflasche, Auslaufsicher, Leicht, Spülmaschinen"
+   }
+  ],
+  "Pets": [
+   {
+    "asin": "B08HPMP2QQ",
+    "title": "FELIX So gut wie es aussieht Senior 7+ Nassfutter für Katzen Gemischte Vielfalt Vorteilspack, 120 praktische Portionsbeutel,"
+   },
+   {
+    "asin": "B0932VSDPY",
+    "title": "GimCat Nutri Pockets Country Mix - Knuspriger Katzensnack mit cremiger Füllung und funktionalen Inhaltsstoffen - 1 Beutel (1"
+   },
+   {
+    "asin": "B01EQZB85U",
+    "title": "bosch HPC Adult Hundefutter trocken mit Lamm & Reis, 15 kg | Weizenfrei, für sensible Hunde, Made in Germany, Muschelextrakt,"
+   },
+   {
+    "asin": "B0BZ117CZZ",
+    "title": "animonda Carny Kitten Nassfutter Variation für Katzenkinder (12 x 200 g) | Kitten Nassfutter für wachsende Kätzchen, Katzenfu"
+   }
+  ],
+  "Automotive": [
+   {
+    "asin": "B001052S4A",
+    "title": "SONAX ScheibenEnteiser (500 ml) | sekundenschnelles enteisen von Scheiben ohne kratzen und eine rundum klare Sicht im Winter"
+   },
+   {
+    "asin": "B00S9NX2PK",
+    "title": "ROBBYROB Enteiserspray 500 ml Klarblick – Scheibenenteiser fürs Auto | Löst Eis & Reif schnell ohne Kratzen – für Windschutzs"
+   },
+   {
+    "asin": "B002WC7N54",
+    "title": "NIGRIN 6190 Eiskratzer Auto mit Schneebesen, ergonomischer rutschfester Softgriff, aus hochstabilem ABS, Made in Canada, Schw"
+   },
+   {
+    "asin": "B0CPTBNMHM",
+    "title": "Erste Hilfe Set Auto Norm 2027 DIN 13164:2022 Verbandstasche StVZO konform | Verbandskasten Auto europaweit nutzbar, Nach neu"
+   },
+   {
+    "asin": "B0D83Z321C",
+    "title": "OSRAM ORIGINAL LINE 12V, W5W, signal lamp, Glass Wedge Base, Double Blister (2 lamps)"
    }
   ]
  },
  "streak_top": [
   {
-   "asin": "B01BYTG0PE",
-   "title": "Jacobson Jersey Spannbettlaken Spannbetttuch Baumwolle Bettlaken (140x200-160x200 cm, Anthrazit)",
-   "cat": "Kitchen",
-   "streak": 2
-  },
-  {
    "asin": "B008YETL18",
    "title": "De'Longhi Decalk - Entkalker für Kaffeemaschinen 5 Entkalkungsdosen | Echt De'Longhi Entkalker, Pflegezubehör für Kaffeemasch",
    "cat": "Kitchen",
-   "streak": 2
-  },
-  {
-   "asin": "B07M8J529S",
-   "title": "Philips Fusselrasierer, Schwarz, 2 Höheneinstellungen | 8800 U/min, 3 Maschengrößen für alle Stoffe, Leicht zu reinigen, Komp",
-   "cat": "Kitchen",
-   "streak": 2
-  },
-  {
-   "asin": "B0BF9W3WC4",
-   "title": "JURA original CLARIS Smart+ Wasserfilter 3er-Pack (24233) | Filterpatrone mit RFID-Filtererkennung · TÜV-zertifizierte Hygien",
-   "cat": "Kitchen",
-   "streak": 2
+   "streak": 5
   },
   {
    "asin": "B0CKZ4RNZD",
    "title": "the carpet Relax kuscheliger Kurzflor Teppich, Anti-Rutsch Unterseite, Waschbar bis 30 Grad, Super Soft, Felloptik, Creme, 20",
    "cat": "Kitchen",
-   "streak": 2
+   "streak": 5
   },
   {
-   "asin": "B0CLP4NBWQ",
-   "title": "reisenthel carrybag stabiler Einkaufskorb 22 l frame leo macchiato | Innentasche mit Reißverschluss, ummantelter Klappgriff,",
+   "asin": "B07M8J529S",
+   "title": "Philips Fusselrasierer, Schwarz, 2 Höheneinstellungen | 8800 U/min, 3 Maschengrößen für alle Stoffe, Leicht zu reinigen, Komp",
    "cat": "Kitchen",
-   "streak": 2
+   "streak": 5
   },
   {
    "asin": "B07BFVKFTK",
    "title": "Utopia Bedding Spannbettlaken 180x200cm - Grau | 100% Polyester Mikrofaser Spannbetttuch - Boxspringbett - Oeko-Tex Zertifizi",
    "cat": "Kitchen",
-   "streak": 2
+   "streak": 5
   },
   {
-   "asin": "B074M9DZ4M",
-   "title": "Philips Original AquaClean Wasser-Filter Doppelpack für Kaffeevollautomaten | Bis zu 5000 Tassen ohne Entkalken, Click&Go-Sys",
+   "asin": "B0BF9W3WC4",
+   "title": "JURA original CLARIS Smart+ Wasserfilter 3er-Pack (24233) | Filterpatrone mit RFID-Filtererkennung · TÜV-zertifizierte Hygien",
    "cat": "Kitchen",
-   "streak": 2
+   "streak": 5
   },
   {
-   "asin": "B09BFKN7J8",
-   "title": "com-four® 150x Haken für Weihnachtsbaumschmuck, Schnellaufhänger | Doppelhaken für Weihnachtsbaum-Deko - Christbaumkugel-Aufh",
+   "asin": "B0CLP4NBWQ",
+   "title": "reisenthel carrybag Stabiler Einkaufskorb 22 l Frame Leo Macchiato | Innentasche mit Reißverschluss, ummantelter Klappgriff,",
    "cat": "Kitchen",
-   "streak": 2
-  },
-  {
-   "asin": "B01N6CJ1QW",
-   "title": "LEGO Botanicals Mini-Orchidee 10343 | Bausatz für Erwachsene, Set mit Kunstblumen, Zimmerpflanze mit Blumentopf im Terrakotta",
-   "cat": "Kitchen",
-   "streak": 2
-  },
-  {
-   "asin": "B0D49GHB2L",
-   "title": "Bolsius D-light Teelichter - 75 Stück - im Beutel - Länge Brenndauer 4 Stunden - Dekorative Haushaltkerzen - Weiß - Enthält N",
-   "cat": "Kitchen",
-   "streak": 2
-  },
-  {
-   "asin": "B0FKHPLK5K",
-   "title": "Stern Christbaumspitze Baumspitze Spitze Aufstecker für Tannenbaum Tannenbaumspitze Weihnachtsbaum Weihnachten (Stern-Ornamen",
-   "cat": "Kitchen",
-   "streak": 2
-  },
-  {
-   "asin": "B07WWGKRHL",
-   "title": "Siemens Entkalkungstabletten TZ80002A, 3 Stück, entfernt Kalkablagerungen und schützt vor Korrosion, Original-Zubehör, passen",
-   "cat": "Kitchen",
-   "streak": 2
-  },
-  {
-   "asin": "B093PHTM2N",
-   "title": "BEDSURE Hoodie Decke mit Ärmeln - Grau 95x85cm, Kuscheldecke als Geschenk | Tragbare Decke zum Anziehen Erwachsene, Kuschelpu",
-   "cat": "Kitchen",
-   "streak": 2
-  },
-  {
-   "asin": "B07VHP1VYK",
-   "title": "Buseu Plissee Klemmfix ohne Bohren 80x120cm Weiß Faltrollo Plisseerollo | Sonnenschutz für Fenster & Tür, Fensterrollo, Blick",
-   "cat": "Kitchen",
-   "streak": 2
-  },
-  {
-   "asin": "B08W1KQ2JR",
-   "title": "Bolsius Rustik Stumpenkerzen - Bordeauxrot - 4 Stück - 13 x 7 cm",
-   "cat": "Kitchen",
-   "streak": 2
-  },
-  {
-   "asin": "B09F98MMVC",
-   "title": "JURA original Reinigungstabletten Kaffeevollautomat 6 Stk. (24225) | 3-Phasen: Reinigung + Pflege + Schutz · TÜV-zertifiziert",
-   "cat": "Kitchen",
-   "streak": 2
-  },
-  {
-   "asin": "B077FZDNJ2",
-   "title": "BEDSURE Sherpa Kuscheldecke Flauschig 150x200 - Sofadecke, Grau | Dicke Wolldecke, Weich Tagesdecke, Geschenke für Frauen, Wa",
-   "cat": "Kitchen",
-   "streak": 2
-  },
-  {
-   "asin": "B0BZSS9CTY",
-   "title": "BRITA Wasserfilter-Kartuschen MAXTRA PRO Extra Kalkschutz - 6er-Pack | Halbjahrespack, Original Ersatz-Wasserfilter für BRITA",
-   "cat": "Kitchen",
-   "streak": 2
+   "streak": 5
   },
   {
    "asin": "B0BTT4FHJ5",
    "title": "Mepal - Müslibecher Ellipse - 500 ml - Nordic sage | Praktischer Joghurtbecher to go - Unterteilung für Joghurt & Müsli - Gee",
    "cat": "Kitchen",
-   "streak": 2
+   "streak": 5
   },
   {
-   "asin": "B08GHN366K",
-   "title": "EMSA Clip & Close Frischhaltedosen-Set, rechteckig, 5 X 0,8 L, Aufbewahrungsboxen, 100 Prozent dicht, spülmaschinen-, gefrier",
+   "asin": "B074M9DZ4M",
+   "title": "Philips Original AquaClean Wasser-Filter Doppelpack für Kaffeevollautomaten | Bis zu 5000 Tassen ohne Entkalken, Click&Go-Sys",
    "cat": "Kitchen",
-   "streak": 2
+   "streak": 5
   },
   {
-   "asin": "B00560SG00",
-   "title": "RAYHER HOBBY Rayher 3699000 Raysin 200 Gießpulver 1kg, Gießmasse weiß, Reliefgießpulver, lufthärtend und geruchslos, 1 Kg",
+   "asin": "B01N6CJ1QW",
+   "title": "LEGO Botanicals Mini-Orchidee 10343 | Bausatz für Erwachsene, Set mit Kunstblumen, Zimmerpflanze mit Blumentopf im Terrakotta",
    "cat": "Kitchen",
-   "streak": 2
+   "streak": 5
   },
   {
-   "asin": "B0GHN9DR1C",
-   "title": "roborock Qrevo S Pro Saugroboter mit Wischfunktion, 18.500 Pa Saugkraft | verbessert von QV 35A, 75 °C Heißwasser-Moppreinigu",
+   "asin": "B077FZDNJ2",
+   "title": "BEDSURE Sherpa Kuscheldecke Flauschig 150x200 - Sofadecke, Grau | Dicke Wolldecke, Weich Tagesdecke, Geschenke für Frauen, Wa",
    "cat": "Kitchen",
-   "streak": 2
+   "streak": 5
   },
   {
-   "asin": "B00UJGUUZU",
-   "title": "Pritt Klebestift, kinderfreundlicher Kleber für Schule & Büro, 4x43g | 97% natürliche Inhaltsstoffe inkl. Wasser, lösemittelf",
+   "asin": "B0FKHPLK5K",
+   "title": "Stern Christbaumspitze Baumspitze Spitze Aufstecker für Tannenbaum Tannenbaumspitze Weihnachtsbaum Weihnachten (Stern-Ornamen",
    "cat": "Kitchen",
-   "streak": 2
+   "streak": 5
   },
   {
-   "asin": "B01I58OJWS",
-   "title": "sleepling Kopfkissen 40x80 cm 2er Set , Allergiker Kissen, Komfort 100 | langes Schlafkissen 40 x 80, Bettkissen, Polster, Pi",
+   "asin": "B0D49GHB2L",
+   "title": "Bolsius D-light Teelichter - 75 Stück - im Beutel - Länge Brenndauer 4 Stunden - Dekorative Haushaltkerzen - Weiß - Enthält N",
    "cat": "Kitchen",
-   "streak": 2
+   "streak": 5
+  },
+  {
+   "asin": "B09F98MMVC",
+   "title": "JURA original Reinigungstabletten Kaffeevollautomat 6 Stk. (24225) | 3-Phasen: Reinigung + Pflege + Schutz · TÜV-zertifiziert",
+   "cat": "Kitchen",
+   "streak": 5
+  },
+  {
+   "asin": "B07WWGKRHL",
+   "title": "Siemens Entkalkungstabletten TZ80002A, 3 Stück, entfernt Kalkablagerungen und schützt vor Korrosion, Original-Zubehör, passen",
+   "cat": "Kitchen",
+   "streak": 5
+  },
+  {
+   "asin": "B093PHTM2N",
+   "title": "BEDSURE Hoodie Decke mit Ärmeln - Grau 95x85cm, Kuscheldecke als Geschenk | Tragbare Decke zum Anziehen Erwachsene, Kuschelpu",
+   "cat": "Kitchen",
+   "streak": 5
+  },
+  {
+   "asin": "B08W1KQ2JR",
+   "title": "Bolsius Rustik Stumpenkerzen - Bordeauxrot - 4 Stück - 13 x 7 cm",
+   "cat": "Kitchen",
+   "streak": 5
   },
   {
    "asin": "B08GH6R477",
    "title": "Tefal Jamie Oliver Cook's Direct On Bratpfanne 28 cm, Thermo-Signal | Edelstahlpfanne Induktion, Titanium-Antihaftbeschichtun",
    "cat": "Kitchen",
-   "streak": 2
+   "streak": 5
   },
   {
    "asin": "B096FGZZS9",
    "title": "THE HEAT COMPANY Sohlenwärmer - EXTRA WARM - 8h warme Füße - Wärmesohlen | 100% natürlich, sofort einsatzbereit, Fußwärmer, l",
    "cat": "Sports",
-   "streak": 2
+   "streak": 5
   },
   {
-   "asin": "B07T6B5LDV",
-   "title": "TerraTherm Wärmesohlen & Fußwärmer – 8h warme Füße, luftaktiviert | Sohlenwärmer & Heizsohlen gegen kalte Füße, wärmende Schu",
+   "asin": "B0H71MYDBK",
+   "title": "SWEETFULL Handwärmer Elektrisch,4000mAh aufladbar,2 Stück,mit Magnetische | Taschenwärmer Wiederverwendbar,Dünn, 3 Stufen Hei",
    "cat": "Sports",
-   "streak": 2
-  },
-  {
-   "asin": "B07ZKLYVHQ",
-   "title": "720°DGREE Trinkflasche ”uberBottle” – BPA-Frei, 7 Größen, über 40 Farben",
-   "cat": "Sports",
-   "streak": 2
+   "streak": 5
   },
   {
    "asin": "B0H3V43G15",
    "title": "Gaiatop Handwärmer wiederaufladbar, 2er-Pack, Avocado magnetisch Design | 3 Einstellungen schnelles Aufheizen, elektrischer t",
    "cat": "Sports",
-   "streak": 2
+   "streak": 5
+  },
+  {
+   "asin": "B07ZKLYVHQ",
+   "title": "720°DGREE Trinkflasche ”uberBottle” – BPA-Frei, 7 Größen, über 40 Farben",
+   "cat": "Sports",
+   "streak": 5
+  },
+  {
+   "asin": "B07113WZ15",
+   "title": "Fit-Flip Fitness Handtuch aus Mikrofaser kompakt und schnelltrocknend | mit Magnet und Reißverschluss Tasche, Fitnesshandtuch",
+   "cat": "Sports",
+   "streak": 5
+  },
+  {
+   "asin": "B07KH5YC1T",
+   "title": "ATNKE LED Beleuchtete Mütze,Wiederaufladbare USB Laufmütze mit Licht Extrem Heller 4 LED Lampe Winter Warme Stirnlampe für He",
+   "cat": "Sports",
+   "streak": 5
+  },
+  {
+   "asin": "B075ZSQVGD",
+   "title": "THE HEAT COMPANY Fußwärmer - EXTRA WARM - 8 Stunden warme Füße - klebend | 100% natürlich, sofort einsatzbereit, Zehenwärmer,",
+   "cat": "Sports",
+   "streak": 5
+  },
+  {
+   "asin": "B07G46FRVR",
+   "title": "ALPIDEX Schuhspikes Anti Rutsch Spikes für Schuhe Winter Schuhgröße 35-47 | zum Überziehen, inkl. Ersatzspikes, Glatteis, Sch",
+   "cat": "Sports",
+   "streak": 5
+  },
+  {
+   "asin": "B01F2OGJQM",
+   "title": "Fitgriff® Zughilfen (gepolstert) für Krafttraining, Bodybuilding, Fitness - Kreuzheben Gurte - Lifting Straps - für Frauen un",
+   "cat": "Sports",
+   "streak": 5
+  },
+  {
+   "asin": "B078XXP3RH",
+   "title": "Amazon Basics Neopren Hanteln Gewichte, Hantelset, 2er-Set, 1–5kg, Sechseckig, für Krafttraining und Fitnesskurse",
+   "cat": "Sports",
+   "streak": 5
+  },
+  {
+   "asin": "B0H3V3ST69",
+   "title": "Gaiatop Handwärmer Elektrisch, 2er-Pack 3 Heizmodi Magnetisch Tragbar Taschenwärmer Wiederverwendbar, Outdoor Camping Hand Wa",
+   "cat": "Sports",
+   "streak": 5
+  },
+  {
+   "asin": "B0DCBKH2Q2",
+   "title": "FANDLISS Handwärmer Elektrischer 2er-Pack 10000 mAh, Beidseitig Beheizbar | Wiederaufladbarer USB-C Taschenwärmer 2s Schnella",
+   "cat": "Sports",
+   "streak": 5
+  },
+  {
+   "asin": "B0H52YJF2M",
+   "title": "FANDLISS Elektrischer Handwärmer 2er Set mit Band,Panda-Design | Magnetischer Taschenwärmer mit 3 Heizstufen,USB-C Wiederaufl",
+   "cat": "Sports",
+   "streak": 5
+  }
+ ],
+ "new_entries_nr": {
+  "Kitchen": [
+   {
+    "asin": "B0HSVRRH3P",
+    "title": "3D Stift Popcorn Pens Popcorn Stifte mit Aufplopp‑Effekt DurchWärme | DIY Bubble Popcorn Pens, popcornpens in 12 Farben für G"
+   },
+   {
+    "asin": "B0HTPPCVNX",
+    "title": "Bienenwachs Brotbeutel 2 Stück, 43×33 cm Wiederverwendbar für Brot | Aufbewahrung Frischhalten mit Reißverschluss, Langlebig"
+   },
+   {
+    "asin": "B07B525WBT",
+    "title": "Pelikan Pinsel Starter-Set mit 5 Haar- und 5 Borstenpinseln, 10 Stück | 10 Pinsel im Etui, 5 Haarpinsel und 5 Borstenpinsel,"
+   },
+   {
+    "asin": "B0HTTMQJWB",
+    "title": "12 Stück Popcorn Pens,3D Stift Popcorn Stifte mit 3D-Effekt für Weihnachten | Wärmeaktivierter 3D-Effekt für kreative Zeichnu"
+   },
+   {
+    "asin": "B0HPN4QF4R",
+    "title": "DIY Squishy Set für Kinder ab 6 Jahren – Dumpling Figuren selber machen | Bis zu 3 große und 3 kleine Dumpling-Figuren zum in"
+   },
+   {
+    "asin": "B0HSCW6YZZ",
+    "title": "SÄNGER Manhattan Holzfaser Schneidebrett Set 5-tlg mit Ständer & Board Balm | 3 beidseitig nutzbare Holzfaserbretter, je 9 mm"
+   },
+   {
+    "asin": "B0HT4MLTPH",
+    "title": "Silonn Eiswürfelmaschine 12kg/24h, 9 Eiswürfel in 6 Min, Selbstreinigend | Eiswürfel maschine klein, in 6 Minuten 9 Würfel in"
+   },
+   {
+    "asin": "B0HHFNBW1R",
+    "title": "Ninja MultiPot XL 12-in-1-Multikocher mit Dualzone, Slow Cooker, Steingold | Reiskocher und mehr, inkl. 3 stapelbarer Kochtöp"
+   },
+   {
+    "asin": "B0HNPJC3ZH",
+    "title": "DIMONO® Japanische Teekanne aus Gusseisen 1300ml inkl. Edelstahl Sieb | Hält Tee extra lange warm, asiatische Gusseisenkanne,"
+   }
+  ],
+  "Sports": [
+   {
+    "asin": "B0HGXS8FH4",
+    "title": "SWEETFULL 2 Stück Handwärmer Elektrisch,4000mAh aufladbar,mit Magnetische | Taschenwärmer Wiederverwendbar,Dünn, 3 Stufen Hei"
+   },
+   {
+    "asin": "B0F2TJRCN9",
+    "title": "NEOLYMP Bodenschutzmatte Fitnessgerät - Laufband Matte 8mm Dicke - langlebig, rutschfest & stoßdämpfend - Fitness Unterlegmat"
+   },
+   {
+    "asin": "B0HMR6XKRK",
+    "title": "LOLBOX Musik-Boxmaschine mit LED & Bluetooth | Touchscreen, Lautstärke 0–30, Punch-Zähler bis 999, 5–6 h Betriebszeit, bohrfr"
+   },
+   {
+    "asin": "B0H9563K7L",
+    "title": "Karecel Handwärmer Elektrisch 2er-Pack mit Wärmeleit-Silikon, Rundum-Wärme | 6000mAh USB Taschenwärmer Wiederverwendbar, Stoß"
+   },
+   {
+    "asin": "B0HNVGSV5L",
+    "title": "Handwärmer Elektrisch 2er, Leichtes Magnet, 4000mAh Wiederaufladbar, 3 Heizstufen, Tragbarer Taschenwärmer – Ideal für Winter"
+   },
+   {
+    "asin": "B0HQ7L5QTQ",
+    "title": "KESSER® Bob Schneebob Alpina inkl. Zugseil Schlitten Rodelschlitten | Zipfelbob Kunststoffrodel Snowbob Stabil für Schneespor"
+   },
+   {
+    "asin": "B0HHMX363J",
+    "title": "QPAU Boxsack für Kinder, Boxing Set mit Boxhandschuhen, 168 cm | Aufblasbares Standmodell für Jungen und Mädchen von 6 bis 12"
+   }
+  ],
+  "Office": [
+   {
+    "asin": "B081B81JQB",
+    "title": "FABER-CASTELL - Schnellverstellzirkel Factory Blau | Zirkel mit Ersatzteilen und Minen für Schule, Ausbildung und technisches"
+   },
+   {
+    "asin": "B075HH6L2B",
+    "title": "Oxford Trennstreifen, 4 Farben, 100 Stück, 190 g/m² Karton, 2-fach gelocht | 100 Trennstreifen in 4 Farben, 190 g/m² Karton,"
+   },
+   {
+    "asin": "B0CWPB5PV2",
+    "title": "Klebekerlchen® Namensaufkleber für Kinder (60 Stück), Kleidung & Gegenstände Namensschilder personalisiert und waschmaschinen"
+   },
+   {
+    "asin": "B0GJLZ8KF1",
+    "title": "2 Stück Geldgeschenke Weihnachten Filztaschen, Nikolaus Geschenke | Geschenkbeutel mit Reißverschluss, 16 x 12,5 cm, Geschenk"
+   },
+   {
+    "asin": "B0CTCY68X3",
+    "title": "Limit Flipchartblock blanko, 65 x 98 cm, 20 Blatt, 80 g/m², 1 Block | 1 x Flipchartblock mit je 20 Blatt, blanko, 65 x 98 cm,"
+   },
+   {
+    "asin": "B0GJCY6X8P",
+    "title": "8 Stück Geldgeschenke Weihnachten, Wunscherfüller Geschenkbox | Stilvolle Gutschein Verpackung und Geschenkverpackung Weihnac"
+   },
+   {
+    "asin": "B0HN58GVQC",
+    "title": "3er Set Radierbare Stifte Pokémon Pikachu Evoli Bisasam Geschenk für Kinder | 3 radierbare Pokémon-Stifte, blaue Tinte, 0,5-m"
+   },
+   {
+    "asin": "B0HN4VMSGB",
+    "title": "Lustige Retro Weihnachtskarte für Erwachsene – freche Weihnachtsgrußkarte mit 80er Jahre Nerd, Vokuhila, Schnauzer & zweideut"
+   },
+   {
+    "asin": "B0FLDJWWQX",
+    "title": "DECHISY 24 Stück Geschenktüten Weihnachten Klein, Papiertüten Weihnachten mit Griffen, Weihnachtsgeschenktaschen geeignet für"
+   }
+  ],
+  "Pets": [
+   {
+    "asin": "B0HTJQVNV8",
+    "title": "2-In-1 Transformierbarer Bouncing Ball für Hunde, Springball für Hunde | Transformierbarer Fliegende Untertasse Ball, 2-In-1,"
+   },
+   {
+    "asin": "B0HTQK1M71",
+    "title": "Generisch Haustiere Frisbee Ball, Magischer Hüpfball, Schwebender Spielball | Transformierbarer Fliegende Untertasse Ball, 2-"
+   },
+   {
+    "asin": "B0F9FLGXWH",
+    "title": "PFIFF 103126 Trensenzaum „Lotty“ für Spiel- & Holzpferde, Spieltrense, Trense für Spielpferd, Einheitsgröße, Lila"
+   },
+   {
+    "asin": "B0HSRDZD8N",
+    "title": "LED Hund Flügel Projektorlicht Feen & Drachen Flügel Schattenlicht Geschenk | LED Hundeflügel Projektionslicht, Projektionsle"
+   },
+   {
+    "asin": "B0GZ8GPLV1",
+    "title": "by Amazon Katzenmilch, laktosearm (<0,1 %), für Katzen und Kätzchen ab 6 Wochen, 3 x 200 ml"
+   },
+   {
+    "asin": "B0HTJK4QXD",
+    "title": "YueYue Magic Bouncing Ball, Flugball für Hunde, Springball für Hunde, 2-In-1 Transformierbarer Fliegende Untertasse Ball mit"
+   }
+  ],
+  "Automotive": [
+   {
+    "asin": "B0C6MTS5FQ",
+    "title": "LICARGO Lackstift Schwarz Glänzend - Reparaturlack gegen Kratzer RAL 9005 | Deckt Steinschläge, Kein Klarlack nötig, Feiner P"
+   },
+   {
+    "asin": "B0HGP9T39H",
+    "title": "Needit PARK LITE SOLAR elektronische Parkscheibe | Startklar per Knopfdruck | Solarbetrieben I Kein Batteriewechsel I 2 Displ"
+   },
+   {
+    "asin": "B0HPPZGRRD",
+    "title": "RITUALS The Ritual of Hammam Autoduft Set, Eukalyptus, 2 x 3 g | Luxus-Autoduft, nachfüllbares Design, langanhaltender Premiu"
+   },
+   {
+    "asin": "B0HFRR6RRP",
+    "title": "Upgrade4cars Lenkradbezug Echt Lammfell Schwarz Universal Autozubehör | Aus echtem Schaffell gefertigt | Unkomplizierte & Sch"
+   },
+   {
+    "asin": "B0H98X5N3S",
+    "title": "Bskzythral Windschutzscheibenabdeckung,Schneebeseitigung in 1S, Wasserdicht | Frontscheibenabdeckung Winter Extrem Wasserdich"
+   },
+   {
+    "asin": "B0HLLXCZSY",
+    "title": "STAHLMANN® Scheibenfrostschutz -20 Grad [6x5 L] Frostschutzmittel Winter | Scheibenfrostschutz 6x5 L | wirksam bis -20 °C | s"
+   }
+  ]
+ },
+ "streak_top_nr": [
+  {
+   "asin": "B0HPPR5NCN",
+   "title": "RITUALS Homme Collection Autoduft Set, Arabischer Amber, 2 x 3 g | Luxus-Autoduft, nachfüllbares Design, langanhaltender Prem",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0HNNN4RS1",
+   "title": "BURI Autositzauflage Winter mit Rückenlehne rutschfest gepolstert universal | BURI, 2-Stufen-Komfort, 20 mm Polsterstärke, le",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0H8P23GD1",
+   "title": "BIRDDIE 148x110cm Frontscheibenabdeckung Winter Auto Frostschutz Abdeckung | Mit Rückspiegelabdeckung Frostabdeckung Sonnensc",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0HMX56JSL",
+   "title": "BERGSTEIN® Scheibenenteiser Spray [6x500 ml] Enteiserspray Auto -30 °C | Scheibenenteiser Spray | Enteiserspray Auto | Eiskra",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0HPPMHS6G",
+   "title": "RITUALS The Ritual of Karma Autoduft Set, Lotusblüte, 2 x 3 g | Luxus-Autoduft, nachfüllbares Design, langanhaltender Premium",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0HHN15KS6",
+   "title": "Frontscheibenabdeckung Magnetisch Windschutzscheibenabdeckung mit Seitenspiegel Frostschutz Auto Frontscheibe Abdeckung Winds",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0HS31253K",
+   "title": "Kstar Halterung passend für OOONO CO-Driver NO3, Montage am Lüftungsgitter | Verstärkter, hitzebeständiger Halter für festen",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0HPFJ2WG3",
+   "title": "ACEZUK 9000A Starthilfe Powerbank 12V für Benziner & 10,0L Diesel | Auto Starthilfe mit LED-Taschenlampe, großen Bildschirm A",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0HK3R2S93",
+   "title": "Sauberkugel® Saubergeist Innenraumreiniger Auto für Zwischenräume | Handgefertigt für Lüftungsschlitze, Getränkehalter, Schal",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0HHR6RJ6B",
+   "title": "Frontscheibenabdeckung Winter Ultra Dick Windschutzscheibenabdeckung, 193x157x128 cm, Schützt vor Schnee, EIS, Frost, Inklusi",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0GSZPCQ1Z",
+   "title": "8Stk. Parkscheibe Klebepads für OOONO P-DISC NO4/3/2/1/Co-DRIVER 2/2Plus/3 | starke 1,6 mm 5962 klebepads | ersatzpads für di",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0H9LGZLZ5",
+   "title": "Parkturon Elektronische Parkscheibe mit Zulassung, Automatische Parkscheibe | Automatische Zeiteinstellung, Automatische Somm",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0HN2PJWWC",
+   "title": "ROBBYROB Scheibenfrostschutz Konzentrat 2 x 5 L bis -60 °C – Winter | Für Auto & Scheibenwaschanlage – polycarbonatverträglic",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0HDJ9BVRW",
+   "title": "AOPREL Ski Sturmhaube mit Mesh-Mund, Warm und Atmungsaktiv | Eng anliegend, weich und warm, atmungsaktiver Mesh-Mund, beschla",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0H55MHX5H",
+   "title": "Bowagn Frontscheibenabdeckung Auto Winter,Frostschutz Auto Frontscheibe | Schützt vor Eis und Schnee,Schützt vor Frost,Schütz",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0HPD3XJTQ",
+   "title": "IVALITY® Auto Trockentuch XXL 2200 GSM, KFZ Mikrofasertuch 80x50 cm, Grau | Saugstärkstes Twisted-Mikrofasertuch für die Auto",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0HP5XZ7LL",
+   "title": "ALLILUYAA Elektrischer Eiskratzer kabellos für Autoscheiben | Elektrischer Eiskratzer fürs Auto – zum Entfernen von Eis und R",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0HHN9GY3C",
+   "title": "Frontscheibenabdeckung Winter Magnetische Windschutzscheibenabdeckung Abdeckung Auto Frontscheibe mit Außenspiegelabdeckungen",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0HLSKTMSB",
+   "title": "Ivality® Trockentuch Dusche im 3er-Set, 40x40cm Saugstarke Mikrofasertücher | Gegen Schlieren und Kalk - 3er-Set aus 600-GSM-",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0HGRT3JDZ",
+   "title": "HELDENWERK® 2027 Warnleuchte V16 Notlicht für Auto & Motorrad | Bis zu 1 km sichtbar, 360° LED Rundumlicht, IP54 geschützt, i",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0HGM8188K",
+   "title": "dé Mobile Wallbox 11kW mit APP 7,5m 6–16A | 3-phasig | Ladekabel e Auto CEE-16A 400V auf Typ 2 mit Einstellbarer Ladeleistung",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0HGY26858",
+   "title": "DiliDala Handstaubsauger Akku, 32000PA Handstaubsauger Auto, EIN-Touch-Staubbehälter Handstaubsauger Akku Testsieger Kabellos",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0HJQPC9DV",
+   "title": "WTACTFUL Doppelschicht Winter Sturmhaube für Herren & Damen | Thermo-Fleece Wärme Skimaske mit Pferdeschwanz-Loch & Brillenöf",
+   "cat": "Automotive",
+   "streak": 3
+  },
+  {
+   "asin": "B0HTK99WJR",
+   "title": "12pcs Popcorn Pens, 3D Relief Kunststift Mit Aufplopp-Effekt, DIY Bubble Popcorn Drawing Pens für Grußkarten, Scrapbooking, D",
+   "cat": "Kitchen",
+   "streak": 3
+  },
+  {
+   "asin": "B0H78ZTB6Q",
+   "title": "Duftkerzen Set Weihnachten Kerzen 4er,Weihnachts Duftkerze Geschenk Frauen | Duftkerzen geschenkset, kleine Weihnachtsgeschen",
+   "cat": "Kitchen",
+   "streak": 3
+  },
+  {
+   "asin": "B0HTQ9M29Z",
+   "title": "12PC Popcorn Pens 3d Stift Popcorn Stifte Plusterstifte Popcornpens | Popcorn Stifte 3d Popcornpens 3 D 12 Stifte Wärmeaktivi",
+   "cat": "Kitchen",
+   "streak": 3
+  },
+  {
+   "asin": "B0HPBDDZJG",
+   "title": "Novilla Matratze 140x200 cm H3 7-Zonen Kaltschaummatratze, Höhe 16 cm | Ergonomische Unterstützung, Atmungsaktiver Bezug bei",
+   "cat": "Kitchen",
+   "streak": 3
+  },
+  {
+   "asin": "B0HNJR4SFM",
+   "title": "RITUALS Sakura Mini-Duftstäbchen, Reismilch & Kirschblüte, 70 ml",
+   "cat": "Kitchen",
+   "streak": 3
+  },
+  {
+   "asin": "B0HSNY4RPJ",
+   "title": "Umhang Damen mit Reißverschluss, kuschelige Plüschdecke ohne Ärmel, | tragbare Fleece Decke zum Tragen mit Stehkragen, Wärmed",
+   "cat": "Kitchen",
+   "streak": 3
+  },
+  {
+   "asin": "B0HFW17XHN",
+   "title": "Fretta Entsafter,Slow Juicer mit 108MM Breite und Größere Fütterungsröhre,Füllvolumen für ganze Gemüse und Obst,BPA-frei Trit",
+   "cat": "Kitchen",
+   "streak": 3
   }
  ]
 }
