@@ -1,0 +1,1322 @@
+{
+  "scan_date": "2026-12-11",
+  "scan_time": "09:01",
+  "scan_ts": "2026-12-11_0901",
+  "stats": {
+    "total_scanned": 150,
+    "passed_filter": 8,
+    "rejected": 132,
+    "channels": {
+      "keyword_search": 8,
+      "multi_source": 8,
+      "event_product": 1
+    },
+    "detail_reject": {},
+    "theme_trimmed": [
+      {
+        "asin": "B0HJ1QZJCW",
+        "name": "Everkeen Bienenwachs-Brotbeutel mit Reißverschluss, 2 Stück, 43×33cm, Wiederverwendbare Brotbeutel mit natürlicher Biene"
+      },
+      {
+        "asin": "B0GVJSG7HV",
+        "name": "Bienenwachs Brotbeutel Groß 42x33cm mit L-förmig Reißverschluss (Biene) | Brotbeutel mit Bienenwachs 2er Natürliche Erha"
+      },
+      {
+        "asin": "B0H8P1RDHY",
+        "name": "Vicloon 2 Stück Bienenwachs Brotbeutel, 43×32cm Wiederverwendbar für Brot | Natürliche Bienenwachs Beschichtete, Frischh"
+      },
+      {
+        "asin": "B0GZYQWY6B",
+        "name": "Bienenwachs Brotbeutel, 2 Stück 43 * 31cm Bienenwachsbeutel, Wiederverwendbare brotsack mit Bienenwachs Leinen zum Brota"
+      },
+      {
+        "asin": "B0HBK2XBJK",
+        "name": "2 Stück Brotbeutel mit Bienenwachs,43x33cm Wiederverwendbarer Brotbeutel | Leicht zu reinigen Bienenwachsbeutel für Brot"
+      },
+      {
+        "asin": "B0H4JNSYH5",
+        "name": "Tujurich Bienenwachs-Brotbeutel, 2er Set, Wiederverwendbare Brotbeutel | Große Brotbeutel für Sauerteigbrot, selbstgebac"
+      },
+      {
+        "asin": "B0DSTVB59G",
+        "name": "Generisch Brotbeutel 2er Stück, Leinen mit Bienenwachs | Wiederverwendbarer Brotsack mit Bienenwachs-Innenfutter – hält "
+      },
+      {
+        "asin": "B0HD6D5G3Z",
+        "name": "Fruzmzk Wiederverwendbare Bienenwachs-Brotbeutel 43 x 33 cm 2er-Set | Natürliche Bienenwachsbeschichtung; atmungsaktiv, "
+      },
+      {
+        "asin": "B0GK78HQZG",
+        "name": "2 Stück Bienenwachs Brotbeutel 43cm×33cm, wiederverwendbare Brotsack zum Frischhalten mit L-Reißverschluss und Griff, Br"
+      },
+      {
+        "asin": "B0HC7DK3FN",
+        "name": "Bienenwachs Brotbeutel, 2er Set Brotbeutel Leinen 43×33cm, Brottasche | Brotsack Waschbar zur Brotaufbewahrung, Wiederve"
+      }
+    ],
+    "trend_categories": {
+      "office": 100,
+      "crafts": 100,
+      "pets": 100,
+      "lighting": 80,
+      "car": 76,
+      "kitchen": 76
+    },
+    "supply_demand": {
+      "pets": {
+        "ratio": 7.5,
+        "demand": 100,
+        "supply": 589299,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "lighting": {
+        "ratio": 0,
+        "demand": 80,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "car": {
+        "ratio": 0,
+        "demand": 76,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "beauty": {
+        "ratio": 0,
+        "demand": 67,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "cleaning": {
+        "ratio": 0,
+        "demand": 4,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "office": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "storage": {
+        "ratio": 0,
+        "demand": 41,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "crafts": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      }
+    },
+    "divergences": {
+      "car": {
+        "current_heat": 65,
+        "previous_heat": 67,
+        "heat_change_pct": -3.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-10_0900",
+          "2026-12-10_1530"
+        ]
+      },
+      "crafts": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-10_0900",
+          "2026-12-10_1530"
+        ]
+      },
+      "kitchen": {
+        "current_heat": 81,
+        "previous_heat": 75,
+        "heat_change_pct": 8.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-10_0900",
+          "2026-12-10_1530"
+        ]
+      },
+      "pets": {
+        "current_heat": 90,
+        "previous_heat": 100,
+        "heat_change_pct": -10.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-10_0900",
+          "2026-12-10_1530"
+        ]
+      },
+      "beauty": {
+        "current_heat": 49,
+        "previous_heat": 57,
+        "heat_change_pct": -14.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-10_0900",
+          "2026-12-10_1530"
+        ]
+      },
+      "storage": {
+        "current_heat": 40,
+        "previous_heat": 57,
+        "heat_change_pct": -29.8,
+        "direction": "falling",
+        "dates": [
+          "2026-12-10_0900",
+          "2026-12-10_1530"
+        ]
+      },
+      "sports": {
+        "current_heat": 46,
+        "previous_heat": 51,
+        "heat_change_pct": -9.8,
+        "direction": "stable",
+        "dates": [
+          "2026-12-10_0900",
+          "2026-12-10_1530"
+        ]
+      },
+      "eco": {
+        "current_heat": 68,
+        "previous_heat": 67,
+        "heat_change_pct": 1.5,
+        "direction": "stable",
+        "dates": [
+          "2026-12-10_0900",
+          "2026-12-10_1530"
+        ]
+      },
+      "bedding": {
+        "current_heat": 43,
+        "previous_heat": 55,
+        "heat_change_pct": -21.8,
+        "direction": "falling",
+        "dates": [
+          "2026-12-10_0900",
+          "2026-12-10_1530"
+        ]
+      },
+      "phone": {
+        "current_heat": 59,
+        "previous_heat": 87,
+        "heat_change_pct": -32.2,
+        "direction": "falling",
+        "dates": [
+          "2026-12-10_0900",
+          "2026-12-10_1530"
+        ]
+      },
+      "garden": {
+        "current_heat": 62,
+        "previous_heat": 57,
+        "heat_change_pct": 8.8,
+        "direction": "stable",
+        "dates": [
+          "2026-12-10_0900",
+          "2026-12-10_1530"
+        ]
+      },
+      "office": {
+        "current_heat": 81,
+        "previous_heat": 85,
+        "heat_change_pct": -4.7,
+        "direction": "stable",
+        "dates": [
+          "2026-12-10_0900",
+          "2026-12-10_1530"
+        ]
+      },
+      "lighting": {
+        "current_heat": 71,
+        "previous_heat": 93,
+        "heat_change_pct": -23.7,
+        "direction": "falling",
+        "dates": [
+          "2026-12-10_0900",
+          "2026-12-10_1530"
+        ]
+      },
+      "seasonal": {
+        "current_heat": 43,
+        "previous_heat": 59,
+        "heat_change_pct": -27.1,
+        "direction": "falling",
+        "dates": [
+          "2026-12-10_0900",
+          "2026-12-10_1530"
+        ]
+      },
+      "bathroom": {
+        "current_heat": 16,
+        "previous_heat": 37,
+        "heat_change_pct": -56.8,
+        "direction": "falling",
+        "dates": [
+          "2026-12-10_0900",
+          "2026-12-10_1530"
+        ]
+      },
+      "travel": {
+        "current_heat": 9,
+        "previous_heat": 29,
+        "heat_change_pct": -69.0,
+        "direction": "falling",
+        "dates": [
+          "2026-12-10_0900",
+          "2026-12-10_1530"
+        ]
+      },
+      "home decor": {
+        "current_heat": 56,
+        "previous_heat": 69,
+        "heat_change_pct": -18.8,
+        "direction": "stable",
+        "dates": [
+          "2026-12-10_0900",
+          "2026-12-10_1530"
+        ]
+      },
+      "cleaning": {
+        "current_heat": 6,
+        "previous_heat": 37,
+        "heat_change_pct": -83.8,
+        "direction": "falling",
+        "dates": [
+          "2026-12-10_0900",
+          "2026-12-10_1530"
+        ]
+      },
+      "baby": {
+        "current_heat": 27,
+        "previous_heat": 41,
+        "heat_change_pct": -34.1,
+        "direction": "falling",
+        "dates": [
+          "2026-12-10_0900",
+          "2026-12-10_1530"
+        ]
+      }
+    },
+    "gap_opportunities": 11
+  },
+  "products": [
+    {
+      "asin": "B0H1G92Q9C",
+      "name": "BOBPPOP 5 Stück Bunte Künstliche Federboas mit 5 Paar Herz-Sonnenbrillen, Flauschige Party Accessoires für Damen für Kar",
+      "price": 13.44,
+      "reviews": 5,
+      "rating": 4.6,
+      "rank": 31,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "5 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0H1G92Q9C",
+      "image_url": "https://m.media-amazon.com/images/I/81p1JK1FAQL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "federboa karneval",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.307,
+      "net_profit": 4.12,
+      "cost_breakdown": {
+        "vat": 2.69,
+        "commission": 2.02,
+        "fba": 2.2,
+        "ads": 1.34,
+        "returns": 0.27,
+        "sourcing": 0.8,
+        "total_cost": 9.32
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 38,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(crafts)": 23,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "📈 排名上升": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-12-07",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0F5HQLNGW",
+      "name": "Tgsedr 6 Stück Bunte Federboas mit 6 Rahmenlosen Sonnenbrillen Künstliche Flauschige Boas für Damen Mädchen 2 m Federboa",
+      "price": 11.67,
+      "reviews": 6,
+      "rating": 4.4,
+      "rank": 6,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "6 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0F5HQLNGW",
+      "image_url": "https://m.media-amazon.com/images/I/71wbuDj-wqL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "federboa karneval",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.273,
+      "net_profit": 3.19,
+      "cost_breakdown": {
+        "vat": 2.33,
+        "commission": 1.75,
+        "fba": 2.2,
+        "ads": 1.17,
+        "returns": 0.23,
+        "sourcing": 0.8,
+        "total_cost": 8.48
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 6,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🌊 蓝海": 15,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-11",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0DYX2NC7R",
+      "name": "4 Stück Clown Kostüm,Lockenperücke Kinder mit Clown Perücke Accessoires | Clownsnase + Bunte Fliege + Handschuhen, Hallo",
+      "price": 9.24,
+      "reviews": 8,
+      "rating": 4.1,
+      "rank": 48,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "8 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0DYX2NC7R",
+      "image_url": "https://m.media-amazon.com/images/I/71gOU3ZbkyL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "clownsnase karneval",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.205,
+      "net_profit": 1.9,
+      "cost_breakdown": {
+        "vat": 1.85,
+        "commission": 1.39,
+        "fba": 2.2,
+        "ads": 0.92,
+        "returns": 0.18,
+        "sourcing": 0.8,
+        "total_cost": 7.34
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 2,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🌊 蓝海": 15,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-11",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0HCBWX8FZ",
+      "name": "Zivacate 2 Stück Wiederverwendbare Bienenwachs Brotbeutel, XL (43×33cm) | Natürliche Bienenwachs Beschichtete, Brotbeute",
+      "price": 13.82,
+      "reviews": 22,
+      "rating": 3.9,
+      "rank": 29,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "22 Bewertungen, 3.9★",
+      "amazon_url": "https://www.amazon.de/dp/B0HCBWX8FZ",
+      "image_url": "https://m.media-amazon.com/images/I/81pSd04abqL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Bienenwachs Brotbeutel wiederverwendbar für Brot",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.313,
+      "net_profit": 4.32,
+      "cost_breakdown": {
+        "vat": 2.76,
+        "commission": 2.07,
+        "fba": 2.2,
+        "ads": 1.38,
+        "returns": 0.28,
+        "sourcing": 0.8,
+        "total_cost": 9.5
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 28,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(pets)": 23,
+        "🟢 低竞争": 10,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-11",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0H7N6J6V6",
+      "name": "Bienenwachs Brotbeutel 2 Stück Wiederverwendbar, Brot Aufbewahrung 42x32cm | 2er-Set Brotbeutel Wiederverwendbare Brotbe",
+      "price": 13.44,
+      "reviews": 15,
+      "rating": 3.8,
+      "rank": 45,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "15 Bewertungen, 3.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0H7N6J6V6",
+      "image_url": "https://m.media-amazon.com/images/I/71KNVUGZ-2L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Bienenwachs Brotbeutel wiederverwendbar für Brot",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.307,
+      "net_profit": 4.12,
+      "cost_breakdown": {
+        "vat": 2.69,
+        "commission": 2.02,
+        "fba": 2.2,
+        "ads": 1.34,
+        "returns": 0.27,
+        "sourcing": 0.8,
+        "total_cost": 9.32
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 18,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🌊 蓝海": 15,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-11",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0GXV86MCT",
+      "name": "2er Pack Bienenwachs Brotbeutel, 43×33cm Wiederverwendbare Brotbeutel Leinen mit Natürlichem Bienenwachs Innenbeutel, Zu",
+      "price": 12.6,
+      "reviews": 18,
+      "rating": 4.5,
+      "rank": 3,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "18 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0GXV86MCT",
+      "image_url": "https://m.media-amazon.com/images/I/711nMdAIhmL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Bienenwachs Brotbeutel wiederverwendbar für Brot",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.292,
+      "net_profit": 3.68,
+      "cost_breakdown": {
+        "vat": 2.52,
+        "commission": 1.89,
+        "fba": 2.2,
+        "ads": 1.26,
+        "returns": 0.25,
+        "sourcing": 0.8,
+        "total_cost": 8.92
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 11,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-11",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0DLKML597",
+      "name": "Dmnnlp Feder Manschetten, Federn Bunt Manschetten, Karneval Regenbogen Kostüm Accessoires, Bunte Federstulpen für Karnev",
+      "price": 9.24,
+      "reviews": 12,
+      "rating": 4.2,
+      "rank": 28,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "12 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0DLKML597",
+      "image_url": "https://m.media-amazon.com/images/I/71PFVSG20DL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "federboa karneval",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.205,
+      "net_profit": 1.9,
+      "cost_breakdown": {
+        "vat": 1.85,
+        "commission": 1.39,
+        "fba": 2.2,
+        "ads": 0.92,
+        "returns": 0.18,
+        "sourcing": 0.8,
+        "total_cost": 7.34
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 15,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(office)": 23,
+        "🌊 蓝海": 15,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-12-07",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0CRGV149Y",
+      "name": "Luntfeiy 60 StüCk Rote Clown Nasen Cosplay Nasen Schaumstoff Nasen für Halloween Weihnachten Karneval KostüM Dress Up",
+      "price": 11.76,
+      "reviews": 4,
+      "rating": 4.4,
+      "rank": 32,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "4 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0CRGV149Y",
+      "image_url": "https://m.media-amazon.com/images/I/81SUIia7lLL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "clownsnase karneval",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": true,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.275,
+      "net_profit": 3.23,
+      "cost_breakdown": {
+        "vat": 2.35,
+        "commission": 1.76,
+        "fba": 2.2,
+        "ads": 1.18,
+        "returns": 0.24,
+        "sourcing": 0.8,
+        "total_cost": 8.53
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": -7,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "⏳ 评论偏少": -8,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "🌴 当季(winter)": 10,
+        "📈 排名上升": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-12-05",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source",
+        "event_product"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "keyword": "office",
+      "category": "office",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "pen",
+        "office",
+        "laptop",
+        "organiser",
+        "desk"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "pen holder",
+        "pen set",
+        "fountain pen",
+        "office supplies",
+        "desk organizer",
+        "laptop stand",
+        "laptop sleeve",
+        "laptop cooler"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=pen+holder",
+      "url_google": "https://trends.google.com/trends/explore?q=pen+holder&geo=GB"
+    },
+    {
+      "keyword": "crafts",
+      "category": "crafts",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "tape",
+        "sewing",
+        "art",
+        "brush",
+        "craft"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "washi tape",
+        "decorative tape",
+        "masking tape",
+        "sewing",
+        "art supplies",
+        "paint set",
+        "drawing kit",
+        "brush"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=washi+tape",
+      "url_google": "https://trends.google.com/trends/explore?q=washi+tape&geo=GB"
+    },
+    {
+      "keyword": "lighting",
+      "category": "lighting",
+      "heat": 80,
+      "score": 71,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "led",
+        "light",
+        "lamp"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "LED bulb",
+        "LED light",
+        "LED panel",
+        "fairy lights",
+        "string lights",
+        "desk lamp",
+        "night light",
+        "table lamp"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 80,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=LED+bulb",
+      "url_google": "https://trends.google.com/trends/explore?q=LED+bulb&geo=GB"
+    },
+    {
+      "keyword": "car",
+      "category": "car",
+      "heat": 76,
+      "score": 70,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "vehicle",
+        "motor",
+        "car",
+        "organiser",
+        "automotive"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "vehicle",
+        "motorcycle accessories",
+        "motorcycle cover",
+        "car accessories",
+        "car organizer",
+        "car phone holder",
+        "organiser",
+        "automotive"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 76,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=vehicle",
+      "url_google": "https://trends.google.com/trends/explore?q=vehicle&geo=GB"
+    },
+    {
+      "keyword": "kitchen",
+      "category": "kitchen",
+      "heat": 76,
+      "score": 70,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "kitchen",
+        "organiser",
+        "mug",
+        "gadget",
+        "cup"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "kitchen",
+        "organiser",
+        "gadget"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 76,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=kitchen",
+      "url_google": "https://trends.google.com/trends/explore?q=kitchen&geo=GB"
+    },
+    {
+      "keyword": "beauty",
+      "category": "beauty",
+      "heat": 67,
+      "score": 67,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "hair",
+        "mirror",
+        "makeup",
+        "nail",
+        "organiser"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "hair clip",
+        "hair accessories",
+        "hair band",
+        "hair tie",
+        "makeup mirror",
+        "vanity mirror",
+        "LED mirror",
+        "makeup brush set"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 67,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=hair+clip",
+      "url_google": "https://trends.google.com/trends/explore?q=hair+clip&geo=GB"
+    },
+    {
+      "keyword": "eco",
+      "category": "eco",
+      "heat": 67,
+      "score": 67,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "eco",
+        "sustainable"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "eco products",
+        "reusable bag",
+        "bamboo products",
+        "sustainable products",
+        "eco friendly"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 67,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=eco+products",
+      "url_google": "https://trends.google.com/trends/explore?q=eco+products&geo=GB"
+    },
+    {
+      "keyword": "home decor",
+      "category": "home decor",
+      "heat": 58,
+      "score": 64,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "decor",
+        "mirror",
+        "frame",
+        "vase"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "home decor",
+        "room decor",
+        "table decor",
+        "makeup mirror",
+        "vanity mirror",
+        "LED mirror",
+        "photo frame",
+        "picture frame"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 58,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=home+decor",
+      "url_google": "https://trends.google.com/trends/explore?q=home+decor&geo=GB"
+    },
+    {
+      "keyword": "phone",
+      "category": "phone",
+      "heat": 54,
+      "score": 63,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "charger",
+        "stand",
+        "phone",
+        "earbuds",
+        "case"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "phone charger",
+        "wireless charger",
+        "car charger",
+        "stand",
+        "phone case",
+        "phone holder",
+        "phone stand",
+        "earbuds case"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 54,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=phone+charger",
+      "url_google": "https://trends.google.com/trends/explore?q=phone+charger&geo=GB"
+    },
+    {
+      "keyword": "garden",
+      "category": "garden",
+      "heat": 50,
+      "score": 61,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "plant",
+        "outdoor",
+        "garden",
+        "patio"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "plant pot",
+        "plant stand",
+        "plant hanger",
+        "outdoor",
+        "garden tool set",
+        "garden light",
+        "garden decor",
+        "patio"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 50,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=plant+pot",
+      "url_google": "https://trends.google.com/trends/explore?q=plant+pot&geo=GB"
+    },
+    {
+      "keyword": "storage",
+      "category": "storage",
+      "heat": 41,
+      "score": 58,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "box",
+        "organiser",
+        "storage"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "organiser",
+        "food storage",
+        "kitchen storage",
+        "container set"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 41,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=organiser",
+      "url_google": "https://trends.google.com/trends/explore?q=organiser&geo=GB"
+    }
+  ],
+  "trend_summary": {
+    "top_categories": [
+      [
+        "office",
+        100
+      ],
+      [
+        "crafts",
+        100
+      ],
+      [
+        "pets",
+        100
+      ],
+      [
+        "lighting",
+        80
+      ],
+      [
+        "car",
+        76
+      ],
+      [
+        "kitchen",
+        76
+      ]
+    ],
+    "cross_validated": [
+      "lighting",
+      "car",
+      "beauty",
+      "office",
+      "storage",
+      "crafts",
+      "eco",
+      "kitchen",
+      "phone",
+      "pets",
+      "sports",
+      "home decor",
+      "garden"
+    ],
+    "demand_keywords": [
+      "abonnement d'épargne",
+      "accessoires femme faits main en",
+      "achat pour la vie",
+      "acheter sur",
+      "ajout doublure thermique",
+      "amazon ne perd pas de",
+      "amazon se diversifie dans le",
+      "amazon starts rolling out",
+      "anybody has amazon prime in",
+      "anyone here in"
+    ],
+    "season": "winter",
+    "sources_scanned": [
+      "tiktok",
+      "dealabs",
+      "temu",
+      "etsy",
+      "youtube",
+      "google_trends",
+      "reddit",
+      "market_intel"
+    ]
+  }
+}
