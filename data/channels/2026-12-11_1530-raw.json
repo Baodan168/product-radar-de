@@ -1,0 +1,1187 @@
+{
+  "scan_date": "2026-12-11",
+  "scan_time": "15:30",
+  "scan_ts": "2026-12-11_1530",
+  "stats": {
+    "total_scanned": 61,
+    "passed": 11,
+    "sources": [
+      "amazon",
+      "amazon_de",
+      "keyword",
+      "tiktok"
+    ]
+  },
+  "products": [
+    {
+      "asin": "B01FSGVN4M",
+      "name": "Amazon Basics Druckerpapier A4,80g/m², 2500 Blatt, 5er-Pack, Weiß",
+      "price": 18.48,
+      "reviews": 46762,
+      "rating": 4.6,
+      "rank": 1,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "46762 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B01FSGVN4M",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71xmc2j184L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HHN1GJ86",
+      "name": "Demotivierender Tischkalender 2027 | 52 Wochen mit 52 unmotivierendenden Sprüchen als Witzige Geschenkidee für Büro Deko",
+      "price": 12.85,
+      "reviews": 73,
+      "rating": 4.8,
+      "rank": 2,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "73 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HHN1GJ86",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71OH+834WvL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B016KYO2BM",
+      "name": "HP Home und Office, A4, Weiß, 5 Pakete mit 500 Blatt | HP Kopierpapier DIN A4, 500 Blatt, 80 g/m², weiß, Büro und Home O",
+      "price": 20.08,
+      "reviews": 19777,
+      "rating": 4.7,
+      "rank": 3,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "19777 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B016KYO2BM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61xD1VwX8kL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CJYFR9TQ",
+      "name": "FairToner Kopierpapier 2500 Blatt DIN-A4 80g, Weiß | 5 x 500 Blatt / 5er Pack, Universal Druckerpapier, Für Laserdrucker",
+      "price": 1990.0,
+      "reviews": 2522,
+      "rating": 4.8,
+      "rank": 4,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2522 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0CJYFR9TQ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71lBRz9y1iL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GXHS5T6R",
+      "name": "Abreißkalender 2027 täglich von Lebenskompass® – Achtsamkeitskalender | 384 Seiten beidseitig gestaltet – Atemtechniken,",
+      "price": 1399.0,
+      "reviews": 775,
+      "rating": 4.6,
+      "rank": 5,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "775 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0GXHS5T6R",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61q52KvMOQL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GGHH4VC5",
+      "name": "Häfft Familienplaner 2027 mit 5 Spalten - Wandkalender \"Blattgold\" | Mit Stickern, Feiertagen, Ferienterminen & Zusatzin",
+      "price": 9.24,
+      "reviews": 361,
+      "rating": 4.6,
+      "rank": 6,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "361 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0GGHH4VC5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/710LMGPXwAL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GV69Q3QZ",
+      "name": "Superplaner Farbenfroh - 4 Spalten 2027: bunter Familienkalender 22x45 cm mit 4 Spalten, Schulferien, Feiertagen & Notiz",
+      "price": 1312.0,
+      "reviews": 107,
+      "rating": 4.9,
+      "rank": 7,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "107 Bewertungen, 4.9★",
+      "amazon_url": "https://www.amazon.de/dp/B0GV69Q3QZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71Dq5O16HnL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00H8NUBY2",
+      "name": "Pelikan Tintenlöscher Super Pirat, Strichstärke B (breit), 6 Stück | Tintenkiller zum Löschen und Überschreiben",
+      "price": 5.2,
+      "reviews": 11913,
+      "rating": 4.7,
+      "rank": 8,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "11913 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B00H8NUBY2",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/712mV9U4EfL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B000MQHDKM",
+      "name": "STABILO - Buntstift, Wasserfarbe & Wachsmalkreide - woody 3 in 1 | 10er Pack",
+      "price": 10.84,
+      "reviews": 6892,
+      "rating": 4.8,
+      "rank": 9,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "6892 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B000MQHDKM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81Gd613ZDRL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HLPZ84DH",
+      "name": "LEGAMI - Gelschreiber mit dekorativem Tier Lovely Friends, rollt nicht, abnehmbares und wiederverwendbares Tier, 0,5 mm ",
+      "price": 9.24,
+      "reviews": 156,
+      "rating": 4.6,
+      "rank": 10,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "156 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HLPZ84DH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61po4BQRSJL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CB18K7B4",
+      "name": "YSAGi Schreibtischunterlage, Premium PU Leder Mauspad, Beige, 80x40cm | Rutschfeste Schreibtisch Unterlage, Tischunterla",
+      "price": 12.6,
+      "reviews": 27554,
+      "rating": 4.6,
+      "rank": 11,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "27554 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0CB18K7B4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61Ywx2jYLKL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B000OZKBTG",
+      "name": "STABILO - Dreikant-Buntstift - Trio dick kurz | 12er Pack, Mini, kurzer Buntstift",
+      "price": 3.4,
+      "reviews": 7044,
+      "rating": 4.6,
+      "rank": 12,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "7044 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B000OZKBTG",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81wjjljUCkL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B09GS6RMTL",
+      "name": "100x Albyco Laminiertaschen - Format A4, 216x303mm - St. 2x80 (160) μm | Albyco Glänzende Laminierfolien - Für Papierfor",
+      "price": 11.44,
+      "reviews": 8935,
+      "rating": 4.8,
+      "rank": 13,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "8935 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B09GS6RMTL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71QD3Z7UAnL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0DSW7R4VN",
+      "name": "WOLFBOX MegaFlow 50 Electric Air Duster, 110000 RPM, Cordless, 3-Gang | Mit Akku, für Computer, Tastatur, Haus, Outdoor,",
+      "price": 3599.0,
+      "reviews": 17788,
+      "rating": 4.6,
+      "rank": 14,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "17788 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0DSW7R4VN",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/713BEhBxXWL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00BI5H0PY",
+      "name": "Schneider Slider Rave XB Kugelschreiber, 5 Stück, Hellblau-Blau | Tinte: Blau, Viscoglide-Technologie für lange Texte oh",
+      "price": 13.88,
+      "reviews": 10019,
+      "rating": 4.8,
+      "rank": 15,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "10019 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B00BI5H0PY",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71PUNwiMB5L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0B1ZNYY9B",
+      "name": "Japun - 50er Set Falt-Karten und Briefumschläge, DIN A6 / C6, weiß | Blanko Klapp-Karten aus 230 g/m² Papier zum Beschri",
+      "price": 1399.0,
+      "reviews": 1782,
+      "rating": 4.7,
+      "rank": 16,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1782 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0B1ZNYY9B",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61I57ArxruL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H2LR8826",
+      "name": "Legami - Kawaii 2-in-1 Schulmäppchen aus weichem Silikon, Tischstifthalter, Reißverschluss, Buntstifte, Marker",
+      "price": 12.21,
+      "reviews": 216,
+      "rating": 4.8,
+      "rank": 17,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "216 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0H2LR8826",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51OOGECnQqL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GHY83355",
+      "name": "Häfft Wochen-Tischkalender 2027 quer zum Aufstellen - für DE & AT | 1 Woche 2 Seiten, Wochenplaner Schreibtisch-Kalender",
+      "price": 7.13,
+      "reviews": 218,
+      "rating": 4.8,
+      "rank": 18,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "218 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0GHY83355",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71wZNiEBQhL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GTWTQQYS",
+      "name": "ZETTLER Tischquerkalender 1W/2S blau 2027: Wochenkalender 30x10 cm mit 1 Woche auf 2 Seiten, 3-sprachigem Kalendarium, S",
+      "price": 4.64,
+      "reviews": 31,
+      "rating": 4.8,
+      "rank": 19,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "31 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0GTWTQQYS",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61E7Y+XPZzL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GV64TW98",
+      "name": "Familienplaner Tierzauber 2027: Familienkalender 22x45 cm mit 5 Spalten, liebevollen Tierillustrationen, Schulferien & S",
+      "price": 467.0,
+      "reviews": 152,
+      "rating": 4.7,
+      "rank": 20,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "152 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0GV64TW98",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71s-vktBSXL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H5HLSNLH",
+      "name": "Handwärmer Elektrisch 2er-Set, Taschenwärmer Wiederverwendbar | 1s Schnellheizung, 3 Stufen, 11h Wärme, 4000mAh Ultradün",
+      "price": 11.99,
+      "reviews": 149,
+      "rating": 4.5,
+      "rank": 1,
+      "category": "Sports",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "149 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0H5HLSNLH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61LYupvy68L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HCBWVKKK",
+      "name": "Handwärmer Elektrisch 2er-Pack, 36 Std. Laufzeit Magnetisch Taschenwärmer | Wiederverwendbar/Reusable Hand Warmer Auflad",
+      "price": 25.19,
+      "reviews": 30,
+      "rating": 4.1,
+      "rank": 2,
+      "category": "Sports",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "30 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0HCBWVKKK",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71t9fxWFDwL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GJDD68ZF",
+      "name": "NEOLYMP Soft Kettlebell bodenschonend & leise - stoßdämpfende Kugelhantel mit Eisensandfüllung - ergonomischer Softgriff",
+      "price": 2549.0,
+      "reviews": 114,
+      "rating": 4.8,
+      "rank": 3,
+      "category": "Sports",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "114 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0GJDD68ZF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71aDtwWJATL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0F2TJRCN9",
+      "name": "NEOLYMP Bodenschutzmatte Fitnessgerät - Laufband Matte 8mm Dicke - langlebig, rutschfest & stoßdämpfend - Fitness Unterl",
+      "price": 3399.0,
+      "reviews": 191,
+      "rating": 4.7,
+      "rank": 4,
+      "category": "Sports",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "191 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0F2TJRCN9",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71pb0E+82zL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HKJQWSZH",
+      "name": "Panini FIFA 365 Adrenalyn XL 2027 Trading Cards – 5X Booster mit je 6 Karten",
+      "price": 10.88,
+      "reviews": 17,
+      "rating": 4.7,
+      "rank": 5,
+      "category": "Sports",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "17 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0HKJQWSZH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81c+tYjeViL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HS3L6CVF",
+      "name": "OCOOPA Handwärmer Elektrisch, Beidseitige Erwärmung, 2s Sofortwärme, 8 Std. Laufzeit, 67g leicht, Wiederverwendbar Tasch",
+      "price": 22.68,
+      "reviews": 394,
+      "rating": 4.6,
+      "rank": 6,
+      "category": "Sports",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "394 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HS3L6CVF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61PMGqy+f+L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HRZJ89BP",
+      "name": "Elastischer Hunde Gehörschutz mit Schalldämmung, Verstellbare Ohrenschützer zur Stressreduktion bei Feuerwerk & Donner, ",
+      "price": 1799.0,
+      "reviews": 4,
+      "rating": 5.0,
+      "rank": 1,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "4 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HRZJ89BP",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61yl6LRqqGL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HT8X368L",
+      "name": "Springball füR Hunde, Flugball füR Hunde, Magic Bouncing Ball, 2-In-1, Dual-Form Frei Umschaltbar, FüR Innen & AußEn Spi",
+      "price": 999.0,
+      "reviews": 1,
+      "rating": 5.0,
+      "rank": 2,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HT8X368L",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61xlBs9iLJL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTF5MWCF",
+      "name": "Interaktiv Projektionsspielzeug Für Hunde Katzen, Bodenprojektion Spielzeug | USB Betrieben Mausprojektor Für Katzen, Pl",
+      "price": 1999.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 3,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HTF5MWCF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71TLAEF6p6L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HT15BNNH",
+      "name": "Interaktives Hundespielzeug Ball, Selbstrollender und Springender Hundeball mit LED-Licht, Smart-Sensor, USB-C Aufladbar",
+      "price": 998.0,
+      "reviews": 1,
+      "rating": 1.0,
+      "rank": 4,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1 Bewertungen, 1.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HT15BNNH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71Z7i4wsbFL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTBC2YZL",
+      "name": "Interaktives Hundespielzeug, Automatisch hüpfender und beweglicher Plüsch-Eichhörnchen mit Quietschenden Geräuschen, für",
+      "price": 1598.0,
+      "reviews": 1,
+      "rating": 5.0,
+      "rank": 5,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HTBC2YZL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71cBJi2OCIL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FQC2RMBL",
+      "name": "Ableckbarer Pfotenbalsam für Hunde & Katzen, Hufpflege,100 % Natürliche | Spendet Feuchtigkeit für trockene, rissige Pfo",
+      "price": 14.28,
+      "reviews": 1751,
+      "rating": 4.6,
+      "rank": 6,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1751 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0FQC2RMBL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61W+yeJIddL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTDNF2TF",
+      "name": "Interaktiver Katzen-Projektor mit Mäusemotiven, USB | Für Innenbereich, Teppich & Parkett, Stecker-Betrieb, Für Hunde & ",
+      "price": 2489.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 7,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HTDNF2TF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71D+lnEWa9L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPZKGMGL",
+      "name": "Gehörschutz Hund, Ohrenschutz für Hunde Gewitter & Feuerwerk, Weinrot M | Verstellbarer Ohrenschützer Hund mit Klettvers",
+      "price": 17.64,
+      "reviews": 4,
+      "rating": 5.0,
+      "rank": 8,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "4 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPZKGMGL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81TlTnJbzmL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSRFRCXW",
+      "name": "Engelsflügel Drachenflügel Projektionslicht LED für Hunde, Haustierlicht | Hundehalsband Hund Weihnachten Kostüm Feenflü",
+      "price": 1989.0,
+      "reviews": 2,
+      "rating": 2.5,
+      "rank": 9,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "2 Bewertungen, 2.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HSRFRCXW",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71tFumR2FLL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTHQG2TD",
+      "name": "Interaktiver Pounce Beam Whack A Mouse Boden Projektor Katzen Spielzeug | Lustiges Whack A Mouse Katzen Projektor Spielz",
+      "price": 1999.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 10,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HTHQG2TD",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/710ZQlAwzKL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HT5SHGFF",
+      "name": "Gehörschutz Hund,Ohrenschutz Hund Silvester,Verstellbare Beruhigende Ohrenschützer für Hunde,für Schalldämmung,Beruhigun",
+      "price": 1999.0,
+      "reviews": 4,
+      "rating": 5.0,
+      "rank": 11,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "4 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HT5SHGFF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71fD8gzUglL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GKQ5SCQ8",
+      "name": "Katzennapf Erhöht – 2 Edelstahl Katzennäpfe mit Spritzschutz, Erhöhter Futternapf Katze, geeignet für Wohnungskatzen & k",
+      "price": 934.0,
+      "reviews": 221,
+      "rating": 4.6,
+      "rank": 12,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "221 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0GKQ5SCQ8",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/716+fk+kjCL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FYNL3ZKS",
+      "name": "Dreamzie - wasserdichte Decke - Hundedecke Sofa, Bett, Auto, Outdoor 152x203cm - Reversible und Maschinenwaschbar Liebes",
+      "price": 17.64,
+      "reviews": 393,
+      "rating": 4.5,
+      "rank": 13,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "393 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0FYNL3ZKS",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/91s6UHAPHxL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTJQVNV8",
+      "name": "2-In-1 Transformierbarer Bouncing Ball für Hunde, Springball für Hunde | Transformierbarer Fliegende Untertasse Ball, 2-",
+      "price": 2098.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 14,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HTJQVNV8",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/618kHPtpliL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSTKQVMM",
+      "name": "Generisch Interaktives Hundespielzeug, Automatisch Hüpfender und Beweglicher Plüsch-Eichhörnchen mit Quietschenden Geräu",
+      "price": 1498.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 15,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HSTKQVMM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71IT223gNXL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTJPLNKW",
+      "name": "Saucer Ball, Pop Up Hundeball, Magischer Hüpfball mit 6 Lichtern, Transformierbare Pop Up Magischer Springball, Zwei For",
+      "price": 1879.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 16,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HTJPLNKW",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71WAXmYYM9L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HQJ3W3N3",
+      "name": "2er Pack Tierhaarentferner Handschuh, Fell Magnet für Hunde und Katzen | Waschbares Elektrostatisches Netzgewebe, Enthaa",
+      "price": 12.09,
+      "reviews": 170,
+      "rating": 4.6,
+      "rank": 17,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "170 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HQJ3W3N3",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81nz8jxFrgL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSRDZD8N",
+      "name": "LED Hund Flügel Projektorlicht Feen & Drachen Flügel Schattenlicht Geschenk | LED Hundeflügel Projektionslicht, Projekti",
+      "price": 1969.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 18,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HSRDZD8N",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/818tfse8HGL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTQK1M71",
+      "name": "Generisch Haustiere Frisbee Ball, Magischer Hüpfball, Schwebender Spielball | Transformierbarer Fliegende Untertasse Bal",
+      "price": 1598.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 19,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HTQK1M71",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71aL80j1YvL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GZ8GPLV1",
+      "name": "by Amazon Katzenmilch, laktosearm (<0,1 %), für Katzen und Kätzchen ab 6 Wochen, 3 x 200 ml",
+      "price": 152.0,
+      "reviews": 9,
+      "rating": 4.7,
+      "rank": 20,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "9 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0GZ8GPLV1",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71TY6Nh-OiL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HS47XSBK",
+      "name": "Hundespielzeug mit Hüpfball | Wiederaufladbarer interaktiver Hüpfball mit Musik, Aufnahmemodus, abnehmbarem und waschbar",
+      "price": 1496.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 21,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HS47XSBK",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71ge81RR0HL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSTTC1LF",
+      "name": "LED Hund Flügel Projektorlicht, Flügel Dekorative Projektion für Geschenk | LED AngelWings Hundehalsband Katzen Weihnach",
+      "price": 1989.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 22,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HSTTC1LF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71tFumR2FLL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HT9T88YK",
+      "name": "Hundespielzeug mit Hüpfball | Wiederaufladbarer interaktiver Hüpfball mit Musik, Aufnahmemodus, abnehmbarem und waschbar",
+      "price": 1586.0,
+      "reviews": 1,
+      "rating": 5.0,
+      "rank": 23,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HT9T88YK",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61fzPiWKueL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTFVKZR2",
+      "name": "Fliegender Springball für Hunde, Leuchten Pop Up Hundespielzeug Ball | 2-in-1 Transformierbare Pop Up Magischer Springba",
+      "price": 1999.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 24,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HTFVKZR2",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71WAXmYYM9L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07113WZ15",
+      "name": "Fit-Flip Fitness Handtuch aus Mikrofaser kompakt und schnelltrocknend | mit Magnet und Reißverschluss Tasche, Fitnesshan",
+      "price": 16.41,
+      "reviews": 4433,
+      "rating": 4.5,
+      "rank": 1,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4433 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B07113WZ15",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/714DapP0gFL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07KH5YC1T",
+      "name": "ATNKE LED Beleuchtete Mütze,Wiederaufladbare USB Laufmütze mit Licht Extrem Heller 4 LED Lampe Winter Warme Stirnlampe f",
+      "price": 9.99,
+      "reviews": 17179,
+      "rating": 4.6,
+      "rank": 2,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "17179 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B07KH5YC1T",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61FVnIjKaHL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B01F2OGJQM",
+      "name": "Fitgriff® Zughilfen (gepolstert) für Krafttraining, Bodybuilding, Fitness - Kreuzheben Gurte - Lifting Straps - für Frau",
+      "price": 8.39,
+      "reviews": 24299,
+      "rating": 4.6,
+      "rank": 3,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "24299 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B01F2OGJQM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81ZDizb0wEL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B078XXP3RH",
+      "name": "Amazon Basics Neopren Hanteln Gewichte, Hantelset, 2er-Set, 1–5kg, Sechseckig, für Krafttraining und Fitnesskurse",
+      "price": 11.76,
+      "reviews": 33316,
+      "rating": 4.8,
+      "rank": 4,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "33316 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B078XXP3RH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81NlaW85aBL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0B9436MVY",
+      "name": "Fit-Flip Mikrofaser Handtuch schnelltrocknend für Fitness, Sport & Sauna",
+      "price": 14.28,
+      "reviews": 32507,
+      "rating": 4.6,
+      "rank": 5,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "32507 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0B9436MVY",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71PBYgXx6bL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H3V3ST69",
+      "name": "Gaiatop Handwärmer Elektrisch, 2er-Pack 3 Heizmodi Magnetisch Tragbar Taschenwärmer Wiederverwendbar, Outdoor Camping Ha",
+      "price": 19.32,
+      "reviews": 2337,
+      "rating": 4.6,
+      "rank": 6,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2337 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0H3V3ST69",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51Roc7y8EIL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08Z8C9D42",
+      "name": "Sigg - Edelstahl Trinkflasche - Shield ONE - Einwandig & federleicht - Für kohlensäurehaltige Getränke geeignet - Auslau",
+      "price": 16.93,
+      "reviews": 4009,
+      "rating": 4.1,
+      "rank": 7,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4009 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B08Z8C9D42",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61i58vgeXvL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B076QDSYC7",
+      "name": "Amazon Basics Kettlebell - Gusseisen Widerstandstraining Gewicht mit Texturiertem Breitem Griff - Lackierte Oberfläche -",
+      "price": 22.25,
+      "reviews": 13407,
+      "rating": 4.7,
+      "rank": 8,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "13407 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B076QDSYC7",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/719jM4nVGlL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07BJG2XKZ",
+      "name": "Super Sparrow Trinkflasche 500ml/750ml/1L - Tritan Wasserflasche 1-Klick | Sportflasche, Auslaufsicher, Leicht, Spülmasc",
+      "price": 9.24,
+      "reviews": 43639,
+      "rating": 4.5,
+      "rank": 9,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "43639 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B07BJG2XKZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/712KRHYehiL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GHSNQKXX",
+      "name": "Fitbit Google Air - Screenless Activity Tracker with Fitness, Heart Rate, and Sleep Tracking - Personalized AI-Powered C",
+      "price": 9115.0,
+      "reviews": 2574,
+      "rating": 4.5,
+      "rank": 10,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2574 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0GHSNQKXX",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/815S1p23YiL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07P8R34H7",
+      "name": "Fitgriff® Sporttasche & Reisetasche für Damen und Herren - mit Schuhfach & Nassfach - Tasche für Sport, Fitness & Reisen",
+      "price": 23.52,
+      "reviews": 14196,
+      "rating": 4.7,
+      "rank": 11,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "14196 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B07P8R34H7",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/819OqiJlbML._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    }
+  ]
+}

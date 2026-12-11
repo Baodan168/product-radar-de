@@ -1,0 +1,289 @@
+{
+  "category_scores": {
+    "car": 77,
+    "pets": 100,
+    "beauty": 57,
+    "kitchen": 96,
+    "crafts": 100,
+    "storage": 34,
+    "office": 69,
+    "phone": 69,
+    "home decor": 50,
+    "garden": 57,
+    "lighting": 77,
+    "eco": 53,
+    "seasonal": 42,
+    "bathroom": 15,
+    "travel": 27,
+    "sports": 46,
+    "bedding": 19,
+    "baby": 12,
+    "cleaning": 4
+  },
+  "category_evidence": {
+    "car": [
+      "organiser",
+      "car",
+      "vehicle",
+      "automotive"
+    ],
+    "pets": [
+      "cat",
+      "bed",
+      "toy",
+      "dog",
+      "pet"
+    ],
+    "beauty": [
+      "nail",
+      "organiser",
+      "skincare",
+      "makeup",
+      "hair"
+    ],
+    "kitchen": [
+      "cooking",
+      "kitchen",
+      "spice",
+      "gadget",
+      "cup",
+      "mug",
+      "organiser"
+    ],
+    "crafts": [
+      "craft",
+      "stickers",
+      "sewing",
+      "art",
+      "tape"
+    ],
+    "storage": [
+      "box",
+      "organiser"
+    ],
+    "office": [
+      "notebook",
+      "pen",
+      "office",
+      "laptop",
+      "organiser"
+    ],
+    "phone": [
+      "stand",
+      "cable",
+      "phone",
+      "charger",
+      "case",
+      "earbuds",
+      "holder"
+    ],
+    "home decor": [
+      "clock",
+      "vase",
+      "candle",
+      "frame",
+      "decor"
+    ],
+    "garden": [
+      "patio",
+      "outdoor",
+      "plant",
+      "grill",
+      "garden"
+    ],
+    "lighting": [
+      "lamp",
+      "led",
+      "strip",
+      "light"
+    ],
+    "eco": [
+      "eco"
+    ],
+    "seasonal": [
+      "halloween",
+      "valentine",
+      "gift"
+    ],
+    "bathroom": [
+      "towel",
+      "bath",
+      "bathroom"
+    ],
+    "travel": [
+      "travel"
+    ],
+    "sports": [
+      "sport",
+      "yoga",
+      "water bottle",
+      "fitness"
+    ],
+    "bedding": [
+      "cushion",
+      "blanket",
+      "sheet"
+    ],
+    "baby": [
+      "baby"
+    ],
+    "cleaning": [
+      "vacuum"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "car": 3,
+      "pets": 1,
+      "beauty": 5,
+      "kitchen": 3,
+      "crafts": 1,
+      "storage": 1
+    },
+    "dealabs": {
+      "crafts": 3,
+      "car": 2,
+      "kitchen": 1,
+      "office": 1,
+      "phone": 1,
+      "home decor": 1
+    },
+    "temu": {
+      "office": 1,
+      "pets": 2,
+      "kitchen": 1,
+      "garden": 1,
+      "car": 2,
+      "lighting": 1,
+      "crafts": 3,
+      "eco": 1
+    },
+    "etsy": {
+      "kitchen": 5,
+      "crafts": 4,
+      "seasonal": 3,
+      "garden": 1,
+      "bathroom": 2,
+      "car": 3,
+      "office": 3,
+      "storage": 2,
+      "lighting": 2,
+      "pets": 3,
+      "travel": 1,
+      "phone": 2,
+      "beauty": 2,
+      "home decor": 2,
+      "eco": 1
+    },
+    "youtube": {
+      "pets": 8,
+      "kitchen": 7,
+      "garden": 4,
+      "car": 4,
+      "office": 5,
+      "lighting": 6,
+      "sports": 6,
+      "crafts": 7,
+      "bedding": 3,
+      "phone": 8,
+      "beauty": 3,
+      "baby": 2,
+      "eco": 2,
+      "bathroom": 2,
+      "cleaning": 1,
+      "travel": 1,
+      "home decor": 3,
+      "seasonal": 2
+    },
+    "google_trends": {
+      "storage": 2,
+      "lighting": 3,
+      "pets": 5,
+      "crafts": 3,
+      "eco": 3,
+      "sports": 1,
+      "kitchen": 1,
+      "garden": 4,
+      "car": 1,
+      "office": 1,
+      "bedding": 1,
+      "phone": 2,
+      "beauty": 1,
+      "home decor": 1,
+      "baby": 1
+    },
+    "reddit": {
+      "kitchen": 2,
+      "office": 2,
+      "crafts": 3,
+      "eco": 1,
+      "pets": 2,
+      "car": 1,
+      "lighting": 1,
+      "travel": 1,
+      "seasonal": 1
+    },
+    "market_intel": {
+      "kitchen": 1,
+      "pets": 2,
+      "sports": 1,
+      "crafts": 2,
+      "garden": 1,
+      "phone": 1,
+      "eco": 2,
+      "office": 1
+    }
+  },
+  "cross_validated": {
+    "car": 7,
+    "pets": 7,
+    "beauty": 4,
+    "kitchen": 8,
+    "crafts": 8,
+    "storage": 3,
+    "office": 7,
+    "phone": 5,
+    "home decor": 4,
+    "garden": 5,
+    "lighting": 5,
+    "eco": 6,
+    "seasonal": 3,
+    "travel": 3,
+    "sports": 3
+  },
+  "demand_keywords": [
+    "accessoires femme faits main en",
+    "achats utiles",
+    "ajout doublure thermique",
+    "amazon coat",
+    "amazon presence in",
+    "amazon va concurrencer temu",
+    "amazon vs",
+    "are these",
+    "asos lance sa premi",
+    "augmenter le pouvoir d",
+    "autre imprim",
+    "bon plan",
+    "bons plans",
+    "cette saison finale conclut l",
+    "clothes to wear in winter",
+    "code promo",
+    "comment prendre soin des plantes",
+    "comment vendre sur",
+    "dans les coulisses des achats",
+    "des achats peu co",
+    "dispo en sur mesure",
+    "dopamine",
+    "effet bois",
+    "effet pierre",
+    "en rupture de stock",
+    "fermer (esc)",
+    "feuille de palmier",
+    "french e",
+    "fruit et l",
+    "gaze de coton"
+  ],
+  "season": "winter",
+  "total_queries": 24,
+  "total_results_chars": 205563
+}
