@@ -178,6 +178,20 @@ if __name__ == '__main__':
                 continue
             files.append((f'{subdir}/{f}', os.path.join(full, f)))
 
+    # 榜单快照（2026-12-11 补：对齐 AU 的 github_api_push.py，三站同步缺口修复）：
+    # 快照 JSON 按日期取近 12 个，trend_digest.json 恒推。
+    # CI（pages.yml）从仓库树读 trend_digest.json 生成 SNAP_ALL，缺这段会导致
+    # 回切后快照板块用旧数据（2026-12-10 回切后 DE 新品榜空白的根因）。
+    snap_dir = os.path.join(base, 'data/bestseller_snapshots')
+    if os.path.isdir(snap_dir):
+        snap_files = [f for f in sorted(os.listdir(snap_dir))
+                      if len(f) == 13 and f[4] == '-' and f[7] == '-' and f.endswith('.json')]
+        for f in snap_files[-12:]:
+            files.append((f'data/bestseller_snapshots/{f}', os.path.join(snap_dir, f)))
+        digest = os.path.join(snap_dir, 'trend_digest.json')
+        if os.path.exists(digest):
+            files.append(('data/bestseller_snapshots/trend_digest.json', digest))
+
     # ⚠️ output/analysis 全量推送（补货详情页+列表页，不能截断）
     # 2026-07-31 修复：此前 subdir 元组缺 output/analysis，补货数据从未推送到线上
     ana_dir = os.path.join(base, 'output/analysis')
