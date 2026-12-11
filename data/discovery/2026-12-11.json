@@ -26,9 +26,9 @@
         "trend": 78,
         "gap": 70,
         "profit": 82,
-        "final": 78
-      },
-      "recommendation": "strong_buy"
+        "final": 78,
+        "recommendation": "strong_buy"
+      }
     },
     {
       "keyword": "Blumenpresse",
@@ -50,9 +50,9 @@
         "trend": 70,
         "gap": 62,
         "profit": 75,
-        "final": 70
-      },
-      "recommendation": "buy"
+        "final": 70,
+        "recommendation": "buy"
+      }
     },
     {
       "keyword": "Küchenwecker",
@@ -74,9 +74,9 @@
         "trend": 65,
         "gap": 72,
         "profit": 80,
-        "final": 71
-      },
-      "recommendation": "buy"
+        "final": 71,
+        "recommendation": "buy"
+      }
     },
     {
       "keyword": "Glücksbringer",
@@ -98,9 +98,9 @@
         "trend": 72,
         "gap": 80,
         "profit": 78,
-        "final": 74
-      },
-      "recommendation": "buy"
+        "final": 74,
+        "recommendation": "buy"
+      }
     }
   ]
 }
