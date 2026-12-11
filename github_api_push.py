@@ -185,7 +185,7 @@ if __name__ == '__main__':
     snap_dir = os.path.join(base, 'data/bestseller_snapshots')
     if os.path.isdir(snap_dir):
         snap_files = [f for f in sorted(os.listdir(snap_dir))
-                      if len(f) == 13 and f[4] == '-' and f[7] == '-' and f.endswith('.json')]
+                      if len(f) == 15 and f[4] == '-' and f[7] == '-' and f.endswith('.json')]
         for f in snap_files[-12:]:
             files.append((f'data/bestseller_snapshots/{f}', os.path.join(snap_dir, f)))
         digest = os.path.join(snap_dir, 'trend_digest.json')
