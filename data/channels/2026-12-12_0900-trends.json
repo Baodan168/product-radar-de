@@ -1,0 +1,344 @@
+{
+  "category_scores": {
+    "car": 89,
+    "lighting": 92,
+    "pets": 100,
+    "beauty": 60,
+    "office": 89,
+    "eco": 73,
+    "seasonal": 63,
+    "kitchen": 73,
+    "cleaning": 38,
+    "storage": 67,
+    "crafts": 100,
+    "travel": 34,
+    "home decor": 57,
+    "garden": 83,
+    "sports": 47,
+    "phone": 76,
+    "bathroom": 13,
+    "baby": 34,
+    "bedding": 10,
+    "kitchen_gadgets": 10
+  },
+  "category_evidence": {
+    "car": [
+      "dashboard",
+      "phone holder",
+      "automotive",
+      "vehicle",
+      "organiser",
+      "motor",
+      "car"
+    ],
+    "lighting": [
+      "light",
+      "led",
+      "strip",
+      "lamp"
+    ],
+    "pets": [
+      "dog",
+      "toy",
+      "collar",
+      "pet",
+      "bed",
+      "cat"
+    ],
+    "beauty": [
+      "skincare",
+      "hair",
+      "nail",
+      "organiser",
+      "makeup",
+      "brush"
+    ],
+    "office": [
+      "pen",
+      "desk",
+      "office",
+      "organiser",
+      "notebook",
+      "laptop"
+    ],
+    "eco": [
+      "reusable",
+      "sustainable",
+      "organic",
+      "eco"
+    ],
+    "seasonal": [
+      "halloween",
+      "christmas",
+      "valentine",
+      "birthday",
+      "gift"
+    ],
+    "kitchen": [
+      "cooking",
+      "kitchen",
+      "gadget",
+      "organiser",
+      "cup",
+      "mug"
+    ],
+    "cleaning": [
+      "brush",
+      "mop",
+      "cleaning",
+      "cleaner"
+    ],
+    "storage": [
+      "container",
+      "storage",
+      "box",
+      "organiser",
+      "shelf"
+    ],
+    "crafts": [
+      "sewing",
+      "stickers",
+      "tape",
+      "craft",
+      "art",
+      "brush"
+    ],
+    "travel": [
+      "packing",
+      "travel"
+    ],
+    "home decor": [
+      "clock",
+      "decor",
+      "frame",
+      "vase",
+      "candle"
+    ],
+    "garden": [
+      "patio",
+      "plant",
+      "outdoor",
+      "bird",
+      "grill",
+      "garden"
+    ],
+    "sports": [
+      "fitness",
+      "water bottle",
+      "gym",
+      "yoga",
+      "sport"
+    ],
+    "phone": [
+      "earbuds",
+      "holder",
+      "stand",
+      "case",
+      "cable",
+      "phone",
+      "charger"
+    ],
+    "bathroom": [
+      "bathroom",
+      "toilet",
+      "towel",
+      "bath"
+    ],
+    "baby": [
+      "child",
+      "kids",
+      "baby"
+    ],
+    "bedding": [
+      "cushion",
+      "sheet"
+    ],
+    "kitchen_gadgets": [
+      "slicer",
+      "kitchen gadget",
+      "timer"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "car": 3,
+      "lighting": 3,
+      "pets": 2,
+      "beauty": 3,
+      "office": 2,
+      "eco": 2,
+      "seasonal": 1,
+      "kitchen": 1,
+      "cleaning": 2,
+      "storage": 2,
+      "crafts": 1,
+      "travel": 1,
+      "home decor": 1
+    },
+    "dealabs": {
+      "crafts": 3,
+      "car": 1,
+      "kitchen": 2,
+      "garden": 1,
+      "cleaning": 1,
+      "lighting": 1,
+      "sports": 1,
+      "travel": 1,
+      "home decor": 1,
+      "seasonal": 1
+    },
+    "temu": {
+      "office": 3,
+      "pets": 5,
+      "kitchen": 1,
+      "garden": 4,
+      "car": 2,
+      "storage": 2,
+      "lighting": 1,
+      "sports": 1,
+      "crafts": 6,
+      "phone": 3,
+      "eco": 2,
+      "seasonal": 1
+    },
+    "etsy": {
+      "kitchen": 7,
+      "garden": 4,
+      "bathroom": 3,
+      "car": 4,
+      "office": 6,
+      "storage": 4,
+      "lighting": 4,
+      "pets": 7,
+      "crafts": 7,
+      "travel": 2,
+      "phone": 4,
+      "beauty": 5,
+      "home decor": 5,
+      "eco": 3,
+      "seasonal": 3,
+      "cleaning": 1,
+      "sports": 1,
+      "baby": 1
+    },
+    "youtube": {
+      "beauty": 5,
+      "kitchen": 3,
+      "garden": 4,
+      "bathroom": 1,
+      "cleaning": 3,
+      "car": 5,
+      "office": 4,
+      "storage": 5,
+      "lighting": 2,
+      "pets": 5,
+      "sports": 5,
+      "crafts": 5,
+      "bedding": 1,
+      "travel": 1,
+      "phone": 7,
+      "baby": 3,
+      "kitchen_gadgets": 3,
+      "eco": 5,
+      "seasonal": 3,
+      "home decor": 1
+    },
+    "google_trends": {
+      "pets": 5,
+      "crafts": 3,
+      "car": 2,
+      "office": 3,
+      "storage": 1,
+      "lighting": 3,
+      "bedding": 2,
+      "baby": 2,
+      "eco": 2,
+      "seasonal": 1,
+      "kitchen": 1,
+      "garden": 4,
+      "phone": 2,
+      "beauty": 1,
+      "home decor": 1
+    },
+    "reddit": {
+      "kitchen": 1,
+      "office": 1,
+      "eco": 1,
+      "pets": 1,
+      "car": 1,
+      "lighting": 1,
+      "crafts": 1,
+      "travel": 1,
+      "seasonal": 1
+    },
+    "market_intel": {
+      "kitchen": 2,
+      "car": 5,
+      "office": 4,
+      "lighting": 4,
+      "pets": 5,
+      "sports": 2,
+      "crafts": 5,
+      "garden": 4,
+      "phone": 3,
+      "eco": 3,
+      "storage": 2,
+      "home decor": 1,
+      "seasonal": 1
+    }
+  },
+  "cross_validated": {
+    "car": 8,
+    "lighting": 8,
+    "pets": 7,
+    "beauty": 4,
+    "office": 7,
+    "eco": 7,
+    "seasonal": 8,
+    "kitchen": 8,
+    "cleaning": 4,
+    "storage": 6,
+    "crafts": 8,
+    "travel": 5,
+    "home decor": 6,
+    "garden": 6,
+    "sports": 5,
+    "phone": 5,
+    "baby": 3
+  },
+  "demand_keywords": [
+    "5€ de réduction à partir de 15€ d'achats",
+    "accessoires de mode",
+    "accessoires de mode tendance",
+    "accessoires femme faits main en",
+    "active stores in",
+    "affordable fashion",
+    "ajout doublure thermique",
+    "ajouter des annonces de produits",
+    "alimentation",
+    "amazon best sellers",
+    "amazon presence in",
+    "amazon starts rolling out",
+    "amazon va lancer ses ventes",
+    "are these",
+    "artisanat fran",
+    "asos lance sa premi",
+    "autre imprim",
+    "autres produits de la m",
+    "banane enfant",
+    "best selling trends",
+    "biggest online retailer in",
+    "boisson",
+    "bon plan",
+    "bons plans",
+    "ce sont d",
+    "cela s",
+    "clothes to wear in winter",
+    "clothing and",
+    "code r",
+    "comment acheter des produits fran"
+  ],
+  "season": "winter",
+  "total_queries": 24,
+  "total_results_chars": 404178
+}
