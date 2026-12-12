@@ -1,0 +1,16 @@
+{
+  "scan_date": "2026-12-12",
+  "scan_time": "15:30",
+  "scan_ts": "2026-12-12_1530",
+  "stats": {
+    "total_scanned": 0,
+    "passed": 0,
+    "sources": [
+      "amazon",
+      "amazon_de",
+      "keyword",
+      "tiktok"
+    ]
+  },
+  "products": []
+}
