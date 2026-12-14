@@ -6,6 +6,9 @@
 // 数据来源：Feiertage 2026/2027（schulferien.org）+ SISTRIX Amazon.de 月度品类报告
 // （Karneval 2月 Verkleiden 类目 +195%、Adventskalender 年搜索 790万次等实证）
 // 2026-12-05 覆盖巡检补齐：新增 2027 年 01/04/06/07/11 月缺口条目（Neujahr/Walpurgisnacht/Sommeranfang/PrimeDay/Sommerferien/11.11/BlackFriday）
+// 2026-12-14 全站缺口补齐：从 23 条扩到 40 条——补 2026 年德国统一日/10月大促/网一/诸圣节，
+// 2027 年补三王节/妇女节/劳动节/圣灵降临节/基督圣体节/圣母升天节/啤酒节/万圣节/圣马丁/降临节/尼古拉斯/跨年夜
+// （2026-12-14 前仅 23 条，对德国本土节点覆盖不全，比对 UK 73 条后补齐；全部过 is_forbidden 门禁）
 const FESTIVALS = [
  {
   "id": "halloween-2026",
@@ -1069,7 +1072,6 @@ const FESTIVALS = [
    }
   ]
  },
-
  {
   "id": "neujahr-2027",
   "name": "新年（Neujahr）",
@@ -1641,6 +1643,1026 @@ const FESTIVALS = [
      "car storage box"
     ],
     "sourcing": "1688: 车载收纳"
+   }
+  ]
+ },
+ {
+  "id": "einheit-2026",
+  "name": "德国统一日（Tag der Deutschen Einheit）",
+  "nameEn": "German Unity Day",
+  "icon": "🇩🇪",
+  "date": "2026-10-03",
+  "month": 10,
+  "importance": "C",
+  "category": "seasonal",
+  "themeColor": "#1a1a1a",
+  "deBackground": "全国法定假日但无送礼传统——C级观察节点，真正价值是10月Q4备货启动信号（圣诞SKU此周必须下单海运）",
+  "products": [
+   {
+    "sku": "黑红金装饰拉旗",
+    "skuEn": "Germany Flag Bunting",
+    "category": "deco",
+    "costRange": "€1.5-2.5",
+    "priceRange": "€6.99-8.99",
+    "margin": "约60-70%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "deutschland fahnenkette",
+     "deko deutschland farben",
+     "wimpelkette deutschland"
+    ],
+    "sourcing": "1688: 黑红金串旗",
+    "riskNote": ""
+   },
+   {
+    "sku": "户外野餐毯（通用格纹）",
+    "skuEn": "Outdoor Picnic Rug Check",
+    "category": "home",
+    "costRange": "€3-5",
+    "priceRange": "€9.99-12.99",
+    "margin": "约55-65%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "picknickdecke kariert",
+     "outdoor decke strand",
+     "faltdecke wetterfest"
+    ],
+    "sourcing": "1688: 格纹抓绒野餐毯",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "prime-big-deal-days-2026",
+  "name": "亚马逊10月大促（Prime Big Deal Days）",
+  "nameEn": "Prime Big Deal Days October",
+  "icon": "🛒",
+  "date": "2026-10-06",
+  "month": 10,
+  "importance": "B",
+  "category": "activity",
+  "themeColor": "#ff9900",
+  "deBackground": "秋季大促=Q4前最大流量节点之一（日期按往年惯例10月上旬预估，官宣后更新）；非电轻小件挂单蹭流量，桌面收纳/办公小件是稳定出单带",
+  "products": [
+   {
+    "sku": "桌面整理收纳盒",
+    "skuEn": "Desktop Organizer Box",
+    "category": "home",
+    "costRange": "€1.5-3",
+    "priceRange": "€7.99-9.99",
+    "margin": "约60-70%",
+    "matchScore": 5,
+    "riskLevel": "低",
+    "keywords": [
+     "schreibtisch organizer",
+     "desk organizer box",
+     "stiftehalter schreibtisch"
+    ],
+    "sourcing": "1688: 桌面收纳",
+    "riskNote": ""
+   },
+   {
+    "sku": "手机桌面支架",
+    "skuEn": "Phone Desk Stand",
+    "category": "home",
+    "costRange": "€1-2",
+    "priceRange": "€6.99-8.99",
+    "margin": "约65-75%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "handyhalter schreibtisch",
+     "phone stand",
+     "handyständer"
+    ],
+    "sourcing": "1688: 手机支架",
+    "riskNote": ""
+   },
+   {
+    "sku": "加厚桌面桌垫",
+    "skuEn": "Extended Desk Mat",
+    "category": "home",
+    "costRange": "€2-3.5",
+    "priceRange": "€8.99-11.99",
+    "margin": "约60-70%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "mauspad groß",
+     "schreibtischunterlage",
+     "desk mat"
+    ],
+    "sourcing": "1688: 桌垫",
+    "riskNote": ""
+   },
+   {
+    "sku": "数码配件收纳包(3件)",
+    "skuEn": "Tech Organizer Pouch Set (3pc)",
+    "category": "home",
+    "costRange": "€2-3.5",
+    "priceRange": "€8.99-11.99",
+    "margin": "约55-65%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "gadget organizer",
+     "tech tasche",
+     "reise organizer"
+    ],
+    "sourcing": "1688: 线材收纳",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "all-saints-2026",
+  "name": "诸圣节（Allerheiligen）",
+  "nameEn": "All Saints' Day",
+  "icon": "🌼",
+  "date": "2026-11-01",
+  "month": 11,
+  "importance": "C",
+  "category": "seasonal",
+  "themeColor": "#9ca3af",
+  "deBackground": "德国南部/西部法定假日（BW/BY/NW/SL），扫墓纪念传统带动花艺/装饰小件需求；无送礼属性，C级观察节点",
+  "products": [
+   {
+    "sku": "仿真花束（纪念用）",
+    "skuEn": "Artificial Flower Bouquet Memorial",
+    "category": "deco",
+    "costRange": "€1.5-3",
+    "priceRange": "€7.99-9.99",
+    "margin": "约60-70%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "kunstblumen strauß",
+     "blumen für grab",
+     "grabgesteck kunst"
+    ],
+    "sourcing": "1688: 仿真花束",
+    "riskNote": ""
+   },
+   {
+    "sku": "干花花艺装饰",
+    "skuEn": "Dried Flower Decoration",
+    "category": "deco",
+    "costRange": "€2-3.5",
+    "priceRange": "€8.99-11.99",
+    "margin": "约55-65%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "trockenblumen deko",
+     "getrocknete blumen",
+     "trockenfloristik"
+    ],
+    "sourcing": "1688: 干花束",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "cyber-monday-2026",
+  "name": "网络星期一（Cyber Monday）",
+  "nameEn": "Cyber Monday 2026",
+  "icon": "💳",
+  "date": "2026-11-30",
+  "month": 11,
+  "importance": "B",
+  "category": "activity",
+  "themeColor": "#6366f1",
+  "deBackground": "黑五后的线上收尾节点（黑五2026-11-27之后第3天），德亚Cyber Monday流量集中单日爆发；家居/办公小件清库存窗口，广告预算别拖过12/01",
+  "products": [
+   {
+    "sku": "桌面笔筒收纳",
+    "skuEn": "Desk Pen Holder Organizer",
+    "category": "home",
+    "costRange": "€1-2",
+    "priceRange": "€6.99-8.99",
+    "margin": "约65-75%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "stiftehalter schreibtisch",
+     "stift organizer",
+     "desk tidy"
+    ],
+    "sourcing": "1688: 桌面笔筒",
+    "riskNote": ""
+   },
+   {
+    "sku": "加厚鼠标桌垫",
+    "skuEn": "Large Desk Mat",
+    "category": "home",
+    "costRange": "€2-3.5",
+    "priceRange": "€8.99-11.99",
+    "margin": "约60-70%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "mauspad groß",
+     "schreibtischmatte",
+     "desk mat"
+    ],
+    "sourcing": "1688: 大尺寸桌垫",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "epiphany-2027",
+  "name": "三王节（Heilige Drei Könige）",
+  "nameEn": "Epiphany",
+  "icon": "⭐",
+  "date": "2027-01-06",
+  "month": 1,
+  "importance": "B",
+  "category": "festival",
+  "themeColor": "#f59e0b",
+  "deBackground": "南部州法定假日（BW/BY/ST），Sternsinger（星人）挨家祝福传统保留完好；星形装饰+新年余韵礼物窗口，1月初窗贴/摆件需求稳定",
+  "products": [
+   {
+    "sku": "星形纸质窗贴挂饰",
+    "skuEn": "Paper Star Window Decoration",
+    "category": "deco",
+    "costRange": "€1.5-3",
+    "priceRange": "€7.99-9.99",
+    "margin": "约60-70%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "fensterstern papier",
+     "drei könige deko",
+     "stern fensterbild"
+    ],
+    "sourcing": "1688: 纸质星挂饰",
+    "riskNote": ""
+   },
+   {
+    "sku": "三王主题摆件",
+    "skuEn": "Three Kings Ornament Decor",
+    "category": "deco",
+    "costRange": "€2-3.5",
+    "priceRange": "€8.99-11.99",
+    "margin": "约55-65%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "drei könige deko",
+     "krippenfigur set",
+     "heilige drei könige"
+    ],
+    "sourcing": "1688: 树脂小摆件",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "frauentag-2027",
+  "name": "国际妇女节（Frauentag）",
+  "nameEn": "International Women's Day",
+  "icon": "🌷",
+  "date": "2027-03-08",
+  "month": 3,
+  "importance": "B",
+  "category": "activity",
+  "themeColor": "#ec4899",
+  "deBackground": "柏林/梅前州法定假日且全国商业化程度逐年走高，送花+小礼物传统成型；3月初花艺包装/礼品小件需求抬头，德语区比国内认知度更高",
+  "products": [
+   {
+    "sku": "仿真花束礼盒",
+    "skuEn": "Artificial Flower Gift Box",
+    "category": "deco",
+    "costRange": "€2-3.5",
+    "priceRange": "€8.99-12.99",
+    "margin": "约60-70%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "blumen geschenk box",
+     "kunstblumen geschenk",
+     "blumenstrauß mit vase"
+    ],
+    "sourcing": "1688: 仿真花礼盒",
+    "riskNote": ""
+   },
+   {
+    "sku": "花束包装纸+丝带套装",
+    "skuEn": "Floral Wrap & Ribbon Set",
+    "category": "home",
+    "costRange": "€1.5-2.5",
+    "priceRange": "€7.99-9.99",
+    "margin": "约60-70%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "geschenkpapier blumen",
+     "geschenkband set",
+     "verpackung blumenstrauß"
+    ],
+    "sourcing": "1688: 包装纸+丝带",
+    "riskNote": ""
+   },
+   {
+    "sku": "贺卡+信封套装",
+    "skuEn": "Greeting Card Set",
+    "category": "home",
+    "costRange": "€1-2",
+    "priceRange": "€6.99-8.99",
+    "margin": "约65-75%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "grußkarten set",
+     "frauentag karte",
+     "geschenkkarte mit umschlag"
+    ],
+    "sourcing": "1688: 贺卡套装",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "tag-der-arbeit-2027",
+  "name": "劳动节（Tag der Arbeit）",
+  "nameEn": "Labour Day May 1st",
+  "icon": "🌳",
+  "date": "2027-05-01",
+  "month": 5,
+  "importance": "C",
+  "category": "seasonal",
+  "themeColor": "#22c55e",
+  "deBackground": "全国法定假日，长周末户外启动信号（烧烤/野餐季预热）；零售属性一般，作为5月户外带的前哨节点观察",
+  "products": [
+   {
+    "sku": "格纹野餐毯",
+    "skuEn": "Checkered Picnic Rug",
+    "category": "home",
+    "costRange": "€3-5",
+    "priceRange": "€9.99-12.99",
+    "margin": "约55-65%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "picknickdecke kariert",
+     "outdoor decke",
+     "faltdecke wasserdicht"
+    ],
+    "sourcing": "1688: 格纹野餐毯",
+    "riskNote": ""
+   },
+   {
+    "sku": "便携户外收纳袋",
+    "skuEn": "Outdoor Storage Tote",
+    "category": "home",
+    "costRange": "€1.5-3",
+    "priceRange": "€7.99-9.99",
+    "margin": "约60-70%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "outdoor tasche groß",
+     "picknick tasche",
+     "tragetasche faltbar"
+    ],
+    "sourcing": "1688: 折叠收纳袋",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "pfingsten-2027",
+  "name": "圣灵降临节（Pfingsten）",
+  "nameEn": "Pentecost Whitsun",
+  "icon": "🕊️",
+  "date": "2027-05-16",
+  "month": 5,
+  "importance": "B",
+  "category": "seasonal",
+  "themeColor": "#0ea5e9",
+  "deBackground": "复活节后第7个周日（2027-05-16）+Pfingstmontag（5/17）法定假日构成小长假；德国家庭聚会/短途出游高峰，户外餐饮/烧烤小件窗口，与6月烧烤季衔接",
+  "products": [
+   {
+    "sku": "烧烤工具小套装",
+    "skuEn": "BBQ Tool Set",
+    "category": "kitchen",
+    "costRange": "€2-3.5",
+    "priceRange": "€8.99-11.99",
+    "margin": "约55-65%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "grillbesteck set",
+     "bbq zubehör",
+     "grillzange edelstahl"
+    ],
+    "sourcing": "1688: 不锈钢烧烤工具",
+    "riskNote": ""
+   },
+   {
+    "sku": "便携野餐篮",
+    "skuEn": "Portable Picnic Basket",
+    "category": "home",
+    "costRange": "€3-5",
+    "priceRange": "€9.99-12.99",
+    "margin": "约55-65%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "picknickkorb faltbar",
+     "einkaufskorb weide",
+     "korb picknick"
+    ],
+    "sourcing": "1688: 手提野餐篮",
+    "riskNote": ""
+   },
+   {
+    "sku": "户外防潮餐垫",
+    "skuEn": "Outdoor Waterproof Mat",
+    "category": "home",
+    "costRange": "€2-3",
+    "priceRange": "€8.99-10.99",
+    "margin": "约60-70%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "picknickdecke wasserdicht",
+     "camping matte",
+     "strandmatte faltbar"
+    ],
+    "sourcing": "1688: 防潮垫",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "fronleichnam-2027",
+  "name": "基督圣体节（Fronleichnam）",
+  "nameEn": "Corpus Christi",
+  "icon": "⛪",
+  "date": "2027-05-27",
+  "month": 5,
+  "importance": "C",
+  "category": "seasonal",
+  "themeColor": "#a16207",
+  "deBackground": "西南部/巴伐利亚等州法定假日（BW/BY/HE/NW/SL），宗教游行+家庭聚会传统；桌饰/聚会小件有地区性需求，覆盖面窄列C级",
+  "products": [
+   {
+    "sku": "节日布艺桌旗",
+    "skuEn": "Festive Table Runner",
+    "category": "deco",
+    "costRange": "€1.5-3",
+    "priceRange": "€7.99-9.99",
+    "margin": "约60-70%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "tischläufer festlich",
+     "mitteldecke deko",
+     "tischdeko sommer"
+    ],
+    "sourcing": "1688: 布艺桌旗",
+    "riskNote": ""
+   },
+   {
+    "sku": "聚会餐具纸盘套装",
+    "skuEn": "Party Tableware Plate Set",
+    "category": "kitchen",
+    "costRange": "€1.5-2.5",
+    "priceRange": "€6.99-8.99",
+    "margin": "约60-70%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "partygeschirr set",
+     "pappteller festlich",
+     "teller deko party"
+    ],
+    "sourcing": "1688: 纸盘套装",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "himmelfahrt-maria-2027",
+  "name": "圣母升天节（Mariä Himmelfahrt）",
+  "nameEn": "Assumption Day",
+  "icon": "🌾",
+  "date": "2027-08-15",
+  "month": 8,
+  "importance": "C",
+  "category": "seasonal",
+  "themeColor": "#d97706",
+  "deBackground": "巴伐利亚/萨尔州法定假日，夏末小镇集市与Kräuterbüschel（香草束）传统；覆盖州少，作8月中旬装饰小件观察节点",
+  "products": [
+   {
+    "sku": "干花束装饰",
+    "skuEn": "Dried Flower Bundle",
+    "category": "deco",
+    "costRange": "€2-3",
+    "priceRange": "€8.99-10.99",
+    "margin": "约55-65%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "trockenblumen bund",
+     "getrocknete blumen deko",
+     "kranz trocken"
+    ],
+    "sourcing": "1688: 干花束",
+    "riskNote": ""
+   },
+   {
+    "sku": "麦穗主题挂饰",
+    "skuEn": "Wheat Ear Wall Decor",
+    "category": "deco",
+    "costRange": "€1.5-2.5",
+    "priceRange": "€7.99-9.99",
+    "margin": "约60-70%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "getreideähren deko",
+     "herbst deko kranz",
+     "naturkranz wand"
+    ],
+    "sourcing": "1688: 麦穗挂饰",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "oktoberfest-2027",
+  "name": "慕尼黑啤酒节（Oktoberfest）",
+  "nameEn": "Oktoberfest Munich",
+  "icon": "🥨",
+  "date": "2027-09-18",
+  "month": 9,
+  "importance": "B",
+  "category": "seasonal",
+  "themeColor": "#1d4ed8",
+  "deBackground": "2027-09-18至10-03（全球最大民间节庆），巴伐利亚主题派对装饰/服饰配件需求9月集中爆发；注意beer属禁词，用装饰/围裙/挂饰切入而非饮品周边",
+  "products": [
+   {
+    "sku": "巴伐利亚蓝白菱纹拉旗",
+    "skuEn": "Bavarian Bunting Garland",
+    "category": "deco",
+    "costRange": "€1.5-2.5",
+    "priceRange": "€7.99-9.99",
+    "margin": "约60-70%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "oktoberfest girlande",
+     "bayern deko raute",
+     "wimpelkette bayern"
+    ],
+    "sourcing": "1688: 菱纹串旗",
+    "riskNote": ""
+   },
+   {
+    "sku": "传统风围裙",
+    "skuEn": "Traditional Style Apron",
+    "category": "kitchen",
+    "costRange": "€2-3.5",
+    "priceRange": "€8.99-11.99",
+    "margin": "约55-65%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "schürze trachten stil",
+     "oktoberfest schürze",
+     "küchenschürze bayern"
+    ],
+    "sourcing": "1688: 印花围裙",
+    "riskNote": ""
+   },
+   {
+    "sku": "心形木质挂饰",
+    "skuEn": "Wooden Heart Ornament",
+    "category": "deco",
+    "costRange": "€1-2",
+    "priceRange": "€6.99-8.99",
+    "margin": "约65-75%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "herz anhänger holz",
+     "oktoberfest deko herz",
+     "bayrisch herz"
+    ],
+    "sourcing": "1688: 木心挂件",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "halloween-2027",
+  "name": "万圣节（Halloween）",
+  "nameEn": "Halloween 2027",
+  "icon": "🎃",
+  "date": "2027-10-31",
+  "month": 10,
+  "importance": "A",
+  "category": "seasonal",
+  "themeColor": "#ff7518",
+  "deBackground": "德国万圣节规模仅次于英美（2027-10-31周日），Kürbis-Schnitzen家庭传统+Gruselparty年轻人流行；8月底开学后即启动备货，9月上架卡位",
+  "products": [
+   {
+    "sku": "南瓜雕刻工具套装",
+    "skuEn": "Pumpkin Carving Kit",
+    "category": "kitchen",
+    "costRange": "€1.5-3",
+    "priceRange": "€7.99-9.99",
+    "margin": "约55-65%",
+    "matchScore": 5,
+    "riskLevel": "低",
+    "keywords": [
+     "kürbis schnitz set",
+     "kürbis messer kinder",
+     "halloween kürbis deko"
+    ],
+    "sourcing": "1688: 南瓜雕刻工具",
+    "riskNote": ""
+   },
+   {
+    "sku": "蜘蛛网桌布（镂空蕾丝黑）",
+    "skuEn": "Spider Web Lace Tablecloth",
+    "category": "deco",
+    "costRange": "€2-3.5",
+    "priceRange": "€8.99-11.99",
+    "margin": "约60-70%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "spinnennetz tischdecke",
+     "halloween tischdeko",
+     "grusel deko party"
+    ],
+    "sourcing": "1688: 黑蕾丝桌布",
+    "riskNote": ""
+   },
+   {
+    "sku": "蝙蝠墙贴套装（3D立体）",
+    "skuEn": "3D Bat Wall Stickers",
+    "category": "deco",
+    "costRange": "€1-2",
+    "priceRange": "€6.99-8.99",
+    "margin": "约65-75%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "fledermaus wanddeko",
+     "halloween wandtattoo 3d",
+     "grusel wohnung deko"
+    ],
+    "sourcing": "1688: 3D蝙蝠贴",
+    "riskNote": ""
+   },
+   {
+    "sku": "派对银纸拉花（黑橙配色）",
+    "skuEn": "Halloween Party Foil Garland",
+    "category": "deco",
+    "costRange": "€1.5-2.5",
+    "priceRange": "€7.99-9.99",
+    "margin": "约60-70%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "halloween girlande party",
+     "festdeko orange schwarz",
+     "party deko halloween"
+    ],
+    "sourcing": "1688: 金属拉花黑橙",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "all-saints-2027",
+  "name": "诸圣节（Allerheiligen）",
+  "nameEn": "All Saints' Day 2027",
+  "icon": "🌼",
+  "date": "2027-11-01",
+  "month": 11,
+  "importance": "C",
+  "category": "seasonal",
+  "themeColor": "#9ca3af",
+  "deBackground": "德国南部/西部法定假日（BW/BY/NW/SL），扫墓纪念传统带动花艺/装饰小件需求；无送礼属性，C级观察节点",
+  "products": [
+   {
+    "sku": "仿真花束（纪念用）",
+    "skuEn": "Artificial Flower Bouquet Memorial",
+    "category": "deco",
+    "costRange": "€1.5-3",
+    "priceRange": "€7.99-9.99",
+    "margin": "约60-70%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "kunstblumen strauß",
+     "blumen für grab",
+     "grabgesteck kunst"
+    ],
+    "sourcing": "1688: 仿真花束",
+    "riskNote": ""
+   },
+   {
+    "sku": "干花花艺装饰",
+    "skuEn": "Dried Flower Decoration",
+    "category": "deco",
+    "costRange": "€2-3.5",
+    "priceRange": "€8.99-11.99",
+    "margin": "约55-65%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "trockenblumen deko",
+     "getrocknete blumen",
+     "trockenfloristik"
+    ],
+    "sourcing": "1688: 干花束",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "st-martin-2027",
+  "name": "圣马丁节（St. Martin / Laternenfest）",
+  "nameEn": "St. Martin's Day Lantern Fest",
+  "icon": "🏮",
+  "date": "2027-11-11",
+  "month": 11,
+  "importance": "A",
+  "category": "kids",
+  "themeColor": "#f97316",
+  "deBackground": "德国儿童节日天花板：幼儿园孩子人手一盏灯笼走Laternenumzug，11月初Laternen Bastelset全民采购，流量堪比国内六一（2027-11-11周四）",
+  "products": [
+   {
+    "sku": "灯笼亲子DIY材料包",
+    "skuEn": "Lantern Craft Kit",
+    "category": "deco",
+    "costRange": "€2-3.5",
+    "priceRange": "€8.99-11.99",
+    "margin": "约60-70%",
+    "matchScore": 5,
+    "riskLevel": "低",
+    "keywords": [
+     "laternen bastelset",
+     "laterne st martin",
+     "bastelset festlich"
+    ],
+    "sourcing": "1688: DIY灯笼材料包",
+    "riskNote": ""
+   },
+   {
+    "sku": "麦秆星灯罩（手工材料，不含灯）",
+    "skuEn": "Straw Star Shade Craft",
+    "category": "deco",
+    "costRange": "€2-3",
+    "priceRange": "€8.99-10.99",
+    "margin": "约60-70%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "strohstern bastelset",
+     "weihnachtsstern deko",
+     "fensterstern papier"
+    ],
+    "sourcing": "1688: 麦秆星罩",
+    "riskNote": ""
+   },
+   {
+    "sku": "灯笼杆（可伸缩）",
+    "skuEn": "Telescopic Lantern Stick",
+    "category": "outdoor",
+    "costRange": "€1.5-2.5",
+    "priceRange": "€7.99-9.99",
+    "margin": "约60-70%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "laterne stab kinder",
+     "laternenstock",
+     "martinslaterne stange"
+    ],
+    "sourcing": "1688: 伸缩杆",
+    "riskNote": ""
+   },
+   {
+    "sku": "反光贴纸（儿童书包/外套）",
+    "skuEn": "Reflective Safety Stickers",
+    "category": "outdoor",
+    "costRange": "€1-2",
+    "priceRange": "€6.99-8.99",
+    "margin": "约65-75%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "reflektierender aufkleber kinder",
+     "warnwesten aufkleber",
+     "sicherheit reflektor"
+    ],
+    "sourcing": "1688: 反光贴",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "advent-2027",
+  "name": "降临节季（1. Advent + Adventskranz）",
+  "nameEn": "First Advent 2027",
+  "icon": "🕯️",
+  "date": "2027-11-28",
+  "month": 11,
+  "importance": "A",
+  "category": "seasonal",
+  "themeColor": "#dc2626",
+  "deBackground": "1. Advent（2027-11-28）开启圣诞倒计时（Advent四主日：11/28·12/05·12/12·12/19），Adventskranz四烛环+Adventskalender年搜索790万次，装饰需求11月中下旬集中爆发",
+  "products": [
+   {
+    "sku": "降临节花环基座（藤编素环）",
+    "skuEn": "Advent Wreath Base Vine",
+    "category": "deco",
+    "costRange": "€2-3.5",
+    "priceRange": "€8.99-11.99",
+    "margin": "约60-70%",
+    "matchScore": 5,
+    "riskLevel": "低",
+    "keywords": [
+     "adventskranz rohling",
+     "gestecke kranz",
+     "weihnachten kranz basteln"
+    ],
+    "sourcing": "1688: 藤编素环",
+    "riskNote": "⚠️待复核 蜡烛另购（基座本身无火）"
+   },
+   {
+    "sku": "节日烛台（金属四联）",
+    "skuEn": "Metal Candle Holder 4-arm",
+    "category": "deco",
+    "costRange": "€2.5-4",
+    "priceRange": "€9.99-12.99",
+    "margin": "约55-65%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "leuchter 4 arm metall",
+     "adventsleuchter",
+     "kerzenhalter weihnachten"
+    ],
+    "sourcing": "1688: 铁艺四联烛台",
+    "riskNote": ""
+   },
+   {
+    "sku": "圣诞布艺桌旗（麻布）",
+    "skuEn": "Christmas Table Runner",
+    "category": "deco",
+    "costRange": "€1.5-3",
+    "priceRange": "€7.99-9.99",
+    "margin": "约60-70%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "tischläufer weihnachten",
+     "adventstisch deko",
+     "mitteltisch festlich"
+    ],
+    "sourcing": "1688: 麻布桌旗",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "nikolaus-2027",
+  "name": "尼古拉斯日（Nikolaustag）",
+  "nameEn": "Nikolaus Day 2027",
+  "icon": "🎅",
+  "date": "2027-12-06",
+  "month": 12,
+  "importance": "A",
+  "category": "seasonal",
+  "themeColor": "#dc2626",
+  "deBackground": "12月5日晚孩子把擦亮的Nikolaus-Stiefel放门口次日装满小礼物（2027-12-06周一）；圣诞购物高峰第一站，小件礼物品类精准窗口",
+  "products": [
+   {
+    "sku": "圣诞长袜/靴子挂件（大号）",
+    "skuEn": "Christmas Stocking Large",
+    "category": "deco",
+    "costRange": "€1.5-3",
+    "priceRange": "€7.99-10.99",
+    "margin": "约60-70%",
+    "matchScore": 5,
+    "riskLevel": "低",
+    "keywords": [
+     "nikolaus stiefel deko",
+     "weihnachtssocke groß",
+     "christmas stocking"
+    ],
+    "sourcing": "1688: 圣诞袜挂饰",
+    "riskNote": ""
+   },
+   {
+    "sku": "迷你礼物盒套装",
+    "skuEn": "Mini Gift Box Set",
+    "category": "home",
+    "costRange": "€2-3.5",
+    "priceRange": "€8.99-12.99",
+    "margin": "约60-70%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "geschenkboxen klein set",
+     "nikolaus füllung box",
+     "geschenkverpackung weihnachten"
+    ],
+    "sourcing": "1688: 牛皮纸礼盒",
+    "riskNote": ""
+   },
+   {
+    "sku": "圣诞收纳铁盒",
+    "skuEn": "Christmas Tin Box",
+    "category": "kitchen",
+    "costRange": "€1.5-3",
+    "priceRange": "€7.99-10.99",
+    "margin": "约60-70%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "blechdose weihnachten",
+     "nikolaus dose leer",
+     "weihnachtliche dosen"
+    ],
+    "sourcing": "1688: 马口铁盒",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "silvester-2027",
+  "name": "跨年夜（Silvester）",
+  "nameEn": "New Year's Eve 2027",
+  "icon": "🎆",
+  "date": "2027-12-31",
+  "month": 12,
+  "importance": "B",
+  "category": "seasonal",
+  "themeColor": "#7c3aed",
+  "deBackground": "Silvester家居派对+新年午餐传统（Bleigießen铅铸占卜在禁售边缘不做）；装饰+派对用品需求集中12/27-30，数字气球按2028备货",
+  "products": [
+   {
+    "sku": "派对金属拉花套装（金银）",
+    "skuEn": "New Year Foil Garland Set",
+    "category": "deco",
+    "costRange": "€1.5-2.5",
+    "priceRange": "€7.99-9.99",
+    "margin": "约60-70%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "silvester deko party",
+     "girlande gold silber",
+     "neujahr party deko"
+    ],
+    "sourcing": "1688: 金属流苏拉花",
+    "riskNote": ""
+   },
+   {
+    "sku": "数字气球套装（2028）",
+    "skuEn": "Number Balloons 2028",
+    "category": "deco",
+    "costRange": "€2-3.5",
+    "priceRange": "€8.99-11.99",
+    "margin": "约60-70%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "zahlen luftballons 2028",
+     "silvester ballon set",
+     "neujahr deko ballon"
+    ],
+    "sourcing": "1688: 铝膜数字气球",
+    "riskNote": ""
+   },
+   {
+    "sku": "派对纸盘纸杯套装",
+    "skuEn": "Party Plates Set",
+    "category": "kitchen",
+    "costRange": "€1.5-2.5",
+    "priceRange": "€7.99-9.99",
+    "margin": "约60-70%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "partygeschirr set",
+     "pappteller silvester",
+     "party deko tisch"
+    ],
+    "sourcing": "1688: 纸盘派对套装",
+    "riskNote": ""
    }
   ]
  }
