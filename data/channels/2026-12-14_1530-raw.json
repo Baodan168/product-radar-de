@@ -1,0 +1,112 @@
+{
+  "scan_date": "2026-12-14",
+  "scan_time": "15:30",
+  "scan_ts": "2026-12-14_1530",
+  "stats": {
+    "total_scanned": 5,
+    "passed": 0,
+    "sources": [
+      "amazon",
+      "amazon_de",
+      "keyword",
+      "tiktok"
+    ]
+  },
+  "products": [
+    {
+      "asin": "B008YETL18",
+      "name": "De'Longhi Decalk - Entkalker für Kaffeemaschinen 5 Entkalkungsdosen | Echt De'Longhi Entkalker, Pflegezubehör für Kaffee",
+      "price": 1299.0,
+      "reviews": 170629,
+      "rating": 4.8,
+      "rank": 1,
+      "category": "Kitchen",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "170629 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B008YETL18",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71DuIPbpAaL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B06XFS8NFB",
+      "name": "Yankee Candle Duftkerze im Glas (groß) | Christmas Magic | Kerze mit langer Brenndauer bis zu 150 Stunden | Perfekte Ges",
+      "price": 15.96,
+      "reviews": 16730,
+      "rating": 4.7,
+      "rank": 2,
+      "category": "Kitchen",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "16730 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B06XFS8NFB",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81dEyBHlipL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B09F98MMVC",
+      "name": "JURA original Reinigungstabletten Kaffeevollautomat 6 Stk. (24225) | 3-Phasen: Reinigung + Pflege + Schutz · TÜV-zertifi",
+      "price": 8.39,
+      "reviews": 8749,
+      "rating": 4.8,
+      "rank": 3,
+      "category": "Kitchen",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "8749 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B09F98MMVC",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61ctoJVjMLL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08GH6R477",
+      "name": "Tefal Jamie Oliver Cook's Direct On Bratpfanne 28 cm, Thermo-Signal | Edelstahlpfanne Induktion, Titanium-Antihaftbeschi",
+      "price": 42.01,
+      "reviews": 11914,
+      "rating": 4.6,
+      "rank": 4,
+      "category": "Kitchen",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "11914 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B08GH6R477",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/616N+FuD+WL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B074M9DZ4M",
+      "name": "Philips Original AquaClean Wasser-Filter Doppelpack für Kaffeevollautomaten | Bis zu 5000 Tassen ohne Entkalken, Click&G",
+      "price": 13.99,
+      "reviews": 36988,
+      "rating": 4.7,
+      "rank": 5,
+      "category": "Kitchen",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "36988 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B074M9DZ4M",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61lf71xP0UL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    }
+  ]
+}
