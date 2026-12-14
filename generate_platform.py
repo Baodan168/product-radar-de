@@ -258,7 +258,7 @@ def generate_platform_html(radar_all=None, discovery_all=None, output_path=None)
         if any(x in t for x in ('up', 'rising', '上升', '涨', 'surging', 'surge', 'soar', 'ascending')): return 'up'
         return 'stable'
     def _max_gap(occ):
-        ds = sorted(datetime.strptime(o[:7] + ('-01' if len(o) == 7 else ''), '%Y-%m-%d') for o in occ)
+        ds = sorted(datetime.strptime(o + ('-01' if len(o) == 7 else ''), '%Y-%m-%d') for o in occ)
         return max(((b - a).days for a, b in zip(ds, ds[1:])), default=0)
 
     # Build discovery JS data, converting products to insights format if needed
