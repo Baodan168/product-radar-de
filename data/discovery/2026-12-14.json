@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-14",
+  "updated_at": "2026-12-14T07:58:00+08:00",
+  "scan_date": "2026-12-14",
+  "scan_time": "07:51",
+  "summary": "今日为周一，按轮换方向覆盖厨房+文具，并补汽车+家居清洁共4个主品类。候选经标准过滤链（价格带€6.99-13.99/重量≤200g/禁词表/非液体非电子）筛后4条全部通过，其中1个候选词bambus snackboard ABA无数据按纪律换词bambus tablett重验后PASS。4条均为14天内未推过的新品（无重复主品类）。推荐强度：eiskratzer强推（ABA月搜索90275+排名环比+0.9%，冬季窗口进行中），kleberoller/bambus tablett推荐，mikrofasertücher列为观察（类目同质化极重但1688成本极低、1月大扫除窗口在即）。已同步更新OA选品发现页。",
+  "trend_forecast": "① 1月第一周（1/5–1/10）：驱动事件=圣诞后家居大扫除与新年整理季启动，德国家庭集中清洁归置。品类方向=超细纤维抹布多条装（厨房/玻璃/汽车通用）、厨房与桌面收纳小件。最晚空运下单死线12/15（按窗口开始1/5倒推3周，空运10-15天，12/25前后到仓赶1月初需求）。② 1月中旬（1/12–1/20）：驱动事件=新年厨房焕新预算重启，冬季居家餐饮、零食服务场景延续。品类方向=竹制零食托盘/小竹板（圣诞聚会场景延伸，€10-12价位真空带）、厨房小工具。最晚空运下单死线12/22，1/1前到仓。③ 1月下旬至2月上旬（1/19–2/8）：驱动事件=德国冬季寒潮持续（除冰刚需）+2/8玫瑰星期一Karneval/Fasching派对季启动。品类方向=汽车冰铲（冬季窗口高峰，ABS/黄铜款均可）、派对与节日装饰小件、狂欢节派对用品。最晚空运下单死线1/05，1/15前后到仓。④ 2月中旬（2/9–2/16）：驱动事件=2/14情人节Valentinstag+德式纪念日送礼。品类方向=礼物型轻小件（竹制托盘礼盒、文具礼盒、桌面好物）。最晚空运下单死线1/19，2/1前到仓。⑤ 2月下旬（2/16–2/28）：驱动事件=复活节Ostern预热爬坡（2027年3月末）+3月花园季前瞻。品类方向=复活节装饰、烘焙小件、轻小花园工具。最晚空运下单死线1/26，2/10前到仓。整体判断：12月剩余两周的圣诞采购死线已过，不再为12/25下单；当前主攻1月起的五个窗口，全部走空运分批下单、按窗口到仓，避免压库存。",
+  "insights": [
+    {
+      "keyword": "eiskratzer",
+      "keyword_cn": "汽车冰铲（除冰铲）",
+      "amazon_keyword": "eiskratzer auto fensterscheibe winter kratzer",
+      "search_1688": "汽车冰铲 除冰铲 ABS 批发",
+      "demand_signals": [
+        "ABA口径：月搜索90275、购买率7.33%、Top3点击集中度41%、排名环比+0.9%（keyword_validate 2026-12-14）",
+        "Amazon.de Eiskratzer畅销榜：LYVANAS居#1（7060评论，€9.99-12.99）、Nigrin居#3（5915评论，€10.82）（amazon.de Bestsellers Automotive/Ice Scrapers）",
+        "Amazon.de汽车冬季用品榜同步在榜：LYVANAS、Nigrin、L&P Murska多条目在列，冬季刚需属性确认（amazon.de Bestsellers Winterartikel）"
+      ],
+      "trend_score": 85,
+      "trend_direction": "rising",
+      "reason": "ABA月搜索近9万为四候选之最，排名环比+0.9%仍在上升；12月-2月德国寒潮窗口是全年汽车除冰需求峰值，均价€12.90正好落在€6.99-13.99价格带中上。头部LYVANAS/Nigrin验证了需求，但多为单件基础款，2件装+ABS防刮+人体工学手柄有差异化空间。轻小件（ABS冰铲约100-150g）符合物流约束。",
+      "action": "落店110（汽车类目基础最好），定价€9.99（低于ABA均价切入），1688采购词「汽车冰铲 除冰铲 ABS 批发」，节奏：12/18前完成空运下单，12/28-1/5到仓，赶1月寒潮高峰，首批建议20件试单。",
+      "competition": "竞争激烈：头部LYVANAS 7060+评论、Nigrin 5915+、L&P Murska 6201+，Top3点击集中度41%。差异化需靠2件装/带手套/ABS防刮材质避开纯价格战。",
+      "signal_scores": {
+        "trend": 85,
+        "gap": 62,
+        "profit": 72,
+        "final": 77
+      },
+      "recommendation": "strong_buy",
+      "is_new": true
+    },
+    {
+      "keyword": "kleberoller",
+      "keyword_cn": "胶滚轮（照片黏胶滚轮/和纸胶滚）",
+      "amazon_keyword": "kleberoller fotokleber abroller 6 stk",
+      "search_1688": "胶滚轮 和纸胶滚 黏胶滚轮 批发",
+      "demand_signals": [
+        "ABA口径：月搜索35279、购买率7.75%（四候选最高）、Top3点击集中度43%、排名环比+0.2%（keyword_validate 2026-12-14）",
+        "类目库：Office类目kleberoller近3月环比+0.53、tesafilm环比+0.43，办公文具清洁类需求整体上行（category_trends DE _index）",
+        "趋势摘要：Secopad Kleberoller 8mm×8m 6支装新上榜厨房/办公新上榜条目（trend_digest 2026-12-14）",
+        "guenstiger.de比价站：Wedo Klebefilm-Abroller €13.43、4.4星916评价在售，第三方渠道已验证真实销售（guenstiger.de）"
+      ],
+      "trend_score": 78,
+      "trend_direction": "rising",
+      "reason": "购买率7.75%为今日候选最高，说明搜索到下单的转化效率极好；类目库环比+0.53且趋势摘要新上榜，属于有数据背书的上升方向。产品为干性胶滚轮非液体膏体，无电子无电池，8mm×8m规格6支装约120-150g，完美匹配轻小件约束。€7.99定价低于ABA均价€7.49的上沿，组合装有溢价空间。",
+      "action": "落店130（办公文具品类匹配），定价€7.99，1688采购词「胶滚轮 和纸胶滚 批发」，节奏：12/19前空运下单，12/30-1/6到仓，赶新年照片整理/手工季与1月开学前文具补货。",
+      "competition": "中等竞争：Top3点击集中度43%，tesa等传统品牌与Secopad等新晋并存，暂无绝对垄断；差异化靠多规格组合与环保无残留胶体。",
+      "signal_scores": {
+        "trend": 78,
+        "gap": 70,
+        "profit": 75,
+        "final": 74
+      },
+      "recommendation": "buy",
+      "is_new": true
+    },
+    {
+      "keyword": "bambus tablett",
+      "keyword_cn": "竹制托盘/竹制零食板",
+      "amazon_keyword": "bambus snack tablett couch bar klein",
+      "search_1688": "竹制托盘 楠竹零食板 竹板 批发",
+      "demand_signals": [
+        "ABA口径：月搜索1968、Top3点击集中度仅29%（市场分散）、购买率2.40%（keyword_validate 2026-12-14）",
+        "趋势摘要：竹制Couchbar Snackbox（B0DDLH865P，€29.90）新上榜Amazon.de厨房榜（trend_digest 2026-12-14）",
+        "Amazon.de Serving Trays榜：竹制Snack Box列#2（856评论）、BASICBIRD竹制Couch Bar列#4（685评论），竹制零食服务板形成集群式上榜（amazon.de Bestsellers）",
+        "Otto交叉验证：Fyrove竹制Couchbar €35.99、LEAN TOYS竹制Snackbrett €19.99在售，跨平台真实需求成立（otto.de）"
+      ],
+      "trend_score": 72,
+      "trend_direction": "rising",
+      "reason": "竹制零食板是今日榜单集群信号最强的方向：Amazon.de厨房榜+Serving Trays榜+Otto三平台同时出现竹制Snackbox/Couchbar，TikTok德语区竹制收纳整理内容持续走热。但头部产品€25-37超价格带，€10-12价位出现真空，用小尺寸竹制托盘/零食板（20cm级、约150-180g）卡位，既蹭趋势又避开大件竞争。ABA绝对搜索量偏小是诚实短板，靠竞争分散（Top3仅29%）弥补。",
+      "action": "落店3002（稳定店，家居厨房品类），定价€11.99，1688采购词「竹制托盘 楠竹零食板 批发」，节奏：12/20前空运下单，12/31-1/8到仓，赶1月居家焕新窗口。",
+      "competition": "竞争宽松：Top3点击集中度29%无绝对头部，€10-12价位段暂无强占位者；上方€25+由NewHabitat等品牌占据，不构成直接对手。",
+      "signal_scores": {
+        "trend": 72,
+        "gap": 80,
+        "profit": 65,
+        "final": 70
+      },
+      "recommendation": "buy",
+      "is_new": true
+    },
+    {
+      "keyword": "mikrofasertücher",
+      "keyword_cn": "超细纤维抹布（多条装）",
+      "amazon_keyword": "mikrofasertücher auto reinigung 6 stücke",
+      "search_1688": "超细纤维抹布 玻璃布 批发 6条装",
+      "demand_signals": [
+        "ABA口径：月搜索26996、购买率6.36%、Top3点击集中度42%、排名环比-0.4%（keyword_validate 2026-12-14）",
+        "Amazon.de汽车外部清洁Microfibre Cloths榜：URAQT 6条装€9.34（7557评论）、Amazon Basics手套2条装€9.30（19868评论）、SONAX €6.59-9.99多条在榜（amazon.de Bestsellers）",
+        "1688供应链：超细纤维玻璃布¥0.76/条（成交4008件）、纯色超细纤维抹布¥1.10/条，6条装出厂成本约€1以内（1688家居百货市场/义乌商盟专场）"
+      ],
+      "trend_score": 58,
+      "trend_direction": "stable",
+      "reason": "1月大扫除+汽车清洁的常青需求，1688成本极低（6条装€1内）使毛利空间为今日候选最大，但ABA排名环比-0.4%且头部评论数极高（Amazon Basics近2万），同质化最严重，纯铺货打法胜算低。列为观察：只有做差异化（加厚GSM、分色用途、带收纳袋）才值得入，否则跳过。",
+      "action": "暂缓进货，观察至12/20；若差异化样品（加厚分色6条装+收纳袋）确认，落店110备选，定价€9.99，1688采购词「超细纤维抹布 批发 6条装」，最晚1/05前完成空运下单赶1月下旬清洁窗口。",
+      "competition": "极激烈：Amazon Basics（19868评论）、Glart（20156评论）、URAQT（7557评论）、LICARGO（8151评论）密集卡位，Top3集中度42%，无差异化基本无机会。",
+      "signal_scores": {
+        "trend": 58,
+        "gap": 42,
+        "profit": 74,
+        "final": 55
+      },
+      "recommendation": "watch",
+      "is_new": true
+    }
+  ]
+}
