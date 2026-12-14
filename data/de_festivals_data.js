@@ -9,6 +9,7 @@
 // 2026-12-14 全站缺口补齐：从 23 条扩到 40 条——补 2026 年德国统一日/10月大促/网一/诸圣节，
 // 2027 年补三王节/妇女节/劳动节/圣灵降临节/基督圣体节/圣母升天节/啤酒节/万圣节/圣马丁/降临节/尼古拉斯/跨年夜
 // （2026-12-14 前仅 23 条，对德国本土节点覆盖不全，比对 UK 73 条后补齐；全部过 is_forbidden 门禁）
+// 2026-12-14 第二批补齐：2027 全年大型节点——一月清仓焕新季/滑雪季/春分园艺季/女足世界杯/科隆CSD/收获感恩节/10月Prime大促
 const FESTIVALS = [
  {
   "id": "halloween-2026",
@@ -2662,6 +2663,444 @@ const FESTIVALS = [
      "party deko tisch"
     ],
     "sourcing": "1688: 纸盘派对套装",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "january-sale-2027",
+  "name": "一月清仓焕新季（Winterräumung）",
+  "nameEn": "January Sale 2027",
+  "icon": "🏷️",
+  "date": "2027-01-04",
+  "month": 1,
+  "importance": "B",
+  "category": "activity",
+  "themeColor": "#3b82f6",
+  "deBackground": "德亚1月折扣季（Winterräumung）+新年焕新双驱动：大扫除收纳、健身小件、目标规划本需求稳定；Q1流量低谷期中的确定性出单带",
+  "products": [
+   {
+    "sku": "折叠收纳箱（3件组）",
+    "skuEn": "Foldable Storage Box (3pc)",
+    "category": "home",
+    "costRange": "€2-4",
+    "priceRange": "€8.99-11.99",
+    "margin": "约55-65%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "aufbewahrungsbox faltbar",
+     "aufräumbox set",
+     "storage box stapelbar"
+    ],
+    "sourcing": "1688: 折叠收纳箱",
+    "riskNote": ""
+   },
+   {
+    "sku": "弹力健身带套装",
+    "skuEn": "Resistance Band Set",
+    "category": "outdoor",
+    "costRange": "€1.5-3",
+    "priceRange": "€7.99-9.99",
+    "margin": "约60-70%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "widerstandsband set",
+     "fitnessband gymnastik",
+     "exercise band"
+    ],
+    "sourcing": "1688: 弹力带",
+    "riskNote": ""
+   },
+   {
+    "sku": "新年目标规划本",
+    "skuEn": "2027 Goal Planner Notebook",
+    "category": "home",
+    "costRange": "€1.5-2.5",
+    "priceRange": "€6.99-8.99",
+    "margin": "约65-75%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "planer 2027",
+     "bullet journal",
+     "zielplaner buch"
+    ],
+    "sourcing": "1688: 规划本",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "wintersport-2027",
+  "name": "滑雪/冬季运动季高峰",
+  "nameEn": "Winter Sports Season",
+  "icon": "⛷️",
+  "date": "2027-01-15",
+  "month": 1,
+  "importance": "B",
+  "category": "seasonal",
+  "themeColor": "#0284c7",
+  "deBackground": "德国滑雪人口庞大，1月中旬至2月（学期假+狂欢节周是滑雪峰值）；只做轻小配件（手套/镜/帽套），雪板雪具大件不做（体积红线）",
+  "products": [
+   {
+    "sku": "滑雪手套（触屏款）",
+    "skuEn": "Ski Gloves Touchscreen",
+    "category": "apparel",
+    "costRange": "€2-3.5",
+    "priceRange": "€8.99-11.99",
+    "margin": "约55-65%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "skihandschuhe",
+     "winterhandschuhe warm",
+     "handschuhe touchscreen"
+    ],
+    "sourcing": "1688: 触屏滑雪手套",
+    "riskNote": ""
+   },
+   {
+    "sku": "滑雪镜（防雾双面）",
+    "skuEn": "Ski Goggles Anti-fog",
+    "category": "apparel",
+    "costRange": "€2-4",
+    "priceRange": "€9.99-12.99",
+    "margin": "约55-65%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "skibrille",
+     "schneebrille",
+     "goggles anti fog"
+    ],
+    "sourcing": "1688: 滑雪镜",
+    "riskNote": ""
+   },
+   {
+    "sku": "针织脖套/魔术头巾",
+    "skuEn": "Neck Warmer Multifunctional",
+    "category": "apparel",
+    "costRange": "€1-2",
+    "priceRange": "€6.99-8.99",
+    "margin": "约65-75%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "schlauchschal",
+     "stirnband winter",
+     "multifunktionstuch"
+    ],
+    "sourcing": "1688: 魔术头巾",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "fruehling-garten-2027",
+  "name": "春分&园艺季启动",
+  "nameEn": "Spring Equinox & Garden Season",
+  "icon": "🌱",
+  "date": "2027-03-20",
+  "month": 3,
+  "importance": "B",
+  "category": "garden",
+  "themeColor": "#16a34a",
+  "deBackground": "春分（3/20）前后德国园艺季全面启动：德国是全球最大园艺市场之一（Gartencenter文化深），园艺手套/育苗盆/春季花环3月中下旬需求抬头；秋季园艺已有条目，春季补齐",
+  "products": [
+   {
+    "sku": "园艺手套（防刺加长）",
+    "skuEn": "Garden Gloves Thorn-proof",
+    "category": "outdoor",
+    "costRange": "€1-2",
+    "priceRange": "€6.99-8.99",
+    "margin": "约65-75%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "gartenhandschuhe",
+     "handschuhe garten dornen",
+     "garden gloves"
+    ],
+    "sourcing": "1688: 防刺园艺手套",
+    "riskNote": ""
+   },
+   {
+    "sku": "育苗盆套装",
+    "skuEn": "Seed Starter Tray Set",
+    "category": "outdoor",
+    "costRange": "€1.5-2.5",
+    "priceRange": "€7.99-9.99",
+    "margin": "约60-70%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "anwuchsschalen",
+     "saatgut schalen",
+     "töpfe samen"
+    ],
+    "sourcing": "1688: 育苗盆",
+    "riskNote": ""
+   },
+   {
+    "sku": "春季花环装饰",
+    "skuEn": "Spring Wreath Decoration",
+    "category": "deco",
+    "costRange": "€2-3",
+    "priceRange": "€8.99-10.99",
+    "margin": "约60-70%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "frühling kranz",
+     "türkranz frühling",
+     "osterdeko kranz"
+    ],
+    "sourcing": "1688: 春季花环",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "frauen-wm-2027",
+  "name": "女足世界杯 2027",
+  "nameEn": "FIFA Women's World Cup 2027",
+  "icon": "⚽",
+  "date": "2027-06-24",
+  "month": 6,
+  "importance": "B",
+  "category": "activity",
+  "themeColor": "#dc2626",
+  "deBackground": "女足世界杯2027巴西举办（6/24-7/25，FIFA官方日期；德国队参赛资格待定，但大赛年球迷周边需求稳定）——球迷围巾/串旗/脸部贴是轻小件切入点；⚠️ IP风险：不做俱乐部/赞助商商标款，只做国旗配色通用款",
+  "products": [
+   {
+    "sku": "球迷围巾（国旗配色）",
+    "skuEn": "Fan Scarf National Colors",
+    "category": "apparel",
+    "costRange": "€2-3",
+    "priceRange": "€8.99-10.99",
+    "margin": "约55-65%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "fanschal fußball",
+     "schal wm 2027",
+     "fanartikel schal"
+    ],
+    "sourcing": "1688: 球迷围巾",
+    "riskNote": ""
+   },
+   {
+    "sku": "球迷纹身贴",
+    "skuEn": "Fan Face Tattoo Stickers",
+    "category": "deco",
+    "costRange": "€1-1.5",
+    "priceRange": "€5.99-7.99",
+    "margin": "约70-80%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "wm tattoo",
+     "fan schminktattoo",
+     "tattoo fußball"
+    ],
+    "sourcing": "1688: 防水纹身贴",
+    "riskNote": ""
+   },
+   {
+    "sku": "球队配色串旗",
+    "skuEn": "Team Color Bunting",
+    "category": "deco",
+    "costRange": "€1.5-2.5",
+    "priceRange": "€6.99-8.99",
+    "margin": "约60-70%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "wimpelkette fußball",
+     "fahnenkette wm",
+     "deko fußball party"
+    ],
+    "sourcing": "1688: 串旗",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "csd-cologne-2027",
+  "name": "科隆骄傲节（CSD Köln）",
+  "nameEn": "Cologne Pride 2027",
+  "icon": "🏳️‍🌈",
+  "date": "2027-07-02",
+  "month": 7,
+  "importance": "C",
+  "category": "activity",
+  "themeColor": "#a855f7",
+  "deBackground": "科隆CSD是欧洲最大骄傲节之一（7月初周末，2027具体日期官宣前预估）；彩虹周边需求集中在骄傲月6月+CSD周，量不大但客单稳定，C级观察",
+  "products": [
+   {
+    "sku": "彩虹串旗",
+    "skuEn": "Rainbow Bunting",
+    "category": "deco",
+    "costRange": "€1.5-2.5",
+    "priceRange": "€6.99-8.99",
+    "margin": "约60-70%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "regenbogen wimpelkette",
+     "pride deko",
+     "rainbow garland"
+    ],
+    "sourcing": "1688: 彩虹串旗",
+    "riskNote": ""
+   },
+   {
+    "sku": "彩虹手环套装",
+    "skuEn": "Rainbow Bracelet Set",
+    "category": "apparel",
+    "costRange": "€1-2",
+    "priceRange": "€6.99-8.99",
+    "margin": "约65-75%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "regenbogen armband",
+     "pride bracelet",
+     "freundschaftsarmband"
+    ],
+    "sourcing": "1688: 编织手环",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "erntedankfest-2027",
+  "name": "收获感恩节（Erntedankfest）",
+  "nameEn": "Harvest Thanksgiving",
+  "icon": "🍂",
+  "date": "2027-10-03",
+  "month": 10,
+  "importance": "C",
+  "category": "seasonal",
+  "themeColor": "#b45309",
+  "deBackground": "10月第一个周日（2027年恰与德国统一日同日10/3）——北部新教传统，秋收主题花环/干花装饰小需求；与统一日双节点叠加，10月初装饰带观察",
+  "products": [
+   {
+    "sku": "秋收主题花环",
+    "skuEn": "Autumn Harvest Wreath",
+    "category": "deco",
+    "costRange": "€2-3.5",
+    "priceRange": "€8.99-11.99",
+    "margin": "约55-65%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "erntekranz",
+     "herbstkranz türe",
+     "erntedank deko"
+    ],
+    "sourcing": "1688: 秋收花环",
+    "riskNote": ""
+   },
+   {
+    "sku": "麦穗干花束",
+    "skuEn": "Wheat Dried Flower Bundle",
+    "category": "deco",
+    "costRange": "€1.5-2.5",
+    "priceRange": "€7.99-9.99",
+    "margin": "约60-70%",
+    "matchScore": 3,
+    "riskLevel": "低",
+    "keywords": [
+     "trockenblumen bund",
+     "getreideähren deko",
+     "herbst strauß"
+    ],
+    "sourcing": "1688: 麦穗干花",
+    "riskNote": ""
+   }
+  ]
+ },
+ {
+  "id": "prime-big-deal-days-2027",
+  "name": "亚马逊10月大促 2027（Prime Big Deal Days）",
+  "nameEn": "Prime Big Deal Days October 2027",
+  "icon": "🛒",
+  "date": "2027-10-06",
+  "month": 10,
+  "importance": "B",
+  "category": "activity",
+  "themeColor": "#ff9900",
+  "deBackground": "秋季大促=Q4前最大流量节点（日期按往年惯例10月上旬预估，官宣后更新）；圣诞备货前的流量冲刺窗口，非电轻小件挂单蹭流量",
+  "products": [
+   {
+    "sku": "桌面整理收纳盒",
+    "skuEn": "Desktop Organizer Box",
+    "category": "home",
+    "costRange": "€1.5-3",
+    "priceRange": "€7.99-9.99",
+    "margin": "约60-70%",
+    "matchScore": 5,
+    "riskLevel": "低",
+    "keywords": [
+     "schreibtisch organizer",
+     "desk organizer box",
+     "stiftehalter schreibtisch"
+    ],
+    "sourcing": "1688: 桌面收纳",
+    "riskNote": ""
+   },
+   {
+    "sku": "手机桌面支架",
+    "skuEn": "Phone Desk Stand",
+    "category": "home",
+    "costRange": "€1-2",
+    "priceRange": "€6.99-8.99",
+    "margin": "约65-75%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "handyhalter schreibtisch",
+     "phone stand",
+     "handyständer"
+    ],
+    "sourcing": "1688: 手机支架",
+    "riskNote": ""
+   },
+   {
+    "sku": "加厚桌面桌垫",
+    "skuEn": "Extended Desk Mat",
+    "category": "home",
+    "costRange": "€2-3.5",
+    "priceRange": "€8.99-11.99",
+    "margin": "约60-70%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "mauspad groß",
+     "schreibtischunterlage",
+     "desk mat"
+    ],
+    "sourcing": "1688: 桌垫",
+    "riskNote": ""
+   },
+   {
+    "sku": "数码配件收纳包(3件)",
+    "skuEn": "Tech Organizer Pouch Set (3pc)",
+    "category": "home",
+    "costRange": "€2-3.5",
+    "priceRange": "€8.99-11.99",
+    "margin": "约55-65%",
+    "matchScore": 4,
+    "riskLevel": "低",
+    "keywords": [
+     "gadget organizer",
+     "tech tasche",
+     "reise organizer"
+    ],
+    "sourcing": "1688: 线材收纳",
     "riskNote": ""
    }
   ]
