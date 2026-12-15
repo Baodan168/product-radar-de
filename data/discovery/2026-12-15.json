@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15 07:55 CST",
+  "updated_at": "2026-12-15 07:58 CST",
   "scan_date": "2026-12-15",
   "scan_time": "07:50",
   "summary": "周二方向（宠物+收纳）+类目库高环比方向补搜。搜索6次（Amazon.de榜单、TikTok德国区、1688、Otto/Kaufland交叉验证），关键词ABA量化验证3轮：Packwürfel(月搜13916/购买率2.72%)、Hundenapf(月搜19830/购买率2.22%)、Zimmergewächshaus(月搜3003/购买率2.91%)、Trinkflasche Strohhalm(月搜6730/购买率1.20%)全部PASS，验证落盘data/keyword_validate/2026-12-15_validation.json。14天去重通过：宠物碗/旅行收纳/室内温室/运动水杯四个主品类均未在12-02后推荐过（12-08已推Vakuumbeutel属真空压缩，与Packwürfel收纳立方包不同品类）。4条候选全部is_new，覆盖收纳/宠物/园艺/家居饮水4个主品类，满足单日≥3品类。补搜说明：宠物方向原用Hundenappenschale验为NO_DATA，按纪律换宽词Hundenapf重验通过，非减产退路。",
@@ -26,9 +26,9 @@
         "trend": 78,
         "gap": 65,
         "profit": 82,
-        "final": 75
+        "final": 75,
+        "recommendation": "strong_buy"
       },
-      "recommendation": "strong_buy",
       "is_new": true
     },
     {
@@ -51,9 +51,9 @@
         "trend": 72,
         "gap": 70,
         "profit": 85,
-        "final": 76
+        "final": 76,
+        "recommendation": "strong_buy"
       },
-      "recommendation": "strong_buy",
       "is_new": true
     },
     {
@@ -76,9 +76,9 @@
         "trend": 68,
         "gap": 72,
         "profit": 78,
-        "final": 71
+        "final": 71,
+        "recommendation": "buy"
       },
-      "recommendation": "buy",
       "is_new": true
     },
     {
@@ -101,9 +101,9 @@
         "trend": 80,
         "gap": 55,
         "profit": 75,
-        "final": 70
+        "final": 70,
+        "recommendation": "buy"
       },
-      "recommendation": "buy",
       "is_new": true
     }
   ]
