@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-15",
+  "updated_at": "2026-12-15 07:55 CST",
+  "scan_date": "2026-12-15",
+  "scan_time": "07:50",
+  "summary": "周二方向（宠物+收纳）+类目库高环比方向补搜。搜索6次（Amazon.de榜单、TikTok德国区、1688、Otto/Kaufland交叉验证），关键词ABA量化验证3轮：Packwürfel(月搜13916/购买率2.72%)、Hundenapf(月搜19830/购买率2.22%)、Zimmergewächshaus(月搜3003/购买率2.91%)、Trinkflasche Strohhalm(月搜6730/购买率1.20%)全部PASS，验证落盘data/keyword_validate/2026-12-15_validation.json。14天去重通过：宠物碗/旅行收纳/室内温室/运动水杯四个主品类均未在12-02后推荐过（12-08已推Vakuumbeutel属真空压缩，与Packwürfel收纳立方包不同品类）。4条候选全部is_new，覆盖收纳/宠物/园艺/家居饮水4个主品类，满足单日≥3品类。补搜说明：宠物方向原用Hundenappenschale验为NO_DATA，按纪律换宽词Hundenapf重验通过，非减产退路。",
+  "trend_forecast": "未来4-8周（2026-12-15至2027-02月中旬）德国需求窗口预测：\n①圣诞后旅行与新年出行窗口（2026-12-26至2027-01-15）：圣诞礼物拆箱后家庭旅行、滑雪度假、商务出差集中启动，旅行收纳（Packwürfel）与出行饮水（Trinkflasche Strohhalm）需求在12月最后一周跳升，1月整月维持高位。驱动事件：圣诞假期（12/25）+新年（1/1）+寒假出行。品类方向：收纳立方包套装、带吸管运动水杯。最晚空运下单死线：12/24（12/26窗口开始倒推3周，空运10-15天到仓即卖，赶1月初出行高峰）。\n②新年决心与健身重启窗口（2027-01-01至2027-01-31）：1月是德国年度健身、控水、健康生活搜索的固定高峰，运动水杯、便携饮水为确定性品类。驱动事件：Neujahr/Jahresvorsätze、健身会员1月续费潮。品类方向：Tritan带吸管水杯、便携宠物饮水碗（开春前遛狗仍活跃）。最晚空运下单死线：12/31（1/1窗口倒推3周，1月中旬上架吃整月峰值）。\n③冬季室内园艺与种植启动窗口（2027-01-10至2027-02-28）：德国1-2月是室内育苗、香草种植、室内温室搜索的上升段，3月春播前是备货期。驱动事件：冬末室内种植热+3月花园季前置备货。品类方向：Zimmergewächshaus育苗套装、香草种植套装。最晚空运下单死线：12/25（1/10窗口倒推3周，到仓后1月中旬上架承接2月峰值）。\n④Karneval与冬末户外窗口（2027-02-05至2027-02-20）：狂欢节周末（2月中旬）带动派对出行与户外活动，遛狗与旅行配件需求随气温回暖回升。驱动事件：Karneval（2-3月）、冬末散步/远足恢复。品类方向：宠物便携碗、旅行收纳补货。最晚空运下单死线：1/18（2/5窗口倒推3周）。\n⑤不在窗口内的提示：Ostern复活节（2027-03-28）超出4-8周预测区间，相关花园品类本次不写死线，避免误导采购。",
+  "insights": [
+    {
+      "keyword": "Packwürfel",
+      "keyword_cn": "旅行收纳立方包（折叠收纳包套装）",
+      "amazon_keyword": "Packwürfel Reise Koffer Organizer Set",
+      "search_1688": "旅行收纳袋套装 收纳包 折叠",
+      "demand_signals": [
+        "ABA验证PASS：月搜索13916次、购买率2.72%、均价€16.99、Top3点击集中度33%（来源：keyword_validate落盘 2026-12-15，data/keyword_validate/）",
+        "Amazon.de Packing Organisers畅销榜：Amazon Essentials 4件装€9.74（41308评）、TXBOBECO 10件套€10.99（515评）、Vicloon 8合1€8.99（6904评），€8.99-13.99价格带榜单密集（来源：Amazon.de Best Sellers榜单）",
+        "1688供应链成熟：纳彩幸运袋整理袋4枚入¥13/套（已售23.4万套）、法蒂希旅行收纳5件套¥19.5/套，尼龙折叠款现货充足（来源：1688旅行收纳专场）",
+        "类目库背书：Travel类目近3月搜索392188次，schulranzen regenschutz等旅行配件环比+0.73（来源：类目库DE/_index.json）"
+      ],
+      "trend_score": 78,
+      "trend_direction": "上升（圣诞后出行季+1月旅行高峰）",
+      "reason": "ABA购买率2.72%在收纳品类属高位，榜单证实€10价格带白牌有真实动销（TXBOBECO 515评即达榜单前5）；1688采购价¥13/套，8件套折合约€1.7，利润空间大。差异化点：轻量尼龙+编号分隔设计避开Amazon Essentials大路货，收纳品类14天无重复。",
+      "action": "落店130，定价€10.99（6件套组合装），1688采购词「旅行收纳袋套装 折叠 6件套」或「纳彩 旅行收纳 套装」，空运≤15天，最晚12/24下单，1月初上架承接圣诞后旅行高峰。注意选轻量款控制整套≤200g、折叠后包装≤30×21×6cm。",
+      "competition": "竞争中等偏高：Top3点击集中度33%，Amazon Essentials（4.1万评）占头部，但¥10-14白牌套装（TXBOBECO/Vicloon/BAGAIL）均在榜，说明品牌未垄断、白牌缝隙真实存在。",
+      "signal_scores": {
+        "trend": 78,
+        "gap": 65,
+        "profit": 82,
+        "final": 75
+      },
+      "recommendation": "strong_buy",
+      "is_new": true
+    },
+    {
+      "keyword": "Hundenapf",
+      "keyword_cn": "宠物狗碗（硅胶折叠便携款）",
+      "amazon_keyword": "Hundenapf Silikon faltbar für Reisen",
+      "search_1688": "宠物硅胶折叠碗 便携狗碗",
+      "demand_signals": [
+        "ABA验证PASS：月搜索19830次、购买率2.22%、均价€15.99、Top3点击集中度仅20%（来源：keyword_validate落盘 2026-12-15）",
+        "Amazon.de实测：PetBonus 2只装€12.99（4992评，4.4星）、OHMO 700ml€10.99（711评）、Pawaboo 2只装€9.99（2344评，4.6星），€7.99-12.99价格带动销密集（来源：Amazon.de商品页）",
+        "Otto交叉验证：FELIXLEO折叠狗饮水瓶€26.99在售、Beeztees硅胶饮水瓶在售，宠物便携饮水在Otto同热（来源：otto.de）",
+        "1688供应链验证：硅胶折叠碗350ml¥8.99起、1000ml¥13.56，库存2.4万+，标注「亚马逊同款」（来源：1688商品页 detail.1688.com/offer/816202305837.html）"
+      ],
+      "trend_score": 72,
+      "trend_direction": "平稳偏升（全年刚需+冬末遛狗/开春出行带动）",
+      "reason": "宠物品类佣金仅8%（config口径），采购¥8.99-13.56对应售价€9.99-12.99，毛利率可达35%+；Top3集中度20%为四候选中最低，白牌进入门槛低。Pawaboo差评揭示痛点（容量虚标、硅胶开裂），差异化做加厚食品级硅胶+实标容量。宠物方向为周二轮换主品类，Hundenapf 14天未推荐。",
+      "action": "落店3002，定价€12.99（2只装：1饮水+1食粮，加厚硅胶+实标容量），1688采购词「宠物狗狗硅胶折叠碗 外出水碗」，空运≤15天，最晚12/31下单，1月中旬上架。单只折叠厚度1.8cm，整套≤200g、包装≤30×21×6cm合规。",
+      "competition": "竞争分散：Top3点击集中度20%，无垄断品牌；PetBonus（4992评）、Pawaboo（2344评）为头部但均为白牌，说明品类尚未品牌化，新卖家有空间。",
+      "signal_scores": {
+        "trend": 72,
+        "gap": 70,
+        "profit": 85,
+        "final": 76
+      },
+      "recommendation": "strong_buy",
+      "is_new": true
+    },
+    {
+      "keyword": "Zimmergewächshaus",
+      "keyword_cn": "室内迷你温室（育苗盒带盖套装）",
+      "amazon_keyword": "Zimmergewächshaus Anzuchtset mit Deckel Kräuter",
+      "search_1688": "迷你温室 育苗盒 室内种植套装",
+      "demand_signals": [
+        "ABA验证PASS：月搜索3003次、购买率2.91%（四候选最高）、均价€17.99、Top3点击集中度仅17%（来源：keyword_validate落盘 2026-12-15）",
+        "Amazon.de实测：Halatool 4件套€16.14（915评）、HI 24格€15.95（902评）、hiXunYuBaiHu 3件套€15.92（60评），€15-16价格带多品动销（来源：Amazon.de商品页）",
+        "类目库背书：Garden类目近3月搜索776542次，室内植物浇水壶环比+1.49、laubsammler环比+3.84，园艺室内化趋势向上（来源：类目库DE/_index.json）",
+        "1688供应链：芽苗菜种植盘¥1.65、室内香葱种植套装¥5.53、育苗穴盘¥0.35起，塑料育苗套装货源充足（来源：1688阳台种菜专场）"
+      ],
+      "trend_score": 68,
+      "trend_direction": "上升（1-3月室内育苗季，季节前置）",
+      "reason": "购买率2.91%四候选最高、Top3集中度17%极度分散，品类无品牌垄断；均价€17.99高于我们€13.99上限，正好有€12.99平价切入空间（对标品€15.92-16.14）。1-2月德国室内种植搜索为固定上升段，3月春播备货延续。园艺品类14天未推荐（12-12仅推浇水壶，头部名词不同）。",
+      "action": "落店110，定价€12.99（3件套：底座+透明盖+12格苗盘，含标签贴），1688采购词「迷你温室 育苗盒 套装 带盖」，空运≤15天，最晚12/25下单，1月中旬上架承接1-2月室内育苗峰值。塑料件折叠/拆装后包装≤30×21×6cm，整套≤200g。",
+      "competition": "竞争极低分散：Top3集中度17%，头部为Halatool/HI等白牌（900评量级），无大品牌，新卖家排名门槛低。",
+      "signal_scores": {
+        "trend": 68,
+        "gap": 72,
+        "profit": 78,
+        "final": 71
+      },
+      "recommendation": "buy",
+      "is_new": true
+    },
+    {
+      "keyword": "Trinkflasche Strohhalm",
+      "keyword_cn": "带吸管运动水杯（Tritan平价款）",
+      "amazon_keyword": "Trinkflasche mit Strohhalm Sport Tritan",
+      "search_1688": "带吸管运动水杯 塑料便携水壶批发",
+      "demand_signals": [
+        "ABA验证PASS：月搜索6730次、购买率1.20%、均价€19.03、Top3点击集中度23%（来源：keyword_validate落盘 2026-12-15）",
+        "TikTok德国区信号：BuyPilot 2026年德国TikTok驱动搜索六大品类中，「isolierte Trinkbecher und Trinkflaschen mit Strohhalm」位列第一（来源：buypilot.app/viral-tiktok-products，2026-12）",
+        "Otto交叉验证：BlingBin 750ml带吸管€11.99（5评）、4FRESH儿童Tritan€12.59、Botells带吸管款在售，€11-13平价带真实成交（来源：otto.de Trinkflaschen分类页）",
+        "Amazon.de实测：品类品牌均价€19-25（WMF Kult X€10.91-12.24、BRITA LARQ€44.99-49.99），平价白牌€11-13存在明确价格缝隙（来源：Amazon.de/Otto）"
+      ],
+      "trend_score": 80,
+      "trend_direction": "上升（TikTok驱动+1月新年健身季双峰）",
+      "reason": "TikTok德国区第一大驱动品类+ABA月搜6730，双重背书；品类均价€19-25被WMF/BRITA拉高，我们€12.99切入有30-40%价格优势，且Top3集中度23%中等，平价白牌缝隙明确。1月新年决心健身季为确定性高峰。非电子（Tritan塑料无电池）、无液体膏体，合规。家居饮水品类14天未推荐。",
+      "action": "落店110，定价€12.99（Tritan 750ml带吸管+防漏锁扣，多色），1688采购词「带吸管运动水杯 Tritan 便携水壶」，空运≤15天，最晚12/31下单，1月中旬上架吃新年健身季。单品≤200g、包装≤30×21×6cm合规（裸杯+吸管）。",
+      "competition": "竞争中等：Top3集中度23%，品牌侧WMF/BRITA/Zwilling占高价带，但€11-13平价带仅BlingBin/4FRESH等少数控量，白牌窗口仍在。",
+      "signal_scores": {
+        "trend": 80,
+        "gap": 55,
+        "profit": 75,
+        "final": 70
+      },
+      "recommendation": "buy",
+      "is_new": true
+    }
+  ]
+}
