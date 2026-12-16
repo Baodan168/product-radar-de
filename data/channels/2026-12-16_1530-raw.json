@@ -1,0 +1,229 @@
+{
+  "scan_date": "2026-12-16",
+  "scan_time": "15:30",
+  "scan_ts": "2026-12-16_1530",
+  "stats": {
+    "total_scanned": 11,
+    "passed": 3,
+    "sources": [
+      "amazon",
+      "amazon_de",
+      "keyword",
+      "tiktok"
+    ]
+  },
+  "products": [
+    {
+      "asin": "B0H5HLSNLH",
+      "name": "Handwärmer Elektrisch 2er-Set, Taschenwärmer Wiederverwendbar | 1s Schnellheizung, 3 Stufen, 11h Wärme, 4000mAh Ultradün",
+      "price": 14.99,
+      "reviews": 172,
+      "rating": 4.5,
+      "rank": 1,
+      "category": "Sports",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "172 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0H5HLSNLH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61LYupvy68L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HKJQWSZH",
+      "name": "Panini FIFA 365 Adrenalyn XL 2027 Trading Cards – 5X Booster mit je 6 Karten",
+      "price": 10.24,
+      "reviews": 23,
+      "rating": 4.8,
+      "rank": 2,
+      "category": "Sports",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "23 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HKJQWSZH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81c+tYjeViL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08HLDDNGK",
+      "name": "MAMEIDO Trinkflasche mit Strohhalm 1 l (Wild Allure) | auslaufsicher, BPA-frei mit 2-in-1-Sportdeckel, Strohhalm & Trage",
+      "price": 2399.0,
+      "reviews": 833,
+      "rating": 4.4,
+      "rank": 3,
+      "category": "Sports",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "833 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B08HLDDNGK",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81SYA9Rl2KL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HCBWVKKK",
+      "name": "Handwärmer Elektrisch 2er-Pack, 36 Std. Laufzeit Magnetisch Taschenwärmer | Wiederverwendbar/Reusable Hand Warmer Auflad",
+      "price": 21.83,
+      "reviews": 44,
+      "rating": 4.2,
+      "rank": 4,
+      "category": "Sports",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "44 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0HCBWVKKK",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71t9fxWFDwL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTTK1GG1",
+      "name": "Wollknäuelhalter Holz Schaf, großer Garnhalter & Häkelzubehör Aufbewahrung | Für gemütliche Handarbeitsstunden, massives",
+      "price": 2498.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 1,
+      "category": "Kitchen",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HTTK1GG1",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71+RStVZw8L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTTKQ7YN",
+      "name": "Wollknäuelhalter Holz Schaf, großer Garnhalter & Häkelzubehör Aufbewahrung | Schaf-förmiger Garn-Organizer mit Maulöffnu",
+      "price": 2498.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 2,
+      "category": "Kitchen",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HTTKQ7YN",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71+RStVZw8L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPKX29JZ",
+      "name": "Blumtal Geschenkpapier Aufbewahrung - Geschenkpapier Organizer Beige | geräumige Aufbewahrung Geschenkpapierrollen mit v",
+      "price": 24.99,
+      "reviews": 26,
+      "rating": 4.8,
+      "rank": 3,
+      "category": "Kitchen",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "26 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPKX29JZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81npY286zEL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H7RN15HW",
+      "name": "Kitchen in the box Kompakte Küchenmaschine 3,5 L, Rührmaschine & Knetmaschine mit 10 Geschwindigkeiten, Leichte Teigmasc",
+      "price": 50.41,
+      "reviews": 1643,
+      "rating": 4.3,
+      "rank": 4,
+      "category": "Kitchen",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1643 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0H7RN15HW",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71NLdsp74GL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSN3HFSV",
+      "name": "Generisch 12 Stück Popcorn Pens, Magische Puffy Paint Stifte,3D Relief Kunststift DIY Bastelstifte für Papier, Stoff, Gl",
+      "price": 898.0,
+      "reviews": 3,
+      "rating": 2.5,
+      "rank": 5,
+      "category": "Kitchen",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "3 Bewertungen, 2.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HSN3HFSV",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71fbQogUc1L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTQC3BB2",
+      "name": "Wollknäuelhalter Holz Schaf, großer Garnhalter & Häkelzubehör Aufbewahrung",
+      "price": 1999.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 6,
+      "category": "Kitchen",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HTQC3BB2",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/711CLN8+xZL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HQ6TB86F",
+      "name": "LOOXIS Personalisierte Fototasse mit Foto & Wunschtext, Keramiktasse 325 ml, 11 Farben, spülmaschinenfest, Panoramadruck",
+      "price": 1849.0,
+      "reviews": 6,
+      "rating": 4.6,
+      "rank": 7,
+      "category": "Kitchen",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "6 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HQ6TB86F",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71t822GqAOL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    }
+  ]
+}
