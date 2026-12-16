@@ -1,0 +1,892 @@
+{
+  "scan_date": "2026-12-16",
+  "scan_time": "09:00",
+  "scan_ts": "2026-12-16_0900",
+  "stats": {
+    "total_scanned": 46,
+    "passed": 1,
+    "sources": [
+      "amazon",
+      "amazon_de",
+      "keyword",
+      "tiktok"
+    ]
+  },
+  "products": [
+    {
+      "asin": "B0HHN1GJ86",
+      "name": "Demotivierender Tischkalender 2027 | 52 Wochen mit 52 unmotivierendenden Sprüchen als Witzige Geschenkidee für Büro Deko",
+      "price": 12.85,
+      "reviews": 87,
+      "rating": 4.8,
+      "rank": 1,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "87 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HHN1GJ86",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71OH+834WvL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HLPKKRZZ",
+      "name": "Legami - Set mit Löschbaren Gelstiften - Xmas 2026 | Set aus 5 Dream Peaks Mini Erasable Gel-Stiften, limitierte Edition",
+      "price": 1799.0,
+      "reviews": 522,
+      "rating": 4.8,
+      "rank": 2,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "522 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HLPKKRZZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71WnCNlBOQL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HLPNVTKN",
+      "name": "Legami – Kawaii 2-in-1 Eisbärenbeutel, Silikon | Kawaii Dual-Use-Tasche, Stifthalter, Eisbär, Weihnachts-2026 Limited Ed",
+      "price": 10.88,
+      "reviews": 131,
+      "rating": 4.7,
+      "rank": 3,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "131 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0HLPNVTKN",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/614+Rxm3giL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPCZ3RF5",
+      "name": "LEGAMI Löschbarer Gelstift Koala „Sleeping la Vida Loca“ - Erasable Pen",
+      "price": 279.0,
+      "reviews": 37,
+      "rating": 4.7,
+      "rank": 4,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "37 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPCZ3RF5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/41cACuEkj0L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HLPZ84DH",
+      "name": "LEGAMI - Gelschreiber mit dekorativem Tier Lovely Friends, rollt nicht, abnehmbares und wiederverwendbares Tier, 0,5 mm ",
+      "price": 1495.0,
+      "reviews": 206,
+      "rating": 4.6,
+      "rank": 5,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "206 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HLPZ84DH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61po4BQRSJL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "3440184404",
+      "name": "Kosmos Himmelsjahr 2027: Sonne, Mond und Sterne im Jahreslauf – Astronomie-Jahrbuch mit digitalem Astrokalender, Planete",
+      "price": 1760.0,
+      "reviews": 38,
+      "rating": 5.0,
+      "rank": 6,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "38 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/3440184404",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71iMNU7Hz2L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPT3GW6B",
+      "name": "Legami NEU Set mit 3 löschbaren Gelstiften Löschstifte Koala, Henne und Gorilla - Blaue, rote und schwarze Tinte",
+      "price": 990.0,
+      "reviews": 3,
+      "rating": 5.0,
+      "rank": 7,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "3 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPT3GW6B",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61-8s8eQRhL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HN58GVQC",
+      "name": "3er Set Radierbare Stifte Pokémon Pikachu Evoli Bisasam Geschenk für Kinder | 3 radierbare Pokémon-Stifte, blaue Tinte, ",
+      "price": 8.39,
+      "reviews": 24,
+      "rating": 4.8,
+      "rank": 8,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "24 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HN58GVQC",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71b+j9BgNsL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HRQRDB2W",
+      "name": "CraftWerk Familienkalender 2027 - Wandkalender mit 3 Spalten Kalender mit Feiertagen und Schulferien für 2 bis 3 Persone",
+      "price": 4.19,
+      "reviews": 2,
+      "rating": 4.0,
+      "rank": 9,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "2 Bewertungen, 4.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HRQRDB2W",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81L6imz6PYL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HR9PC8H4",
+      "name": "Set mit fünf löschbaren Mini-Weihnachtsstiften – Dream Peaks Limited Edition",
+      "price": 1696.0,
+      "reviews": 11,
+      "rating": 4.6,
+      "rank": 10,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "11 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HR9PC8H4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61Kwp675mDL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSXMSC74",
+      "name": "Saatgut Kalender 2027 mit Samen, 12 Monatskarten und Holzständer",
+      "price": 1399.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 11,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HSXMSC74",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81bmH-UNJhL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPL3D22S",
+      "name": "Blumtal Geschenkpapier Aufbewahrung - Geschenkpapier Organizer Grau | geräumige Aufbewahrung Geschenkpapier Box mit vers",
+      "price": 24.99,
+      "reviews": 26,
+      "rating": 4.8,
+      "rank": 12,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "26 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPL3D22S",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81QSpBXceiL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07PHJHFJ4",
+      "name": "Pelikan Combino Buntstifte, 12 Farben, dicke Dreikantstifte, Tiermotive | Kombinierbare Tiermotive und praktisches Namen",
+      "price": 5.41,
+      "reviews": 5935,
+      "rating": 4.7,
+      "rank": 13,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "5935 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B07PHJHFJ4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61v5n-noXcL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GZV4JH53",
+      "name": "EBERHARD FABER - Tintenroller radierbar Animal Erase It | Eule, Reh, Waschbär und Leo, 4 Gelschreiber blau 0,7 mm",
+      "price": 1061.0,
+      "reviews": 24,
+      "rating": 4.3,
+      "rank": 14,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "24 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0GZV4JH53",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71qsl5H9YPL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HQJ59PR2",
+      "name": "LEGAMI Löschbares Gelstifte-Set – 2026 Christmas Dream Peaks + Friends | Thermoempfindliche Löschtinte, Tiermotive, glat",
+      "price": 3464.0,
+      "reviews": 9,
+      "rating": 4.0,
+      "rank": 15,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "9 Bewertungen, 4.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HQJ59PR2",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/714PKgrFOEL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HQGX6VCD",
+      "name": "LEGAMI | 2-in-1 Federmäppchen Kawaii Koala | „Sleeping la Vida Loca“ | weiches Silikon | Mäppchen & Stiftehalter | 20 cm",
+      "price": 2400.0,
+      "reviews": 2,
+      "rating": 4.5,
+      "rank": 16,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "2 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HQGX6VCD",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/41oPuOt7WKL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GX13ZBGM",
+      "name": "paper&you 2er-Set To-do Listen Block zum Abhaken A6 \"Rainbow\" | 2 x 50 Blatt zum Abreißen, 100g/m²-Papier, kompakte List",
+      "price": 4.28,
+      "reviews": 982,
+      "rating": 4.8,
+      "rank": 17,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "982 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0GX13ZBGM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/610c6Yw1-FL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0G5P9D6J5",
+      "name": "Gaoyong 100 Stück Papiertüten Klein 15x8x21cm Braune Geschenktüten Papier | Papiertüten Mit Henkel Paper Bags zum Tasche",
+      "price": 16.63,
+      "reviews": 3139,
+      "rating": 4.6,
+      "rank": 18,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "3139 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0G5P9D6J5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61627Kk-nnL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07D4T5XVT",
+      "name": "MjAMjAM - Premium Nassfutter für Katzen - saftiges Huhn an leckeren Möhrchen, 6er Pack (6 x 400 g), getreidefrei mit ext",
+      "price": 2579.0,
+      "reviews": 4068,
+      "rating": 4.5,
+      "rank": 1,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4068 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B07D4T5XVT",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/715zaQl9iML._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07CPK4T22",
+      "name": "Biokat's Diamond Care Fresh Katzenstreu mit Babypuder-Duft - Feine Klumpstreu aus Bentonit mit Aktivkohle und Aloe Vera ",
+      "price": 9.66,
+      "reviews": 27004,
+      "rating": 4.5,
+      "rank": 2,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "27004 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B07CPK4T22",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61JZ0-J35cL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B01J57509O",
+      "name": "animonda Carny Adult Katzenfutter nass Kräftige Variation (12 x 400g) | getreidefreies Katzennassfutter ohne Zucker, für",
+      "price": 1749.0,
+      "reviews": 4872,
+      "rating": 4.4,
+      "rank": 3,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4872 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B01J57509O",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81orE2t7nGL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08HP7BH9B",
+      "name": "FELIX So gut wie es aussieht Nassfutter für Katzen Geschmacksvielfalt vom Land Vorteilspack, 44 praktische Portionsbeute",
+      "price": 2940.0,
+      "reviews": 6313,
+      "rating": 4.7,
+      "rank": 4,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "6313 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B08HP7BH9B",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/810nqdlF5kL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H2BD3XQX",
+      "name": "animonda Vom Feinsten Katzenfutter in Gelee Mix Land & Wasser (12 x 85 g) | Katzen Nassfutter in Gelee mit Taurin und Vi",
+      "price": 529.0,
+      "reviews": 115,
+      "rating": 4.7,
+      "rank": 5,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "115 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0H2BD3XQX",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/714k2yzTPtL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B077GPYZYL",
+      "name": "SHEBA Adult Katzennassfutter Geflügel in Sauce 40 x 85g (40er-Pack) | Katzenfutter als vollwertiges Alleinfuttermittel m",
+      "price": 1519.0,
+      "reviews": 3708,
+      "rating": 4.7,
+      "rank": 6,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3708 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B077GPYZYL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71j-SX5ONnL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CP2G2SZ5",
+      "name": "SHEBA Adult Sauce Collection Mix Katzennassfutter in Sauce Schale 32 x 85g | 100% Qualität, Huhn, Thunfisch, Nahrung für",
+      "price": 1239.0,
+      "reviews": 2013,
+      "rating": 4.7,
+      "rank": 7,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2013 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0CP2G2SZ5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71avbjmhLTL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00NABTC8M",
+      "name": "Amazon Basics Hundekotbeutel mit Spender und Leinenclip, Unparfümiert, 300er-Pack, Schwarz",
+      "price": 9.03,
+      "reviews": 237828,
+      "rating": 4.8,
+      "rank": 8,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "237828 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B00NABTC8M",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71RhBxKwOWL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CTCFWBQC",
+      "name": "by Amazon weißes Ultra-Klumpstreu für Katzen 10L",
+      "price": 6.92,
+      "reviews": 5926,
+      "rating": 4.1,
+      "rank": 9,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "5926 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0CTCFWBQC",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61KZL8zBzHL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00MW8G3YU",
+      "name": "Amazon Basics Welpen Unterlagen, Pipi Matten für Hunde, 5-lagiges Auslaufsicheres Design, 56cm x 56cm, 50 Stück, Blau",
+      "price": 10.53,
+      "reviews": 223763,
+      "rating": 4.6,
+      "rank": 10,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "223763 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B00MW8G3YU",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71hU8UqntLL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08LRZ8N4M",
+      "name": "Savlot Hundejacke Winterweste Jacken Hundemantel Hundepullover Haustier Skifahren Kostüm Ärmellose Baumwolle Gepolsterte",
+      "price": 27.72,
+      "reviews": 9267,
+      "rating": 4.5,
+      "rank": 11,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "9267 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B08LRZ8N4M",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61xATUYSC7L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07CPDVRD9",
+      "name": "Biokat's Diamond Care Classic Katzenstreu ohne Duft - Feine Klumpstreu aus Bentonit mit Aktivkohle und Aloe Vera - 1 Sac",
+      "price": 9.66,
+      "reviews": 9983,
+      "rating": 4.5,
+      "rank": 12,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "9983 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B07CPDVRD9",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71BTCs+F4GL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07D9W47J4",
+      "name": "Bactador Enzymreiniger Spray 750ml - Geruchsentferner & Fleckenentferner | Katzenurin Entferner & gegen Hundeurin, Mikro",
+      "price": 788.0,
+      "reviews": 13692,
+      "rating": 4.4,
+      "rank": 13,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "13692 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B07D9W47J4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/719B7ZbGpNL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08HPMP2QF",
+      "name": "FELIX So gut wie es aussieht Nassfutter für Katzen Gemischte Vielfalt Vorteilspack, 44 praktische Portionsbeutel, zarte ",
+      "price": 1399.0,
+      "reviews": 4652,
+      "rating": 4.7,
+      "rank": 14,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4652 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B08HPMP2QF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81ExbQAi+2L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B001MZV3JO",
+      "name": "animonda GranCarno Adult Rind (6 x 800 g), Hundenassfutter für ausgewachsene Tiere, Nassfutter für Hunde mit 100 % frisc",
+      "price": 1199.0,
+      "reviews": 667,
+      "rating": 4.4,
+      "rank": 15,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "667 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B001MZV3JO",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81B4yIHTKrL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0F7LY2FSZ",
+      "name": "Vitakraft Liquid Snack, Katzen Leckerli, Mega Pack, feine Auswahl (48x 15g) | cremiger Katzensnack, kalorienarm, pur ode",
+      "price": 4025.0,
+      "reviews": 1704,
+      "rating": 4.8,
+      "rank": 16,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1704 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0F7LY2FSZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81Lwj0YlbIL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08HPFJ2R2",
+      "name": "FELIX So gut wie es aussieht Nassfutter für Katzen Gemischte Vielfalt Vorteilspack, 120 praktische Portionsbeutel, zarte",
+      "price": 5100.0,
+      "reviews": 2498,
+      "rating": 4.8,
+      "rank": 17,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2498 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B08HPFJ2R2",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71HVw2kTppL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B001MZWQJ0",
+      "name": "animonda GranCarno Adult Multifleisch-Cocktail (6 x 800 g), Hundenassfutter für erwachsene Tiere, Nassfutter für Hunde m",
+      "price": 1199.0,
+      "reviews": 1592,
+      "rating": 4.6,
+      "rank": 18,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1592 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B001MZWQJ0",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81KyWcKgzaL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0BPD587DQ",
+      "name": "WHISKAS TASTY MIX Nassfutter in Sauce für Katzen 40 x 85g Chef’s Choice",
+      "price": 1119.0,
+      "reviews": 3104,
+      "rating": 4.7,
+      "rank": 19,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3104 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0BPD587DQ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71td-XIckaL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0BPD4QFMT",
+      "name": "WHISKAS Pure Delight Nassfutter in Gelee 40 x 85g Geflügel Ragout | Katzenfutter mit Geflügel und saftigen Stücken, unte",
+      "price": 1395.0,
+      "reviews": 3179,
+      "rating": 4.6,
+      "rank": 20,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3179 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0BPD4QFMT",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71AIDzBcz-L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B09P1WBRJM",
+      "name": "SHEBA Filets Katzennassfutter Huhn 16 x 60g (16er-Pack) | Ergänzendes Katzenfutter aus natürlichen Zutaten, ohne Farb- u",
+      "price": 1819.0,
+      "reviews": 1774,
+      "rating": 4.7,
+      "rank": 21,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1774 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B09P1WBRJM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71MZmlAtKsL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07D4T8JQM",
+      "name": "MjAMjAM - Premium Nassfutter für Katzen - Quetschie - saftiges Hühnchen pur, 12er Pack (12 x 125 g), getreidefrei mit ex",
+      "price": 1233.0,
+      "reviews": 1875,
+      "rating": 4.4,
+      "rank": 22,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1875 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B07D4T8JQM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71noLXBsJWL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0F47RKRFX",
+      "name": "Migipaws Interaktives Katzenspielzeug, elektrisch rollende Migimaus mit wackelndem Schwanz,Intelligenter Sensor, Quietsc",
+      "price": 14.28,
+      "reviews": 2440,
+      "rating": 3.9,
+      "rank": 23,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2440 Bewertungen, 3.9★",
+      "amazon_url": "https://www.amazon.de/dp/B0F47RKRFX",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61LVKcZ6yOL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0932XH443",
+      "name": "GimCat Nutri Pockets Dental - Knuspriger Katzensnack mit cremiger Füllung und funktionalen Inhaltsstoffen - 1 Beutel (1 ",
+      "price": 119.0,
+      "reviews": 1687,
+      "rating": 4.7,
+      "rank": 24,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1687 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0932XH443",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71nU24AgGfL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FM8V6RFF",
+      "name": "Catit Go Natural Katzenstreu klumpend | parfumfrei | 99% staubfrei, 5,6 kg | auf Basis von Erbsenhülsen, ohne Duft für e",
+      "price": 12.52,
+      "reviews": 9620,
+      "rating": 4.3,
+      "rank": 25,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "9620 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0FM8V6RFF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71vW1ixVe-L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0821DWR9D",
+      "name": "MjAMjAM - Premium Nassfutter für Katzen - Kitten saftiges Hühnchen mit Lachsöl, 6er Pack (6 x 400 g), getreidefrei mit e",
+      "price": 1499.0,
+      "reviews": 3495,
+      "rating": 4.6,
+      "rank": 26,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3495 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0821DWR9D",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61Bf8DnCSuL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B01MFDF226",
+      "name": "Gourmet Perle Erlesene Streifen Katzenfutter nass, Sorten-Mix, 60er Pack (60 x 85g)",
+      "price": 2963.0,
+      "reviews": 7594,
+      "rating": 4.6,
+      "rank": 27,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "7594 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B01MFDF226",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71NcO-iw74L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0079F3N12",
+      "name": "GOURMET Gold Feine Pastete, mit Thunfisch, 12 x 85g | Katzenfutter nass",
+      "price": 729.0,
+      "reviews": 942,
+      "rating": 4.7,
+      "rank": 28,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "942 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0079F3N12",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71IDFpBGaML._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    }
+  ]
+}

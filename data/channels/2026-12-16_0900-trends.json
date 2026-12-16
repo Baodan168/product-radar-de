@@ -1,0 +1,347 @@
+{
+  "category_scores": {
+    "kitchen": 57,
+    "car": 71,
+    "lighting": 68,
+    "pets": 100,
+    "phone": 65,
+    "office": 68,
+    "eco": 65,
+    "garden": 62,
+    "bathroom": 32,
+    "cleaning": 40,
+    "storage": 54,
+    "crafts": 100,
+    "bedding": 34,
+    "travel": 29,
+    "beauty": 48,
+    "home decor": 46,
+    "baby": 37,
+    "seasonal": 46,
+    "sports": 51,
+    "kitchen_gadgets": 8
+  },
+  "category_evidence": {
+    "kitchen": [
+      "cup",
+      "mug",
+      "gadget",
+      "kitchen",
+      "organiser"
+    ],
+    "car": [
+      "dashboard",
+      "automotive",
+      "motor",
+      "vehicle",
+      "car",
+      "phone holder",
+      "organiser"
+    ],
+    "lighting": [
+      "strip",
+      "lamp",
+      "light",
+      "led"
+    ],
+    "pets": [
+      "pet",
+      "cat",
+      "toy",
+      "collar",
+      "bed",
+      "dog"
+    ],
+    "phone": [
+      "charger",
+      "earbuds",
+      "stand",
+      "holder",
+      "cable",
+      "case",
+      "phone"
+    ],
+    "office": [
+      "mouse",
+      "office",
+      "desk",
+      "pen",
+      "laptop",
+      "notebook",
+      "organiser"
+    ],
+    "eco": [
+      "reusable",
+      "organic",
+      "eco",
+      "sustainable"
+    ],
+    "garden": [
+      "garden",
+      "grill",
+      "bird",
+      "plant",
+      "patio",
+      "flower",
+      "outdoor"
+    ],
+    "bathroom": [
+      "towel",
+      "bath",
+      "shower",
+      "toilet",
+      "bathroom"
+    ],
+    "cleaning": [
+      "vacuum",
+      "cleaner",
+      "cleaning",
+      "mop",
+      "brush"
+    ],
+    "storage": [
+      "box",
+      "storage",
+      "basket",
+      "shelf",
+      "drawer",
+      "container",
+      "organiser"
+    ],
+    "crafts": [
+      "stickers",
+      "craft",
+      "art",
+      "sewing",
+      "brush",
+      "tape"
+    ],
+    "bedding": [
+      "cushion",
+      "sheet",
+      "throw",
+      "pillow"
+    ],
+    "travel": [
+      "packing",
+      "travel"
+    ],
+    "beauty": [
+      "organiser",
+      "hair",
+      "nail",
+      "brush",
+      "skincare"
+    ],
+    "home decor": [
+      "frame",
+      "vase",
+      "decor",
+      "candle"
+    ],
+    "baby": [
+      "toddler",
+      "baby",
+      "child",
+      "kids"
+    ],
+    "seasonal": [
+      "birthday",
+      "valentine",
+      "gift",
+      "halloween",
+      "christmas"
+    ],
+    "sports": [
+      "fitness",
+      "sport",
+      "gym",
+      "water bottle",
+      "yoga"
+    ],
+    "kitchen_gadgets": [
+      "kitchen gadget",
+      "slicer",
+      "timer"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "kitchen": 3,
+      "car": 3,
+      "lighting": 5,
+      "pets": 5,
+      "phone": 4,
+      "office": 3,
+      "eco": 4,
+      "garden": 2,
+      "bathroom": 4,
+      "cleaning": 4,
+      "storage": 3,
+      "crafts": 4,
+      "bedding": 3,
+      "travel": 1,
+      "beauty": 4,
+      "home decor": 3,
+      "baby": 2,
+      "seasonal": 1
+    },
+    "dealabs": {
+      "crafts": 3,
+      "car": 1,
+      "kitchen": 1,
+      "garden": 1,
+      "sports": 1
+    },
+    "temu": {
+      "pets": 4,
+      "sports": 3,
+      "crafts": 6,
+      "travel": 1,
+      "kitchen": 1,
+      "garden": 1,
+      "car": 1,
+      "office": 1,
+      "storage": 2,
+      "lighting": 1,
+      "phone": 1,
+      "eco": 2,
+      "seasonal": 1
+    },
+    "etsy": {
+      "crafts": 7,
+      "travel": 2,
+      "seasonal": 3,
+      "pets": 6,
+      "home decor": 4,
+      "eco": 3,
+      "kitchen": 4,
+      "garden": 3,
+      "bathroom": 1,
+      "cleaning": 1,
+      "car": 2,
+      "office": 3,
+      "storage": 2,
+      "lighting": 2,
+      "sports": 1,
+      "phone": 2,
+      "beauty": 3,
+      "baby": 1
+    },
+    "youtube": {
+      "kitchen": 3,
+      "garden": 4,
+      "bathroom": 1,
+      "cleaning": 3,
+      "car": 5,
+      "office": 4,
+      "storage": 4,
+      "lighting": 2,
+      "pets": 5,
+      "sports": 5,
+      "crafts": 6,
+      "bedding": 1,
+      "travel": 1,
+      "phone": 7,
+      "beauty": 4,
+      "baby": 3,
+      "kitchen_gadgets": 3,
+      "eco": 5,
+      "seasonal": 3
+    },
+    "google_trends": {
+      "car": 3,
+      "pets": 5,
+      "crafts": 3,
+      "office": 3,
+      "storage": 1,
+      "lighting": 3,
+      "bedding": 2,
+      "baby": 2,
+      "eco": 2,
+      "seasonal": 1,
+      "kitchen": 1,
+      "garden": 4,
+      "phone": 2,
+      "beauty": 1,
+      "home decor": 1
+    },
+    "reddit": {
+      "car": 1,
+      "office": 1,
+      "pets": 3,
+      "crafts": 2,
+      "cleaning": 1
+    },
+    "market_intel": {
+      "kitchen": 2,
+      "pets": 6,
+      "sports": 3,
+      "crafts": 5,
+      "garden": 2,
+      "office": 4,
+      "car": 4,
+      "storage": 2,
+      "lighting": 2,
+      "phone": 2,
+      "home decor": 1,
+      "eco": 2
+    }
+  },
+  "cross_validated": {
+    "kitchen": 7,
+    "car": 8,
+    "lighting": 6,
+    "pets": 7,
+    "phone": 6,
+    "office": 7,
+    "eco": 6,
+    "garden": 7,
+    "bathroom": 3,
+    "cleaning": 4,
+    "storage": 6,
+    "crafts": 8,
+    "bedding": 3,
+    "travel": 4,
+    "beauty": 4,
+    "home decor": 4,
+    "baby": 4,
+    "seasonal": 5,
+    "sports": 5
+  },
+  "demand_keywords": [
+    "accessoire d",
+    "accessoires de mode",
+    "accessoires de mode tendance",
+    "accessoires et d",
+    "affordable fashion",
+    "alternatives to",
+    "amazon best sellers",
+    "amazon presence in",
+    "amazon starts rolling out",
+    "amazon va concurrencer temu",
+    "are these",
+    "artisanat fran",
+    "autres produits de la m",
+    "banane enfant",
+    "black vinyl is peeking through",
+    "bon plan",
+    "bons plans",
+    "cela s",
+    "clothes to wear in winter",
+    "clothing and",
+    "code promo",
+    "code r",
+    "comment prendre soin des plantes",
+    "commerce agentique",
+    "commerce social et nouvelles habitudes",
+    "companies in this industry retail",
+    "confiance transfrontali",
+    "critical logistics infrastructure",
+    "croissance disciplin",
+    "de nouveaux march"
+  ],
+  "season": "winter",
+  "total_queries": 24,
+  "total_results_chars": 314298
+}
