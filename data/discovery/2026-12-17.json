@@ -26,7 +26,8 @@
         "trend": 78,
         "gap": 70,
         "profit": 82,
-        "final": 78
+        "final": 78,
+        "recommendation": "buy"
       },
       "recommendation": "buy"
     },
@@ -50,14 +51,15 @@
         "trend": 72,
         "gap": 74,
         "profit": 78,
-        "final": 73
+        "final": 73,
+        "recommendation": "buy"
       },
       "recommendation": "buy"
     },
     {
       "keyword": "badewannenablage",
       "keyword_cn": "浴缸靠枕",
-      "amazon_keyword": "Badewannenablage Schwimmbad Kopflage Körbchen",
+      "amazon_keyword": "Badewannenablage für Badewanne Kopf Kissen",
       "search_1688": "浴缸靠枕 浴室枕头 吸盘浴枕批发",
       "demand_signals": [
         "ABA验证：月搜索36420（家居浴室方向最高），购买率3.06%，Top3点击集中度33%，均价€20.00——「关键词验证脚本 2026-12-17」",
@@ -74,7 +76,8 @@
         "trend": 70,
         "gap": 68,
         "profit": 75,
-        "final": 70
+        "final": 70,
+        "recommendation": "buy"
       },
       "recommendation": "buy"
     },
@@ -98,7 +101,8 @@
         "trend": 62,
         "gap": 68,
         "profit": 78,
-        "final": 64
+        "final": 64,
+        "recommendation": "buy"
       },
       "recommendation": "buy"
     },
@@ -121,7 +125,8 @@
         "trend": 58,
         "gap": 75,
         "profit": 74,
-        "final": 60
+        "final": 60,
+        "recommendation": "watch"
       },
       "recommendation": "watch"
     }
