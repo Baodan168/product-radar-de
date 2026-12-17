@@ -1,0 +1,227 @@
+{
+  "category_scores": {
+    "car": 56,
+    "office": 47,
+    "lighting": 65,
+    "pets": 100,
+    "sports": 33,
+    "crafts": 100,
+    "travel": 33,
+    "beauty": 23,
+    "kitchen": 51,
+    "storage": 29,
+    "home decor": 38,
+    "eco": 56,
+    "cleaning": 29,
+    "garden": 47,
+    "seasonal": 42,
+    "phone": 9
+  },
+  "category_evidence": {
+    "car": [
+      "car",
+      "motor"
+    ],
+    "office": [
+      "office",
+      "pen",
+      "notebook"
+    ],
+    "lighting": [
+      "light",
+      "led"
+    ],
+    "pets": [
+      "toy",
+      "bed",
+      "pet",
+      "cat"
+    ],
+    "sports": [
+      "fitness",
+      "sport"
+    ],
+    "crafts": [
+      "tape",
+      "sewing",
+      "art",
+      "stickers",
+      "craft"
+    ],
+    "travel": [
+      "travel"
+    ],
+    "beauty": [
+      "hair",
+      "skincare"
+    ],
+    "kitchen": [
+      "gadget",
+      "kitchen",
+      "cooking"
+    ],
+    "storage": [
+      "box"
+    ],
+    "home decor": [
+      "decor"
+    ],
+    "eco": [
+      "eco"
+    ],
+    "cleaning": [
+      "cleaning"
+    ],
+    "garden": [
+      "patio",
+      "outdoor",
+      "garden"
+    ],
+    "seasonal": [
+      "gift",
+      "christmas"
+    ],
+    "phone": [
+      "cable",
+      "phone"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "car": 3,
+      "office": 1,
+      "lighting": 3,
+      "pets": 2,
+      "sports": 1,
+      "crafts": 4,
+      "travel": 2,
+      "beauty": 4,
+      "kitchen": 1,
+      "storage": 1,
+      "home decor": 1,
+      "eco": 1
+    },
+    "dealabs": {
+      "storage": 1,
+      "crafts": 3,
+      "kitchen": 2,
+      "cleaning": 1,
+      "sports": 1,
+      "travel": 1
+    },
+    "temu": {
+      "kitchen": 1,
+      "garden": 3,
+      "office": 2,
+      "pets": 2,
+      "sports": 1,
+      "car": 1,
+      "crafts": 4,
+      "home decor": 1,
+      "eco": 2,
+      "seasonal": 1
+    },
+    "etsy": {
+      "lighting": 1,
+      "pets": 4,
+      "crafts": 4,
+      "seasonal": 2,
+      "home decor": 1,
+      "eco": 1
+    },
+    "youtube": {
+      "kitchen": 2,
+      "car": 2,
+      "pets": 3,
+      "beauty": 1,
+      "garden": 1,
+      "cleaning": 1,
+      "office": 2,
+      "storage": 1,
+      "phone": 1,
+      "crafts": 1
+    },
+    "google_trends": {
+      "car": 1,
+      "crafts": 1,
+      "kitchen": 1,
+      "office": 1,
+      "eco": 2,
+      "seasonal": 2,
+      "garden": 2,
+      "lighting": 1,
+      "home decor": 1
+    },
+    "reddit": {
+      "car": 2,
+      "office": 1,
+      "lighting": 2,
+      "crafts": 2,
+      "pets": 3,
+      "phone": 1,
+      "eco": 1,
+      "cleaning": 1,
+      "travel": 1
+    },
+    "market_intel": {
+      "kitchen": 1,
+      "pets": 5,
+      "crafts": 3,
+      "garden": 1,
+      "sports": 1,
+      "eco": 2,
+      "lighting": 2
+    }
+  },
+  "cross_validated": {
+    "car": 5,
+    "office": 5,
+    "lighting": 5,
+    "pets": 6,
+    "sports": 4,
+    "crafts": 8,
+    "travel": 3,
+    "kitchen": 6,
+    "storage": 3,
+    "home decor": 4,
+    "eco": 6,
+    "cleaning": 3,
+    "garden": 4,
+    "seasonal": 3
+  },
+  "demand_keywords": [
+    "accessoire d",
+    "accessoire maison tendance",
+    "agentic commerce redefines buying",
+    "alternatives to",
+    "amazon presence in",
+    "amazon prime day sales",
+    "amazon se lance dans la",
+    "anti-amazon law",
+    "are these",
+    "bon plan",
+    "browse electronics",
+    "clothes to wear in winter",
+    "clothing shopping",
+    "code promo",
+    "fall and",
+    "french e",
+    "froid et neige perturbent le",
+    "gift ideas trending now",
+    "google cardboard",
+    "handmade products for home decor",
+    "how is",
+    "jardin d",
+    "jardin de",
+    "la beaut",
+    "la consommation des m",
+    "la mode",
+    "les articles les plus populaires",
+    "les bons plans c",
+    "les meilleures ventes",
+    "meilleure vente en"
+  ],
+  "season": "winter",
+  "total_queries": 24,
+  "total_results_chars": 65126
+}
