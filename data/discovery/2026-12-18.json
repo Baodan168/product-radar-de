@@ -26,9 +26,9 @@
         "trend": 78,
         "gap": 80,
         "profit": 82,
-        "final": 78
-      },
-      "recommendation": "buy"
+        "final": 78,
+        "recommendation": "buy"
+      }
     },
     {
       "keyword": "Osterdeko",
@@ -50,9 +50,9 @@
         "trend": 74,
         "gap": 85,
         "profit": 75,
-        "final": 74
-      },
-      "recommendation": "buy"
+        "final": 74,
+        "recommendation": "buy"
+      }
     },
     {
       "keyword": "Schuhabtropfschale",
@@ -74,9 +74,9 @@
         "trend": 72,
         "gap": 65,
         "profit": 74,
-        "final": 60
-      },
-      "recommendation": "watch"
+        "final": 60,
+        "recommendation": "watch"
+      }
     }
   ]
 }
