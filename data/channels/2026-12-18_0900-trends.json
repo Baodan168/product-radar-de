@@ -1,0 +1,207 @@
+{
+  "category_scores": {
+    "seasonal": 54,
+    "car": 54,
+    "crafts": 100,
+    "beauty": 43,
+    "storage": 37,
+    "lighting": 32,
+    "pets": 100,
+    "office": 54,
+    "phone": 11,
+    "kitchen": 37,
+    "eco": 54,
+    "home decor": 6,
+    "baby": 32,
+    "sports": 11,
+    "garden": 11
+  },
+  "category_evidence": {
+    "seasonal": [
+      "gift",
+      "valentine",
+      "christmas",
+      "birthday",
+      "halloween"
+    ],
+    "car": [
+      "motor",
+      "car"
+    ],
+    "crafts": [
+      "stickers",
+      "craft",
+      "art"
+    ],
+    "beauty": [
+      "hair",
+      "makeup",
+      "skincare"
+    ],
+    "storage": [
+      "basket",
+      "box"
+    ],
+    "lighting": [
+      "light",
+      "led"
+    ],
+    "pets": [
+      "pet",
+      "cat",
+      "toy"
+    ],
+    "office": [
+      "pen",
+      "office"
+    ],
+    "phone": [
+      "phone"
+    ],
+    "kitchen": [
+      "kitchen",
+      "gadget"
+    ],
+    "eco": [
+      "eco"
+    ],
+    "home decor": [
+      "decor"
+    ],
+    "baby": [
+      "baby",
+      "kids",
+      "child"
+    ],
+    "sports": [
+      "sport"
+    ],
+    "garden": [
+      "garden",
+      "plant"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "seasonal": 1,
+      "car": 2,
+      "crafts": 2,
+      "beauty": 2,
+      "storage": 1,
+      "lighting": 1,
+      "pets": 1
+    },
+    "dealabs": {
+      "car": 1,
+      "office": 1,
+      "lighting": 1,
+      "crafts": 3,
+      "phone": 2,
+      "storage": 1,
+      "kitchen": 1,
+      "pets": 1,
+      "eco": 1
+    },
+    "temu": {
+      "crafts": 3,
+      "seasonal": 1,
+      "pets": 2,
+      "car": 1,
+      "office": 1,
+      "beauty": 1
+    },
+    "etsy": {
+      "pets": 1,
+      "crafts": 3,
+      "home decor": 1,
+      "eco": 1,
+      "office": 1,
+      "baby": 1,
+      "seasonal": 1
+    },
+    "youtube": {
+      "office": 1,
+      "pets": 5,
+      "eco": 3,
+      "crafts": 1,
+      "car": 1,
+      "lighting": 1,
+      "beauty": 1,
+      "baby": 1
+    },
+    "google_trends": {
+      "storage": 2,
+      "crafts": 1,
+      "seasonal": 3,
+      "office": 2,
+      "eco": 1,
+      "car": 1
+    },
+    "reddit": {
+      "kitchen": 2,
+      "car": 1,
+      "office": 1,
+      "pets": 2,
+      "crafts": 2,
+      "sports": 1
+    },
+    "market_intel": {
+      "kitchen": 1,
+      "pets": 4,
+      "crafts": 3,
+      "baby": 1,
+      "garden": 2,
+      "sports": 1,
+      "beauty": 1,
+      "eco": 1
+    }
+  },
+  "cross_validated": {
+    "seasonal": 4,
+    "car": 6,
+    "crafts": 8,
+    "beauty": 4,
+    "storage": 3,
+    "lighting": 3,
+    "pets": 7,
+    "office": 6,
+    "kitchen": 3,
+    "eco": 5,
+    "baby": 3
+  },
+  "demand_keywords": [
+    "accesorios de moda y decoraci",
+    "amazon achat puis baisse de",
+    "amazon lance",
+    "amazon ne laisse aucune chance",
+    "any good alternatives to",
+    "best sellers product",
+    "best selling items",
+    "bon plan",
+    "bonne chaise ergonomique ou gaming",
+    "bons plans",
+    "bougie avec la d",
+    "cette obsession de la",
+    "changer la vie",
+    "code promo",
+    "comment est",
+    "comment la g",
+    "des milliers de produits à prix ultra-abordables",
+    "des tenues chic pour la",
+    "disponible des articles",
+    "dix cr",
+    "fast fashion",
+    "hobbies",
+    "how can environmental protection and",
+    "il est temps de voler",
+    "jewelry trending now",
+    "la gouvernance du commerce num",
+    "la meilleure alternative",
+    "le march",
+    "le palmar",
+    "les arnaques"
+  ],
+  "season": "winter",
+  "total_queries": 24,
+  "total_results_chars": 61368
+}

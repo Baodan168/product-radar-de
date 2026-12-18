@@ -1,0 +1,735 @@
+{
+  "scan_date": "2026-12-18",
+  "scan_time": "09:00",
+  "scan_ts": "2026-12-18_0900",
+  "stats": {
+    "total_scanned": 77,
+    "passed_filter": 3,
+    "rejected": 74,
+    "channels": {
+      "multi_source": 2,
+      "keyword_search": 2,
+      "bsr": 1
+    },
+    "detail_reject": {
+      "重量超标": 1
+    },
+    "theme_trimmed": [],
+    "trend_categories": {
+      "crafts": 100,
+      "pets": 100,
+      "seasonal": 54,
+      "car": 54,
+      "office": 54,
+      "eco": 54
+    },
+    "supply_demand": {
+      "office": {
+        "ratio": 4.5,
+        "demand": 54,
+        "supply": 147576,
+        "label": "💧 浅蓝海",
+        "level": "light_blue"
+      },
+      "sports": {
+        "ratio": 0.9,
+        "demand": 11,
+        "supply": 271601,
+        "label": "🔴 红海",
+        "level": "red_ocean"
+      },
+      "seasonal": {
+        "ratio": 0,
+        "demand": 54,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "car": {
+        "ratio": 0,
+        "demand": 54,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "crafts": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "beauty": {
+        "ratio": 0,
+        "demand": 43,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "storage": {
+        "ratio": 0,
+        "demand": 37,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "lighting": {
+        "ratio": 0,
+        "demand": 32,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      }
+    },
+    "divergences": {
+      "car": {
+        "current_heat": 56,
+        "previous_heat": 45,
+        "heat_change_pct": 24.4,
+        "direction": "stable",
+        "dates": [
+          "2026-12-17_0900",
+          "2026-12-17_1530"
+        ]
+      },
+      "office": {
+        "current_heat": 47,
+        "previous_heat": 60,
+        "heat_change_pct": -21.7,
+        "direction": "falling",
+        "dates": [
+          "2026-12-17_0900",
+          "2026-12-17_1530"
+        ]
+      },
+      "lighting": {
+        "current_heat": 65,
+        "previous_heat": 45,
+        "heat_change_pct": 44.4,
+        "direction": "rising",
+        "dates": [
+          "2026-12-17_0900",
+          "2026-12-17_1530"
+        ]
+      },
+      "pets": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-17_0900",
+          "2026-12-17_1530"
+        ]
+      },
+      "sports": {
+        "current_heat": 33,
+        "previous_heat": 35,
+        "heat_change_pct": -5.7,
+        "direction": "stable",
+        "dates": [
+          "2026-12-17_0900",
+          "2026-12-17_1530"
+        ]
+      },
+      "crafts": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-17_0900",
+          "2026-12-17_1530"
+        ]
+      },
+      "travel": {
+        "current_heat": 33,
+        "previous_heat": 5,
+        "heat_change_pct": 560.0,
+        "direction": "rising",
+        "dates": [
+          "2026-12-17_0900",
+          "2026-12-17_1530"
+        ]
+      },
+      "beauty": {
+        "current_heat": 23,
+        "previous_heat": 20,
+        "heat_change_pct": 15.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-17_0900",
+          "2026-12-17_1530"
+        ]
+      },
+      "kitchen": {
+        "current_heat": 51,
+        "previous_heat": 55,
+        "heat_change_pct": -7.3,
+        "direction": "stable",
+        "dates": [
+          "2026-12-17_0900",
+          "2026-12-17_1530"
+        ]
+      },
+      "storage": {
+        "current_heat": 29,
+        "previous_heat": 40,
+        "heat_change_pct": -27.5,
+        "direction": "falling",
+        "dates": [
+          "2026-12-17_0900",
+          "2026-12-17_1530"
+        ]
+      },
+      "home decor": {
+        "current_heat": 38,
+        "previous_heat": 40,
+        "heat_change_pct": -5.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-17_0900",
+          "2026-12-17_1530"
+        ]
+      },
+      "eco": {
+        "current_heat": 56,
+        "previous_heat": 45,
+        "heat_change_pct": 24.4,
+        "direction": "stable",
+        "dates": [
+          "2026-12-17_0900",
+          "2026-12-17_1530"
+        ]
+      },
+      "cleaning": {
+        "current_heat": 29,
+        "previous_heat": 10,
+        "heat_change_pct": 190.0,
+        "direction": "rising",
+        "dates": [
+          "2026-12-17_0900",
+          "2026-12-17_1530"
+        ]
+      },
+      "garden": {
+        "current_heat": 47,
+        "previous_heat": 30,
+        "heat_change_pct": 56.7,
+        "direction": "rising",
+        "dates": [
+          "2026-12-17_0900",
+          "2026-12-17_1530"
+        ]
+      },
+      "seasonal": {
+        "current_heat": 42,
+        "previous_heat": 15,
+        "heat_change_pct": 180.0,
+        "direction": "rising",
+        "dates": [
+          "2026-12-17_0900",
+          "2026-12-17_1530"
+        ]
+      },
+      "phone": {
+        "current_heat": 9,
+        "previous_heat": 30,
+        "heat_change_pct": -70.0,
+        "direction": "falling",
+        "dates": [
+          "2026-12-17_0900",
+          "2026-12-17_1530"
+        ]
+      }
+    },
+    "gap_opportunities": 6
+  },
+  "products": [
+    {
+      "asin": "B0GHLV1WXX",
+      "name": "Gesponserte Anzeige – JoyCat Vorplatzierte Gesichtssteine für Kinder | Selbstklebende Gesichtsschmuck Steine, Nagelaufkl",
+      "price": 11.76,
+      "reviews": 25,
+      "rating": 4.6,
+      "rank": 1,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "25 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0GHLV1WXX",
+      "image_url": "https://m.media-amazon.com/images/I/81Av0qcfcXL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "face gems fasching",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.275,
+      "net_profit": 3.23,
+      "cost_breakdown": {
+        "vat": 2.35,
+        "commission": 1.76,
+        "fba": 2.2,
+        "ads": 1.18,
+        "returns": 0.24,
+        "sourcing": 0.8,
+        "total_cost": 8.53
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 29,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(pets)": 23,
+        "🟢 低竞争": 10,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-12-12",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0HHN1GJ86",
+      "name": "Demotivierender Tischkalender 2027 | 52 Wochen mit 52 unmotivierendenden Sprüchen als Witzige Geschenkidee für Büro Deko",
+      "price": 12.85,
+      "reviews": 90,
+      "rating": 4.8,
+      "rank": 2,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "90 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HHN1GJ86",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71OH+834WvL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.297,
+      "net_profit": 3.81,
+      "cost_breakdown": {
+        "vat": 2.57,
+        "commission": 1.93,
+        "fba": 2.2,
+        "ads": 1.29,
+        "returns": 0.26,
+        "sourcing": 0.8,
+        "total_cost": 9.04
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 10,
+      "sd_label": "💧 浅蓝海",
+      "sd_info": {
+        "ratio": 4.5,
+        "demand": 54,
+        "supply": 147576,
+        "label": "💧 浅蓝海",
+        "level": "light_blue"
+      },
+      "div_score": -10,
+      "div_label": "📉 品类降温(-22%)",
+      "div_info": {
+        "current_heat": 47,
+        "previous_heat": 60,
+        "heat_change_pct": -21.7,
+        "direction": "falling",
+        "dates": [
+          "2026-12-17_0900",
+          "2026-12-17_1530"
+        ]
+      },
+      "signal_level": "none",
+      "signal_label": "⚪ 仅Amazon",
+      "external_sources": [],
+      "internal_sources": [
+        "畅销榜"
+      ],
+      "score": 19,
+      "score_breakdown": {
+        "⚪ 仅Amazon": -10,
+        "📈 趋势(office)": 8,
+        "🟡 中等竞争": 5,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类不符": -10,
+        "📉 无需求信号": -15,
+        "💧 浅蓝海": 10,
+        "📉 品类降温(-22%)": -10,
+        "📈 排名上升": 10,
+        "⚠️ 未验证": -8
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-12-15",
+      "is_event": false,
+      "channel_tags": [
+        "bsr"
+      ]
+    },
+    {
+      "asin": "B0H8XFQN9C",
+      "name": "Festival Glitzer Gesicht, 20 Stück Body Glitter mit 4 Glitzersteine Gesicht | 16 Farben Glitzer fürs Gesicht, Körper, Au",
+      "price": 9.99,
+      "reviews": 6,
+      "rating": 4.3,
+      "rank": 51,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "6 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0H8XFQN9C",
+      "image_url": "https://m.media-amazon.com/images/I/81Wfk12MHGL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "face gems fasching",
+      "festival_event": "狂欢节（Karneval / Fasching）",
+      "festival_icon": "🎭",
+      "festival_deadline": "2026-12-23",
+      "is_event": false,
+      "sources": [
+        "📅 狂欢节（Karneval / Fasching）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.23,
+      "net_profit": 2.29,
+      "cost_breakdown": {
+        "vat": 2.0,
+        "commission": 1.5,
+        "fba": 2.2,
+        "ads": 1.0,
+        "returns": 0.2,
+        "sourcing": 0.8,
+        "total_cost": 7.7
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 2,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🌊 蓝海": 15,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-12-15",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "keyword": "crafts",
+      "category": "crafts",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "stickers",
+        "craft",
+        "art"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "stickers",
+        "craft knife",
+        "craft supplies",
+        "DIY craft kit",
+        "art supplies",
+        "paint set",
+        "drawing kit"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=stickers",
+      "url_google": "https://trends.google.com/trends/explore?q=stickers&geo=GB"
+    },
+    {
+      "keyword": "pets",
+      "category": "pets",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "pet",
+        "cat",
+        "toy"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "pet grooming",
+        "pet bed",
+        "pet feeder",
+        "cat toy",
+        "cat bed",
+        "cat collar",
+        "cat scratcher",
+        "dog chew toy"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=pet+grooming",
+      "url_google": "https://trends.google.com/trends/explore?q=pet+grooming&geo=GB"
+    },
+    {
+      "keyword": "seasonal",
+      "category": "seasonal",
+      "heat": 54,
+      "score": 63,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "gift",
+        "valentine",
+        "christmas",
+        "birthday",
+        "halloween"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "gift ideas",
+        "gift set",
+        "gift box",
+        "valentine gift",
+        "valentine card",
+        "christmas decoration",
+        "christmas gift",
+        "christmas stocking"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 54,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=gift+ideas",
+      "url_google": "https://trends.google.com/trends/explore?q=gift+ideas&geo=GB"
+    },
+    {
+      "keyword": "car",
+      "category": "car",
+      "heat": 54,
+      "score": 63,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "motor",
+        "car"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "motorcycle accessories",
+        "motorcycle cover",
+        "car accessories",
+        "car organizer",
+        "car phone holder"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 54,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=motorcycle+accessories",
+      "url_google": "https://trends.google.com/trends/explore?q=motorcycle+accessories&geo=GB"
+    },
+    {
+      "keyword": "eco",
+      "category": "eco",
+      "heat": 54,
+      "score": 63,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "eco"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "eco products",
+        "reusable bag",
+        "bamboo products"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 54,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=eco+products",
+      "url_google": "https://trends.google.com/trends/explore?q=eco+products&geo=GB"
+    },
+    {
+      "keyword": "beauty",
+      "category": "beauty",
+      "heat": 43,
+      "score": 59,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "hair",
+        "makeup",
+        "skincare"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "hair clip",
+        "hair accessories",
+        "hair band",
+        "hair tie",
+        "makeup brush set",
+        "makeup bag",
+        "makeup organizer",
+        "face roller"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 43,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=hair+clip",
+      "url_google": "https://trends.google.com/trends/explore?q=hair+clip&geo=GB"
+    }
+  ],
+  "trend_summary": {
+    "top_categories": [
+      [
+        "crafts",
+        100
+      ],
+      [
+        "pets",
+        100
+      ],
+      [
+        "seasonal",
+        54
+      ],
+      [
+        "car",
+        54
+      ],
+      [
+        "office",
+        54
+      ],
+      [
+        "eco",
+        54
+      ]
+    ],
+    "cross_validated": [
+      "seasonal",
+      "car",
+      "crafts",
+      "beauty",
+      "storage",
+      "lighting",
+      "pets",
+      "office",
+      "kitchen",
+      "eco",
+      "baby"
+    ],
+    "demand_keywords": [
+      "accesorios de moda y decoraci",
+      "amazon achat puis baisse de",
+      "amazon lance",
+      "amazon ne laisse aucune chance",
+      "any good alternatives to",
+      "best sellers product",
+      "best selling items",
+      "bon plan",
+      "bonne chaise ergonomique ou gaming",
+      "bons plans"
+    ],
+    "season": "winter",
+    "sources_scanned": [
+      "tiktok",
+      "dealabs",
+      "temu",
+      "etsy",
+      "youtube",
+      "google_trends",
+      "reddit",
+      "market_intel"
+    ]
+  }
+}
