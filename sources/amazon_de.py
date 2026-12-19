@@ -15,10 +15,10 @@ CONFIG = json.loads((BASE / "config.json").read_text())
 # 此前手写的 garden/sports-loisirs 等全部 404 空壳页。
 _AMAZON_DE_CATS = {
     "Kitchen": "kitchen",           # Küche, Haushalt & Wohnen
-    "Garden": "lawn-garden",        # Garten
+    "Garden": "garden",        # Garten（lawn-garden 是美站 slug，DE 站返回 undefined 空壳页；garden 实测 30 ASIN）
     "Sports": "sports",             # Sport & Freizeit
     "Office": "officeproduct",      # Bürobedarf
-    "Bathroom": "hpc",              # Drogerie & Körperpflege（禁选词由 is_forbidden 兜底）
+    "Bathroom": "drugstore",        # Drogerie & Körperpflege（hpc 在 DE 站失效；drugstore 实测 30 ASIN，禁选词由 is_forbidden 兜底）
     "Pets": "pet-supplies",         # Haustier（食品类由禁选词兜底）
     "Automotive": "automotive",     # Auto & Motorrad
 }
