@@ -1,0 +1,549 @@
+{
+  "scan_date": "2026-12-19",
+  "scan_time": "09:01",
+  "scan_ts": "2026-12-19_0901",
+  "stats": {
+    "total_scanned": 28,
+    "passed": 0,
+    "sources": [
+      "amazon",
+      "amazon_de",
+      "keyword",
+      "tiktok"
+    ]
+  },
+  "products": [
+    {
+      "asin": "B07D4T5XVT",
+      "name": "MjAMjAM - Premium Nassfutter für Katzen - saftiges Huhn an leckeren Möhrchen, 6er Pack (6 x 400 g), getreidefrei mit ext",
+      "price": 2579.0,
+      "reviews": 4071,
+      "rating": 4.5,
+      "rank": 1,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4071 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B07D4T5XVT",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/715zaQl9iML._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07CPK4T22",
+      "name": "Biokat's Diamond Care Fresh Katzenstreu mit Babypuder-Duft - Feine Klumpstreu aus Bentonit mit Aktivkohle und Aloe Vera ",
+      "price": 9.66,
+      "reviews": 27037,
+      "rating": 4.5,
+      "rank": 2,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "27037 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B07CPK4T22",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61JZ0-J35cL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B01J57509O",
+      "name": "animonda Carny Adult Katzenfutter nass Kräftige Variation (12 x 400g) | getreidefreies Katzennassfutter ohne Zucker, für",
+      "price": 1749.0,
+      "reviews": 4877,
+      "rating": 4.4,
+      "rank": 3,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4877 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B01J57509O",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81orE2t7nGL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B09Q6DKHCF",
+      "name": "FELIX Soup Tender Strips, Geschmacksvielfalt, 48er Pack (8 x 6 x 48g) | Katzensuppe, Für ausgewachsene Katzen, Zarte Str",
+      "price": 229.0,
+      "reviews": 1277,
+      "rating": 4.6,
+      "rank": 4,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1277 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B09Q6DKHCF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81dEnJiYpNL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08HP7BH9B",
+      "name": "FELIX So gut wie es aussieht Nassfutter für Katzen Geschmacksvielfalt vom Land Vorteilspack, 44 praktische Portionsbeute",
+      "price": 2940.0,
+      "reviews": 6329,
+      "rating": 4.7,
+      "rank": 5,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "6329 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B08HP7BH9B",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/810nqdlF5kL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H2BD3XQX",
+      "name": "animonda Vom Feinsten Katzenfutter in Gelee Mix Land & Wasser (12 x 85 g) | Katzen Nassfutter in Gelee mit Taurin und Vi",
+      "price": 529.0,
+      "reviews": 118,
+      "rating": 4.6,
+      "rank": 6,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "118 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0H2BD3XQX",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/714k2yzTPtL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CP2G2SZ5",
+      "name": "SHEBA Adult Sauce Collection Mix Katzennassfutter in Sauce Schale 32 x 85g | 100% Qualität, Huhn, Thunfisch, Nahrung für",
+      "price": 1239.0,
+      "reviews": 2026,
+      "rating": 4.7,
+      "rank": 7,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2026 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0CP2G2SZ5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71avbjmhLTL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B077GPYZYL",
+      "name": "SHEBA Adult Katzennassfutter Geflügel in Sauce 40 x 85g (40er-Pack) | Katzenfutter als vollwertiges Alleinfuttermittel m",
+      "price": 1519.0,
+      "reviews": 3717,
+      "rating": 4.7,
+      "rank": 8,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3717 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B077GPYZYL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71j-SX5ONnL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CTCFWBQC",
+      "name": "by Amazon weißes Ultra-Klumpstreu für Katzen 10L",
+      "price": 6.92,
+      "reviews": 5970,
+      "rating": 4.1,
+      "rank": 9,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "5970 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0CTCFWBQC",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61KZL8zBzHL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07CPDVRD9",
+      "name": "Biokat's Diamond Care Classic Katzenstreu ohne Duft - Feine Klumpstreu aus Bentonit mit Aktivkohle und Aloe Vera - 1 Sac",
+      "price": 9.66,
+      "reviews": 9987,
+      "rating": 4.5,
+      "rank": 10,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "9987 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B07CPDVRD9",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71BTCs+F4GL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00MW8G3YU",
+      "name": "Amazon Basics Welpen Unterlagen, Pipi Matten für Hunde, 5-lagiges Auslaufsicheres Design, 56cm x 56cm, 50 Stück, Blau",
+      "price": 10.53,
+      "reviews": 223789,
+      "rating": 4.6,
+      "rank": 11,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "223789 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B00MW8G3YU",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71hU8UqntLL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00NABTC8M",
+      "name": "Amazon Basics Hundekotbeutel mit Spender und Leinenclip, Unparfümiert, 300er-Pack, Schwarz",
+      "price": 9.03,
+      "reviews": 237933,
+      "rating": 4.8,
+      "rank": 12,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "237933 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B00NABTC8M",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71RhBxKwOWL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0BPD587DQ",
+      "name": "WHISKAS TASTY MIX Nassfutter in Sauce für Katzen 40 x 85g Chef’s Choice",
+      "price": 1097.0,
+      "reviews": 3113,
+      "rating": 4.7,
+      "rank": 13,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3113 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0BPD587DQ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71td-XIckaL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08HPMP2QF",
+      "name": "FELIX So gut wie es aussieht Nassfutter für Katzen Gemischte Vielfalt Vorteilspack, 44 praktische Portionsbeutel, zarte ",
+      "price": 1399.0,
+      "reviews": 4612,
+      "rating": 4.7,
+      "rank": 14,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4612 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B08HPMP2QF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81ExbQAi+2L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07D9W47J4",
+      "name": "Bactador Enzymreiniger Spray 750ml - Geruchsentferner & Fleckenentferner | Fasertiefe Reinigung für Mensch & Tier, Geruc",
+      "price": 788.0,
+      "reviews": 13700,
+      "rating": 4.4,
+      "rank": 15,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "13700 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B07D9W47J4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/719B7ZbGpNL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B001MZV3JO",
+      "name": "animonda GranCarno Adult Rind (6 x 800 g), Hundenassfutter für ausgewachsene Tiere, Nassfutter für Hunde mit 100 % frisc",
+      "price": 1199.0,
+      "reviews": 672,
+      "rating": 4.4,
+      "rank": 16,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "672 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B001MZV3JO",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81B4yIHTKrL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0F7LY2FSZ",
+      "name": "Vitakraft Liquid Snack, Katzen Leckerli, Mega Pack, feine Auswahl (48x 15g) | cremiger Katzensnack, kalorienarm, pur ode",
+      "price": 4025.0,
+      "reviews": 1733,
+      "rating": 4.8,
+      "rank": 17,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1733 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0F7LY2FSZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81Lwj0YlbIL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0F47RKRFX",
+      "name": "Migipaws Interaktives Katzenspielzeug, elektrisch rollende Migimaus mit wackelndem Schwanz,Intelligenter Sensor, Quietsc",
+      "price": 14.28,
+      "reviews": 2484,
+      "rating": 3.9,
+      "rank": 18,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2484 Bewertungen, 3.9★",
+      "amazon_url": "https://www.amazon.de/dp/B0F47RKRFX",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61LVKcZ6yOL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07D4T8JQM",
+      "name": "MjAMjAM - Premium Nassfutter für Katzen - Quetschie - saftiges Hühnchen pur, 12er Pack (12 x 125 g), getreidefrei mit ex",
+      "price": 1233.0,
+      "reviews": 1876,
+      "rating": 4.4,
+      "rank": 19,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1876 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B07D4T8JQM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71noLXBsJWL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0932WDYZ6",
+      "name": "GimCat Nutri Pockets Sea Mix - Knuspriger Katzensnack mit cremiger Füllung und funktionalen Inhaltsstoffen - 1 Beutel (1",
+      "price": 179.0,
+      "reviews": 1095,
+      "rating": 4.8,
+      "rank": 20,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1095 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0932WDYZ6",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71mvm6tgjoL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B001MZWQJ0",
+      "name": "animonda GranCarno Adult Multifleisch-Cocktail (6 x 800 g), Hundenassfutter für erwachsene Tiere, Nassfutter für Hunde m",
+      "price": 1199.0,
+      "reviews": 1598,
+      "rating": 4.6,
+      "rank": 21,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1598 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B001MZWQJ0",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81KyWcKgzaL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0B6GKHS2S",
+      "name": "Ring Innenkamera (Indoor Camera 2. Gen.) | 1080p-HD-Video, Privatsphäre-Sichtschutz, WLAN, ideal für Haustiere, Mini Sic",
+      "price": 2499.0,
+      "reviews": 4358,
+      "rating": 4.5,
+      "rank": 22,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4358 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0B6GKHS2S",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51N-W3kyGpL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0821DWR9D",
+      "name": "MjAMjAM - Premium Nassfutter für Katzen - Kitten saftiges Hühnchen mit Lachsöl, 6er Pack (6 x 400 g), getreidefrei mit e",
+      "price": 1499.0,
+      "reviews": 3504,
+      "rating": 4.6,
+      "rank": 23,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3504 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0821DWR9D",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61Bf8DnCSuL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B012H5THFO",
+      "name": "animonda Milkies Katzensnack Cups Selection Mixpack (20 Cups à 15 g) | leicht verdauliche Katzenmilch für erwachsene Kat",
+      "price": 599.0,
+      "reviews": 4405,
+      "rating": 4.7,
+      "rank": 24,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4405 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B012H5THFO",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71l3r9h+1jL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B09P1WBRJM",
+      "name": "SHEBA Filets Katzennassfutter Huhn 16 x 60g (16er-Pack) | Ergänzendes Katzenfutter aus natürlichen Zutaten, ohne Farb- u",
+      "price": 1584.0,
+      "reviews": 1781,
+      "rating": 4.7,
+      "rank": 25,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1781 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B09P1WBRJM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71MZmlAtKsL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0079F3ICQ",
+      "name": "GOURMET Gold Feine Pastete, mit Huhn, 12 x 85g | Katzenfutter nass",
+      "price": 780.0,
+      "reviews": 1946,
+      "rating": 4.8,
+      "rank": 26,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1946 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0079F3ICQ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/712LJElq6eL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FM8V6RFF",
+      "name": "Catit Go Natural Katzenstreu klumpend | parfumfrei | 99% staubfrei, 5,6 kg | auf Basis von Erbsenhülsen, ohne Duft für e",
+      "price": 12.52,
+      "reviews": 10886,
+      "rating": 4.3,
+      "rank": 27,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "10886 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0FM8V6RFF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71vW1ixVe-L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07NDMP47F",
+      "name": "8in1 Triple Flavour Wings Kaustangen für Hunde, 113 g | Kausnacks mit extra viel Fleisch | 6 Stück pro Beutel",
+      "price": 399.0,
+      "reviews": 875,
+      "rating": 4.6,
+      "rank": 28,
+      "category": "Pets",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "875 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B07NDMP47F",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/815TOJu4cWL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    }
+  ]
+}
