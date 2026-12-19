@@ -1,0 +1,74 @@
+{
+  "scan_date": "2026-12-19",
+  "scan_time": "15:30",
+  "scan_ts": "2026-12-19_1530",
+  "stats": {
+    "total_scanned": 3,
+    "passed": 0,
+    "sources": [
+      "amazon",
+      "amazon_de",
+      "keyword",
+      "tiktok"
+    ]
+  },
+  "products": [
+    {
+      "asin": "B008YETL18",
+      "name": "De'Longhi Decalk - Entkalker für Kaffeemaschinen 5 Entkalkungsdosen | Echt De'Longhi Entkalker, Pflegezubehör für Kaffee",
+      "price": 1677.0,
+      "reviews": 129589,
+      "rating": 4.8,
+      "rank": 1,
+      "category": "Kitchen",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "129589 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B008YETL18",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71DuIPbpAaL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B06XFS8NFB",
+      "name": "Yankee Candle Duftkerze im Glas (groß) | Christmas Magic | Kerze mit langer Brenndauer bis zu 150 Stunden | Perfekte Ges",
+      "price": 15.96,
+      "reviews": 16776,
+      "rating": 4.7,
+      "rank": 2,
+      "category": "Kitchen",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "16776 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B06XFS8NFB",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81dEyBHlipL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B09F98MMVC",
+      "name": "JURA original Reinigungstabletten Kaffeevollautomat 6 Stk. (24225) | 3-Phasen: Reinigung + Pflege + Schutz · TÜV-zertifi",
+      "price": 8.39,
+      "reviews": 8786,
+      "rating": 4.8,
+      "rank": 3,
+      "category": "Kitchen",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "8786 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B09F98MMVC",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61ctoJVjMLL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    }
+  ]
+}
