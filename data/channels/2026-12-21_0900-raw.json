@@ -1,0 +1,1101 @@
+{
+  "scan_date": "2026-12-21",
+  "scan_time": "09:00",
+  "scan_ts": "2026-12-21_0900",
+  "stats": {
+    "total_scanned": 57,
+    "passed": 1,
+    "sources": [
+      "amazon",
+      "amazon_de",
+      "keyword",
+      "tiktok"
+    ]
+  },
+  "products": [
+    {
+      "asin": "B09GVNLD83",
+      "name": "OOONO P-DISC NO1 - Elektronische Parkscheibe mit Zulassung fürs Auto - Automatische Digitale Parkscheibe Elektrisch mit ",
+      "price": 1871.0,
+      "reviews": 29377,
+      "rating": 4.5,
+      "rank": 1,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "29377 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B09GVNLD83",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81EZlfOjqHL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0F98R4MY5",
+      "name": "Miracase Handyhalterung Auto [Stabilere Doppelhaken] für Lüftung Universale | Halterung für Navigationsgeräte，360 Grad V",
+      "price": 10.08,
+      "reviews": 23778,
+      "rating": 4.6,
+      "rank": 2,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "23778 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0F98R4MY5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81qH3MI2q6L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0C813PVBZ",
+      "name": "Castrol Edge 5W-30 LL Motoröl, 5 Liter",
+      "price": 6995.0,
+      "reviews": 19063,
+      "rating": 4.8,
+      "rank": 3,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "19063 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0C813PVBZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81HwaxSMtaL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0F9W71RQQ",
+      "name": "Lyiazsoy Handstaubsauger Akku,Mini Kabellos Auto staubsauger stark 27000Pa | Aufladbar Tragbar Leicht Auto Staubsaug Sta",
+      "price": 3520.0,
+      "reviews": 2514,
+      "rating": 4.4,
+      "rank": 4,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2514 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0F9W71RQQ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71f9ErI1--L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CS3B7MD8",
+      "name": "AstroAI Kabellose Elektrische Luftpumpe, Tragbare Akku Fahrradpumpe | mit alle ventile LED-Licht, Wiederaufladbare Reife",
+      "price": 3099.0,
+      "reviews": 21648,
+      "rating": 4.5,
+      "rank": 5,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "21648 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0CS3B7MD8",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/716H7mjw+1L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00FZWPO5Y",
+      "name": "Bosch Aerotwin A 863 S Front-Scheibenwischer - 2 Wischblätter | Set mit 2 Ersatz-Scheibenwischern und vormontiertem Adap",
+      "price": 1622.0,
+      "reviews": 26468,
+      "rating": 4.7,
+      "rank": 6,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "26468 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B00FZWPO5Y",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51rGGbKbejL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B01N7RVVEE",
+      "name": "Pingi Luftentfeuchter Auto - Auto Entfeuchter Beutel, Wiederverwendbar | Nimmt Feuchtigkeit & Kondenswasser auf, gegen b",
+      "price": 16.8,
+      "reviews": 34801,
+      "rating": 4.3,
+      "rank": 7,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "34801 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B01N7RVVEE",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/816XDRTNEsL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GSRZT2TY",
+      "name": "OOONO P-DISC NO4 – Elektronische Parkscheibe im kompakten Design mit automatischer Zeiteinstellung, Hochkontrast-Display",
+      "price": 34.95,
+      "reviews": 1484,
+      "rating": 4.6,
+      "rank": 8,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1484 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0GSRZT2TY",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61vZTP09qhL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CD7PRLM6",
+      "name": "LYVANAS Eiskratzer Auto mit Besen TESTSIEGER 2026* - schnell & stark | Ergonomischer Profi Schneebesen Auto - Langlebige",
+      "price": 1339.0,
+      "reviews": 2482,
+      "rating": 4.4,
+      "rank": 9,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2482 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0CD7PRLM6",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71JcBqF4b6L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPPR5NCN",
+      "name": "RITUALS Homme Collection Autoduft Set, Arabischer Amber, 2 x 3 g | Luxus-Autoduft, nachfüllbares Design, langanhaltender",
+      "price": 2090.0,
+      "reviews": 25,
+      "rating": 4.4,
+      "rank": 10,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "25 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPPR5NCN",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/41jUNfKl4-L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0BK9Q996G",
+      "name": "HELDENWERK® Kofferraumtasche Auto faltbar mit Anti-Rutsch-Klett stabil | Autotasche Kofferraum-Organizer, Lebensmittelec",
+      "price": 9.16,
+      "reviews": 2988,
+      "rating": 4.6,
+      "rank": 11,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2988 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0BK9Q996G",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81BRliRm-kL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0DJYC4DSC",
+      "name": "WERKTHOR Schneeketten 9mm PKW 2er Set - Schneekette Auto zugelassen nach EU Norm EN 16662-1 und ÖNORM V 5117 - Schneeket",
+      "price": 4799.0,
+      "reviews": 1592,
+      "rating": 4.4,
+      "rank": 12,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1592 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0DJYC4DSC",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/91jfl4xDBAL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CPTBNMHM",
+      "name": "Erste Hilfe Set Auto Norm 2027 DIN 13164:2022 Verbandstasche StVZO konform | Verbandskasten Auto europaweit nutzbar, Nac",
+      "price": 14.26,
+      "reviews": 3361,
+      "rating": 4.8,
+      "rank": 13,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3361 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0CPTBNMHM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/91EfWSKvMoL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00DEID79G",
+      "name": "CTEK MXS 5.0 Batterieladegerät 12V, 5A, Auto & Motorrad mit AGM-Modus | Temperaturkompensation, Rekonditionierungs- & AG",
+      "price": 64.71,
+      "reviews": 39499,
+      "rating": 4.8,
+      "rank": 14,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "39499 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B00DEID79G",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81aqUf5Ns3L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0BCQNN2LG",
+      "name": "LYVANAS Eiskratzer Auto TESTSIEGER 2026* - Ergonomisch, schnell & stark | Profi Scheibenkratzer - Effizienter & sicherer",
+      "price": 999.0,
+      "reviews": 7125,
+      "rating": 4.4,
+      "rank": 15,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "7125 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0BCQNN2LG",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71Aa5tTlg4L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0766JX13M",
+      "name": "Goodyear Satz von 2 x 9mm Metall Auto Schneeketten Größe 100 mit automatischem Spanner",
+      "price": 2590.0,
+      "reviews": 4130,
+      "rating": 4.5,
+      "rank": 16,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4130 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0766JX13M",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81d5Vl0u4ML._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0DJBQ15RZ",
+      "name": "OOONO P-DISC NO2 - Elektronische Parkscheibe mit Zulassung fürs Auto - Automatische Digitale Parkscheibe Elektrisch mit ",
+      "price": 3279.0,
+      "reviews": 5273,
+      "rating": 4.4,
+      "rank": 17,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "5273 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0DJBQ15RZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51CZw7Iy4gL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08HQHW4LS",
+      "name": "Bosch elektrische Fahrradpumpe/Luftpumpe/Mini Kompressor EasyPump (3,0 Ah Akku, 3,6 Volt, Autostop-Funktion, 150 PSI, 10",
+      "price": 45.1,
+      "reviews": 26092,
+      "rating": 4.5,
+      "rank": 18,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "26092 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B08HQHW4LS",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/718A06u30NL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08144X7H6",
+      "name": "SONAX FelgenBeast (1 Liter) Felgenreiniger | Felgenreiniger für alle polierten, verchromten und matten Stahl- & Leichtme",
+      "price": 895.0,
+      "reviews": 13392,
+      "rating": 4.7,
+      "rank": 19,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "13392 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B08144X7H6",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61dCEohScAL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FMSX1QNV",
+      "name": "SafePro X Notfallhammer Auto mit Gurtschneider - Lebensrettender Kompakt Federkörner Glasbrecher - Sicherheit Rescue Too",
+      "price": 39.99,
+      "reviews": 1659,
+      "rating": 4.7,
+      "rank": 20,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1659 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0FMSX1QNV",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81t61QJL7TL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08L71VKC2",
+      "name": "ROBBX® Parkscheibe mit Eiskratzer, Reifenprofilmesser und Einkaufswagenchip | ABS, bis 95°C hitzebeständig, StVO-konform",
+      "price": 399.0,
+      "reviews": 4910,
+      "rating": 4.7,
+      "rank": 21,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4910 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B08L71VKC2",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81wcMdOTKoL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B001BAW7Q8",
+      "name": "NIGRIN Entfroster Spray, Scheiben Enteiser für Autoscheiben, Jumbo Dose 400 ml, bis -20° wirksam",
+      "price": 1024.0,
+      "reviews": 668,
+      "rating": 4.6,
+      "rank": 22,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "668 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B001BAW7Q8",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61rM0dBjZ4L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPPMHS6G",
+      "name": "RITUALS The Ritual of Karma Autoduft Set, Lotusblüte, 2 x 3 g | Luxus-Autoduft, nachfüllbares Design, langanhaltender Pr",
+      "price": 2090.0,
+      "reviews": 15,
+      "rating": 4.6,
+      "rank": 2,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "15 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPPMHS6G",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51CNfX06V7L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HGY26858",
+      "name": "DiliDala Handstaubsauger Akku, 32000PA Handstaubsauger Auto, EIN-Touch-Staubbehälter Handstaubsauger Akku Testsieger Kab",
+      "price": 3739.0,
+      "reviews": 330,
+      "rating": 4.6,
+      "rank": 3,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "330 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HGY26858",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61L-7K+rHFL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSWZZM2N",
+      "name": "Schneebläser mit Beleuchtung,Kabellose Schneegebläse Auto, Starker Turbinenluftstrom, Schneebläser fürs Auto mit Einstel",
+      "price": 42.0,
+      "reviews": 9,
+      "rating": 2.8,
+      "rank": 4,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "9 Bewertungen, 2.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HSWZZM2N",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61XdFX--u1L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPD3XJTQ",
+      "name": "IVALITY® Auto Trockentuch XXL 2200 GSM, KFZ Mikrofasertuch 80x50 cm, Grau | Saugstärkstes Twisted-Mikrofasertuch für die",
+      "price": 23.49,
+      "reviews": 22,
+      "rating": 5.0,
+      "rank": 5,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "22 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPD3XJTQ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/91xTaIRpVuL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HNNN4RS1",
+      "name": "BURI Autositzauflage Winter mit Rückenlehne rutschfest gepolstert universal | BURI, 2-Stufen-Komfort, 20 mm Polsterstärk",
+      "price": 3376.0,
+      "reviews": 15,
+      "rating": 4.3,
+      "rank": 6,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "15 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0HNNN4RS1",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81xZkWNIZSL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPPZGRRD",
+      "name": "RITUALS The Ritual of Hammam Autoduft Set, Eukalyptus, 2 x 3 g | Luxus-Autoduft, nachfüllbares Design, langanhaltender P",
+      "price": 2090.0,
+      "reviews": 11,
+      "rating": 5.0,
+      "rank": 7,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "11 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPPZGRRD",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51izKxvAf5L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPFJ2WG3",
+      "name": "ACEZUK 9000A Starthilfe Powerbank 12V für Benziner & 10,0L Diesel | Auto Starthilfe mit LED-Taschenlampe, großen Bildsch",
+      "price": 31.13,
+      "reviews": 224,
+      "rating": 4.5,
+      "rank": 8,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "224 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPFJ2WG3",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61F3AFt4g7L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HN1M63L1",
+      "name": "Eiskratzer Auto mit Sprüher, 3-in-1 Scheibenkratzer Auto, schnell & effezient, Schneekratzer mit Sprüher für Scheiben-En",
+      "price": 500.0,
+      "reviews": 4,
+      "rating": 5.0,
+      "rank": 9,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "4 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HN1M63L1",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/618A1uVCwtL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HK3R2S93",
+      "name": "Sauberkugel® Saubergeist Innenraumreiniger Auto für Zwischenräume | Handgefertigt für Lüftungsschlitze, Getränkehalter, ",
+      "price": 1495.0,
+      "reviews": 41,
+      "rating": 4.5,
+      "rank": 10,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "41 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HK3R2S93",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/716F+9pS-zL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HGM8188K",
+      "name": "dé Mobile Wallbox 11kW mit APP 7,5m 6–16A | 3-phasig | Ladekabel e Auto CEE-16A 400V auf Typ 2 mit Einstellbarer Ladelei",
+      "price": 16999.0,
+      "reviews": 157,
+      "rating": 4.6,
+      "rank": 11,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "157 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HGM8188K",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61X-jzgJ-rL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HMX56JSL",
+      "name": "BERGSTEIN® Scheibenenteiser Spray [6x500 ml] Enteiserspray Auto -30 °C | Scheibenenteiser Spray | Enteiserspray Auto | E",
+      "price": 2397.0,
+      "reviews": 109,
+      "rating": 4.6,
+      "rank": 12,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "109 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HMX56JSL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81TheZJ2+uL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HKFMHKQS",
+      "name": "Depth Auto Schlüsselring für,Leather Schlüsselanhänger Halter Auto Schlüssel Schlüsselband Ersatz",
+      "price": 18.48,
+      "reviews": 12,
+      "rating": 4.5,
+      "rank": 13,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "12 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HKFMHKQS",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61ui6g77uTL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HJ89F7G4",
+      "name": "Maxee Frontscheibenabdeckung Winter, Windschutzscheibenabdeckung Auto 10 Magnet, Türgriffe abdecken, Scheibenabdeckung A",
+      "price": 16.8,
+      "reviews": 87,
+      "rating": 4.2,
+      "rank": 14,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "87 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0HJ89F7G4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81ZEOE6IfnL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HGRT3JDZ",
+      "name": "HELDENWERK® 2027 Warnleuchte V16 Notlicht für Auto & Motorrad | Bis zu 1 km sichtbar, 360° LED Rundumlicht, IP54 geschüt",
+      "price": 21.0,
+      "reviews": 63,
+      "rating": 4.6,
+      "rank": 15,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "63 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HGRT3JDZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81mbgCiTUhL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HQ3C36G4",
+      "name": "Morole Marderschreck Auto 80㎡ mit Ultraschall Blitzlicht 3IN1 Stromquellen | AA-Batteriebetrieben & Autobatterie & USB |",
+      "price": 1899.0,
+      "reviews": 46,
+      "rating": 4.5,
+      "rank": 16,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "46 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HQ3C36G4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71vFqxz5nWL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HCN7WQ4Z",
+      "name": "225W USB C Auto Ladegerät 7 in 1 Zigarettenanzünder Verteiler Adapter | QC3.0*3 und 36W & 30W PD Typ C KFZ Ladegerät 2 F",
+      "price": 20.75,
+      "reviews": 375,
+      "rating": 4.6,
+      "rank": 17,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "375 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HCN7WQ4Z",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71cPfMMWl+L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HDYYKQP8",
+      "name": "Ultraschall Marderschreck Auto, Marderabwehr für 12V Autobatterie, Automatischer Marderschutz für den Motorraum mit wech",
+      "price": 16.79,
+      "reviews": 45,
+      "rating": 4.7,
+      "rank": 18,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "45 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0HDYYKQP8",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71KtDnU4gBL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HN5CMRP5",
+      "name": "TRESKO® 2X Textil Schneeketten Auto mit Handschuhen | EN 16662-1 zugelassen | Schneesocken mit ÖNORM V5121 | Reifenkette",
+      "price": 33.44,
+      "reviews": 13,
+      "rating": 4.0,
+      "rank": 19,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "13 Bewertungen, 4.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HN5CMRP5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/A1QOZ-pEb-L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HS82MQ4B",
+      "name": "HOUSE OF THÊOM Auto Diffuser Lufterfrischer, Heaven’s Reserve Auto Duft | Luxury Autoduft & Auto Parfum – Duft Diffuser ",
+      "price": 8.36,
+      "reviews": 5,
+      "rating": 3.8,
+      "rank": 20,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "5 Bewertungen, 3.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HS82MQ4B",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71te5n2TaRL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GGXXQT1T",
+      "name": "Svoko Handstaubsauger Akku, 32.000 Pa mini autostaubsauger, LED-Display | 3 Saugstufen einstellbar, 110K RPM 6-in-1 Saug",
+      "price": 37.8,
+      "reviews": 6526,
+      "rating": 4.4,
+      "rank": 21,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "6526 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0GGXXQT1T",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/717fUOWikvL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07113WZ15",
+      "name": "Fit-Flip Fitness Handtuch aus Mikrofaser kompakt und schnelltrocknend | mit Magnet und Reißverschluss Tasche, Fitnesshan",
+      "price": 19.32,
+      "reviews": 4466,
+      "rating": 4.5,
+      "rank": 1,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4466 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B07113WZ15",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/714DapP0gFL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B01F2OGJQM",
+      "name": "Fitgriff® Zughilfen (gepolstert) für Krafttraining, Bodybuilding, Fitness - Kreuzheben Gurte - Lifting Straps - für Frau",
+      "price": 8.39,
+      "reviews": 24414,
+      "rating": 4.6,
+      "rank": 2,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "24414 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B01F2OGJQM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81ZDizb0wEL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B078XXP3RH",
+      "name": "Amazon Basics Neopren Hanteln Gewichte, Hantelset, 2er-Set, 1–5kg, Sechseckig, für Krafttraining und Fitnesskurse",
+      "price": 11.76,
+      "reviews": 33640,
+      "rating": 4.8,
+      "rank": 3,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "33640 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B078XXP3RH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81NlaW85aBL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07KH5YC1T",
+      "name": "ATNKE LED Beleuchtete Mütze,Wiederaufladbare USB Laufmütze mit Licht Extrem Heller 4 LED Lampe Winter Warme Stirnlampe f",
+      "price": 9.99,
+      "reviews": 17250,
+      "rating": 4.6,
+      "rank": 4,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "17250 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B07KH5YC1T",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61FVnIjKaHL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0B9443SWF",
+      "name": "Fit-Flip Mikrofaser Handtuch schnelltrocknend für Fitness, Sport & Sauna",
+      "price": 18.48,
+      "reviews": 32563,
+      "rating": 4.6,
+      "rank": 5,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "32563 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0B9443SWF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71PBYgXx6bL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FNRLN4SZ",
+      "name": "ZENACROSS - Fitness Handtuch Mikrofaser 120x50 - Schnelltrocknend, Reißverschlusstasche - Weiches Sporthandtuch fürs Fit",
+      "price": 8.39,
+      "reviews": 696,
+      "rating": 4.5,
+      "rank": 6,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "696 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0FNRLN4SZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/91iloIOoNwL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GHSNQKXX",
+      "name": "Fitbit Google Air - Screenless Activity Tracker with Fitness, Heart Rate, and Sleep Tracking - Personalized AI-Powered C",
+      "price": 9499.0,
+      "reviews": 2664,
+      "rating": 4.5,
+      "rank": 7,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2664 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0GHSNQKXX",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/815S1p23YiL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07RQHPBHC",
+      "name": "Fitgriff® Sporttasche & Reisetasche für Damen und Herren - mit Schuhfach & Nassfach - Tasche für Sport, Fitness & Reisen",
+      "price": 22.85,
+      "reviews": 14286,
+      "rating": 4.7,
+      "rank": 8,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "14286 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B07RQHPBHC",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/819OqiJlbML._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GRK9KZ2P",
+      "name": "OURA Ring 5 Smart Ring - Gold - Gr. 8 - Schlaf & Fitness-Tracker | Größe mit Größenset prüfen| Weltweit kompaktester Sma",
+      "price": 335.29,
+      "reviews": 3134,
+      "rating": 4.5,
+      "rank": 9,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3134 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0GRK9KZ2P",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/612D0Ayd+1L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08Z87JQ91",
+      "name": "Sigg - Edelstahl Trinkflasche - Shield ONE - Einwandig & federleicht - Für kohlensäurehaltige Getränke geeignet - Auslau",
+      "price": 16.72,
+      "reviews": 4043,
+      "rating": 4.1,
+      "rank": 10,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4043 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B08Z87JQ91",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51BaAtYHArL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07L9WLKZQ",
+      "name": "Gritin Fitnessbänder Widerstandsbänder mit 5 Stufen | Latex Fitnessband Resistance mit Deutscher Übungsanleitung & Trage",
+      "price": 7.85,
+      "reviews": 113555,
+      "rating": 4.4,
+      "rank": 11,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "113555 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B07L9WLKZQ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/617NmwvU4tL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B09S5SZBY5",
+      "name": "Reusch Torwarthandschuhe Kinder | sicherer Grip & stabile Passform | für Training & Spiel, für Kunstrasen, Naturrasen & ",
+      "price": 15.12,
+      "reviews": 2799,
+      "rating": 4.4,
+      "rank": 12,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2799 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B09S5SZBY5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81jmQI+unML._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B003BP5AGA",
+      "name": "BLACKROLL® STANDARD - Originale Faszienrolle (30 x 15 cm), Fitness-Rolle zur Selbstmassage von Rücken und Beine, effekti",
+      "price": 1936.0,
+      "reviews": 15517,
+      "rating": 4.7,
+      "rank": 13,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "15517 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B003BP5AGA",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81Fb99ebyaL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07BJG2XKZ",
+      "name": "Sparrow Trinkflasche 500ml/750ml/1L - Tritan Wasserflasche 1-Klick | Sportflasche, Auslaufsicher, Leicht, Spülmaschinenf",
+      "price": 9.24,
+      "reviews": 43539,
+      "rating": 4.5,
+      "rank": 14,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "43539 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B07BJG2XKZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/712KRHYehiL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B01M6WMJN5",
+      "name": "MSPORTS Gymnastikmatte Premium – rutschfeste Fitness-, Pilates- & Yogamatte | Hautfreundlich - inkl. Tragegurt, Übungspo",
+      "price": 2999.0,
+      "reviews": 10849,
+      "rating": 4.4,
+      "rank": 15,
+      "category": "Sports",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "10849 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B01M6WMJN5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81lWxv1QmzL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    }
+  ]
+}
