@@ -1,0 +1,189 @@
+{
+  "scan_date": "2026-12-21",
+  "scan_time": "15:30",
+  "scan_ts": "2026-12-21_1530",
+  "stats": {
+    "total_scanned": 9,
+    "passed": 1,
+    "sources": [
+      "amazon",
+      "amazon_de",
+      "keyword",
+      "tiktok"
+    ]
+  },
+  "products": [
+    {
+      "asin": "B0HLLK6S7R",
+      "name": "Christbaumspitze Silber, Weihnachtsbaumspitze Glas, 26cm Tannenbaum Spitze, Baumspitze Weihnachten, Weihnachtsbaum Krone",
+      "price": 9.19,
+      "reviews": 51,
+      "rating": 4.6,
+      "rank": 1,
+      "category": "Kitchen",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "51 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HLLK6S7R",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51GCukETFBL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HQ6TB86F",
+      "name": "LOOXIS Personalisierte Fototasse mit Foto & Wunschtext, Keramiktasse 325 ml, 11 Farben, spülmaschinenfest, Panoramadruck",
+      "price": 1849.0,
+      "reviews": 13,
+      "rating": 4.2,
+      "rank": 2,
+      "category": "Kitchen",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "13 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0HQ6TB86F",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71t822GqAOL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HV4TPGQP",
+      "name": "Generisch Wollknäuelhalter Schaf großer Garnhalter & Häkelzubehör Aufbewahrung Ablage für Häkelnadeln und Schere, Gesche",
+      "price": 2198.0,
+      "reviews": 1,
+      "rating": 5.0,
+      "rank": 3,
+      "category": "Kitchen",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HV4TPGQP",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71hhGz1ii3L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTQC3BB2",
+      "name": "Wollknäuelhalter Holz Schaf, großer Garnhalter & Häkelzubehör Aufbewahrung",
+      "price": 1999.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 4,
+      "category": "Kitchen",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HTQC3BB2",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/711CLN8+xZL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FPM6BNJZ",
+      "name": "De Longhi Macchina per caff? a capsule EN85 BKMT | Original Kaffeemaschine, ultrakompaktes Design, 25 Sek. Aufheizzeit, ",
+      "price": 54.54,
+      "reviews": 115,
+      "rating": 4.0,
+      "rank": 5,
+      "category": "Kitchen",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "115 Bewertungen, 4.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0FPM6BNJZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71lmz5C4++L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H7RN15HW",
+      "name": "Kitchen in the box Kompakte Küchenmaschine 3,5 L, Rührmaschine & Knetmaschine mit 10 Geschwindigkeiten, Leichte Teigmasc",
+      "price": 50.41,
+      "reviews": 1687,
+      "rating": 4.3,
+      "rank": 6,
+      "category": "Kitchen",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1687 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0H7RN15HW",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71NLdsp74GL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTTK1GG1",
+      "name": "Wollknäuelhalter Holz Schaf, großer Garnhalter & Häkelzubehör Aufbewahrung | Für gemütliche Handarbeitsstunden, massives",
+      "price": 2498.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 7,
+      "category": "Kitchen",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HTTK1GG1",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71+RStVZw8L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HRB9FP5P",
+      "name": "Silvester Deko 2027 Set Schwarz Gold, Happy New Year Ballons und Girlanden | 2 Girlanden, 4 Zahlenballons für 2027, 1 Fl",
+      "price": 11.76,
+      "reviews": 80,
+      "rating": 4.6,
+      "rank": 8,
+      "category": "Kitchen",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "80 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HRB9FP5P",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81TvohAyigL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPKX29JZ",
+      "name": "Blumtal Geschenkpapier Aufbewahrung - Geschenkpapier Organizer Beige | geräumige Aufbewahrung Geschenkpapierrollen mit v",
+      "price": 24.99,
+      "reviews": 44,
+      "rating": 4.8,
+      "rank": 9,
+      "category": "Kitchen",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "44 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPKX29JZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81npY286zEL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "TikTok趋势",
+        "AmazonDE新品"
+      ]
+    }
+  ]
+}

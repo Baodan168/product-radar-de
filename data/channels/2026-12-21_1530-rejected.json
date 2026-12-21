@@ -1,0 +1,70 @@
+[
+  {
+    "name": "LOOXIS Personalisierte Fototasse mit Foto & Wunschtext, Kera",
+    "reason": "禁选: 体积 325 ml (>0ml)",
+    "asin": "B0HQ6TB86F"
+  },
+  {
+    "name": "Generisch Wollknäuelhalter Schaf großer Garnhalter & Häkelzu",
+    "reason": "€2198.0 不在区间",
+    "asin": "B0HV4TPGQP"
+  },
+  {
+    "name": "Wollknäuelhalter Holz Schaf, großer Garnhalter & Häkelzubehö",
+    "reason": "€1999.0 不在区间",
+    "asin": "B0HTQC3BB2"
+  },
+  {
+    "name": "De Longhi Macchina per caff? a capsule EN85 BKMT | Original ",
+    "reason": "€54.54 不在区间",
+    "asin": "B0FPM6BNJZ"
+  },
+  {
+    "name": "Kitchen in the box Kompakte Küchenmaschine 3,5 L, Rührmaschi",
+    "reason": "禁选: 体积 5 l (>0ml)",
+    "asin": "B0H7RN15HW"
+  },
+  {
+    "name": "Wollknäuelhalter Holz Schaf, großer Garnhalter & Häkelzubehö",
+    "reason": "禁选: oversize: 关键词标记为超大体积",
+    "asin": "B0HTTK1GG1"
+  },
+  {
+    "name": "Blumtal Geschenkpapier Aufbewahrung - Geschenkpapier Organiz",
+    "reason": "€24.99 不在区间",
+    "asin": "B0HPKX29JZ"
+  },
+  {
+    "asin": "B0HRB9FP5P",
+    "name": "Silvester Deko 2027 Set Schwarz Gold, Happy New Year Ballons und Girlanden | 2 Girlanden, 4 Zahlenballons für 2027, 1 Fl",
+    "price": 11.76,
+    "reviews": 80,
+    "rating": 4.6,
+    "rank": 8,
+    "category": "Kitchen",
+    "channel": "new_releases",
+    "channel_name": "Amazon新品榜",
+    "review_info": "80 Bewertungen, 4.6★",
+    "amazon_url": "https://www.amazon.de/dp/B0HRB9FP5P",
+    "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81TvohAyigL._AC_UL300_SR300,200_.jpg",
+    "currency": "EUR",
+    "platform": "Amazon-DE",
+    "sources": [
+      "AmazonDE新品"
+    ],
+    "profit_margin": 0.305,
+    "net_profit": 3.59,
+    "cost_breakdown": {
+      "vat": 2.35,
+      "commission": 1.41,
+      "fba": 2.2,
+      "ads": 1.18,
+      "returns": 0.24,
+      "sourcing": 0.8,
+      "total_cost": 8.17
+    },
+    "off_season": false,
+    "verify_status": "rejected",
+    "detail_reject_reason": "重量 300g (限200g)"
+  }
+]

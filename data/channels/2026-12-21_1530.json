@@ -1,0 +1,667 @@
+{
+  "scan_date": "2026-12-21",
+  "scan_time": "15:30",
+  "scan_ts": "2026-12-21_1530",
+  "stats": {
+    "total_scanned": 9,
+    "passed_filter": 1,
+    "rejected": 8,
+    "channels": {
+      "new_releases": 1
+    },
+    "detail_reject": {
+      "重量超标": 1
+    },
+    "theme_trimmed": [],
+    "trend_categories": {
+      "pets": 100,
+      "crafts": 100,
+      "car": 65,
+      "eco": 60,
+      "office": 55,
+      "storage": 50
+    },
+    "supply_demand": {
+      "kitchen": {
+        "ratio": 3.9,
+        "demand": 30,
+        "supply": 1991,
+        "label": "💧 浅蓝海",
+        "level": "light_blue"
+      },
+      "seasonal": {
+        "ratio": 0,
+        "demand": 10,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "cleaning": {
+        "ratio": 0,
+        "demand": 10,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "car": {
+        "ratio": 0,
+        "demand": 65,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "pets": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "crafts": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "storage": {
+        "ratio": 0,
+        "demand": 50,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "beauty": {
+        "ratio": 0,
+        "demand": 40,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      }
+    },
+    "divergences": {
+      "seasonal": {
+        "current_heat": 43,
+        "previous_heat": 54,
+        "heat_change_pct": -20.4,
+        "direction": "falling",
+        "dates": [
+          "2026-12-19_1530",
+          "2026-12-21_0900"
+        ]
+      },
+      "cleaning": {
+        "current_heat": 11,
+        "previous_heat": 11,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-19_1530",
+          "2026-12-21_0900"
+        ]
+      },
+      "car": {
+        "current_heat": 65,
+        "previous_heat": 71,
+        "heat_change_pct": -8.5,
+        "direction": "stable",
+        "dates": [
+          "2026-12-19_1530",
+          "2026-12-21_0900"
+        ]
+      },
+      "pets": {
+        "current_heat": 100,
+        "previous_heat": 98,
+        "heat_change_pct": 2.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-19_1530",
+          "2026-12-21_0900"
+        ]
+      },
+      "crafts": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-19_1530",
+          "2026-12-21_0900"
+        ]
+      },
+      "eco": {
+        "current_heat": 87,
+        "previous_heat": 65,
+        "heat_change_pct": 33.8,
+        "direction": "rising",
+        "dates": [
+          "2026-12-19_1530",
+          "2026-12-21_0900"
+        ]
+      },
+      "storage": {
+        "current_heat": 48,
+        "previous_heat": 37,
+        "heat_change_pct": 29.7,
+        "direction": "stable",
+        "dates": [
+          "2026-12-19_1530",
+          "2026-12-21_0900"
+        ]
+      },
+      "lighting": {
+        "current_heat": 48,
+        "previous_heat": 43,
+        "heat_change_pct": 11.6,
+        "direction": "stable",
+        "dates": [
+          "2026-12-19_1530",
+          "2026-12-21_0900"
+        ]
+      },
+      "beauty": {
+        "current_heat": 54,
+        "previous_heat": 37,
+        "heat_change_pct": 45.9,
+        "direction": "rising",
+        "dates": [
+          "2026-12-19_1530",
+          "2026-12-21_0900"
+        ]
+      },
+      "kitchen": {
+        "current_heat": 37,
+        "previous_heat": 48,
+        "heat_change_pct": -22.9,
+        "direction": "falling",
+        "dates": [
+          "2026-12-19_1530",
+          "2026-12-21_0900"
+        ]
+      },
+      "phone": {
+        "current_heat": 6,
+        "previous_heat": 11,
+        "heat_change_pct": -45.5,
+        "direction": "falling",
+        "dates": [
+          "2026-12-19_1530",
+          "2026-12-21_0900"
+        ]
+      },
+      "bedding": {
+        "current_heat": 6,
+        "previous_heat": 11,
+        "heat_change_pct": -45.5,
+        "direction": "falling",
+        "dates": [
+          "2026-12-19_1530",
+          "2026-12-21_0900"
+        ]
+      },
+      "office": {
+        "current_heat": 48,
+        "previous_heat": 59,
+        "heat_change_pct": -18.6,
+        "direction": "stable",
+        "dates": [
+          "2026-12-19_1530",
+          "2026-12-21_0900"
+        ]
+      },
+      "home decor": {
+        "current_heat": 6,
+        "previous_heat": 6,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-19_1530",
+          "2026-12-21_0900"
+        ]
+      },
+      "baby": {
+        "current_heat": 11,
+        "previous_heat": 11,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-19_1530",
+          "2026-12-21_0900"
+        ]
+      },
+      "garden": {
+        "current_heat": 11,
+        "previous_heat": 11,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-19_1530",
+          "2026-12-21_0900"
+        ]
+      },
+      "sports": {
+        "current_heat": 11,
+        "previous_heat": 37,
+        "heat_change_pct": -70.3,
+        "direction": "falling",
+        "dates": [
+          "2026-12-19_1530",
+          "2026-12-21_0900"
+        ]
+      }
+    },
+    "gap_opportunities": 8
+  },
+  "products": [
+    {
+      "asin": "B0HLLK6S7R",
+      "name": "Christbaumspitze Silber, Weihnachtsbaumspitze Glas, 26cm Tannenbaum Spitze, Baumspitze Weihnachten, Weihnachtsbaum Krone",
+      "price": 9.19,
+      "reviews": 51,
+      "rating": 4.6,
+      "rank": 1,
+      "category": "Kitchen",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "51 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HLLK6S7R",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51GCukETFBL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.234,
+      "net_profit": 2.15,
+      "cost_breakdown": {
+        "vat": 1.84,
+        "commission": 1.1,
+        "fba": 2.2,
+        "ads": 0.92,
+        "returns": 0.18,
+        "sourcing": 0.8,
+        "total_cost": 7.04
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 10,
+      "sd_label": "💧 浅蓝海",
+      "sd_info": {
+        "ratio": 3.9,
+        "demand": 30,
+        "supply": 1991,
+        "label": "💧 浅蓝海",
+        "level": "light_blue"
+      },
+      "div_score": -10,
+      "div_label": "📉 品类降温(-23%)",
+      "div_info": {
+        "current_heat": 37,
+        "previous_heat": 48,
+        "heat_change_pct": -22.9,
+        "direction": "falling",
+        "dates": [
+          "2026-12-19_1530",
+          "2026-12-21_0900"
+        ]
+      },
+      "signal_level": "none",
+      "signal_label": "⚪ 仅Amazon",
+      "external_sources": [],
+      "internal_sources": [
+        "新品榜"
+      ],
+      "score": 27,
+      "score_breakdown": {
+        "🆕 新品榜": 20,
+        "⚪ 仅Amazon": -10,
+        "🟡 中等竞争": 5,
+        "⭐ 高评分": 5,
+        "❓ 品类不符": -10,
+        "📉 无需求信号": -15,
+        "💧 浅蓝海": 10,
+        "📉 品类降温(-23%)": -10,
+        "⚠️ 未验证": -8,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-21",
+      "is_event": false,
+      "channel_tags": [
+        "new_releases"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "keyword": "pets",
+      "category": "pets",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "pet",
+        "cat",
+        "toy"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "pet grooming",
+        "pet bed",
+        "pet feeder",
+        "cat toy",
+        "cat bed",
+        "cat collar",
+        "cat scratcher",
+        "dog chew toy"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=pet+grooming",
+      "url_google": "https://trends.google.com/trends/explore?q=pet+grooming&geo=GB"
+    },
+    {
+      "keyword": "crafts",
+      "category": "crafts",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "craft",
+        "art"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "craft knife",
+        "craft supplies",
+        "DIY craft kit",
+        "art supplies",
+        "paint set",
+        "drawing kit"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=craft+knife",
+      "url_google": "https://trends.google.com/trends/explore?q=craft+knife&geo=GB"
+    },
+    {
+      "keyword": "car",
+      "category": "car",
+      "heat": 65,
+      "score": 66,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "car"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "car accessories",
+        "car organizer",
+        "car phone holder"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 65,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=car+accessories",
+      "url_google": "https://trends.google.com/trends/explore?q=car+accessories&geo=GB"
+    },
+    {
+      "keyword": "eco",
+      "category": "eco",
+      "heat": 60,
+      "score": 65,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "eco"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "eco products",
+        "reusable bag",
+        "bamboo products"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 60,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=eco+products",
+      "url_google": "https://trends.google.com/trends/explore?q=eco+products&geo=GB"
+    },
+    {
+      "keyword": "office",
+      "category": "office",
+      "heat": 55,
+      "score": 63,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "pen",
+        "notebook",
+        "office"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "pen holder",
+        "pen set",
+        "fountain pen",
+        "notebook",
+        "office supplies",
+        "desk organizer"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 55,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=pen+holder",
+      "url_google": "https://trends.google.com/trends/explore?q=pen+holder&geo=GB"
+    },
+    {
+      "keyword": "storage",
+      "category": "storage",
+      "heat": 50,
+      "score": 61,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "storage",
+        "box",
+        "basket"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "food storage",
+        "kitchen storage",
+        "container set",
+        "basket"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 50,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=food+storage",
+      "url_google": "https://trends.google.com/trends/explore?q=food+storage&geo=GB"
+    },
+    {
+      "keyword": "lighting",
+      "category": "lighting",
+      "heat": 45,
+      "score": 60,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "light",
+        "led",
+        "lamp"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "LED light",
+        "fairy lights",
+        "string lights",
+        "LED bulb",
+        "LED panel",
+        "desk lamp",
+        "night light",
+        "table lamp"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 45,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=LED+light",
+      "url_google": "https://trends.google.com/trends/explore?q=LED+light&geo=GB"
+    },
+    {
+      "keyword": "beauty",
+      "category": "beauty",
+      "heat": 40,
+      "score": 58,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "hair",
+        "makeup",
+        "skincare"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "hair clip",
+        "hair accessories",
+        "hair band",
+        "hair tie",
+        "makeup brush set",
+        "makeup bag",
+        "makeup organizer",
+        "face roller"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 40,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=hair+clip",
+      "url_google": "https://trends.google.com/trends/explore?q=hair+clip&geo=GB"
+    }
+  ],
+  "trend_summary": {
+    "top_categories": [
+      [
+        "pets",
+        100
+      ],
+      [
+        "crafts",
+        100
+      ],
+      [
+        "car",
+        65
+      ],
+      [
+        "eco",
+        60
+      ],
+      [
+        "office",
+        55
+      ],
+      [
+        "storage",
+        50
+      ]
+    ],
+    "cross_validated": [
+      "car",
+      "pets",
+      "crafts",
+      "storage",
+      "beauty",
+      "kitchen",
+      "lighting",
+      "eco",
+      "office",
+      "garden"
+    ],
+    "demand_keywords": [
+      "accesorios de moda y decoraci",
+      "accessoires mods",
+      "alternatives to",
+      "amazon lance",
+      "amazon presence in",
+      "analyse des tendances",
+      "anti-amazon law",
+      "architecture et conception durable d",
+      "are these",
+      "articles populaires"
+    ],
+    "season": "winter",
+    "sources_scanned": [
+      "tiktok",
+      "dealabs",
+      "temu",
+      "etsy",
+      "youtube",
+      "google_trends",
+      "reddit",
+      "market_intel"
+    ]
+  }
+}
