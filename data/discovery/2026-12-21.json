@@ -8,7 +8,7 @@
     {
       "keyword": "passwortbuch",
       "keyword_cn": "密码管理本（A-Z字母索引，带锁/绑带款）",
-      "amazon_keyword": "Passwortbuch mit Registerkarten A-Z",
+      "amazon_keyword": "Passwortbuch mit Registerkarten A-Z Index",
       "search_1688": "跨境密码本 带字母标签 B6/A5 网站登录记录本",
       "demand_signals": [
         "ABA「passwortbuch」月搜索3674、购买率2.77%、Top3点击集中度32%、排名环比+0.1%（关键词量化验证，12/21）",
@@ -21,7 +21,7 @@
       "reason": "数字生活管理是常青刚需，不依赖节日脉冲；均价€9.34正好落在€6.99-13.99价格带中段；头部多为白牌（Rileys/WEMATE/Blugool）说明无品牌垄断，新卖家可用差异化封面（宠物/极简风）切入；新年1月整理季是下一个需求小高峰，现在空运到仓时机合适。利润测算：1688采购¥6（约€0.77），定价€9.99，佣金15%€1.50+FBA€2.20+广告10%€1.00，净利约€4.52，利润率45%。",
       "action": "落店110（文具/办公方向成熟店）；定价€9.99；1688采购「跨境密码本 B6/A5 带字母标签」；节奏：本周内下单走空运，最晚2027-01-05到仓，1月中上架抢新年整理季。",
       "competition": "头部5款评论676-1604条，品牌集中度低（均为白牌），Top3点击集中度32%属中等，竞争存在但新差异化封面仍有空间。",
-      "signal_scores": {"trend": 78, "gap": 75, "profit": 82, "final": 80},
+      "signal_scores": {"trend": 78, "gap": 75, "profit": 82, "final": 80, "recommendation": "strong_buy"},
       "recommendation": "strong_buy"
     },
     {
@@ -40,7 +40,7 @@
       "reason": "冬季室内运动旺季+德国飞镖群众基础大（酒吧/家庭场景），尾翼是耗材复购品而非一次性购买，用户补货需求持续；白牌新品能持续进Hot New Releases说明榜单未被品牌锁死；重量极轻（<100g）完美契合轻小件模型。利润测算：90片套装1688¥18（约€2.31），定价€8.99，佣金15%€1.35+FBA€2.20+广告10%€0.90，净利约€4.54，利润率50%。",
       "action": "落店3002（稳定店，运动品类方向）；定价€8.99；1688采购「飞镖尾翼 镖叶 PET 套装」；节奏：最晚2027-01-02下单走空运，1月中旬到仓，赶冬季室内运动+1月赛季补货窗口。",
       "competition": "榜单头部被Target/Winmau/RED DRAGON品牌占据，但白牌新品榜持续有席位（Top3点击26%不算垄断）；差异化空间在花色套装与性价比组合装。",
-      "signal_scores": {"trend": 68, "gap": 60, "profit": 78, "final": 70},
+      "signal_scores": {"trend": 68, "gap": 60, "profit": 78, "final": 70, "recommendation": "buy"},
       "recommendation": "buy"
     },
     {
@@ -59,13 +59,13 @@
       "reason": "购买率11.86%是所有候选中最高的，说明搜这个词的人购买意愿极强；属于宠物护理常青耗材，春季驱虫季（3-4月）是下一波需求上升期；但均价€4.99低于我们€6.99-13.99价格带下限，需用套装（除蚤梳+清洁刷/收纳盒）抬价到€6.99，且排名环比-1.0%需观察，故列为watch而非直接下单。利润测算：套装1688¥5（约€0.64），定价€6.99，宠物佣金8%€0.56+FBA€2.20+广告10%€0.70，净利约€3.49，利润率50%。",
       "action": "落店130（宠物方向测品店）；定价€6.99（除蚤梳+清洁刷套装）；1688采购「宠物除蚤梳 密齿排梳」；节奏：最晚2027-01-10下单空运，2月初到仓，卡春季驱虫季前置流量。",
       "competition": "Top3点击集中度39%略偏高，头部评论数百条以白牌为主；均价€4.99说明低价带拥挤，需靠套装差异化避免纯价格战。",
-      "signal_scores": {"trend": 58, "gap": 65, "profit": 72, "final": 62},
+      "signal_scores": {"trend": 58, "gap": 65, "profit": 72, "final": 62, "recommendation": "watch"},
       "recommendation": "watch"
     },
     {
       "keyword": "brötchenmesser",
       "keyword_cn": "面包刀（波浪刃4件套，切面包/餐包专用）",
-      "amazon_keyword": "Brötchenmesser Wellenschliff vierteilig Set",
+      "amazon_keyword": "Brötchenmesser Wellenschliff 4er Set Küche",
       "search_1688": "面包刀 波浪刃 套装 厨房 批发",
       "demand_signals": [
         "ABA「brötchenmesser」月搜索11578、购买率3.61%、Top3点击集中度22%、均价€14.90、排名环比-0.2%（关键词量化验证，12/21）",
@@ -78,7 +78,7 @@
       "reason": "月搜11578是4个候选里搜索量最大的，购买率3.61%健康；Victorinox同款月销699证明品类动销真实；德国家庭烘焙/早餐场景常青，1月新年换新厨房小件是自然卖点。价格带内定价€13.99略低于均价€14.90有竞争力。利润测算：1688套装¥12（约€1.54），定价€13.99，佣金15%€2.10+FBA€2.20+广告10%€1.40，净利约€6.75，利润率48%。注意：刀具类目上架前需过亚马逊类目审核，包装需含安全提示。",
       "action": "落店110；定价€13.99；1688采购「面包刀 波浪刃 4件套 厨房」；节奏：最晚2027-01-08下单走空运，1月下旬到仓，赶新年厨房换新窗口。",
       "competition": "Victorinox品牌占优但Top3点击集中度仅22%，白牌套装有空间；均价€14.90说明价格接受度高，低价切入有效。",
-      "signal_scores": {"trend": 66, "gap": 68, "profit": 70, "final": 67},
+      "signal_scores": {"trend": 66, "gap": 68, "profit": 70, "final": 67, "recommendation": "buy"},
       "recommendation": "buy"
     }
   ],
