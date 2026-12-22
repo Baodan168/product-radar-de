@@ -1,590 +1,630 @@
 {
- "date": "2026-12-21",
- "prev_date": "2026-12-19",
+ "date": "2026-12-22",
+ "prev_date": "2026-12-21",
  "new_entries": {
-  "Kitchen": [
-   {
-    "asin": "B0CKZ2S13R",
-    "title": "the carpet Relax kuscheliger Kurzflor Teppich, Anti-Rutsch Unterseite, Waschbar bis 30 Grad, Super Soft, Felloptik, Beige, 20"
-   },
-   {
-    "asin": "B0HV2BTK4Q",
-    "title": "3D Popcorn Pens 12PCS, Magische Popcorn Stifte mit Aufplopp-Effekt, 3D Relief Kunststift Zeichenstifte Popcornstifte für Gruß"
-   },
-   {
-    "asin": "B07K1JQ6CQ",
-    "title": "BRUBAKER 20er Pack Baumkerzen Wachs - Weihnachtskerzen - Rot | Pyramidenkerzen Christbaumkerzen"
-   },
-   {
-    "asin": "B07YBGK4V4",
-    "title": "100x Haken Weihnachtsbaum Baumhaken Gold & Silber Aufhänger Kugelaufhänger für Christbaumkugel, Weihnachtskugeln, Aufhänger i"
-   },
-   {
-    "asin": "B0H7QRGZKK",
-    "title": "5X Ø 8 cm Kunststoff Kugeln Acryl Kugel Weihnachten - Glasklar Transparent mit Öse für Weihnachten zum Aufhängen - aus Acryl"
-   }
-  ],
   "Garden": [
    {
-    "asin": "B08SJF8Y7X",
-    "title": "nemabest® SF Nematoden 6 Mio. (60 Pflanzen/12m²) gegen Trauermücken"
+    "asin": "B0DFW34CK8",
+    "title": "Hinshark Geschenke für Frauen Mama, Katze Garten Deko Solar Gartenstatuen | Solar Laterne, Geburtstagsgeschenk für Frauen, Ga"
    },
    {
-    "asin": "B09PV8Z575",
-    "title": "Blooven Gelbsticker Trauermücken Bekämpfen 30 Stück, Gelbtafeln für die Zimmerpflanzen Schädlingsbekämpfung (30 Stück)"
+    "asin": "B0157V119U",
+    "title": "Dehner Natura Premium Wildvogelfutter, Fettfutter / Weichfutter, Ganzjahresfutter artgerecht / kraftspendend , hochwertiges V"
    },
    {
-    "asin": "B0FTNNXDR7",
-    "title": "ZenGreens® Bio Historische Gemüsesamen Set - 10 samenfeste Sorten | wie aus Omas Garten, fast vergessene Raritäten, ideal als"
-   },
-   {
-    "asin": "B0CGX1T4XL",
-    "title": "ivtivfu Nestbarer Rollender Grillkorb, Grill Zubehör, Geschenke für Männer | Abnehmbarer Holzgriff, Edelstahl 304, Outdoor Ga"
-   },
-   {
-    "asin": "B08V1KXBQD",
-    "title": "TempPro Thermo-Hygrometer Innen Digital Hygrometer Raumthermometer | Kompaktes Luftfeuchtigkeitsmesser mit Komfortanzeige, °C"
-   },
-   {
-    "asin": "B08XQBGPBT",
-    "title": "Plantura SF-Nematoden gegen Trauermücken, 5 Mio für 5 m² / 50 Pflanzen | Zum Gießen, hochwirksame Bekämpfung von Trauermücken"
-   },
-   {
-    "asin": "B07TV364MZ",
-    "title": "TempPro Thermo-Hygrometer Innen Digital Hygrometer Raumthermometer | Kompaktes Luftfeuchtigkeitsmesser mit Komfortanzeige, °C"
-   },
-   {
-    "asin": "B01LZ363LN",
-    "title": "mgc24 Anzünder aus Holzwolle und Wachs 3kg (ca. 230 Stück) | Ofenanzünder Kaminanzünder Grillanzünder Kaminholzanzünder Holza"
-   },
-   {
-    "asin": "B0CQ592KD2",
-    "title": "anwerk® Schlupfwespen gegen Lebensmittelmotten - 4 Karten à 1 Lieferung - Effektiv Lebensmittel Motten bekämpfen - Alternativ"
-   },
-   {
-    "asin": "B01M18FRDF",
-    "title": "Panorama24 10 kg Kaminanzünder ca. 800 STK. Holzwolle Wachs Grillanzünder | FLAMMINGO Anzünder aus Holzwolle & Wachs, geruchl"
-   },
-   {
-    "asin": "B00ANZL2UE",
-    "title": "Dehner Natura Premium Wildvogelfutter, Streufutter schalenfrei, Ganzjahresfutter proteinreich / energiereich, hochwertiges Vo"
-   },
-   {
-    "asin": "B0B5DR3V6L",
-    "title": "EWL Getrocknete Soldatenfliegenlarven 1kg (6,5L) | Vogelfutter Fischfutter | Nahrhaftes Igelfutter & Insektensnack für Wildvö"
-   },
-   {
-    "asin": "B0GYF351WL",
-    "title": "Ollie hochwirksame Gelbtafeln für Trauermücken Bekämpfen 30er-Pack – Gelbsticker für Pflanzen - Kinder- und haustierfreundlic"
-   },
-   {
-    "asin": "B0BWYLJSQL",
-    "title": "Eggersmann volaris Meisenknödel ohne Netz 200 Stück 18 kg MEISENkugel | Körnerkugel für Wildvögel | Nährstoffreiches Ganzjahr"
-   },
-   {
-    "asin": "B0HNWBRXNV",
-    "title": "valeaf Weihnachtsbaum Anzucht Set I tolle Geschenk-Idee, Wichtelgeschenke Weihnachten, Nikolausgeschenke und Garten Geschenke"
-   }
-  ],
-  "Sports": [
-   {
-    "asin": "B0CYHHQH22",
-    "title": "Target Darts K Flex Integrated Dart Flights and Shafts, No.2 | 3er Pack K-Flex - No.2, Kflex All In One Moulded Dart Flight &"
-   },
-   {
-    "asin": "B0B9443SWF",
-    "title": "Fit-Flip Mikrofaser Handtuch schnelltrocknend für Fitness, Sport & Sauna"
-   },
-   {
-    "asin": "B0H3TYQF1V",
-    "title": "Gaiatop Wiederaufladbare Handwärmer 2er Pack, Magnetischer Niedliches Hunde-Design, 3 Heizstufen Elektrische Taschenwärmer fü"
-   },
-   {
-    "asin": "B08VRMDR72",
-    "title": "DartPro - Das Original - Elektronische Dartscheibe - Dartscheibe mit 6 Darts [Kabellose Nutzung] - Innovative Dartmaschine mi"
-   },
-   {
-    "asin": "B0CKY23K4Q",
-    "title": "Dunlop Padelbälle Pro Padel | FIP-Approved | Padel-Kern | Premium-Synthetikfilz | Mehr Tempo & Extra-Bounce | Turnierspiel"
-   },
-   {
-    "asin": "B07BJG2XKZ",
-    "title": "Sparrow Trinkflasche 500ml/750ml/1L - Tritan Wasserflasche 1-Klick | Sportflasche, Auslaufsicher, Leicht, Spülmaschinenfest,"
-   },
-   {
-    "asin": "B01M6WMJN5",
-    "title": "MSPORTS Gymnastikmatte Premium – rutschfeste Fitness-, Pilates- & Yogamatte | Hautfreundlich - inkl. Tragegurt, Übungsposter"
-   },
-   {
-    "asin": "B0GXFXSDGC",
-    "title": "PLAYMOBIL | Bundesliga | Sammelstars 6er Figurenset Blind Packs | Set 1 von 3 | für Fußballfans und Sammler | 210495"
+    "asin": "B0H4FXQHVX",
+    "title": "Kaminanzünder 200 Stück, Anzündwolle und Grillanzünder aus Holzwolle | Ofenanzünder aus Holzwolle und Wachs, ca. 10 Min. Bren"
    }
   ],
   "Office": [
    {
-    "asin": "B0GMZQP5D9",
-    "title": "Legami - Penna Gel Cancellabile, Sfera sull'Estremità per Rimuovere l'Inchiostro Senza Consumare il Foglio, Inchiostro Termos"
+    "asin": "B0H8QBGSNF",
+    "title": "12x Weihnachtstaschen 23 x 17 x 10 cm Weihnachten Geschenktüten Weihnachtstüte Geschenktaschen für Geschenke (Modell 1)"
    },
    {
-    "asin": "B0CH3Q9HCS",
-    "title": "luftundliebe Weihnachtskarten mit Umschlag Set (10 Stück) - A6 Postkarten Set zu Weihnachten - Weihnachtskarte - christmas ca"
+    "asin": "B0CLVP15S8",
+    "title": "SURPRISA Geschenkbox für Weihnachten, Rätselbox Geldgeschenke Verpackung für Gutscheine, Weihnachtsmann Rätsel, Größe S (12cm"
    },
    {
-    "asin": "B0GXHS5T6R",
-    "title": "Abreißkalender 2027 täglich von Lebenskompass® – Achtsamkeitskalender | 384 Seiten beidseitig gestaltet – Atemtechniken, Refl"
+    "asin": "B0FKFD9678",
+    "title": "TK Gruppe Timo Klingler Nikolaussack 90x60 cm - Weihnachtssack - Accessoire Geschenkesack - Christmas Bag - Weihnachten - Wei"
    },
    {
-    "asin": "B000OZKBTG",
-    "title": "STABILO - Dreikant-Buntstift - Trio dick kurz | 12er Pack, Mini, kurzer Buntstift"
+    "asin": "B0009WFOGO",
+    "title": "STABILO - Dreikant-Buntstift - Trio dick | 12er Pack"
    },
    {
-    "asin": "B0H4MCDK14",
-    "title": "LEUCHTTURM1917 Wochenkalender 2027 Medium (A5) mit Notizbuch - Terminplaner Deutsch, Indigo, Januar-Dezember 2027, Wochenüber"
+    "asin": "B08MFP7G2Q",
+    "title": "Plantura Einpflanzbarer Kalender 2027, A5-Format | Bio-Saatgut-Kalender mit 12 Samenkarten: Gemüse-, Kräuter- & Blumensamen a"
    },
    {
-    "asin": "B0HPMGGG8M",
-    "title": "Lovely Cards Lustige Weihnachtskarte für Kollegen, Mann und Freund – Juhu Weihnachten mit Katze – Witzige Grußkarte zum Weihn"
+    "asin": "B0GWN14MGX",
+    "title": "6-Minuten® Abreisskalender 2027 täglich – Achtsamkeitskalender 2027 – 365 Glücksimpulse & Sprüche im Tageskalender – Abreißka"
    },
    {
-    "asin": "B0FKTHXW4T",
-    "title": "PROMATTOO XXL Schreibtischunterlage aus veganem Leder – Rutschfest, geruchsfrei & wasserabweisend – Edle Laptop-Matte mit Ges"
+    "asin": "B0H4M4DFP2",
+    "title": "LEUCHTTURM1917 Wochenkalender 2027 Medium (A5) mit Notizbuch - Terminplaner Deutsch, Port Red, Softcover, Januar-Dezember 202"
    },
    {
-    "asin": "B0GV64TW98",
-    "title": "Familienplaner Tierzauber 2027: Familienkalender 22x45 cm mit 5 Spalten, liebevollen Tierillustrationen, Schulferien & Stunde"
-   },
-   {
-    "asin": "B00HQE9NM4",
-    "title": "Canon SELPHY RP-108 Original Tinte + Papier Set, 108 Fotos 100 x 148mm | Alles für 108 Fotodrucke im Postkartenformat; für SE"
-   },
-   {
-    "asin": "B0B51Y485S",
-    "title": "Harry Potter Lesezeichen Goldener Schnatz Metall mit Anhänger, Schön Lesezeichen Kinder, Erwachsene und Lehrer, Magisches The"
+    "asin": "B0CP1Q5613",
+    "title": "G2PLUS 10mm Rot Geschenkband Satin: 22m Schleifenband zum Bastel | Deko Satinband für Geschenkverpackung, Hochzeit, Weihnacht"
    }
   ],
   "Bathroom": [
    {
-    "asin": "B0DXLBZF4Q",
-    "title": "PHILIPS OneBlade 360 Face & Body - elektrischer Rasierer, Trimmer & Bodygroomer, 3x 360 Klingen, 3x Trimmaufsätze (1/3/5 mm),"
+    "asin": "B01N1UX8RW",
+    "title": "RENPHO Waage Personen,Körperwaage mit Körperfettanalyse,13 Werte,abnehmen | Personenwaage Digital mit Körperanalysewaage für"
    },
    {
-    "asin": "B082VPHWK2",
-    "title": "Dr. Beckmann Intensiv - Reiniger WC-Schaum Citrus | 3 x 100 g | Selbstaktivierender Schaum | Portionsbeutel | Reinigt schwer"
+    "asin": "B0DP1HDP4W",
+    "title": "Oral-B iO Series 2 Elektrische Zahnbürste, Doppelpack, Schwarz/Pink | Inkl. 2 Aufsteckbürsten, Reise-Etui, GUT GETESTET von S"
    },
    {
-    "asin": "B09GGDPKSZ",
-    "title": "by Amazon Classic Toilettenpapier, 3-lagig, 10 Rollen (10 Rollen, 1er-Pack), 200 Blatt pro Rolle, FSC-zertifiziert"
+    "asin": "B0D6X36WBC",
+    "title": "VEXIL® Urinsteinentferner EXTRA STARK - 1000 ml - entfernt mühelos hartnäckigen Urin- & Kalkstein - Profi WC-Reiniger - Urins"
    },
    {
-    "asin": "B0DP1VG1DZ",
-    "title": "Oral-B iO Aufsteckbürsten Ultimative Reinigung, Schwarz, 10 Stück | Original Zahnbürstenaufsatz für Elektrische Zahnbürste, 3"
-   },
-   {
-    "asin": "B09GGDP2PS",
-    "title": "by Amazon Küchenrolle, 3-lagig, 4 Rollen (4 Rollen, 1-er Pack), 64 Blätter pro Rolle, FSC-Zertifiziert"
-   },
-   {
-    "asin": "B0FPG73Q25",
-    "title": "Glow25® Kollagen Pulver [450g] – Unser Original – Collagen Hydrolysat mit Vitamin C – Peptide Typ 1 und 3 – Gute Löslichkeit"
-   },
-   {
-    "asin": "B0GMHCMVCP",
-    "title": "Philips OneBlade Original 360-Klingen, passend für alle OneBlade und Pro Modelle, original von Philips, 5er-Pack (Modell QP45"
-   },
-   {
-    "asin": "B0GV13ZWGP",
-    "title": "Heldengrün® BIO Fichtennadelöl [100% NATURREIN] für Sauna & Diffuser 30 ml | Wildwuchs aus Österreich · Echte Fichtennadel ·"
-   },
-   {
-    "asin": "B075ZS9KB8",
-    "title": "THE HEAT COMPANY Sohlenwärmer - EXTRA WARM - 8h warme Füße - Wärmesohlen | 100% natürlich, sofort einsatzbereit, Fußwärmer, l"
-   },
-   {
-    "asin": "B003IT6HFM",
-    "title": "PARI NaCl 0,9% Inhalationslösung - isoton (0,9% Kochsalz),60 x 2,5 ml | Befeuchtet trockene Atemwege, für alle Altersgruppen"
-   },
-   {
-    "asin": "B0GTW59RN5",
-    "title": "Tesori d'Oriente Weichspüler Weißer Moschus | 760 ml | Aromatischer Weichspüler für weiche Wäsche & bis zu 100 Tage Frische."
-   },
-   {
-    "asin": "B0FNLX5HL2",
-    "title": "Oral-B iO Aufsteckbürsten Sanfte Reinigung, Schwarz, 10 Stück | Original Zahnbürstenaufsatz für Elektrische Zahnbürste, für E"
-   },
-   {
-    "asin": "B071P67LCY",
-    "title": "Wehle Collagen Pulver – 1000g Peptide Typ 1, 2 & 3, Kollagen Hydrolysat | Collapure® Markenrohstoff, Geschmacksneutral – abge"
-   },
-   {
-    "asin": "B01B4PKQL2",
-    "title": "Beurer BM 27 Oberarm-Blutdruckmessgerät mit Manschettensitzkontrolle, klinisch validiert, Manschette für 22-42 cm, Risikoindi"
-   },
-   {
-    "asin": "B0DP1MRNXM",
-    "title": "Oral-B iO Series 2 Elektrische Zahnbürste, Schwarz | Inkl. 1 Aufsteckbürste, Reise-Etui, GUT GETESTET von STIFTUNG WARENTEST,"
-   }
-  ],
-  "Pets": [
-   {
-    "asin": "B07D4T1Q8Q",
-    "title": "MjAMjAM - Premium Nassfutter für Katzen - purer Fleischgenuss - delikates Känguru pur, 6er Pack (6 x 200 g), getreidefrei mit"
-   },
-   {
-    "asin": "B09X58R722",
-    "title": "PURINA ONE Adult Katzenfutter nass, Sorten-Mix, 40er Pack (40 x 85g)"
-   },
-   {
-    "asin": "B000F4AVPA",
-    "title": "Chuckit! Ultra Ball Medium 1er Pack (2 Bälle) Multicolor"
+    "asin": "B07NS4RX11",
+    "title": "natural elements Magnesium Komplex – 180 Kapseln – 400mg Magnesium pro Tag | Premium: Aus 5 hochwertigen Verbindungen – Labor"
    }
   ],
   "Automotive": [
    {
-    "asin": "B0FMSX1QNV",
-    "title": "SafePro X Notfallhammer Auto mit Gurtschneider - Lebensrettender Kompakt Federkörner Glasbrecher - Sicherheit Rescue Tool & S"
+    "asin": "B0DJY896LY",
+    "title": "WERKTHOR Schneeketten 9mm PKW 2er Set - Schneekette Auto zugelassen nach EU Norm EN 16662-1 und ÖNORM V 5117 - Schneeketten f"
    },
    {
-    "asin": "B08L71VKC2",
-    "title": "ROBBX® Parkscheibe mit Eiskratzer, Reifenprofilmesser und Einkaufswagenchip | ABS, bis 95°C hitzebeständig, StVO-konform, 5-i"
+    "asin": "B0D844X35D",
+    "title": "OSRAM COOL BLUE® INTENSE W5W, up to 4,000K, halogen signal lamp, double blister (2 lamps)"
    }
   ]
  },
- "streak_top": [],
+ "streak_top": [
+  {
+   "asin": "B00PKJUI5S",
+   "title": "Needit Park Lite elektronische Parkscheibe I Bis 3 Jahre Batterielaufzeit | Mit Zulassung vom Kraftfahrt-Bundesamt I Digitale",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B09GVNLD83",
+   "title": "OOONO P-DISC NO1 - Elektronische Parkscheibe mit Zulassung fürs Auto - Automatische Digitale Parkscheibe Elektrisch mit Zulas",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0D4QSM4CL",
+   "title": "OSRAM NIGHT BREAKER 220, H7, +220% mehr Helligkeit, Halogen-Scheinwerferlampe, 64210NB220-2HB, Faltschachtel (2 Lampen)",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0FM3XJJC8",
+   "title": "OSRAM NIGHT BREAKER LED SPEED H7 450, LED-Fern- und Abblendlicht mit Straßenzulassung, bis zu 450% mehr Helligkeit, 6000K,sch",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0F98R4MY5",
+   "title": "Miracase Handyhalterung Auto [Stabilere Doppelhaken] für Lüftung Universale | Halterung für Navigationsgeräte，360 Grad Vent K",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0C813PVBZ",
+   "title": "Castrol Edge 5W-30 LL Motoröl, 5 Liter",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0024WY3O6",
+   "title": "SONAX AntiFrost+KlarSicht Gebrauchsfertig bis -20° C (5 Liter) | schneller, schlierenfreier & effektiver Scheibenreiniger für",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0F9W71RQQ",
+   "title": "Lyiazsoy Handstaubsauger Akku,Mini Kabellos Auto staubsauger stark 27000Pa | Aufladbar Tragbar Leicht Auto Staubsaug Stark, 2",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B001052S4A",
+   "title": "SONAX ScheibenEnteiser (500 ml) | sekundenschnelles enteisen von Scheiben ohne kratzen und eine rundum klare Sicht im Winter",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0CS3B7MD8",
+   "title": "AstroAI Kabellose Elektrische Luftpumpe, Tragbare Akku Fahrradpumpe | mit alle ventile LED-Licht, Wiederaufladbare Reifenpump",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B00FZWPO5Y",
+   "title": "Bosch Aerotwin A 863 S Front-Scheibenwischer - 2 Wischblätter | Set mit 2 Ersatz-Scheibenwischern und vormontiertem Adapter,",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0BK9Q996G",
+   "title": "HELDENWERK® Kofferraumtasche Auto faltbar mit Anti-Rutsch-Klett stabil | Autotasche Kofferraum-Organizer, Lebensmittelecht, P",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B01N7RVVEE",
+   "title": "Pingi Luftentfeuchter Auto - Auto Entfeuchter Beutel, Wiederverwendbar | Nimmt Feuchtigkeit & Kondenswasser auf, gegen beschl",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0BCQNN2LG",
+   "title": "LYVANAS Eiskratzer Auto TESTSIEGER 2026* - Ergonomisch, schnell & stark | Profi Scheibenkratzer - Effizienter & sicherer Schn",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HPPR5NCN",
+   "title": "RITUALS Homme Collection Autoduft Set, Arabischer Amber, 2 x 3 g | Luxus-Autoduft, nachfüllbares Design, langanhaltender Prem",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0CD7PRLM6",
+   "title": "LYVANAS Eiskratzer Auto mit Besen TESTSIEGER 2026* - schnell & stark | Ergonomischer Profi Schneebesen Auto - Langlebiger & s",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0GSRZT2TY",
+   "title": "OOONO P-DISC NO4 – Elektronische Parkscheibe im kompakten Design mit automatischer Zeiteinstellung, Hochkontrast-Display & bi",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0D84432F1",
+   "title": "OSRAM ULTRA LIFE, H7, halogen headlight lamps, Hanging folding box (2 lamps)",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0CPTBNMHM",
+   "title": "Erste Hilfe Set Auto Norm 2027 DIN 13164:2022 Verbandstasche StVZO konform | Verbandskasten Auto europaweit nutzbar, Nach neu",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0DJBQ15RZ",
+   "title": "OOONO P-DISC NO2 - Elektronische Parkscheibe mit Zulassung fürs Auto - Automatische Digitale Parkscheibe Elektrisch mit Zulas",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B00DEID79G",
+   "title": "CTEK MXS 5.0 Batterieladegerät 12V, 5A, Auto & Motorrad mit AGM-Modus | Temperaturkompensation, Rekonditionierungs- & AGM-Mod",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0766JX13M",
+   "title": "Goodyear Satz von 2 x 9mm Metall Auto Schneeketten Größe 100 mit automatischem Spanner",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B08144X7H6",
+   "title": "SONAX FelgenBeast (1 Liter) Felgenreiniger | Felgenreiniger für alle polierten, verchromten und matten Stahl- & Leichtmetallf",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B08HQHW4LS",
+   "title": "Bosch elektrische Fahrradpumpe/Luftpumpe/Mini Kompressor EasyPump (3,0 Ah Akku, 3,6 Volt, Autostop-Funktion, 150 PSI, 10,3 ba",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0FJ2JTJB3",
+   "title": "Needit Park Micro Solar I Elektronische Parkscheibe I Solarbetrieben | Null Batteriewechsel I Einzige elektronische Parkschei",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0FMSX1QNV",
+   "title": "SafePro X Notfallhammer Auto mit Gurtschneider - Lebensrettender Kompakt Federkörner Glasbrecher - Sicherheit Rescue Tool & S",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0D83Z321C",
+   "title": "OSRAM ORIGINAL LINE 12V, W5W, signal lamp, Glass Wedge Base, Double Blister (2 lamps)",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B08L71VKC2",
+   "title": "ROBBX® Parkscheibe mit Eiskratzer, Reifenprofilmesser und Einkaufswagenchip | ABS, bis 95°C hitzebeständig, StVO-konform, 5-i",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0DXLBZF4Q",
+   "title": "PHILIPS OneBlade 360 Face & Body - elektrischer Rasierer, Trimmer & Bodygroomer, 3x 360 Klingen, 3x Trimmaufsätze (1/3/5 mm),",
+   "cat": "Bathroom",
+   "streak": 2
+  },
+  {
+   "asin": "B082VPHWK2",
+   "title": "Dr. Beckmann Intensiv - Reiniger WC-Schaum Citrus | 3 x 100 g | Selbstaktivierender Schaum | Portionsbeutel | Reinigt schwer",
+   "cat": "Bathroom",
+   "streak": 2
+  }
+ ],
  "new_entries_nr": {
   "Kitchen": [
    {
-    "asin": "B0HV2BTK4Q",
-    "title": "3D Popcorn Pens 12PCS, Magische Popcorn Stifte mit Aufplopp-Effekt, 3D Relief Kunststift Zeichenstifte Popcornstifte für Gruß"
-   },
-   {
-    "asin": "B08W9V3V8M",
-    "title": "Siemens Original BRITA INTENZA Wasserfilter mit Aromaring, TZ70033A, 3er Pack, verbessert den Kaffeegeschmack, schützt die Es"
-   },
-   {
-    "asin": "B0DPHT4KB1",
-    "title": "roborock F25 GT Gen 2 Nass Trockensauger, 20.000 Pa, 180° Lay-Flat Design | 90°C Hochtemperatur Selbstreinigung, Akku Staubsa"
-   },
-   {
-    "asin": "B0HRJQ4CQG",
-    "title": "Blumtal Kuscheldecke flauschig 150x200cm - Fleecedecke Cord-Optik off white | Kuscheldecke 150x200 off white - flauschige Fle"
-   },
-   {
-    "asin": "B08TSF3MRG",
-    "title": "Philips Steamer 3000 Serie, Weiß, 1000 W | Dampfglätter mit 120 ml Wassertank, Metallplatte, Dampfleistung 20 g/min, inkl. Au"
-   },
-   {
-    "asin": "B0HLLK6S7R",
-    "title": "Christbaumspitze Silber, Weihnachtsbaumspitze Glas, 26cm Tannenbaum Spitze, Baumspitze Weihnachten, Weihnachtsbaum Krone - Le"
-   },
-   {
-    "asin": "B0CQTJCF6F",
-    "title": "Kärcher Dampfreiniger SC 3 Deluxe, Dampfdruck: 3,5 bar, Aufheizzeit: 30 s | Leistung: 1.900 W, Flächenleistung: 75 m², Tank:"
-   },
-   {
-    "asin": "B07B525WBT",
-    "title": "Pelikan Pinsel Starter-Set mit 5 Haar- und 5 Borstenpinseln, 10 Stück | 10 Pinsel im Etui, 5 Haarpinsel und 5 Borstenpinsel,"
-   },
-   {
-    "asin": "B0HFD16HQV",
-    "title": "100%Mosel Airlaid Servietten Weihnachten, 50 Stück (40x40 cm), Bordeaux Rot | Stoffähnlich und beidseitig farbig – Edle Weihn"
-   },
-   {
-    "asin": "B0FBM9HW7X",
-    "title": "Ninja CREAMi Scoop & Swirl Eismaschine, 13 Funktionen, Platinsilber | 2 Behälter, für Eiscreme, Softeis, Gelato, Sorbet, Milc"
-   },
-   {
-    "asin": "B0HWFKF3GT",
-    "title": "Wollhalter Schaf Wollabwickler zum Stricken und Häkeln, Wollknäuelhalter | mit vorderer Fadenführung und Steckplätzen, leicht"
-   },
-   {
-    "asin": "B0BS41731X",
-    "title": "Philips Dampfbügeleisen 7000 Serie, Blau, 2800 W | 50 g/min Dauerdampf, 250 g Dampfstoß, SteamGlide Bügelsohle, 300 ml Wasser"
-   },
-   {
-    "asin": "B0FPM6BNJZ",
-    "title": "De Longhi Macchina per caff? a capsule EN85 BKMT | Original Kaffeemaschine, ultrakompaktes Design, 25 Sek. Aufheizzeit, 2 Tas"
-   },
-   {
-    "asin": "B0HPP43FXR",
-    "title": "Edubini Zauber Malkasten - [6 Zauberfarben + 20 Blatt Spezialpapier] - Malset für Kinder ohne Flecken, magische Wasserfarben"
-   }
-  ],
-  "Garden": [
-   {
-    "asin": "B0HNWBRXNV",
-    "title": "valeaf Weihnachtsbaum Anzucht Set I tolle Geschenk-Idee, Wichtelgeschenke Weihnachten, Nikolausgeschenke und Garten Geschenke"
-   },
-   {
-    "asin": "B0HCY94FHZ",
-    "title": "RUBY Sonnenfänger DIY Set zum Selbermachen – Komplettes Bastelset mit 7 Kristallen, Buchenholz- & Silikonperlen, Häkelkugeln,"
-   },
-   {
-    "asin": "B0HR96JMWQ",
-    "title": "Catchmaster 288i 15x Papierfischfalle mit Starkem Kleber - Monitoring-Klebefallen für Papierfische - 100% Giftfrei - Für Haus"
-   },
-   {
-    "asin": "B0DD43PYQ6",
-    "title": "PIC Lebensmittelmotten Falle, 12 Stück Starke Pheromonfallen gegen Motten | Geruchlos und insektizidfrei, bis zu 12 Wochen wi"
-   },
-   {
-    "asin": "B0HMQNSQ3C",
-    "title": "Rollendes Grillkorb Set, Grill zubehör mit Abnehmbarer Holzgriff, Edelstahl 304, GrillZubehör für Outdoor-Grill, Gemüse, Flei"
-   },
-   {
-    "asin": "B0HNKQWL5N",
-    "title": "Neudorff Sugan Ratten- & MäuseStopp Granulat – Vertreibt Ratten und Mäuse an und im Umfeld von Gebäuden – Sofortwirkung und S"
-   },
-   {
-    "asin": "B0HPKX9TZL",
-    "title": "Sonnenfänger mit Grußkarte „Vielen Dank für Deine wunderbare Begleitung“ | Dankeschön Geschenk für Hebamme, Doula oder Schulb"
-   },
-   {
-    "asin": "B0HK54M2NH",
-    "title": "Catchmaster 288i 15x Monitoring-Klebefallen für Silberfische - 100% Giftfrei - Silberfischfalle mit Starkem Kleber - Für Haus"
-   },
-   {
-    "asin": "B0HLQ98FLS",
-    "title": "TerraUno Vogelfutter Wildvögel Ganzjährig, Wildvogelfutter Schalenfrei 10Kg | Schalenloses Streufutter ohne Abfall für Terras"
-   },
-   {
-    "asin": "B0HPPLWDK6",
-    "title": "Momii Maulwurf Vertreiber-Kugeln mit Sofort- und Langzeitwirkung effektives Mittel gegen Maulwürfe (1 Stück)"
-   },
-   {
-    "asin": "B0G81QR3P4",
-    "title": "SUNPOW Metalldetektor für Kinder - 3 Modelle (All Metal/Disc/Pinpoint Mode)-Exklusive Cartoon-LCD-Anzeige, IP68 wasserdichte"
-   },
-   {
-    "asin": "B0HR13HTRM",
-    "title": "Blumen-Senf® Blumenstrauß „Weihnachtszauber“ mit roten Amaryllis, Rosen, Beeren und goldenen Kugeln – festliche Weihnachtsblu"
-   },
-   {
-    "asin": "B0HB9TJ4V6",
-    "title": "Aerial Yoga Hängematte Indoor&Outdoor Ultraleicht, 200kg Tragkraft Yoga-Schaukel Hammock (280x150cm), Schaukel-Hängematte für"
-   },
-   {
-    "asin": "B0HCZBLNZ2",
-    "title": "Elektrische Mausefalle für Kleine Mäuse, 2000V Rattenfalle Elektrisch | Hochspannung 2000 V, Tötet Mäuse sofort und schmerzlo"
-   },
-   {
-    "asin": "B0HHS6P7ZH",
-    "title": "Maulwurf Vertreiber Solar 2er Set, Solarbetriebener Maulwurfschreck"
-   }
-  ],
-  "Sports": [
-   {
-    "asin": "B0HHS8N66N",
-    "title": "Harrows Solo No. 2 – Integrierte Dart-Flights und -Shafts | All-in-One Moulded Construction with Aero Core Technology and Fix"
-   },
-   {
-    "asin": "B0HQ82DGZZ",
-    "title": "Winmau Blade 7 Dartscheibe – Offizieller PDC-Partner, Premium Sisal Scheibe | Blade 7. Gen. | 100% Ostafrikanisches Sisal | 6"
-   },
-   {
-    "asin": "B0HHBL2V5C",
-    "title": "Fitbit Edge von Google - Gehäuse in Matte Black/Sportarmband in Obsidian | Fitness-Tracker, Gesundheitscoach, Schlafanalyse,"
-   },
-   {
-    "asin": "B0CS3R3RM8",
-    "title": "uvex pwdr FM - stylische, verspiegelte Skibrille mit weitem Sichtfeld und Anti-Fog-Beschichtung mit ausgewachsenen Features f"
-   },
-   {
-    "asin": "B0DSC5P2K1",
-    "title": "Dunlop Tennisbälle ATP Tour | Offizieller ATP-Tour-Ball | ITF-Approved | Premium-Gummikern | Webfilz | Rasen | Hartplatz | Sa"
-   },
-   {
-    "asin": "B0HGXYV7Q4",
-    "title": "SWEETFULL 2 Stück Handwärmer Elektrisch,4000mAh aufladbar,mit Magnetische | Taschenwärmer Wiederverwendbar,Dünn, 3 Stufen Hei"
-   },
-   {
-    "asin": "B0H97QPTN1",
-    "title": "VOSFEEL Handwärmer Elektrisch 2er-Pack, Magnetische Handwärmer 3 Heizmodi | 6000mAh Pinguin Handwärmer, USB Wiederaufladbar T"
-   },
-   {
-    "asin": "B0HJ7NLYV3",
-    "title": "QPAU Boxsack Kinder, 48 Zoll Aufblasbarer Boxsack Stehend mit Boxhandschuhen, Dinosaurier Geburtstagsgeschenk für Jungen & Mä"
-   },
-   {
-    "asin": "B0DSC5G559",
-    "title": "Dunlop Tennisbälle Fort All Court TS | Elite-Matchperformance | ITF-Approved | Premium-Gummikern | Webfilz | Konstanter Bounc"
-   },
-   {
-    "asin": "B0G8J1DHZ8",
-    "title": "ALPINA PINEY Kinderskibrille | Rutschfester Sitz - beschlagfrei - optimale Belüftung - ideal für Ski & Snowboard"
-   }
-  ],
-  "Office": [
-   {
-    "asin": "B0HPMGGG8M",
-    "title": "Lovely Cards Lustige Weihnachtskarte für Kollegen, Mann und Freund – Juhu Weihnachten mit Katze – Witzige Grußkarte zum Weihn"
-   },
-   {
-    "asin": "B081B81JQB",
-    "title": "FABER-CASTELL - Schnellverstellzirkel Factory Blau | Zirkel mit Ersatzteilen und Minen für Schule, Ausbildung und technisches"
-   },
-   {
-    "asin": "B075HH6L2B",
-    "title": "Oxford Trennstreifen, 4 Farben, 100 Stück, 190 g/m² Karton, 2-fach gelocht | 100 Trennstreifen in 4 Farben, 190 g/m² Karton,"
-   },
-   {
-    "asin": "B0CWPB5PV2",
-    "title": "Klebekerlchen® Namensaufkleber für Kinder (60 Stück), Kleidung & Gegenstände Namensschilder personalisiert und waschmaschinen"
-   },
-   {
-    "asin": "B000S27MI8",
-    "title": "EASTPAK BENCHMARK Single Federmäppchen"
-   },
-   {
-    "asin": "B07PHJHFJ4",
-    "title": "Pelikan Combino Buntstifte, 12 Farben, dicke Dreikantstifte, Tiermotive | Kombinierbare Tiermotive und praktisches Namensfeld"
-   },
-   {
-    "asin": "B0HQPHCX33",
-    "title": "Oma Geschenk, Weihnachtsgeschenke – Geschenkkorb leer zum Selbstbefüllen | Beige Filztasche mit Dekotuch, Herzanhänger & Gruß"
-   },
-   {
-    "asin": "B0142XIEOE",
-    "title": "tesapack Abroller Pack' n' Go - pink - inkl. 50 m x 48 mm Klebeband | Ergonomischer Paketbandabroller - handlicher Klebebanda"
-   },
-   {
-    "asin": "B0HQ46ZPD1",
-    "title": "AOTONOK Elektrisches Staubgebläse 2-in-1, Druckluftspray Elektrisch,USB-C | Gebläse Akku mit 150 000 U/min, Saugfunktion, 4 S"
-   },
-   {
-    "asin": "B0HRQPWN9V",
-    "title": "CraftWerk Familienkalender 2027 - Wandkalender mit 4 Spalten Kalender mit Feiertagen und Schulferien für 3 bis 4 Personen"
-   },
-   {
-    "asin": "B0HSN9V6TT",
-    "title": "Samen Kalender 2027, Samenpapier Saatgut Gartenkalender | Flower Paper Calendar 2027, Monatsplaner Mit Halter Für Zuhause Bür"
-   },
-   {
-    "asin": "B0HR5VNT3X",
-    "title": "Lovely Cards romantische Weihnachtskarte – Merry Kiss-mas Bären | Weihnachtskarte Mann · Weihnachtskarte Frau · Liebesgruß Pa"
-   }
-  ],
-  "Bathroom": [
-   {
-    "asin": "B0CDB2TS8M",
-    "title": "Philips Sonicare kabelloser Power Flosser 3000 Munddusche, Wasser-Flosser für Zähne, Zahnfleisch und Zahnpflege, in schwarz ("
-   },
-   {
-    "asin": "B0HQNMBRWN",
-    "title": "Inhalationsgerät,Inhaliergeräte für Erwachsene Kinder,USB Aufladbarer Leiser Inhalator mit Mundstück 2 Masken, Portable Verne"
-   },
-   {
-    "asin": "B0CJ2M92PW",
-    "title": "AUVON Tablettenbox 7 Tage mit Müheloses Öffnungsdesign, BPA-freier | Arthritisfreundlich Pillendose, Tragbar Medikamentenbox"
-   },
-   {
-    "asin": "B0HSCHFM9B",
-    "title": "More Rich & Creamy Protein Iced Coffee, Dark Chocolate Crisp, 500 g | Extra cremiger Protein-Eiskaffee mit 18 g Protein und n"
-   },
-   {
-    "asin": "B0HTJCJ74D",
-    "title": "HAOCEE Wärmflasche mit Plüschbezug, Kängurutasche, Auslaufsicher, Hellgrau | Abnehmbarer Bezug, gleichmäßige Wärme, für Hände"
+    "asin": "B0HVCJD9K8",
+    "title": "Wollhalter Schaf aus Holz, Wollknäuelhalter für Stricken & Häkeln | Niedlicher Wollhalter aus Holz für Stricken und Häkeln. M"
    },
    {
     "asin": "B0HP1W8VS3",
     "title": "ELONEO Premium Nackenstützkissen aus Memory Foam für alle Schlaftypen, weiß | Höhenverstellbares 3-Schicht Memory Foam Kissen"
    },
    {
-    "asin": "B01MDO45HY",
-    "title": "Wahl Reise-Rasierer, kompakter, wiederaufladbarer Folienrasierer für Herren | Flexibler Scherkopf, 45 Min. Akkulaufzeit, ange"
+    "asin": "B0HPKX29JZ",
+    "title": "Blumtal Geschenkpapier Aufbewahrung - Geschenkpapier Organizer Beige | geräumige Aufbewahrung Geschenkpapierrollen mit verstä"
    },
    {
-    "asin": "B0FMS377GM",
-    "title": "SUNDAY NATURAL® hochdosiertes Premium Multivitamin & -mineral – nur 1 Kapsel am Tag, 3 Monatsvorrat – 31 Vitamine Mineralstof"
+    "asin": "B0HVCZV2M5",
+    "title": "Wollknäuelhalter Holz Schaf Katze Wollknäuelhalter mit Garnführung Wollhaspel Rotierender Magnetischer Holz Wollknäuelhalter"
+   }
+  ],
+  "Garden": [
+   {
+    "asin": "B0HBPXR8SW",
+    "title": "AhfuLife Deutschland Flagge mit Adler 150 x 90 cm, 1 Stück Große Deutsche Nationalflagge Doppelseitig mit Messingösen für Fla"
    },
    {
-    "asin": "B0HP9ZC4C8",
-    "title": "Nasenhaartrimmer Herren & Damen, 3-in-1 Scheren für Augenbrauen & Bärte | Schmerzfreies Trimmen, Präziser 360°-Rotationskopf,"
+    "asin": "B0HFWCX9BM",
+    "title": "Handgemachter Sonnenfänger Lichtfänger Fensterdeko Herz Weiß | 38mm facettierter Glasanhänger, mit Holz- und Silikonperlen, L"
    },
    {
-    "asin": "B0HQ79CYLW",
-    "title": "esaflosser One, elektrische Zahnseide, 5 Standard + 5 extra dünne Aufsätze | Platinum-Schwarz, Geschenkbox mit Magnetverschlu"
+    "asin": "B0HQ7177HH",
+    "title": "AMZBBQ® Dutch Oven 12 Liter Set – Gusseisen-Topf, doppelt eingebrannt | Feuertopf für Grill, Briketts und Lagerfeuer – zum Sc"
    },
    {
-    "asin": "B0HRVKL942",
-    "title": "Vusilia Knovita 24 Monate Gereifter Knoblauch Extrakt 60 Stück | Vusilia Knovita Knoblauch Extrakt mit CoQ10 & Vitamin K2, Na"
+    "asin": "B0HSSSFGWS",
+    "title": "NewHabitat Buffettisch Kunststoff Schwarz – Gartentisch & Biertisch | Klapptisch klappbar & faltbar für Garten, Festivals, Ca"
    },
    {
-    "asin": "B07655T2CM",
-    "title": "NaroVital Haar Vitamine für Haarwachstum & gegen Haarausfall Frau & Mann - 120 vegane Haarkapseln hochdosiert mit Biotin, Zin"
+    "asin": "B0HS85SN61",
+    "title": "Schneebläser Akku, Kabelloses Handgebläse Mit LED-Anzeige, Turbo Gebläse, Autoschneeräumer, Schneeräumer Gebläse, Kompakter S"
    },
    {
-    "asin": "B0HHDNHJBX",
-    "title": "More Protein Milkshake Style, Chocolate Brownie, 500 g, 20 Portionen | Protein-Shake-Pulver mit 25 g Protein pro Portion - ma"
+    "asin": "B0H97TYV93",
+    "title": "Schneebläser Akku für Auto mit Turbo-Luftstrom, Kabellos Schneegebläse Auto | 130000RPM Elektrische Staubgebläse Akku 6000mAh"
    },
    {
-    "asin": "B00CFM8DI2",
-    "title": "Boot Bananas – Schuhdeo für frische Schuhe – zuverlässiger Geruchsentferner für Sneaker, Sportschuhe, Arbeitsschuhe & Boots,"
+    "asin": "B0HHF95WNW",
+    "title": "Genius Pest Reject Schädlingsabwehr, Ultraschall, Weiß | Elektromagnetismus-Technologie, 300 m² Abdeckung, Steckdose, ohne Gi"
    },
    {
-    "asin": "B0H6WSFS9M",
-    "title": "Comfytemp XXL großes Körnerkissen Wärmekissen Mikrowelle 57×30cm 1,6kg | Gewichtskissen mit Leinsamen und Hirse, flauschig fü"
+    "asin": "B0HGQXF2W1",
+    "title": "SONOFF Zigbee Thermometer Hygrometer SNZB-02UL mit 2,9\" E-Ink-Display | Innen-Temperatur- und Luftfeuchtigkeitssensor mit Fer"
+   },
+   {
+    "asin": "B0HQ6YXS94",
+    "title": "Heimwert Maulwurf Vertreiber Wühlmausschreck, 4er Set | Schnelle Ergebnisse, KI Wechselfrequenz Automatik, Solar, Wasserdicht"
+   }
+  ],
+  "Sports": [
+   {
+    "asin": "B0HGG14SMN",
+    "title": "Holzbild Hamburg Stadion - Fußball Geschenk Blau-Weiß Fanartikel, Geburtstag Wohnzimmer Deko, Heimatstadt Geschenkidee für Fu"
+   },
+   {
+    "asin": "B0HQ7TZWDR",
+    "title": "Winmau Blade 7 Dartscheibe – Offizieller PDC-Partner, Premium Sisal Scheibe | Blade 7. Gen. | 100% Ostafrikanisches Sisal | 6"
+   },
+   {
+    "asin": "B0CS3TYLSV",
+    "title": "uvex pwdr FM - stylische, verspiegelte Skibrille mit weitem Sichtfeld und Anti-Fog-Beschichtung mit ausgewachsenen Features f"
+   },
+   {
+    "asin": "B0HGXS8FH4",
+    "title": "SWEETFULL 2 Stück Handwärmer Elektrisch,4000mAh aufladbar,mit Magnetische | Taschenwärmer Wiederverwendbar,Dünn, 3 Stufen Hei"
+   },
+   {
+    "asin": "B0HCSZ48C2",
+    "title": "Lepwings Handwärmer Elektrisch 2er-Pack 3 Modi | Soft-Silikon Taschenwärmer,, Tragbarer USB C Aufladbarer, Magnetisch Handwär"
+   },
+   {
+    "asin": "B0HC7M3GBN",
+    "title": "Target Darts Group O 50% Tungsten Darts Set mit K-Flex und Swiss Point | Profi-Dart-Set, Steel Tip, Nr. 6 K-Flex Flights & Sc"
+   },
+   {
+    "asin": "B0F4DVWGWK",
+    "title": "adidas Unisex Tiro Duffle Bag Large Duffel_Bag, Black/White, One Size"
+   }
+  ],
+  "Office": [
+   {
+    "asin": "B0CWPC72L3",
+    "title": "Klebekerlchen® Namensaufkleber für Kinder (60 Stück), Kleidung & Gegenstände Namensschilder personalisiert und waschmaschinen"
+   },
+   {
+    "asin": "B0HQH2KDJN",
+    "title": "12pcs Glücksbringer Silvester Neujahr 2027 Filz Hülle für Duplo Schokolade"
+   },
+   {
+    "asin": "B0GTLH6SFV",
+    "title": "Myfivo 2 Set Bambus Geschenkkorb leer mit Schleife, Füllmaterial Geschenk | Grußkarten, Etikett, Geschenkfolie transparent, 3"
+   },
+   {
+    "asin": "B0F214TWMD",
+    "title": "Smarpau Notizbuch A5, Hardcover Spiral Notizbuch, 240 Seiten 100gsm Papier | Journal mit Stift, Notebook für Notizen, Schule,"
+   }
+  ],
+  "Bathroom": [
+   {
+    "asin": "B0CD9Y92WB",
+    "title": "Philips Sonicare kabelloser Power Flosser 3000 Munddusche, Wasser-Flosser für Zähne, Zahnfleisch und Zahnpflege, Weiß (Modell"
+   },
+   {
+    "asin": "B0HFZBMLHM",
+    "title": "Nasenhaartrimmer Herren, USB Wiederaufladbar Nasentrimmer 3-in-1 Set,Schmerzfreies Trimmen für Nase,Ohren,Augenbrauen & Gesic"
+   },
+   {
+    "asin": "B0HR9CDNPY",
+    "title": "24 Monate gereift Schwarzem Knoblauch Weichkapseln,120Kapseln fermentierter geruchloser Extrakt aus schwarzem Knoblauch,mit C"
+   },
+   {
+    "asin": "B0HS1R5TNF",
+    "title": "DR.DENT Purple Zahnaufhellungsstreifen – 42 Streifen (21 Anwendungen) – Peroxidfreie PAP-Zahnaufhellung mit violetter Farbkor"
+   },
+   {
+    "asin": "B0HQJ9MD4T",
+    "title": "Vusilia Knovita 24 Monate Gereifter Knoblauchextrakt, 60 Stück Daily use"
+   },
+   {
+    "asin": "B0FC2CV3DN",
+    "title": "Magtein® Magnesium L-Threonate – 120 Kapseln – 2000 mg pro Tag | L-Threonat - Magnesium Threonate – vegan, abgefüllt in Deuts"
+   },
+   {
+    "asin": "B0HR6B7GVD",
+    "title": "SUNDAY NATURAL® Omega 3 Fischöl – 240 Softgel-Kapseln – 2.200 mg Fischöl pro Tagesdosis – 750 mg Omega-3 mit EPA & DHA – Natü"
    }
   ],
   "Pets": [
    {
-    "asin": "B0HVMYHPFR",
-    "title": "2-In-1 Transformierbarer Bouncing Ball für Hunde, Springball für Hunde | Umschaltbar, Magischer Hüpfball & Schwebender Spielb"
+    "asin": "B0HTCDSQ3V",
+    "title": "Interaktives Hundespielzeug Hüpfball springendes Eichhörnchen für Hunde | Beweglicher Plüschball, Abnehmbarer und waschbarer"
    },
    {
-    "asin": "B0HSP397XZ",
-    "title": "WOW BITES Mehlwürmer getrocknet 1 kg - Vogelfutter, Igelfutter, Fischfutter | Getrocknete Mehlwürmer für Vögel, Getrocknete I"
+    "asin": "B0HWKWDPDZ",
+    "title": "Mad Mallard Plush Dog Toy, Small Squeaky Duck Dog Toy with Quack Sound，1PC | Interactive Mallard Duck Toy Puzzle, Mallard Duc"
    },
    {
-    "asin": "B0H8RQYRWQ",
-    "title": "EXSLUNG Katzenbett Flauschig 57x37x28 cm Maschinenwaschbar Katzenhöhle | weiches Plüsch mit Kapuze für den Winter, Warm, Schl"
+    "asin": "B0HPRBMC8B",
+    "title": "Katzen Tracker Ohne ABO (iOS & Android), GPS Katze Hund Tracker Halsband | GPS Tracker Katze Halsband mit Sicherheitsverschlu"
    },
    {
-    "asin": "B0HV7TWH5L",
-    "title": "Generisch Interaktives Hundespielzeug, Automatisch hüpfender und beweglicher Plüsch-Eichhörnchen mit Quietschenden Geräuschen"
+    "asin": "B0HVBR81RN",
+    "title": "RUITOTP Transformierbarer Fliegende Untertasse Ball, 2-In-1 Dual-Form Frei | Umschaltbar, Magischer Hüpfball & Schwebender Sp"
    },
    {
-    "asin": "B0HTD9F1GZ",
-    "title": "Oktopus Weiches Katzenspielzeug Kaninchenfell mit für Drinnen Draußen, Oktopus Kaninchen Fellball Interaktives Spielzeug für"
-   },
-   {
-    "asin": "B0D452FHGG",
-    "title": "OLALAO meezis Nachfüllfolie 4-Pack - kompatibel mit Nachfüllkassetten für Katzenstreu-Entsorgungseimer; geruchsdichte und str"
-   },
-   {
-    "asin": "B0FJ1Y8T2C",
-    "title": "luciphia wasserdichte Decke Hundedecke Katzendecke Waschbar Sherpa Fleece | Sofadecke für Katzen Hund Welpe, Kuscheldecke Wei"
+    "asin": "B0HSYFDHLK",
+    "title": "Generisch Interaktive Hundespielzeug, Tumble Turtle Springende Schildkröte Plüsch (Grün1)"
    }
   ],
   "Automotive": [
    {
-    "asin": "B0C6MTS5FQ",
-    "title": "LICARGO Lackstift Schwarz Glänzend - Reparaturlack gegen Kratzer RAL 9005 | Deckt Steinschläge, Kein Klarlack nötig, Feiner P"
+    "asin": "B0HSHWJSCQ",
+    "title": "Taschentuchbox aus Plüsch Lustiger Weihnachtsmann Taschentuchspender,2027 Weihnachtsdekoration,Plüschmaterial,Taschentuchhalt"
    },
    {
-    "asin": "B0HQMQ6BSV",
-    "title": "Ersatzteil für Autositz 2 Stück,für die meisten Fahrzeugen Geeignet,Schwarz,12"
+    "asin": "B0HMXDXBMV",
+    "title": "Gooofly Parksolar Pro Elektronische Parkscheibe mit 10 Jahren Lebensdauer | Solar- & USB-C-Dual-Ladung, Automatische Digitale"
    },
    {
-    "asin": "B0HMR7NWM6",
-    "title": "YRHWS Alkoholtester, Promillemessgerät Polizeigenau Alkoholmessgeräte mit 16 Mundstücken, Professioneller Alkohol Tester mit"
+    "asin": "B0HQGQ22XR",
+    "title": "Universelle Automobilteile Innenraum,14.57 in,Autoteile für die meisten Fahrzeuge Geeignet"
    },
    {
-    "asin": "B0HCN7WQ4Z",
-    "title": "225W USB C Auto Ladegerät 7 in 1 Zigarettenanzünder Verteiler Adapter | QC3.0*3 und 36W & 30W PD Typ C KFZ Ladegerät 2 Fach S"
+    "asin": "B0HQG74GBC",
+    "title": "2 Stück Universelle Autoteile Innenraum,Kompatibel mit den meisten Fahrzeugen,8.7cm"
    },
    {
-    "asin": "B0HDYYKQP8",
-    "title": "Ultraschall Marderschreck Auto, Marderabwehr für 12V Autobatterie, Automatischer Marderschutz für den Motorraum mit wechselnd"
+    "asin": "B0HV83XC8S",
+    "title": "Generisch Winter Autositzauflage mit Rückenlehne Verstellbar Warm Bequem Autositzschoner rutschfest gepolstert Auto Sitzaufla"
    },
    {
-    "asin": "B0HN5CMRP5",
-    "title": "TRESKO® 2X Textil Schneeketten Auto mit Handschuhen | EN 16662-1 zugelassen | Schneesocken mit ÖNORM V5121 | Reifenketten mit"
-   },
-   {
-    "asin": "B0GGXXQT1T",
-    "title": "Svoko Handstaubsauger Akku, 32.000 Pa mini autostaubsauger, LED-Display | 3 Saugstufen einstellbar, 110K RPM 6-in-1 Saug- und"
+    "asin": "B0HPJQDKT8",
+    "title": "2 Lustige Eidechse Wackelkopf Figur,Lizard Motorrad Deko für Armaturenbrett"
    }
   ]
  },
- "streak_top_nr": []
+ "streak_top_nr": [
+  {
+   "asin": "B0HPPR5NCN",
+   "title": "RITUALS Homme Collection Autoduft Set, Arabischer Amber, 2 x 3 g | Luxus-Autoduft, nachfüllbares Design, langanhaltender Prem",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0C6MTS5FQ",
+   "title": "LICARGO Lackstift Schwarz Glänzend - Reparaturlack gegen Kratzer RAL 9005 | Deckt Steinschläge, Kein Klarlack nötig, Feiner P",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HPPMHS6G",
+   "title": "RITUALS The Ritual of Karma Autoduft Set, Lotusblüte, 2 x 3 g | Luxus-Autoduft, nachfüllbares Design, langanhaltender Premium",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HS31253K",
+   "title": "Kstar Halterung passend für OOONO CO-Driver NO3, Montage am Lüftungsgitter | Verstärkter, hitzebeständiger Halter für festen",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HGY26858",
+   "title": "DiliDala Handstaubsauger Akku, 32000PA Handstaubsauger Auto, EIN-Touch-Staubbehälter Handstaubsauger Akku Testsieger Kabellos",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HPD3XJTQ",
+   "title": "IVALITY® Auto Trockentuch XXL 2200 GSM, KFZ Mikrofasertuch 80x50 cm, Grau | Saugstärkstes Twisted-Mikrofasertuch für die Auto",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HPPZGRRD",
+   "title": "RITUALS The Ritual of Hammam Autoduft Set, Eukalyptus, 2 x 3 g | Luxus-Autoduft, nachfüllbares Design, langanhaltender Premiu",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HNNN4RS1",
+   "title": "BURI Autositzauflage Winter mit Rückenlehne rutschfest gepolstert universal | BURI, 2-Stufen-Komfort, 20 mm Polsterstärke, le",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HSWZZM2N",
+   "title": "Schneebläser mit Beleuchtung,Kabellose Schneegebläse Auto, Starker Turbinenluftstrom, Schneebläser fürs Auto mit Einstellbare",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0GSZPCQ1Z",
+   "title": "8Stk. Parkscheibe Klebepads für OOONO P-DISC NO4/3/2/1/Co-DRIVER 2/2Plus/3 | starke 1,6 mm 5962 klebepads | ersatzpads für di",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HLSKTMSB",
+   "title": "Ivality® Trockentuch Dusche im 3er-Set, 40x40cm Saugstarke Mikrofasertücher | Gegen Schlieren und Kalk - 3er-Set aus 600-GSM-",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HRDGQ3F2",
+   "title": "YUSMAN 8000A Starthilfe Powerbank für PKW, tragbares Starthilfegerät | Benzin- & Dieselmotoren bis 10 L, USB-Ladeanschluss &",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HPFJ2WG3",
+   "title": "ACEZUK 9000A Starthilfe Powerbank 12V für Benziner & 10,0L Diesel | Auto Starthilfe mit LED-Taschenlampe, großen Bildschirm A",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HGNRPQK3",
+   "title": "Needit Park LITE SOLAR elektronische Parkscheibe | Startklar per Knopfdruck | Solarbetrieben I Kein Batteriewechsel I 2 Displ",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HKFMHKQS",
+   "title": "Depth Auto Schlüsselring für,Leather Schlüsselanhänger Halter Auto Schlüssel Schlüsselband Ersatz",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HGRT3JDZ",
+   "title": "HELDENWERK® 2027 Warnleuchte V16 Notlicht für Auto & Motorrad | Bis zu 1 km sichtbar, 360° LED Rundumlicht, IP54 geschützt, i",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HGM8188K",
+   "title": "dé Mobile Wallbox 11kW mit APP 7,5m 6–16A | 3-phasig | Ladekabel e Auto CEE-16A 400V auf Typ 2 mit Einstellbarer Ladeleistung",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HQ3C36G4",
+   "title": "Morole Marderschreck Auto 80㎡ mit Ultraschall Blitzlicht 3IN1 Stromquellen | AA-Batteriebetrieben & Autobatterie & USB | Mard",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HDJ9BVRW",
+   "title": "AOPREL Ski Sturmhaube mit Mesh-Mund, Warm und Atmungsaktiv | Eng anliegend, weich und warm, atmungsaktiver Mesh-Mund, beschla",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HJ89F7G4",
+   "title": "Maxee Frontscheibenabdeckung Winter, Windschutzscheibenabdeckung Auto 10 Magnet, Türgriffe abdecken, Scheibenabdeckung Abdeck",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HN1M63L1",
+   "title": "Eiskratzer Auto mit Sprüher, 3-in-1 Scheibenkratzer Auto, schnell & effezient, Schneekratzer mit Sprüher für Scheiben-Entfros",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HK3R2S93",
+   "title": "Sauberkugel® Saubergeist Innenraumreiniger Auto für Zwischenräume | Handgefertigt für Lüftungsschlitze, Getränkehalter, Schal",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HMX56JSL",
+   "title": "BERGSTEIN® Scheibenenteiser Spray [6x500 ml] Enteiserspray Auto -30 °C | Scheibenenteiser Spray | Enteiserspray Auto | Eiskra",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HN5CMRP5",
+   "title": "TRESKO® 2X Textil Schneeketten Auto mit Handschuhen | EN 16662-1 zugelassen | Schneesocken mit ÖNORM V5121 | Reifenketten mit",
+   "cat": "Automotive",
+   "streak": 2
+  },
+  {
+   "asin": "B0HQNMBRWN",
+   "title": "Inhalationsgerät,Inhaliergeräte für Erwachsene Kinder,USB Aufladbarer Leiser Inhalator mit Mundstück 2 Masken, Portable Verne",
+   "cat": "Bathroom",
+   "streak": 2
+  },
+  {
+   "asin": "B0CJ2M92PW",
+   "title": "AUVON Tablettenbox 7 Tage mit Müheloses Öffnungsdesign, BPA-freier | Arthritisfreundlich Pillendose, Tragbar Medikamentenbox",
+   "cat": "Bathroom",
+   "streak": 2
+  },
+  {
+   "asin": "B0HSCHFM9B",
+   "title": "More Rich & Creamy Protein Iced Coffee, Dark Chocolate Crisp, 500 g | Extra cremiger Protein-Eiskaffee mit 18 g Protein und n",
+   "cat": "Bathroom",
+   "streak": 2
+  },
+  {
+   "asin": "B0HTJCJ74D",
+   "title": "HAOCEE Wärmflasche mit Plüschbezug, Kängurutasche, Auslaufsicher, Hellgrau | Abnehmbarer Bezug, gleichmäßige Wärme, für Hände",
+   "cat": "Bathroom",
+   "streak": 2
+  },
+  {
+   "asin": "B0FMS377GM",
+   "title": "SUNDAY NATURAL® hochdosiertes Premium Multivitamin & -mineral – nur 1 Kapsel am Tag, 3 Monatsvorrat – 31 Vitamine Mineralstof",
+   "cat": "Bathroom",
+   "streak": 2
+  },
+  {
+   "asin": "B0HP9ZC4C8",
+   "title": "Nasenhaartrimmer Herren & Damen, 3-in-1 Scheren für Augenbrauen & Bärte | Schmerzfreies Trimmen, Präziser 360°-Rotationskopf,",
+   "cat": "Bathroom",
+   "streak": 2
+  }
+ ]
 }
