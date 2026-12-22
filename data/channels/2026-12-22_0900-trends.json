@@ -1,0 +1,222 @@
+{
+  "category_scores": {
+    "crafts": 100,
+    "seasonal": 31,
+    "cleaning": 31,
+    "car": 52,
+    "office": 41,
+    "beauty": 36,
+    "storage": 47,
+    "lighting": 31,
+    "phone": 11,
+    "eco": 73,
+    "kitchen": 36,
+    "bedding": 5,
+    "travel": 5,
+    "pets": 78,
+    "sports": 31,
+    "home decor": 5,
+    "garden": 21,
+    "baby": 5
+  },
+  "category_evidence": {
+    "crafts": [
+      "art"
+    ],
+    "seasonal": [
+      "valentine",
+      "christmas",
+      "gift"
+    ],
+    "cleaning": [
+      "mop",
+      "cleaning"
+    ],
+    "car": [
+      "car",
+      "motor"
+    ],
+    "office": [
+      "pen",
+      "office"
+    ],
+    "beauty": [
+      "makeup",
+      "skincare",
+      "hair"
+    ],
+    "storage": [
+      "basket",
+      "box",
+      "storage"
+    ],
+    "lighting": [
+      "led",
+      "light"
+    ],
+    "phone": [
+      "phone",
+      "stand"
+    ],
+    "eco": [
+      "eco"
+    ],
+    "kitchen": [
+      "kitchen",
+      "gadget",
+      "cup",
+      "cooking"
+    ],
+    "bedding": [
+      "sheet"
+    ],
+    "travel": [
+      "travel"
+    ],
+    "pets": [
+      "cat",
+      "pet"
+    ],
+    "sports": [
+      "sport"
+    ],
+    "home decor": [
+      "decor"
+    ],
+    "garden": [
+      "plant",
+      "outdoor",
+      "garden"
+    ],
+    "baby": [
+      "baby"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "crafts": 2,
+      "seasonal": 1,
+      "cleaning": 1,
+      "car": 2,
+      "office": 1,
+      "beauty": 2,
+      "storage": 1
+    },
+    "dealabs": {
+      "lighting": 1,
+      "crafts": 2,
+      "storage": 1,
+      "phone": 1,
+      "eco": 2,
+      "kitchen": 2,
+      "cleaning": 1,
+      "bedding": 1,
+      "travel": 1
+    },
+    "temu": {
+      "pets": 3,
+      "crafts": 3,
+      "eco": 1,
+      "seasonal": 1,
+      "sports": 1,
+      "kitchen": 1,
+      "office": 1,
+      "phone": 1
+    },
+    "etsy": {
+      "crafts": 3,
+      "pets": 1,
+      "home decor": 1,
+      "eco": 1
+    },
+    "youtube": {
+      "pets": 2,
+      "crafts": 2,
+      "eco": 2,
+      "garden": 1,
+      "car": 1,
+      "storage": 2,
+      "lighting": 1,
+      "beauty": 1
+    },
+    "google_trends": {
+      "car": 2,
+      "storage": 2,
+      "crafts": 2,
+      "eco": 2,
+      "office": 2,
+      "pets": 1
+    },
+    "reddit": {
+      "lighting": 1,
+      "crafts": 2,
+      "car": 1,
+      "pets": 2,
+      "sports": 1,
+      "cleaning": 1,
+      "eco": 1,
+      "seasonal": 1
+    },
+    "market_intel": {
+      "kitchen": 1,
+      "car": 1,
+      "office": 1,
+      "pets": 3,
+      "crafts": 3,
+      "baby": 1,
+      "eco": 2,
+      "garden": 3,
+      "sports": 1,
+      "beauty": 1
+    }
+  },
+  "cross_validated": {
+    "crafts": 8,
+    "seasonal": 3,
+    "cleaning": 3,
+    "car": 5,
+    "office": 4,
+    "beauty": 3,
+    "storage": 4,
+    "lighting": 3,
+    "eco": 7,
+    "kitchen": 3,
+    "pets": 6,
+    "sports": 3
+  },
+  "demand_keywords": [
+    "accesorios de moda y decoraci",
+    "accessoires mods",
+    "acheter la skincare virale",
+    "acheter toutes les cat",
+    "alerte p",
+    "alternatives to",
+    "amazon lance",
+    "analyse du march",
+    "are these",
+    "articles commen",
+    "best sellers product",
+    "best selling items",
+    "bons plans et codes promo",
+    "bons plans i",
+    "bougie avec la d",
+    "ce flouteur de pores",
+    "code promo",
+    "de nouveaux films et s",
+    "des trouvailles pour la maison",
+    "dix cr",
+    "dynamique du march",
+    "fast fashion",
+    "france says",
+    "gift ideas to bring to",
+    "good deals on amazon",
+    "how is",
+    "jobs in der",
+    "la gouvernance du commerce num",
+    "la liste compl",
+    "la mode dans les m"
+  ],
+  "season": "winter",
+  "total_queries": 24,
+  "total_results_chars": 69253
+}
