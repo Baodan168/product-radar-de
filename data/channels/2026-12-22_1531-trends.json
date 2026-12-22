@@ -1,0 +1,237 @@
+{
+  "category_scores": {
+    "eco": 79,
+    "seasonal": 38,
+    "car": 56,
+    "lighting": 47,
+    "sports": 29,
+    "crafts": 100,
+    "beauty": 33,
+    "office": 42,
+    "storage": 38,
+    "phone": 29,
+    "kitchen": 38,
+    "garden": 38,
+    "cleaning": 9,
+    "travel": 5,
+    "pets": 92,
+    "home decor": 5,
+    "baby": 9,
+    "bathroom": 5
+  },
+  "category_evidence": {
+    "eco": [
+      "eco"
+    ],
+    "seasonal": [
+      "christmas",
+      "valentine",
+      "gift"
+    ],
+    "car": [
+      "car",
+      "vehicle",
+      "motor"
+    ],
+    "lighting": [
+      "light",
+      "led"
+    ],
+    "sports": [
+      "water bottle",
+      "sport"
+    ],
+    "crafts": [
+      "tape",
+      "craft",
+      "art",
+      "stickers"
+    ],
+    "beauty": [
+      "nail",
+      "skincare",
+      "hair",
+      "makeup"
+    ],
+    "office": [
+      "office",
+      "pen"
+    ],
+    "storage": [
+      "box",
+      "basket"
+    ],
+    "phone": [
+      "phone",
+      "case"
+    ],
+    "kitchen": [
+      "gadget",
+      "cooking",
+      "cup",
+      "kitchen"
+    ],
+    "garden": [
+      "plant",
+      "bbq",
+      "outdoor"
+    ],
+    "cleaning": [
+      "cleaning"
+    ],
+    "travel": [
+      "travel"
+    ],
+    "pets": [
+      "pet",
+      "cat",
+      "toy"
+    ],
+    "home decor": [
+      "decor"
+    ],
+    "baby": [
+      "kids",
+      "baby"
+    ],
+    "bathroom": [
+      "towel"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "eco": 1,
+      "seasonal": 1,
+      "car": 3,
+      "lighting": 3,
+      "sports": 1,
+      "crafts": 3,
+      "beauty": 2,
+      "office": 1
+    },
+    "dealabs": {
+      "lighting": 1,
+      "crafts": 2,
+      "eco": 3,
+      "storage": 1,
+      "phone": 1,
+      "kitchen": 2,
+      "garden": 1,
+      "cleaning": 1,
+      "sports": 1,
+      "travel": 1
+    },
+    "temu": {
+      "pets": 3,
+      "crafts": 4,
+      "eco": 3,
+      "seasonal": 1,
+      "sports": 1,
+      "kitchen": 1,
+      "office": 1,
+      "lighting": 1,
+      "phone": 1
+    },
+    "etsy": {
+      "crafts": 4,
+      "pets": 1,
+      "home decor": 1,
+      "eco": 1,
+      "office": 1,
+      "baby": 1,
+      "seasonal": 1
+    },
+    "youtube": {
+      "pets": 4,
+      "car": 2,
+      "crafts": 2,
+      "eco": 1,
+      "garden": 1,
+      "storage": 1,
+      "lighting": 1,
+      "beauty": 1
+    },
+    "google_trends": {
+      "car": 2,
+      "storage": 2,
+      "crafts": 2,
+      "eco": 2,
+      "office": 2,
+      "pets": 1
+    },
+    "reddit": {
+      "crafts": 2,
+      "garden": 1,
+      "car": 1,
+      "pets": 2,
+      "kitchen": 1,
+      "cleaning": 1,
+      "eco": 1,
+      "seasonal": 1
+    },
+    "market_intel": {
+      "kitchen": 1,
+      "bathroom": 1,
+      "car": 1,
+      "pets": 6,
+      "crafts": 3,
+      "beauty": 1,
+      "baby": 1,
+      "garden": 2,
+      "office": 1,
+      "eco": 2,
+      "storage": 1,
+      "phone": 1
+    }
+  },
+  "cross_validated": {
+    "eco": 8,
+    "seasonal": 4,
+    "car": 5,
+    "lighting": 4,
+    "sports": 3,
+    "crafts": 8,
+    "beauty": 3,
+    "office": 5,
+    "storage": 4,
+    "phone": 3,
+    "kitchen": 4,
+    "garden": 4,
+    "pets": 6
+  },
+  "demand_keywords": [
+    "accesorios de moda y decoraci",
+    "accessoires mods",
+    "acheter toutes les cat",
+    "adoption of the",
+    "alternatives to",
+    "amazon lance",
+    "analyse des tendances",
+    "analyse du march",
+    "are these",
+    "best sellers product",
+    "best selling items",
+    "bons plans et codes promo",
+    "bons plans i",
+    "bougie avec la d",
+    "code promo",
+    "council conseil consejo",
+    "de nouveaux films et s",
+    "dix cr",
+    "fast fashion",
+    "france says",
+    "gift ideas to bring to",
+    "good deals on amazon",
+    "how is",
+    "il est temps de voler",
+    "jewelry trending now",
+    "jobs in der",
+    "la gouvernance du commerce num",
+    "la liste compl",
+    "le retouuuuur",
+    "les arnaques"
+  ],
+  "season": "winter",
+  "total_queries": 24,
+  "total_results_chars": 69473
+}
