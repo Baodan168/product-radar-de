@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24T07:50:00+08:00",
+  "scan_date": "2026-12-24",
+  "scan_time": "07:50 CST",
+  "summary": "本日（周四，手工+健身方向）完成 12-10~12-23 共12批共43条候选的14天去重排查，避开已推品类（猫玩具、跳绳、阻力带、跑步手套、健身毛巾、填充毛线、Eiskratzer、Kleberoller、Bambus tablett、Mikrofasertücher、Packwürfel、Hundenapf、温控阀、平底锅铲、便利贴、滑雪面罩、面团刮板、干毡针、吸盘挂钩、密码本、飞镖羽片、跳蚤梳、餐包刀、礼物纸收纳、爆米花笔等）。候选方向从榜单趋势摘要（钩织工具类连续多日出现在 Hot New Releases）与16类目需求库（Sports/Crafts/Storage 类目高搜索量）交叉确认，ABA量化验证5词PASS（1词WEAK已弃），TikTok/Otto交叉验证：Otto.de 毛线品类多个 Gründl SKU 标记「Sehr beliebt/Fast ausverkauft」、Amazon.de Faszienball 多SKU月销600~1000+，证明非单一平台假信号。特别说明：Wärmflasche（暖水袋）虽登 Amazon.de Bestseller 榜单且1688货源充足，但2L装实重超200g硬约束，已剔除，属合规性淘汰而非需求不足。本批推出4个机会，覆盖3个主品类：手工（钩织线）、健身（筋膜球/按摩球）、家居收纳（窗饰固定钩）。",
+  "trend_forecast": "①【1月健身减脂季·筋膜球/按摩球，窗口12-24至1月底，死线12/24（今天）】驱动事件：新年决心（Neujahrsvorsätze）后德语区健身/康复类搜索自1月初显著上行，Amazon.de 当前 Faszienball/Massageball 头部SKU普遍标注「月销600~1000+」，BLACKROLL 等品牌以11K+评论占据头部但均价€9.97~10.90，白牌在€6.99~9.99带仍有差异化空间（EPP材质+双球套装/带纹路表面）。品类方向：筋膜球、按摩球、花生球、足底按摩球。最晚空运下单死线12/24（窗口开始日倒推3周已过，需本周内走快铁/空运补救，10-15天时效可赶在1月中旬上架）。②【冬季室内手工季·钩织/编织线，窗口12-24至2月中旬，死线01/03】驱动事件：冬季室内活动+圣诞礼物季余温，ABA显示 Häkelgarn 月搜索13,846、均价€12.99、购买率1.31%，Otto.de 毛线品类多个SKU「Sehr beliebt」且部分断货，双平台共振确认真实需求；Hot New Releases 钩织工具榜持续出现新品，说明品类有持续进场流量。品类方向：钩织线（Häkelgarn）、编织线（Strickgarn）、渐变毛线、棉线、大团线。死线01/03：空运10-15天可保证1月中旬前入仓，赶1月手工热。③【Karneval狂欢节·派对/装扮小件，窗口02-01至02-16，死线01/11】驱动事件：德国 Karneval 高峰在玫瑰星期一（2027-02-09）前后两周，装饰、面具配件、派对小物需求爆发。品类方向：狂欢节装饰、派对帽子、彩带、装扮配件（注意避开已推的 partyhüte/karneval deko 细分，可从配件向延伸，如装饰别针、面具贴片、派对挂饰等轻小件）。死线01/11：按提前47天卡航/快铁口径倒推，空运10-15天时效下最晚01/11下单，2月初可入仓。④【Ostern复活节前瞻·花园/户外小件，窗口03-01至03-28，死线02/10】驱动事件：复活节（2027-03-28）前4周花园与家居装饰搜索上行，欧洲习惯提前1个月开始布置。品类方向：复活节装饰小件、花园装饰、桌面摆件、蛋类装饰配件（避开14天内已推的 Osterdeko 方向，可从材质/组合差异化切入，如布艺兔、藤编篮配件、木质小摆件，均需≤200g且不碰液体/膏体）。死线02/10：倒推3周，空运10-15天时效可保证3月上旬入仓。⑤【1-2月居家收纳·窗饰/免打孔配件，窗口01-05至2月中旬，死线12/15（已过，标注补救）】驱动事件：圣诞拆完礼物、衣柜换季后整理需求上升，ABA显示 Fensterhaken 月搜索29,084、购买率3.90%、排名环比+0.8%为本日候选中最强上升信号，均价€9.99。品类方向：窗饰固定钩、免打孔挂钩、装饰挂件配件。死线12/15已过：需求窗口仍在（1-2月），建议本周内走空运快件补救，1月中旬入仓不耽误主窗口。以上窗口均以未来4-8周（2026-12-24至2027-02-18）为边界，过线窗口（如圣诞12/25本身）已按要求不写，避免误导采购。",
+  "insights": [
+    {
+      "keyword": "Faszienball",
+      "keyword_cn": "筋膜球（肌肉放松球）",
+      "amazon_keyword": "Faszienball Massageball für Rücken Füße",
+      "search_1688": "筋膜球 EPP 按摩球 跨境",
+      "demand_signals": [
+        "ABA关键词验证：Faszienball 月搜索21,075、均价€9.97、购买率7.94%（验证工具输出，2026-12-24）",
+        "Amazon.de 搜索页头部SKU：M.S.Lemberg 双球套装971评/600+月销、BLACKROLL 8cm 11K评/1K+月销、Backlaxx 软木球800+月销（Amazon.de 实时搜索结果）",
+        "TikTok/Otto交叉验证：Otto.de 同类按摩小件有售，Hood.de 9cm Igelball+Faszienball 组合€20.90在售，非Amazon单一平台信号（站外检索）",
+        "榜单趋势：Sports 类目库 top 词池活跃，筋膜球属运动康复常青品类，冬季居家康复场景驱动（类目库）"
+      ],
+      "trend_score": 88,
+      "trend_direction": "rising",
+      "reason": "新年减脂季+冬季居家康复双重驱动，购买率7.94%为本日候选中最高，1688采购价仅¥1~3（EPP材质），定价€9.97落在价格带中央，毛利率约45%+。竞争真实但头部品牌集中不影响白牌切入：BLACKROLL靠品牌溢价，€7~9带白牌仍有月销600+的实例。非电子、无电池、重量<100g/件，完全合规。",
+      "action": "落店110（成熟店承接高转化主力款）。定价€9.97（参考ABA均价）。1688采购关键词：筋膜球 EPP 按摩球 跨境，单球+双球套装两条SKU并行。节奏：本周内（12/26前）空运/快铁下单，10-15天时效，最晚1月中旬入仓赶新年季后半段。首批建议30件试单。",
+      "competition": "头部 BLACKROLL 11K评占品牌心智，但白牌（M.S.Lemberg 971评、Backlaxx 482评、Heldson 111评）月销均600+~1K+，说明新卖家可分食；Top3点击集中度48%偏高，需用主图差异化+双球套装组合避开正面对比。",
+      "signal_scores": {
+        "trend": 88,
+        "gap": 78,
+        "profit": 90,
+        "final": 86
+      },
+      "recommendation": "strong_buy"
+    },
+    {
+      "keyword": "Häkelgarn",
+      "keyword_cn": "钩织线（手工编织毛线）",
+      "amazon_keyword": "Häkelgarn Strickgarn für Anfänger Werkzeug",
+      "search_1688": "钩织毛线 渐变线 棉线 手工DIY",
+      "demand_signals": [
+        "ABA关键词验证：Häkelgarn 月搜索13,846、均价€12.99、购买率1.31%、Top3点击集中度20%（验证工具输出，2026-12-24）",
+        "Amazon.de Yarn 类目 Bestseller：Gründl Lisa Premium 18,821评、Maxee 渐变线1,730评/€5.99，需求体量大（Amazon.de 榜单页）",
+        "Otto.de 交叉验证：Gründl 毛线多个SKU标「Sehr beliebt」/「Fast ausverkauft」，非Amazon单一平台信号（Otto.de 品类页）",
+        "榜单趋势：Hot New Releases 钩织类前排连续出现毛线工具/线材新品，品类持续有新流量进场（榜单摘要）"
+      ],
+      "trend_score": 82,
+      "trend_direction": "rising",
+      "reason": "冬季室内手工+礼物季余温，ABA月搜索1.4万且购买率健康，Otto双平台共振验证真实需求。1688采购价¥8~15/团（约€1.1~1.9），定价€11.99仍有约40%毛利。头部品牌（Gründl/Schachenmayr）集中但多为单色基础线，渐变线/DIY套装差异化空间明确，且毛线属消耗品复购属性强。",
+      "action": "落店130（稳定店承接品类试款）。定价€11.99（低于ABA均价€12.99抢转化）。1688采购关键词：钩织毛线 渐变线 棉线 手工DIY，优先50g渐变棉线与多色组合装。节奏：1月3日前空运下单，1月中旬入仓赶1月手工热；首批每款15-20团试单。",
+      "competition": "头部 Gründl Lisa Premium 18,821评、Schachenmayr Catania 8,832评，品牌集中度中等（Top3点击集中度仅20%），白牌进入门槛低；差异化切入点为渐变色与DIY工具组合，避开与德国品牌的单色线正面竞争。",
+      "signal_scores": {
+        "trend": 82,
+        "gap": 72,
+        "profit": 85,
+        "final": 80
+      },
+      "recommendation": "buy"
+    },
+    {
+      "keyword": "Fensterhaken",
+      "keyword_cn": "窗饰固定钩（免打孔装饰挂钩）",
+      "amazon_keyword": "Fensterhaken Deko ohne Bohren Tür",
+      "search_1688": "窗饰挂钩 免打孔挂钩 装饰挂件",
+      "demand_signals": [
+        "ABA关键词验证：Fensterhaken 月搜索29,084、均价€9.99、购买率3.90%、排名环比+0.8%，为本日候选中最强上升信号（验证工具输出，2026-12-24）",
+        "16类目需求库 Storage 类目：4x Fensterhaken Distanzhalter 10-27mm 头部ASIN月销7,609件，Top3卖家集中度仅32%，新品友好（类目库）",
+        "Amazon.de 榜单趋势：Storage 类目连续多日新上榜条目含免打孔/窗饰配件，需求持续上行（榜单摘要）"
+      ],
+      "trend_score": 78,
+      "trend_direction": "rising",
+      "reason": "ABA月搜索近3万且排名环比正增长，类目库头部SKU月销7,609件验证大盘体量；1688采购价极低（¥1~2/套），定价€9.99毛利率约50%。免打孔/不伤墙面是德国公寓住户刚需，冬季挂装饰、挂窗帘均有场景。头部集中度低（32%），白牌切入阻力小。",
+      "action": "落店130（与钩织线同店不同品类，测试页面位）。定价€9.99。1688采购关键词：窗饰挂钩 免打孔挂钩 装饰挂件，优先多规格组合装（10-27mm距离可调款）。节奏：本周内（12/26前）空运下单补救，1月中旬入仓，赶1-2月整理季。首批30件试单。",
+      "competition": "头部 4x Fensterhaken Distanzhalter 月销7,609件但Top3卖家集中度仅32%，竞争分散、无强势品牌，差异化空间大；需注意同品类14天内未推过，无去重冲突。",
+      "signal_scores": {
+        "trend": 78,
+        "gap": 75,
+        "profit": 92,
+        "final": 78
+      },
+      "recommendation": "buy"
+    },
+    {
+      "keyword": "Massageball",
+      "keyword_cn": "按摩球（多用途放松球）",
+      "amazon_keyword": "Massageball Faszienmassage für Nacken Rücken",
+      "search_1688": "按摩球 刺猬球 按摩器 跨境",
+      "demand_signals": [
+        "ABA关键词验证：Massageball 月搜索15,524、均价€9.97、购买率5.15%、排名环比+0.1%（验证工具输出，2026-12-24）",
+        "Amazon.de 搜索页：FIZYO 8cm €6.99/103评、Pack of 3 三球装€9.99/388评、Fizyo 106评，白牌在€6.99~9.99带活跃（Amazon.de 实时搜索）",
+        "1688 供应链验证：刺猬球/刺球¥1.36~2.8、花生筋膜球¥1.75~2.96，多家工厂月销1w+件，货源充足（1688 品类页）",
+        "TikTok/站外验证：按摩小件在德语区 TikTok Made Me Buy It 类内容中属常青解压品类，评论购买意图明确（站外检索）"
+      ],
+      "trend_score": 74,
+      "trend_direction": "steady_rising",
+      "reason": "与 Faszienball 同大品类但主打多场景（颈肩/足底/办公解压）与多形态（刺球/花生球/三球装），可与110店筋膜球形成互补而非内部重复。1688采购价¥1.4~3，定价€9.99毛利率约50%。需求平稳偏升，竞争比 Faszienball 略激烈，作为品类补充款进入。",
+      "action": "落店3002（稳定店承接补充款，避免与110主推款同页竞争）。定价€9.99。1688采购关键词：按摩球 刺猬球 按摩器 跨境，优先三球组合或刺球+光面球套装。节奏：12月30日前空运下单，1月中下旬入仓，赶1月健身季收尾与2月冬季恢复需求。首批20件试单。",
+      "competition": "Top3点击集中度35%、1688同源卖家多，白牌竞争偏激烈；靠套装组合与场景化主图（办公/足底/颈肩）差异化，不与 Faszienball 主推款直接比价。",
+      "signal_scores": {
+        "trend": 74,
+        "gap": 68,
+        "profit": 88,
+        "final": 73
+      },
+      "recommendation": "watch"
+    }
+  ]
+}
