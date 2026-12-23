@@ -1,0 +1,5320 @@
+{
+ "site": "DE",
+ "category": "Sports",
+ "categoryId": "16435051:18175158031",
+ "nodeName": "Sport & Freizeit:Sport",
+ "fetched_at": "2026-12-09T11:58:00",
+ "keyword_pool": {
+  "items": [
+   {
+    "keyword": "padel schläger",
+    "keywordCn": "板球拍",
+    "keywordJp": "パデルラケット",
+    "marketPeriod": "N",
+    "searches": 122392,
+    "trendList": []
+   },
+   {
+    "keyword": "padel bälle",
+    "keywordCn": "板球",
+    "keywordJp": "パデルボール",
+    "marketPeriod": "N",
+    "searches": 44822,
+    "trendList": []
+   },
+   {
+    "keyword": "padel",
+    "keywordCn": "帕德尔",
+    "keywordJp": "パデル",
+    "marketPeriod": "N",
+    "searches": 18841,
+    "trendList": []
+   },
+   {
+    "keyword": "geschenke für männer",
+    "keywordCn": "男士礼物",
+    "keywordJp": "男性用ギフト",
+    "marketPeriod": "S2,S11",
+    "searches": 286620,
+    "trendList": []
+   },
+   {
+    "keyword": "tennisbälle",
+    "keywordCn": "网球",
+    "keywordJp": "テニスボール",
+    "marketPeriod": "N",
+    "searches": 53572,
+    "trendList": []
+   },
+   {
+    "keyword": "head padel schläger",
+    "keywordCn": "乒乓球拍",
+    "keywordJp": "ヘッドパデルラケット",
+    "marketPeriod": "N",
+    "searches": 9872,
+    "trendList": []
+   },
+   {
+    "keyword": "padel schläger head",
+    "keywordCn": "球拍头",
+    "keywordJp": "パドルラケットヘッド",
+    "marketPeriod": "N",
+    "searches": 7757,
+    "trendList": []
+   },
+   {
+    "keyword": "padelschläger",
+    "keywordCn": "板球拍",
+    "keywordJp": "パデルラケット",
+    "marketPeriod": "N",
+    "searches": 9082,
+    "trendList": []
+   },
+   {
+    "keyword": "padel schläger adidas",
+    "keywordCn": "阿迪达斯球拍",
+    "keywordJp": "パデル・ラケット・アディダス",
+    "marketPeriod": "N",
+    "searches": 6808,
+    "trendList": []
+   },
+   {
+    "keyword": "bat",
+    "keywordCn": "问",
+    "keywordJp": "尋ねた",
+    "marketPeriod": "S7,S8",
+    "searches": 41845,
+    "trendList": []
+   },
+   {
+    "keyword": "handball",
+    "keywordCn": "手球",
+    "keywordJp": "ハンドボール",
+    "marketPeriod": "N",
+    "searches": 21694,
+    "trendList": []
+   },
+   {
+    "keyword": "gadgets",
+    "keywordCn": "小玩意",
+    "keywordJp": "ガジェット",
+    "marketPeriod": "N",
+    "searches": 21755,
+    "trendList": []
+   },
+   {
+    "keyword": "tennis",
+    "keywordCn": "网球",
+    "keywordJp": "テニス",
+    "marketPeriod": "N",
+    "searches": 18111,
+    "trendList": []
+   },
+   {
+    "keyword": "nox padel schläger",
+    "keywordCn": "诺克斯板球拍",
+    "keywordJp": "ノックス パデルラケット",
+    "marketPeriod": "N",
+    "searches": 5372,
+    "trendList": []
+   },
+   {
+    "keyword": "padel schläger herren",
+    "keywordCn": "帕德尔球拍男士",
+    "keywordJp": "パデルラケット ヘルン",
+    "marketPeriod": "N",
+    "searches": 4845,
+    "trendList": []
+   },
+   {
+    "keyword": "adidas padel schläger",
+    "keywordCn": "阿迪达斯乒乓球拍",
+    "keywordJp": "アディダスパデルラケット",
+    "marketPeriod": "N",
+    "searches": 5861,
+    "trendList": []
+   },
+   {
+    "keyword": "padel schläger wilson",
+    "keywordCn": "乒乓球拍 WILSON",
+    "keywordJp": "パデル・ラケット・ウィルソン",
+    "marketPeriod": "N",
+    "searches": 3853,
+    "trendList": []
+   },
+   {
+    "keyword": "padel schläger set",
+    "keywordCn": "乒乓球拍组",
+    "keywordJp": "パドルラケットセット",
+    "marketPeriod": "N",
+    "searches": 4629,
+    "trendList": []
+   },
+   {
+    "keyword": "tennisball",
+    "keywordCn": "网球",
+    "keywordJp": "テニスボール",
+    "marketPeriod": "N",
+    "searches": 15932,
+    "trendList": []
+   },
+   {
+    "keyword": "tischtennis",
+    "keywordCn": "乒乓球",
+    "keywordJp": "卓球",
+    "marketPeriod": "N",
+    "searches": 17425,
+    "trendList": []
+   },
+   {
+    "keyword": "spiele",
+    "keywordCn": "游戏",
+    "keywordJp": "ゲーム",
+    "marketPeriod": "S11",
+    "searches": 123316,
+    "trendList": []
+   },
+   {
+    "keyword": "padelbälle",
+    "keywordCn": "帕德尔球",
+    "keywordJp": "パデルボール",
+    "marketPeriod": "N",
+    "searches": 5874,
+    "trendList": []
+   },
+   {
+    "keyword": "head",
+    "keywordCn": "头",
+    "keywordJp": "ヘッド",
+    "marketPeriod": "S7,S8",
+    "searches": 8107,
+    "trendList": []
+   },
+   {
+    "keyword": "wilson padel schläger",
+    "keywordCn": "wilson 乒乓球拍",
+    "keywordJp": "ウィルソン・パデル・ラケット",
+    "marketPeriod": "N",
+    "searches": 4171,
+    "trendList": []
+   },
+   {
+    "keyword": "babolat padel schläger",
+    "keywordCn": "babolat padel racket",
+    "keywordJp": "バボラパデルラケット",
+    "marketPeriod": "N",
+    "searches": 4033,
+    "trendList": []
+   },
+   {
+    "keyword": "padel schläger damen",
+    "keywordCn": "女士垫球拍",
+    "keywordJp": "パデル シュレーゲル ダメン",
+    "marketPeriod": "N",
+    "searches": 3674,
+    "trendList": []
+   },
+   {
+    "keyword": "handball grösse 0",
+    "keywordCn": "手球尺寸 0",
+    "keywordJp": "ハンドボールサイズ0",
+    "marketPeriod": "N",
+    "searches": 15118,
+    "trendList": []
+   },
+   {
+    "keyword": "head evo speed",
+    "keywordCn": "head evo speed",
+    "keywordJp": "ヘッド エボ スピード",
+    "marketPeriod": "N",
+    "searches": 3485,
+    "trendList": []
+   },
+   {
+    "keyword": "handball größe 1",
+    "keywordCn": "手球尺寸1",
+    "keywordJp": "ハンドボールサイズ1",
+    "marketPeriod": "N",
+    "searches": 15306,
+    "trendList": []
+   },
+   {
+    "keyword": "padel racket",
+    "keywordCn": "板球拍",
+    "keywordJp": "パデルラケット",
+    "marketPeriod": "N",
+    "searches": 3774,
+    "trendList": []
+   },
+   {
+    "keyword": "spiel",
+    "keywordCn": "游戏",
+    "keywordJp": "ゲーム",
+    "marketPeriod": "N",
+    "searches": 27936,
+    "trendList": []
+   },
+   {
+    "keyword": "paddel schläger",
+    "keywordCn": "球拍",
+    "keywordJp": "パドルラケット",
+    "marketPeriod": "N",
+    "searches": 3164,
+    "trendList": []
+   },
+   {
+    "keyword": "teenager jungen geschenk",
+    "keywordCn": "十几岁的男孩礼物",
+    "keywordJp": "十代の少年の贈り物",
+    "marketPeriod": "S3,S11",
+    "searches": 16477,
+    "trendList": []
+   },
+   {
+    "keyword": "lustige geschenke",
+    "keywordCn": "有趣的礼物",
+    "keywordJp": "ファニーギフト",
+    "marketPeriod": "S10,S11",
+    "searches": 25014,
+    "trendList": []
+   },
+   {
+    "keyword": "padel zubehör",
+    "keywordCn": "帕德尔配件",
+    "keywordJp": "パドルアクセサリー",
+    "marketPeriod": "N",
+    "searches": 5711,
+    "trendList": []
+   },
+   {
+    "keyword": "paddle schläger",
+    "keywordCn": "桨状球拍",
+    "keywordJp": "パドルラケット",
+    "marketPeriod": "N",
+    "searches": 2660,
+    "trendList": []
+   },
+   {
+    "keyword": "padel tennis schläger",
+    "keywordCn": "帕德尔网球拍",
+    "keywordJp": "パデルテニスラケット",
+    "marketPeriod": "N",
+    "searches": 2979,
+    "trendList": []
+   },
+   {
+    "keyword": "tischtennisplatte",
+    "keywordCn": "乒乓球桌",
+    "keywordJp": "卓球台",
+    "marketPeriod": "N",
+    "searches": 21179,
+    "trendList": []
+   },
+   {
+    "keyword": "gadget",
+    "keywordCn": "小工具",
+    "keywordJp": "ガジェット",
+    "marketPeriod": "N",
+    "searches": 11633,
+    "trendList": []
+   },
+   {
+    "keyword": "geschenk mann",
+    "keywordCn": "礼物人",
+    "keywordJp": "ギフトマン",
+    "marketPeriod": "N",
+    "searches": 21683,
+    "trendList": []
+   },
+   {
+    "keyword": "head evo speed 2025",
+    "keywordCn": "HEAD evo speed 2025",
+    "keywordJp": "HEAD Evo Speed 2025",
+    "marketPeriod": "N",
+    "searches": 2658,
+    "trendList": []
+   },
+   {
+    "keyword": "padel schläger nox",
+    "keywordCn": "padel球拍 nox",
+    "keywordJp": "パデルラケット ノックス",
+    "marketPeriod": "N",
+    "searches": 2437,
+    "trendList": []
+   },
+   {
+    "keyword": "padel schläger fortgeschrittene",
+    "keywordCn": "高级帕德尔球拍",
+    "keywordJp": "上級者用 パドルラケット",
+    "marketPeriod": "N",
+    "searches": 2219,
+    "trendList": []
+   },
+   {
+    "keyword": "padel set",
+    "keywordCn": "帕德尔套装",
+    "keywordJp": "パデル セット",
+    "marketPeriod": "N",
+    "searches": 1709,
+    "trendList": []
+   },
+   {
+    "keyword": "padel bälle pink",
+    "keywordCn": "粉红色帕德尔球",
+    "keywordJp": "ピンクのパデルボール",
+    "marketPeriod": "N",
+    "searches": 4178,
+    "trendList": []
+   },
+   {
+    "keyword": "geschicklichkeitsspiele",
+    "keywordCn": "技能游戏",
+    "keywordJp": "スキルゲーム",
+    "marketPeriod": "N",
+    "searches": 8963,
+    "trendList": []
+   },
+   {
+    "keyword": "head padel bälle",
+    "keywordCn": "Head帕德尔球",
+    "keywordJp": "ヘッド パデルボール",
+    "marketPeriod": "N",
+    "searches": 2197,
+    "trendList": []
+   },
+   {
+    "keyword": "paddle bälle",
+    "keywordCn": "乒乓球",
+    "keywordJp": "パドルボール",
+    "marketPeriod": "N",
+    "searches": 4287,
+    "trendList": []
+   },
+   {
+    "keyword": "head vibe padelschläger",
+    "keywordCn": "海德振动帕德尔球拍",
+    "keywordJp": "HEAD Vibe パデルシュラーガー",
+    "marketPeriod": "N",
+    "searches": 2288,
+    "trendList": []
+   },
+   {
+    "keyword": "dunlop padel schläger",
+    "keywordCn": "邓禄普板球拍",
+    "keywordJp": "ダンロップ パデル ラケット",
+    "marketPeriod": "N",
+    "searches": 1821,
+    "trendList": []
+   }
+  ],
+  "total": 547,
+  "hasNext": true
+ },
+ "trendList": [
+  {
+   "keyword": "padel schläger",
+   "keywordCn": "板球拍",
+   "keywordJp": "パデルラケット",
+   "marketPeriod": "N",
+   "searches": 122392,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 0
+    },
+    {
+     "month": 201710,
+     "searches": 0
+    },
+    {
+     "month": 201711,
+     "searches": 0
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 0
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 0
+    },
+    {
+     "month": 201804,
+     "searches": 0
+    },
+    {
+     "month": 201805,
+     "searches": 0
+    },
+    {
+     "month": 201806,
+     "searches": 0
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 0
+    },
+    {
+     "month": 201809,
+     "searches": 1239
+    },
+    {
+     "month": 201810,
+     "searches": 1813
+    },
+    {
+     "month": 201811,
+     "searches": 0
+    },
+    {
+     "month": 201812,
+     "searches": 627
+    },
+    {
+     "month": 201901,
+     "searches": 0
+    },
+    {
+     "month": 201902,
+     "searches": 0
+    },
+    {
+     "month": 201903,
+     "searches": 0
+    },
+    {
+     "month": 201904,
+     "searches": 706
+    },
+    {
+     "month": 201905,
+     "searches": 1904
+    },
+    {
+     "month": 201906,
+     "searches": 3933
+    },
+    {
+     "month": 201907,
+     "searches": 3354
+    },
+    {
+     "month": 201908,
+     "searches": 4195
+    },
+    {
+     "month": 201909,
+     "searches": 3115
+    },
+    {
+     "month": 201910,
+     "searches": 1599
+    },
+    {
+     "month": 201911,
+     "searches": 1114
+    },
+    {
+     "month": 201912,
+     "searches": 880
+    },
+    {
+     "month": 202001,
+     "searches": 1844
+    },
+    {
+     "month": 202002,
+     "searches": 0
+    },
+    {
+     "month": 202003,
+     "searches": 987
+    },
+    {
+     "month": 202004,
+     "searches": 1554
+    },
+    {
+     "month": 202005,
+     "searches": 1806
+    },
+    {
+     "month": 202006,
+     "searches": 2914
+    },
+    {
+     "month": 202007,
+     "searches": 5729
+    },
+    {
+     "month": 202008,
+     "searches": 4564
+    },
+    {
+     "month": 202009,
+     "searches": 5103
+    },
+    {
+     "month": 202010,
+     "searches": 4539
+    },
+    {
+     "month": 202011,
+     "searches": 2142
+    },
+    {
+     "month": 202012,
+     "searches": 1363
+    },
+    {
+     "month": 202101,
+     "searches": 695
+    },
+    {
+     "month": 202102,
+     "searches": 3891
+    },
+    {
+     "month": 202103,
+     "searches": 4034
+    },
+    {
+     "month": 202104,
+     "searches": 4829
+    },
+    {
+     "month": 202105,
+     "searches": 4426
+    },
+    {
+     "month": 202106,
+     "searches": 8592
+    },
+    {
+     "month": 202107,
+     "searches": 9730
+    },
+    {
+     "month": 202108,
+     "searches": 9607
+    },
+    {
+     "month": 202109,
+     "searches": 9591
+    },
+    {
+     "month": 202110,
+     "searches": 6741
+    },
+    {
+     "month": 202111,
+     "searches": 5823
+    },
+    {
+     "month": 202112,
+     "searches": 4280
+    },
+    {
+     "month": 202201,
+     "searches": 7293
+    },
+    {
+     "month": 202202,
+     "searches": 6110
+    },
+    {
+     "month": 202203,
+     "searches": 4761
+    },
+    {
+     "month": 202204,
+     "searches": 6129
+    },
+    {
+     "month": 202205,
+     "searches": 6985
+    },
+    {
+     "month": 202206,
+     "searches": 10488
+    },
+    {
+     "month": 202207,
+     "searches": 11769
+    },
+    {
+     "month": 202208,
+     "searches": 14774
+    },
+    {
+     "month": 202209,
+     "searches": 9691
+    },
+    {
+     "month": 202210,
+     "searches": 8937
+    },
+    {
+     "month": 202211,
+     "searches": 10936
+    },
+    {
+     "month": 202212,
+     "searches": 6763
+    },
+    {
+     "month": 202301,
+     "searches": 11163
+    },
+    {
+     "month": 202302,
+     "searches": 12192
+    },
+    {
+     "month": 202303,
+     "searches": 13660
+    },
+    {
+     "month": 202304,
+     "searches": 15678
+    },
+    {
+     "month": 202305,
+     "searches": 12643
+    },
+    {
+     "month": 202306,
+     "searches": 16507
+    },
+    {
+     "month": 202307,
+     "searches": 21051
+    },
+    {
+     "month": 202308,
+     "searches": 20035
+    },
+    {
+     "month": 202309,
+     "searches": 22336
+    },
+    {
+     "month": 202310,
+     "searches": 20595
+    },
+    {
+     "month": 202311,
+     "searches": 18820
+    },
+    {
+     "month": 202312,
+     "searches": 15308
+    },
+    {
+     "month": 202401,
+     "searches": 21056
+    },
+    {
+     "month": 202402,
+     "searches": 24851
+    },
+    {
+     "month": 202403,
+     "searches": 24832
+    },
+    {
+     "month": 202404,
+     "searches": 27460
+    },
+    {
+     "month": 202405,
+     "searches": 30744
+    },
+    {
+     "month": 202406,
+     "searches": 31203
+    },
+    {
+     "month": 202407,
+     "searches": 41163
+    },
+    {
+     "month": 202408,
+     "searches": 49679
+    },
+    {
+     "month": 202409,
+     "searches": 47064
+    },
+    {
+     "month": 202410,
+     "searches": 43394
+    },
+    {
+     "month": 202411,
+     "searches": 40792
+    },
+    {
+     "month": 202412,
+     "searches": 39311
+    },
+    {
+     "month": 202501,
+     "searches": 50571
+    },
+    {
+     "month": 202502,
+     "searches": 47910
+    },
+    {
+     "month": 202503,
+     "searches": 55548
+    },
+    {
+     "month": 202504,
+     "searches": 30774
+    },
+    {
+     "month": 202505,
+     "searches": 33737
+    },
+    {
+     "month": 202506,
+     "searches": 42292
+    },
+    {
+     "month": 202507,
+     "searches": 56844
+    },
+    {
+     "month": 202508,
+     "searches": 53900
+    },
+    {
+     "month": 202509,
+     "searches": 52322
+    },
+    {
+     "month": 202510,
+     "searches": 50516
+    },
+    {
+     "month": 202511,
+     "searches": 47812
+    },
+    {
+     "month": 202512,
+     "searches": 56143
+    },
+    {
+     "month": 202601,
+     "searches": 68451
+    },
+    {
+     "month": 202602,
+     "searches": 112606
+    },
+    {
+     "month": 202603,
+     "searches": 158526
+    },
+    {
+     "month": 202604,
+     "searches": 174064
+    },
+    {
+     "month": 202605,
+     "searches": 176879
+    },
+    {
+     "month": 202606,
+     "searches": 154725
+    },
+    {
+     "month": 202607,
+     "searches": 173897
+    },
+    {
+     "month": 202608,
+     "searches": 149668
+    },
+    {
+     "month": 202609,
+     "searches": 129369
+    },
+    {
+     "month": 202610,
+     "searches": 116344
+    },
+    {
+     "month": 202611,
+     "searches": 122392
+    }
+   ]
+  },
+  {
+   "keyword": "padel bälle",
+   "keywordCn": "板球",
+   "keywordJp": "パデルボール",
+   "marketPeriod": "N",
+   "searches": 44822,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 0
+    },
+    {
+     "month": 201710,
+     "searches": 0
+    },
+    {
+     "month": 201711,
+     "searches": 0
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 0
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 0
+    },
+    {
+     "month": 201804,
+     "searches": 0
+    },
+    {
+     "month": 201805,
+     "searches": 0
+    },
+    {
+     "month": 201806,
+     "searches": 0
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 0
+    },
+    {
+     "month": 201809,
+     "searches": 0
+    },
+    {
+     "month": 201810,
+     "searches": 0
+    },
+    {
+     "month": 201811,
+     "searches": 0
+    },
+    {
+     "month": 201812,
+     "searches": 0
+    },
+    {
+     "month": 201901,
+     "searches": 0
+    },
+    {
+     "month": 201902,
+     "searches": 0
+    },
+    {
+     "month": 201903,
+     "searches": 0
+    },
+    {
+     "month": 201904,
+     "searches": 0
+    },
+    {
+     "month": 201905,
+     "searches": 0
+    },
+    {
+     "month": 201906,
+     "searches": 0
+    },
+    {
+     "month": 201907,
+     "searches": 0
+    },
+    {
+     "month": 201908,
+     "searches": 0
+    },
+    {
+     "month": 201909,
+     "searches": 0
+    },
+    {
+     "month": 201910,
+     "searches": 0
+    },
+    {
+     "month": 201911,
+     "searches": 0
+    },
+    {
+     "month": 201912,
+     "searches": 0
+    },
+    {
+     "month": 202001,
+     "searches": 0
+    },
+    {
+     "month": 202002,
+     "searches": 0
+    },
+    {
+     "month": 202003,
+     "searches": 0
+    },
+    {
+     "month": 202004,
+     "searches": 0
+    },
+    {
+     "month": 202005,
+     "searches": 1421
+    },
+    {
+     "month": 202006,
+     "searches": 708
+    },
+    {
+     "month": 202007,
+     "searches": 1092
+    },
+    {
+     "month": 202008,
+     "searches": 1903
+    },
+    {
+     "month": 202009,
+     "searches": 1547
+    },
+    {
+     "month": 202010,
+     "searches": 1769
+    },
+    {
+     "month": 202011,
+     "searches": 694
+    },
+    {
+     "month": 202012,
+     "searches": 612
+    },
+    {
+     "month": 202101,
+     "searches": 0
+    },
+    {
+     "month": 202102,
+     "searches": 553
+    },
+    {
+     "month": 202103,
+     "searches": 1708
+    },
+    {
+     "month": 202104,
+     "searches": 1444
+    },
+    {
+     "month": 202105,
+     "searches": 1050
+    },
+    {
+     "month": 202106,
+     "searches": 1189
+    },
+    {
+     "month": 202107,
+     "searches": 1372
+    },
+    {
+     "month": 202108,
+     "searches": 1755
+    },
+    {
+     "month": 202109,
+     "searches": 1340
+    },
+    {
+     "month": 202110,
+     "searches": 1168
+    },
+    {
+     "month": 202111,
+     "searches": 987
+    },
+    {
+     "month": 202112,
+     "searches": 1832
+    },
+    {
+     "month": 202201,
+     "searches": 1859
+    },
+    {
+     "month": 202202,
+     "searches": 1623
+    },
+    {
+     "month": 202203,
+     "searches": 2883
+    },
+    {
+     "month": 202204,
+     "searches": 1689
+    },
+    {
+     "month": 202205,
+     "searches": 2242
+    },
+    {
+     "month": 202206,
+     "searches": 2130
+    },
+    {
+     "month": 202207,
+     "searches": 2414
+    },
+    {
+     "month": 202208,
+     "searches": 3435
+    },
+    {
+     "month": 202209,
+     "searches": 2685
+    },
+    {
+     "month": 202210,
+     "searches": 3290
+    },
+    {
+     "month": 202211,
+     "searches": 3407
+    },
+    {
+     "month": 202212,
+     "searches": 2965
+    },
+    {
+     "month": 202301,
+     "searches": 4329
+    },
+    {
+     "month": 202302,
+     "searches": 4043
+    },
+    {
+     "month": 202303,
+     "searches": 3318
+    },
+    {
+     "month": 202304,
+     "searches": 4829
+    },
+    {
+     "month": 202305,
+     "searches": 4647
+    },
+    {
+     "month": 202306,
+     "searches": 6135
+    },
+    {
+     "month": 202307,
+     "searches": 7010
+    },
+    {
+     "month": 202308,
+     "searches": 8373
+    },
+    {
+     "month": 202309,
+     "searches": 9135
+    },
+    {
+     "month": 202310,
+     "searches": 8222
+    },
+    {
+     "month": 202311,
+     "searches": 7219
+    },
+    {
+     "month": 202312,
+     "searches": 7004
+    },
+    {
+     "month": 202401,
+     "searches": 7820
+    },
+    {
+     "month": 202402,
+     "searches": 8379
+    },
+    {
+     "month": 202403,
+     "searches": 9686
+    },
+    {
+     "month": 202404,
+     "searches": 9836
+    },
+    {
+     "month": 202405,
+     "searches": 11068
+    },
+    {
+     "month": 202406,
+     "searches": 13020
+    },
+    {
+     "month": 202407,
+     "searches": 15775
+    },
+    {
+     "month": 202408,
+     "searches": 18552
+    },
+    {
+     "month": 202409,
+     "searches": 18079
+    },
+    {
+     "month": 202410,
+     "searches": 16455
+    },
+    {
+     "month": 202411,
+     "searches": 15943
+    },
+    {
+     "month": 202412,
+     "searches": 16868
+    },
+    {
+     "month": 202501,
+     "searches": 19865
+    },
+    {
+     "month": 202502,
+     "searches": 17032
+    },
+    {
+     "month": 202503,
+     "searches": 19436
+    },
+    {
+     "month": 202504,
+     "searches": 13703
+    },
+    {
+     "month": 202505,
+     "searches": 16709
+    },
+    {
+     "month": 202506,
+     "searches": 18616
+    },
+    {
+     "month": 202507,
+     "searches": 21156
+    },
+    {
+     "month": 202508,
+     "searches": 19123
+    },
+    {
+     "month": 202509,
+     "searches": 21448
+    },
+    {
+     "month": 202510,
+     "searches": 20423
+    },
+    {
+     "month": 202511,
+     "searches": 20697
+    },
+    {
+     "month": 202512,
+     "searches": 22657
+    },
+    {
+     "month": 202601,
+     "searches": 21040
+    },
+    {
+     "month": 202602,
+     "searches": 26065
+    },
+    {
+     "month": 202603,
+     "searches": 36473
+    },
+    {
+     "month": 202604,
+     "searches": 41968
+    },
+    {
+     "month": 202605,
+     "searches": 42295
+    },
+    {
+     "month": 202606,
+     "searches": 41055
+    },
+    {
+     "month": 202607,
+     "searches": 46293
+    },
+    {
+     "month": 202608,
+     "searches": 48439
+    },
+    {
+     "month": 202609,
+     "searches": 50455
+    },
+    {
+     "month": 202610,
+     "searches": 49746
+    },
+    {
+     "month": 202611,
+     "searches": 44822
+    }
+   ]
+  },
+  {
+   "keyword": "padel",
+   "keywordCn": "帕德尔",
+   "keywordJp": "パデル",
+   "marketPeriod": "N",
+   "searches": 18841,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 0
+    },
+    {
+     "month": 201710,
+     "searches": 0
+    },
+    {
+     "month": 201711,
+     "searches": 0
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 0
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 0
+    },
+    {
+     "month": 201804,
+     "searches": 2053
+    },
+    {
+     "month": 201805,
+     "searches": 3169
+    },
+    {
+     "month": 201806,
+     "searches": 5629
+    },
+    {
+     "month": 201807,
+     "searches": 7449
+    },
+    {
+     "month": 201808,
+     "searches": 3603
+    },
+    {
+     "month": 201809,
+     "searches": 3068
+    },
+    {
+     "month": 201810,
+     "searches": 2210
+    },
+    {
+     "month": 201811,
+     "searches": 1872
+    },
+    {
+     "month": 201812,
+     "searches": 1658
+    },
+    {
+     "month": 201901,
+     "searches": 1416
+    },
+    {
+     "month": 201902,
+     "searches": 2461
+    },
+    {
+     "month": 201903,
+     "searches": 0
+    },
+    {
+     "month": 201904,
+     "searches": 2465
+    },
+    {
+     "month": 201905,
+     "searches": 1589
+    },
+    {
+     "month": 201906,
+     "searches": 7331
+    },
+    {
+     "month": 201907,
+     "searches": 4103
+    },
+    {
+     "month": 201908,
+     "searches": 0
+    },
+    {
+     "month": 201909,
+     "searches": 0
+    },
+    {
+     "month": 201910,
+     "searches": 0
+    },
+    {
+     "month": 201911,
+     "searches": 0
+    },
+    {
+     "month": 201912,
+     "searches": 529
+    },
+    {
+     "month": 202001,
+     "searches": 0
+    },
+    {
+     "month": 202002,
+     "searches": 0
+    },
+    {
+     "month": 202003,
+     "searches": 0
+    },
+    {
+     "month": 202004,
+     "searches": 1522
+    },
+    {
+     "month": 202005,
+     "searches": 2488
+    },
+    {
+     "month": 202006,
+     "searches": 5660
+    },
+    {
+     "month": 202007,
+     "searches": 5929
+    },
+    {
+     "month": 202008,
+     "searches": 7286
+    },
+    {
+     "month": 202009,
+     "searches": 1252
+    },
+    {
+     "month": 202010,
+     "searches": 706
+    },
+    {
+     "month": 202011,
+     "searches": 602
+    },
+    {
+     "month": 202012,
+     "searches": 714
+    },
+    {
+     "month": 202101,
+     "searches": 0
+    },
+    {
+     "month": 202102,
+     "searches": 1915
+    },
+    {
+     "month": 202103,
+     "searches": 487
+    },
+    {
+     "month": 202104,
+     "searches": 1851
+    },
+    {
+     "month": 202105,
+     "searches": 2909
+    },
+    {
+     "month": 202106,
+     "searches": 7137
+    },
+    {
+     "month": 202107,
+     "searches": 4993
+    },
+    {
+     "month": 202108,
+     "searches": 3147
+    },
+    {
+     "month": 202109,
+     "searches": 1846
+    },
+    {
+     "month": 202110,
+     "searches": 642
+    },
+    {
+     "month": 202111,
+     "searches": 706
+    },
+    {
+     "month": 202112,
+     "searches": 617
+    },
+    {
+     "month": 202201,
+     "searches": 683
+    },
+    {
+     "month": 202202,
+     "searches": 919
+    },
+    {
+     "month": 202203,
+     "searches": 938
+    },
+    {
+     "month": 202204,
+     "searches": 1591
+    },
+    {
+     "month": 202205,
+     "searches": 2133
+    },
+    {
+     "month": 202206,
+     "searches": 6964
+    },
+    {
+     "month": 202207,
+     "searches": 7932
+    },
+    {
+     "month": 202208,
+     "searches": 5980
+    },
+    {
+     "month": 202209,
+     "searches": 1379
+    },
+    {
+     "month": 202210,
+     "searches": 1079
+    },
+    {
+     "month": 202211,
+     "searches": 1462
+    },
+    {
+     "month": 202212,
+     "searches": 605
+    },
+    {
+     "month": 202301,
+     "searches": 1549
+    },
+    {
+     "month": 202302,
+     "searches": 2966
+    },
+    {
+     "month": 202303,
+     "searches": 3265
+    },
+    {
+     "month": 202304,
+     "searches": 2832
+    },
+    {
+     "month": 202305,
+     "searches": 3700
+    },
+    {
+     "month": 202306,
+     "searches": 8176
+    },
+    {
+     "month": 202307,
+     "searches": 7419
+    },
+    {
+     "month": 202308,
+     "searches": 4572
+    },
+    {
+     "month": 202309,
+     "searches": 3905
+    },
+    {
+     "month": 202310,
+     "searches": 3587
+    },
+    {
+     "month": 202311,
+     "searches": 3692
+    },
+    {
+     "month": 202312,
+     "searches": 2943
+    },
+    {
+     "month": 202401,
+     "searches": 2889
+    },
+    {
+     "month": 202402,
+     "searches": 3403
+    },
+    {
+     "month": 202403,
+     "searches": 4220
+    },
+    {
+     "month": 202404,
+     "searches": 4317
+    },
+    {
+     "month": 202405,
+     "searches": 4011
+    },
+    {
+     "month": 202406,
+     "searches": 5938
+    },
+    {
+     "month": 202407,
+     "searches": 11902
+    },
+    {
+     "month": 202408,
+     "searches": 10590
+    },
+    {
+     "month": 202409,
+     "searches": 6268
+    },
+    {
+     "month": 202410,
+     "searches": 6648
+    },
+    {
+     "month": 202411,
+     "searches": 6710
+    },
+    {
+     "month": 202412,
+     "searches": 6331
+    },
+    {
+     "month": 202501,
+     "searches": 6580
+    },
+    {
+     "month": 202502,
+     "searches": 6848
+    },
+    {
+     "month": 202503,
+     "searches": 7442
+    },
+    {
+     "month": 202504,
+     "searches": 4106
+    },
+    {
+     "month": 202505,
+     "searches": 5012
+    },
+    {
+     "month": 202506,
+     "searches": 6812
+    },
+    {
+     "month": 202507,
+     "searches": 7964
+    },
+    {
+     "month": 202508,
+     "searches": 5435
+    },
+    {
+     "month": 202509,
+     "searches": 7583
+    },
+    {
+     "month": 202510,
+     "searches": 9297
+    },
+    {
+     "month": 202511,
+     "searches": 10031
+    },
+    {
+     "month": 202512,
+     "searches": 10496
+    },
+    {
+     "month": 202601,
+     "searches": 9624
+    },
+    {
+     "month": 202602,
+     "searches": 14066
+    },
+    {
+     "month": 202603,
+     "searches": 17819
+    },
+    {
+     "month": 202604,
+     "searches": 18494
+    },
+    {
+     "month": 202605,
+     "searches": 18987
+    },
+    {
+     "month": 202606,
+     "searches": 21700
+    },
+    {
+     "month": 202607,
+     "searches": 19744
+    },
+    {
+     "month": 202608,
+     "searches": 17578
+    },
+    {
+     "month": 202609,
+     "searches": 16273
+    },
+    {
+     "month": 202610,
+     "searches": 17964
+    },
+    {
+     "month": 202611,
+     "searches": 18841
+    }
+   ]
+  },
+  {
+   "keyword": "geschenke für männer",
+   "keywordCn": "男士礼物",
+   "keywordJp": "男性用ギフト",
+   "marketPeriod": "S2,S11",
+   "searches": 286620,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 309600
+    },
+    {
+     "month": 201710,
+     "searches": 353059
+    },
+    {
+     "month": 201711,
+     "searches": 490658
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 142497
+    },
+    {
+     "month": 201802,
+     "searches": 128233
+    },
+    {
+     "month": 201803,
+     "searches": 147172
+    },
+    {
+     "month": 201804,
+     "searches": 127814
+    },
+    {
+     "month": 201805,
+     "searches": 149305
+    },
+    {
+     "month": 201806,
+     "searches": 141281
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 195432
+    },
+    {
+     "month": 201809,
+     "searches": 181014
+    },
+    {
+     "month": 201810,
+     "searches": 215206
+    },
+    {
+     "month": 201811,
+     "searches": 298123
+    },
+    {
+     "month": 201812,
+     "searches": 373412
+    },
+    {
+     "month": 201901,
+     "searches": 157788
+    },
+    {
+     "month": 201902,
+     "searches": 171366
+    },
+    {
+     "month": 201903,
+     "searches": 125685
+    },
+    {
+     "month": 201904,
+     "searches": 123428
+    },
+    {
+     "month": 201905,
+     "searches": 176978
+    },
+    {
+     "month": 201906,
+     "searches": 116012
+    },
+    {
+     "month": 201907,
+     "searches": 66085
+    },
+    {
+     "month": 201908,
+     "searches": 153726
+    },
+    {
+     "month": 201909,
+     "searches": 185357
+    },
+    {
+     "month": 201910,
+     "searches": 251819
+    },
+    {
+     "month": 201911,
+     "searches": 360278
+    },
+    {
+     "month": 201912,
+     "searches": 288273
+    },
+    {
+     "month": 202001,
+     "searches": 241498
+    },
+    {
+     "month": 202002,
+     "searches": 283185
+    },
+    {
+     "month": 202003,
+     "searches": 265941
+    },
+    {
+     "month": 202004,
+     "searches": 216931
+    },
+    {
+     "month": 202005,
+     "searches": 267072
+    },
+    {
+     "month": 202006,
+     "searches": 239804
+    },
+    {
+     "month": 202007,
+     "searches": 256696
+    },
+    {
+     "month": 202008,
+     "searches": 239501
+    },
+    {
+     "month": 202009,
+     "searches": 307476
+    },
+    {
+     "month": 202010,
+     "searches": 337022
+    },
+    {
+     "month": 202011,
+     "searches": 423014
+    },
+    {
+     "month": 202012,
+     "searches": 873534
+    },
+    {
+     "month": 202101,
+     "searches": 347782
+    },
+    {
+     "month": 202102,
+     "searches": 426294
+    },
+    {
+     "month": 202103,
+     "searches": 374034
+    },
+    {
+     "month": 202104,
+     "searches": 358298
+    },
+    {
+     "month": 202105,
+     "searches": 375226
+    },
+    {
+     "month": 202106,
+     "searches": 303119
+    },
+    {
+     "month": 202107,
+     "searches": 355333
+    },
+    {
+     "month": 202108,
+     "searches": 356787
+    },
+    {
+     "month": 202109,
+     "searches": 346955
+    },
+    {
+     "month": 202110,
+     "searches": 358692
+    },
+    {
+     "month": 202111,
+     "searches": 451469
+    },
+    {
+     "month": 202112,
+     "searches": 878353
+    },
+    {
+     "month": 202201,
+     "searches": 348619
+    },
+    {
+     "month": 202202,
+     "searches": 377426
+    },
+    {
+     "month": 202203,
+     "searches": 322558
+    },
+    {
+     "month": 202204,
+     "searches": 333081
+    },
+    {
+     "month": 202205,
+     "searches": 321273
+    },
+    {
+     "month": 202206,
+     "searches": 306749
+    },
+    {
+     "month": 202207,
+     "searches": 275352
+    },
+    {
+     "month": 202208,
+     "searches": 320971
+    },
+    {
+     "month": 202209,
+     "searches": 332710
+    },
+    {
+     "month": 202210,
+     "searches": 359479
+    },
+    {
+     "month": 202211,
+     "searches": 412362
+    },
+    {
+     "month": 202212,
+     "searches": 887881
+    },
+    {
+     "month": 202301,
+     "searches": 351869
+    },
+    {
+     "month": 202302,
+     "searches": 369089
+    },
+    {
+     "month": 202303,
+     "searches": 243554
+    },
+    {
+     "month": 202304,
+     "searches": 218639
+    },
+    {
+     "month": 202305,
+     "searches": 223049
+    },
+    {
+     "month": 202306,
+     "searches": 207224
+    },
+    {
+     "month": 202307,
+     "searches": 196761
+    },
+    {
+     "month": 202308,
+     "searches": 219394
+    },
+    {
+     "month": 202309,
+     "searches": 251265
+    },
+    {
+     "month": 202310,
+     "searches": 251432
+    },
+    {
+     "month": 202311,
+     "searches": 345866
+    },
+    {
+     "month": 202312,
+     "searches": 510239
+    },
+    {
+     "month": 202401,
+     "searches": 227418
+    },
+    {
+     "month": 202402,
+     "searches": 256571
+    },
+    {
+     "month": 202403,
+     "searches": 240112
+    },
+    {
+     "month": 202404,
+     "searches": 225922
+    },
+    {
+     "month": 202405,
+     "searches": 203905
+    },
+    {
+     "month": 202406,
+     "searches": 213971
+    },
+    {
+     "month": 202407,
+     "searches": 191672
+    },
+    {
+     "month": 202408,
+     "searches": 208119
+    },
+    {
+     "month": 202409,
+     "searches": 242947
+    },
+    {
+     "month": 202410,
+     "searches": 311474
+    },
+    {
+     "month": 202411,
+     "searches": 429714
+    },
+    {
+     "month": 202412,
+     "searches": 676149
+    },
+    {
+     "month": 202501,
+     "searches": 239295
+    },
+    {
+     "month": 202502,
+     "searches": 289413
+    },
+    {
+     "month": 202503,
+     "searches": 244436
+    },
+    {
+     "month": 202504,
+     "searches": 163720
+    },
+    {
+     "month": 202505,
+     "searches": 160474
+    },
+    {
+     "month": 202506,
+     "searches": 138634
+    },
+    {
+     "month": 202507,
+     "searches": 137660
+    },
+    {
+     "month": 202508,
+     "searches": 157274
+    },
+    {
+     "month": 202509,
+     "searches": 170453
+    },
+    {
+     "month": 202510,
+     "searches": 192956
+    },
+    {
+     "month": 202511,
+     "searches": 300997
+    },
+    {
+     "month": 202512,
+     "searches": 564746
+    },
+    {
+     "month": 202601,
+     "searches": 138290
+    },
+    {
+     "month": 202602,
+     "searches": 201219
+    },
+    {
+     "month": 202603,
+     "searches": 180701
+    },
+    {
+     "month": 202604,
+     "searches": 145868
+    },
+    {
+     "month": 202605,
+     "searches": 116846
+    },
+    {
+     "month": 202606,
+     "searches": 68479
+    },
+    {
+     "month": 202607,
+     "searches": 124654
+    },
+    {
+     "month": 202608,
+     "searches": 95005
+    },
+    {
+     "month": 202609,
+     "searches": 128971
+    },
+    {
+     "month": 202610,
+     "searches": 153995
+    },
+    {
+     "month": 202611,
+     "searches": 286620
+    }
+   ]
+  },
+  {
+   "keyword": "tennisbälle",
+   "keywordCn": "网球",
+   "keywordJp": "テニスボール",
+   "marketPeriod": "N",
+   "searches": 53572,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 52130
+    },
+    {
+     "month": 201710,
+     "searches": 41567
+    },
+    {
+     "month": 201711,
+     "searches": 33965
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 47807
+    },
+    {
+     "month": 201802,
+     "searches": 69213
+    },
+    {
+     "month": 201803,
+     "searches": 68490
+    },
+    {
+     "month": 201804,
+     "searches": 92623
+    },
+    {
+     "month": 201805,
+     "searches": 112553
+    },
+    {
+     "month": 201806,
+     "searches": 102040
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 89821
+    },
+    {
+     "month": 201809,
+     "searches": 78650
+    },
+    {
+     "month": 201810,
+     "searches": 68239
+    },
+    {
+     "month": 201811,
+     "searches": 57865
+    },
+    {
+     "month": 201812,
+     "searches": 54551
+    },
+    {
+     "month": 201901,
+     "searches": 64054
+    },
+    {
+     "month": 201902,
+     "searches": 70487
+    },
+    {
+     "month": 201903,
+     "searches": 75631
+    },
+    {
+     "month": 201904,
+     "searches": 89729
+    },
+    {
+     "month": 201905,
+     "searches": 122354
+    },
+    {
+     "month": 201906,
+     "searches": 92248
+    },
+    {
+     "month": 201907,
+     "searches": 137980
+    },
+    {
+     "month": 201908,
+     "searches": 94421
+    },
+    {
+     "month": 201909,
+     "searches": 87095
+    },
+    {
+     "month": 201910,
+     "searches": 77720
+    },
+    {
+     "month": 201911,
+     "searches": 64317
+    },
+    {
+     "month": 201912,
+     "searches": 49930
+    },
+    {
+     "month": 202001,
+     "searches": 75992
+    },
+    {
+     "month": 202002,
+     "searches": 76191
+    },
+    {
+     "month": 202003,
+     "searches": 66255
+    },
+    {
+     "month": 202004,
+     "searches": 73672
+    },
+    {
+     "month": 202005,
+     "searches": 126553
+    },
+    {
+     "month": 202006,
+     "searches": 131411
+    },
+    {
+     "month": 202007,
+     "searches": 124325
+    },
+    {
+     "month": 202008,
+     "searches": 112062
+    },
+    {
+     "month": 202009,
+     "searches": 120095
+    },
+    {
+     "month": 202010,
+     "searches": 80130
+    },
+    {
+     "month": 202011,
+     "searches": 60110
+    },
+    {
+     "month": 202012,
+     "searches": 57980
+    },
+    {
+     "month": 202101,
+     "searches": 64581
+    },
+    {
+     "month": 202102,
+     "searches": 69852
+    },
+    {
+     "month": 202103,
+     "searches": 86336
+    },
+    {
+     "month": 202104,
+     "searches": 130849
+    },
+    {
+     "month": 202105,
+     "searches": 144697
+    },
+    {
+     "month": 202106,
+     "searches": 135770
+    },
+    {
+     "month": 202107,
+     "searches": 128428
+    },
+    {
+     "month": 202108,
+     "searches": 124696
+    },
+    {
+     "month": 202109,
+     "searches": 121458
+    },
+    {
+     "month": 202110,
+     "searches": 88129
+    },
+    {
+     "month": 202111,
+     "searches": 72910
+    },
+    {
+     "month": 202112,
+     "searches": 77685
+    },
+    {
+     "month": 202201,
+     "searches": 97256
+    },
+    {
+     "month": 202202,
+     "searches": 98337
+    },
+    {
+     "month": 202203,
+     "searches": 110670
+    },
+    {
+     "month": 202204,
+     "searches": 119939
+    },
+    {
+     "month": 202205,
+     "searches": 143551
+    },
+    {
+     "month": 202206,
+     "searches": 143118
+    },
+    {
+     "month": 202207,
+     "searches": 126614
+    },
+    {
+     "month": 202208,
+     "searches": 126875
+    },
+    {
+     "month": 202209,
+     "searches": 98163
+    },
+    {
+     "month": 202210,
+     "searches": 87906
+    },
+    {
+     "month": 202211,
+     "searches": 81502
+    },
+    {
+     "month": 202212,
+     "searches": 75429
+    },
+    {
+     "month": 202301,
+     "searches": 92435
+    },
+    {
+     "month": 202302,
+     "searches": 94438
+    },
+    {
+     "month": 202303,
+     "searches": 133785
+    },
+    {
+     "month": 202304,
+     "searches": 124150
+    },
+    {
+     "month": 202305,
+     "searches": 151648
+    },
+    {
+     "month": 202306,
+     "searches": 151649
+    },
+    {
+     "month": 202307,
+     "searches": 141399
+    },
+    {
+     "month": 202308,
+     "searches": 138133
+    },
+    {
+     "month": 202309,
+     "searches": 127316
+    },
+    {
+     "month": 202310,
+     "searches": 107857
+    },
+    {
+     "month": 202311,
+     "searches": 90807
+    },
+    {
+     "month": 202312,
+     "searches": 93613
+    },
+    {
+     "month": 202401,
+     "searches": 116916
+    },
+    {
+     "month": 202402,
+     "searches": 148336
+    },
+    {
+     "month": 202403,
+     "searches": 131519
+    },
+    {
+     "month": 202404,
+     "searches": 153415
+    },
+    {
+     "month": 202405,
+     "searches": 175323
+    },
+    {
+     "month": 202406,
+     "searches": 181433
+    },
+    {
+     "month": 202407,
+     "searches": 164762
+    },
+    {
+     "month": 202408,
+     "searches": 165365
+    },
+    {
+     "month": 202409,
+     "searches": 142659
+    },
+    {
+     "month": 202410,
+     "searches": 119188
+    },
+    {
+     "month": 202411,
+     "searches": 106766
+    },
+    {
+     "month": 202412,
+     "searches": 107739
+    },
+    {
+     "month": 202501,
+     "searches": 129523
+    },
+    {
+     "month": 202502,
+     "searches": 123289
+    },
+    {
+     "month": 202503,
+     "searches": 127186
+    },
+    {
+     "month": 202504,
+     "searches": 77590
+    },
+    {
+     "month": 202505,
+     "searches": 114293
+    },
+    {
+     "month": 202506,
+     "searches": 97940
+    },
+    {
+     "month": 202507,
+     "searches": 99655
+    },
+    {
+     "month": 202508,
+     "searches": 91629
+    },
+    {
+     "month": 202509,
+     "searches": 74816
+    },
+    {
+     "month": 202510,
+     "searches": 56429
+    },
+    {
+     "month": 202511,
+     "searches": 51319
+    },
+    {
+     "month": 202512,
+     "searches": 58416
+    },
+    {
+     "month": 202601,
+     "searches": 61326
+    },
+    {
+     "month": 202602,
+     "searches": 72077
+    },
+    {
+     "month": 202603,
+     "searches": 85516
+    },
+    {
+     "month": 202604,
+     "searches": 127731
+    },
+    {
+     "month": 202605,
+     "searches": 143946
+    },
+    {
+     "month": 202606,
+     "searches": 125814
+    },
+    {
+     "month": 202607,
+     "searches": 127384
+    },
+    {
+     "month": 202608,
+     "searches": 92815
+    },
+    {
+     "month": 202609,
+     "searches": 86517
+    },
+    {
+     "month": 202610,
+     "searches": 63974
+    },
+    {
+     "month": 202611,
+     "searches": 53572
+    }
+   ]
+  },
+  {
+   "keyword": "head padel schläger",
+   "keywordCn": "乒乓球拍",
+   "keywordJp": "ヘッドパデルラケット",
+   "marketPeriod": "N",
+   "searches": 9872,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 0
+    },
+    {
+     "month": 201710,
+     "searches": 0
+    },
+    {
+     "month": 201711,
+     "searches": 0
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 0
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 0
+    },
+    {
+     "month": 201804,
+     "searches": 0
+    },
+    {
+     "month": 201805,
+     "searches": 0
+    },
+    {
+     "month": 201806,
+     "searches": 0
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 0
+    },
+    {
+     "month": 201809,
+     "searches": 0
+    },
+    {
+     "month": 201810,
+     "searches": 0
+    },
+    {
+     "month": 201811,
+     "searches": 0
+    },
+    {
+     "month": 201812,
+     "searches": 0
+    },
+    {
+     "month": 201901,
+     "searches": 0
+    },
+    {
+     "month": 201902,
+     "searches": 0
+    },
+    {
+     "month": 201903,
+     "searches": 0
+    },
+    {
+     "month": 201904,
+     "searches": 0
+    },
+    {
+     "month": 201905,
+     "searches": 0
+    },
+    {
+     "month": 201906,
+     "searches": 0
+    },
+    {
+     "month": 201907,
+     "searches": 0
+    },
+    {
+     "month": 201908,
+     "searches": 0
+    },
+    {
+     "month": 201909,
+     "searches": 0
+    },
+    {
+     "month": 201910,
+     "searches": 0
+    },
+    {
+     "month": 201911,
+     "searches": 0
+    },
+    {
+     "month": 201912,
+     "searches": 0
+    },
+    {
+     "month": 202001,
+     "searches": 0
+    },
+    {
+     "month": 202002,
+     "searches": 0
+    },
+    {
+     "month": 202003,
+     "searches": 0
+    },
+    {
+     "month": 202004,
+     "searches": 0
+    },
+    {
+     "month": 202005,
+     "searches": 0
+    },
+    {
+     "month": 202006,
+     "searches": 0
+    },
+    {
+     "month": 202007,
+     "searches": 0
+    },
+    {
+     "month": 202008,
+     "searches": 0
+    },
+    {
+     "month": 202009,
+     "searches": 0
+    },
+    {
+     "month": 202010,
+     "searches": 0
+    },
+    {
+     "month": 202011,
+     "searches": 0
+    },
+    {
+     "month": 202012,
+     "searches": 0
+    },
+    {
+     "month": 202101,
+     "searches": 0
+    },
+    {
+     "month": 202102,
+     "searches": 0
+    },
+    {
+     "month": 202103,
+     "searches": 0
+    },
+    {
+     "month": 202104,
+     "searches": 0
+    },
+    {
+     "month": 202105,
+     "searches": 0
+    },
+    {
+     "month": 202106,
+     "searches": 0
+    },
+    {
+     "month": 202107,
+     "searches": 0
+    },
+    {
+     "month": 202108,
+     "searches": 0
+    },
+    {
+     "month": 202109,
+     "searches": 0
+    },
+    {
+     "month": 202110,
+     "searches": 0
+    },
+    {
+     "month": 202111,
+     "searches": 0
+    },
+    {
+     "month": 202112,
+     "searches": 0
+    },
+    {
+     "month": 202201,
+     "searches": 0
+    },
+    {
+     "month": 202202,
+     "searches": 0
+    },
+    {
+     "month": 202203,
+     "searches": 0
+    },
+    {
+     "month": 202204,
+     "searches": 0
+    },
+    {
+     "month": 202205,
+     "searches": 0
+    },
+    {
+     "month": 202206,
+     "searches": 0
+    },
+    {
+     "month": 202207,
+     "searches": 0
+    },
+    {
+     "month": 202208,
+     "searches": 0
+    },
+    {
+     "month": 202209,
+     "searches": 0
+    },
+    {
+     "month": 202210,
+     "searches": 0
+    },
+    {
+     "month": 202211,
+     "searches": 0
+    },
+    {
+     "month": 202212,
+     "searches": 0
+    },
+    {
+     "month": 202301,
+     "searches": 0
+    },
+    {
+     "month": 202302,
+     "searches": 0
+    },
+    {
+     "month": 202303,
+     "searches": 0
+    },
+    {
+     "month": 202304,
+     "searches": 0
+    },
+    {
+     "month": 202305,
+     "searches": 0
+    },
+    {
+     "month": 202306,
+     "searches": 0
+    },
+    {
+     "month": 202307,
+     "searches": 0
+    },
+    {
+     "month": 202308,
+     "searches": 758
+    },
+    {
+     "month": 202309,
+     "searches": 1
+    },
+    {
+     "month": 202310,
+     "searches": 811
+    },
+    {
+     "month": 202311,
+     "searches": 1
+    },
+    {
+     "month": 202312,
+     "searches": 0
+    },
+    {
+     "month": 202401,
+     "searches": 0
+    },
+    {
+     "month": 202402,
+     "searches": 574
+    },
+    {
+     "month": 202403,
+     "searches": 534
+    },
+    {
+     "month": 202404,
+     "searches": 1
+    },
+    {
+     "month": 202405,
+     "searches": 551
+    },
+    {
+     "month": 202406,
+     "searches": 1178
+    },
+    {
+     "month": 202407,
+     "searches": 2192
+    },
+    {
+     "month": 202408,
+     "searches": 2731
+    },
+    {
+     "month": 202409,
+     "searches": 2185
+    },
+    {
+     "month": 202410,
+     "searches": 2121
+    },
+    {
+     "month": 202411,
+     "searches": 1480
+    },
+    {
+     "month": 202412,
+     "searches": 1143
+    },
+    {
+     "month": 202501,
+     "searches": 1983
+    },
+    {
+     "month": 202502,
+     "searches": 2203
+    },
+    {
+     "month": 202503,
+     "searches": 2405
+    },
+    {
+     "month": 202504,
+     "searches": 1727
+    },
+    {
+     "month": 202505,
+     "searches": 2102
+    },
+    {
+     "month": 202506,
+     "searches": 2702
+    },
+    {
+     "month": 202507,
+     "searches": 3866
+    },
+    {
+     "month": 202508,
+     "searches": 3053
+    },
+    {
+     "month": 202509,
+     "searches": 4458
+    },
+    {
+     "month": 202510,
+     "searches": 4307
+    },
+    {
+     "month": 202511,
+     "searches": 4457
+    },
+    {
+     "month": 202512,
+     "searches": 5307
+    },
+    {
+     "month": 202601,
+     "searches": 5877
+    },
+    {
+     "month": 202602,
+     "searches": 7047
+    },
+    {
+     "month": 202603,
+     "searches": 8915
+    },
+    {
+     "month": 202604,
+     "searches": 9210
+    },
+    {
+     "month": 202605,
+     "searches": 8367
+    },
+    {
+     "month": 202606,
+     "searches": 9540
+    },
+    {
+     "month": 202607,
+     "searches": 9597
+    },
+    {
+     "month": 202608,
+     "searches": 9376
+    },
+    {
+     "month": 202609,
+     "searches": 8145
+    },
+    {
+     "month": 202610,
+     "searches": 8453
+    },
+    {
+     "month": 202611,
+     "searches": 9872
+    }
+   ]
+  },
+  {
+   "keyword": "padel schläger head",
+   "keywordCn": "球拍头",
+   "keywordJp": "パドルラケットヘッド",
+   "marketPeriod": "N",
+   "searches": 7757,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 0
+    },
+    {
+     "month": 201710,
+     "searches": 0
+    },
+    {
+     "month": 201711,
+     "searches": 0
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 0
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 0
+    },
+    {
+     "month": 201804,
+     "searches": 0
+    },
+    {
+     "month": 201805,
+     "searches": 0
+    },
+    {
+     "month": 201806,
+     "searches": 0
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 0
+    },
+    {
+     "month": 201809,
+     "searches": 0
+    },
+    {
+     "month": 201810,
+     "searches": 0
+    },
+    {
+     "month": 201811,
+     "searches": 0
+    },
+    {
+     "month": 201812,
+     "searches": 0
+    },
+    {
+     "month": 201901,
+     "searches": 0
+    },
+    {
+     "month": 201902,
+     "searches": 0
+    },
+    {
+     "month": 201903,
+     "searches": 0
+    },
+    {
+     "month": 201904,
+     "searches": 0
+    },
+    {
+     "month": 201905,
+     "searches": 0
+    },
+    {
+     "month": 201906,
+     "searches": 0
+    },
+    {
+     "month": 201907,
+     "searches": 0
+    },
+    {
+     "month": 201908,
+     "searches": 0
+    },
+    {
+     "month": 201909,
+     "searches": 0
+    },
+    {
+     "month": 201910,
+     "searches": 0
+    },
+    {
+     "month": 201911,
+     "searches": 0
+    },
+    {
+     "month": 201912,
+     "searches": 0
+    },
+    {
+     "month": 202001,
+     "searches": 0
+    },
+    {
+     "month": 202002,
+     "searches": 0
+    },
+    {
+     "month": 202003,
+     "searches": 0
+    },
+    {
+     "month": 202004,
+     "searches": 0
+    },
+    {
+     "month": 202005,
+     "searches": 0
+    },
+    {
+     "month": 202006,
+     "searches": 0
+    },
+    {
+     "month": 202007,
+     "searches": 0
+    },
+    {
+     "month": 202008,
+     "searches": 0
+    },
+    {
+     "month": 202009,
+     "searches": 0
+    },
+    {
+     "month": 202010,
+     "searches": 0
+    },
+    {
+     "month": 202011,
+     "searches": 0
+    },
+    {
+     "month": 202012,
+     "searches": 0
+    },
+    {
+     "month": 202101,
+     "searches": 0
+    },
+    {
+     "month": 202102,
+     "searches": 0
+    },
+    {
+     "month": 202103,
+     "searches": 0
+    },
+    {
+     "month": 202104,
+     "searches": 0
+    },
+    {
+     "month": 202105,
+     "searches": 0
+    },
+    {
+     "month": 202106,
+     "searches": 0
+    },
+    {
+     "month": 202107,
+     "searches": 0
+    },
+    {
+     "month": 202108,
+     "searches": 0
+    },
+    {
+     "month": 202109,
+     "searches": 0
+    },
+    {
+     "month": 202110,
+     "searches": 0
+    },
+    {
+     "month": 202111,
+     "searches": 0
+    },
+    {
+     "month": 202112,
+     "searches": 0
+    },
+    {
+     "month": 202201,
+     "searches": 0
+    },
+    {
+     "month": 202202,
+     "searches": 0
+    },
+    {
+     "month": 202203,
+     "searches": 0
+    },
+    {
+     "month": 202204,
+     "searches": 0
+    },
+    {
+     "month": 202205,
+     "searches": 0
+    },
+    {
+     "month": 202206,
+     "searches": 0
+    },
+    {
+     "month": 202207,
+     "searches": 0
+    },
+    {
+     "month": 202208,
+     "searches": 0
+    },
+    {
+     "month": 202209,
+     "searches": 0
+    },
+    {
+     "month": 202210,
+     "searches": 0
+    },
+    {
+     "month": 202211,
+     "searches": 0
+    },
+    {
+     "month": 202212,
+     "searches": 0
+    },
+    {
+     "month": 202301,
+     "searches": 0
+    },
+    {
+     "month": 202302,
+     "searches": 0
+    },
+    {
+     "month": 202303,
+     "searches": 0
+    },
+    {
+     "month": 202304,
+     "searches": 0
+    },
+    {
+     "month": 202305,
+     "searches": 0
+    },
+    {
+     "month": 202306,
+     "searches": 0
+    },
+    {
+     "month": 202307,
+     "searches": 463
+    },
+    {
+     "month": 202308,
+     "searches": 669
+    },
+    {
+     "month": 202309,
+     "searches": 1
+    },
+    {
+     "month": 202310,
+     "searches": 1
+    },
+    {
+     "month": 202311,
+     "searches": 1
+    },
+    {
+     "month": 202312,
+     "searches": 1
+    },
+    {
+     "month": 202401,
+     "searches": 0
+    },
+    {
+     "month": 202402,
+     "searches": 438
+    },
+    {
+     "month": 202403,
+     "searches": 523
+    },
+    {
+     "month": 202404,
+     "searches": 541
+    },
+    {
+     "month": 202405,
+     "searches": 857
+    },
+    {
+     "month": 202406,
+     "searches": 1086
+    },
+    {
+     "month": 202407,
+     "searches": 2610
+    },
+    {
+     "month": 202408,
+     "searches": 1682
+    },
+    {
+     "month": 202409,
+     "searches": 1422
+    },
+    {
+     "month": 202410,
+     "searches": 1314
+    },
+    {
+     "month": 202411,
+     "searches": 1864
+    },
+    {
+     "month": 202412,
+     "searches": 1886
+    },
+    {
+     "month": 202501,
+     "searches": 1913
+    },
+    {
+     "month": 202502,
+     "searches": 1404
+    },
+    {
+     "month": 202503,
+     "searches": 2237
+    },
+    {
+     "month": 202504,
+     "searches": 1197
+    },
+    {
+     "month": 202505,
+     "searches": 1640
+    },
+    {
+     "month": 202506,
+     "searches": 1882
+    },
+    {
+     "month": 202507,
+     "searches": 3307
+    },
+    {
+     "month": 202508,
+     "searches": 2401
+    },
+    {
+     "month": 202509,
+     "searches": 3846
+    },
+    {
+     "month": 202510,
+     "searches": 4261
+    },
+    {
+     "month": 202511,
+     "searches": 4961
+    },
+    {
+     "month": 202512,
+     "searches": 5823
+    },
+    {
+     "month": 202601,
+     "searches": 6280
+    },
+    {
+     "month": 202602,
+     "searches": 7085
+    },
+    {
+     "month": 202603,
+     "searches": 9057
+    },
+    {
+     "month": 202604,
+     "searches": 9436
+    },
+    {
+     "month": 202605,
+     "searches": 8805
+    },
+    {
+     "month": 202606,
+     "searches": 9377
+    },
+    {
+     "month": 202607,
+     "searches": 8170
+    },
+    {
+     "month": 202608,
+     "searches": 7513
+    },
+    {
+     "month": 202609,
+     "searches": 6196
+    },
+    {
+     "month": 202610,
+     "searches": 6070
+    },
+    {
+     "month": 202611,
+     "searches": 7757
+    }
+   ]
+  },
+  {
+   "keyword": "padelschläger",
+   "keywordCn": "板球拍",
+   "keywordJp": "パデルラケット",
+   "marketPeriod": "N",
+   "searches": 9082,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 0
+    },
+    {
+     "month": 201710,
+     "searches": 0
+    },
+    {
+     "month": 201711,
+     "searches": 0
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 0
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 0
+    },
+    {
+     "month": 201804,
+     "searches": 0
+    },
+    {
+     "month": 201805,
+     "searches": 0
+    },
+    {
+     "month": 201806,
+     "searches": 0
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 0
+    },
+    {
+     "month": 201809,
+     "searches": 0
+    },
+    {
+     "month": 201810,
+     "searches": 0
+    },
+    {
+     "month": 201811,
+     "searches": 0
+    },
+    {
+     "month": 201812,
+     "searches": 0
+    },
+    {
+     "month": 201901,
+     "searches": 0
+    },
+    {
+     "month": 201902,
+     "searches": 0
+    },
+    {
+     "month": 201903,
+     "searches": 0
+    },
+    {
+     "month": 201904,
+     "searches": 0
+    },
+    {
+     "month": 201905,
+     "searches": 0
+    },
+    {
+     "month": 201906,
+     "searches": 0
+    },
+    {
+     "month": 201907,
+     "searches": 0
+    },
+    {
+     "month": 201908,
+     "searches": 0
+    },
+    {
+     "month": 201909,
+     "searches": 758
+    },
+    {
+     "month": 201910,
+     "searches": 0
+    },
+    {
+     "month": 201911,
+     "searches": 0
+    },
+    {
+     "month": 201912,
+     "searches": 0
+    },
+    {
+     "month": 202001,
+     "searches": 0
+    },
+    {
+     "month": 202002,
+     "searches": 0
+    },
+    {
+     "month": 202003,
+     "searches": 0
+    },
+    {
+     "month": 202004,
+     "searches": 0
+    },
+    {
+     "month": 202005,
+     "searches": 0
+    },
+    {
+     "month": 202006,
+     "searches": 681
+    },
+    {
+     "month": 202007,
+     "searches": 681
+    },
+    {
+     "month": 202008,
+     "searches": 816
+    },
+    {
+     "month": 202009,
+     "searches": 0
+    },
+    {
+     "month": 202010,
+     "searches": 0
+    },
+    {
+     "month": 202011,
+     "searches": 0
+    },
+    {
+     "month": 202012,
+     "searches": 0
+    },
+    {
+     "month": 202101,
+     "searches": 0
+    },
+    {
+     "month": 202102,
+     "searches": 0
+    },
+    {
+     "month": 202103,
+     "searches": 0
+    },
+    {
+     "month": 202104,
+     "searches": 0
+    },
+    {
+     "month": 202105,
+     "searches": 0
+    },
+    {
+     "month": 202106,
+     "searches": 0
+    },
+    {
+     "month": 202107,
+     "searches": 709
+    },
+    {
+     "month": 202108,
+     "searches": 681
+    },
+    {
+     "month": 202109,
+     "searches": 0
+    },
+    {
+     "month": 202110,
+     "searches": 0
+    },
+    {
+     "month": 202111,
+     "searches": 0
+    },
+    {
+     "month": 202112,
+     "searches": 0
+    },
+    {
+     "month": 202201,
+     "searches": 0
+    },
+    {
+     "month": 202202,
+     "searches": 0
+    },
+    {
+     "month": 202203,
+     "searches": 0
+    },
+    {
+     "month": 202204,
+     "searches": 0
+    },
+    {
+     "month": 202205,
+     "searches": 0
+    },
+    {
+     "month": 202206,
+     "searches": 0
+    },
+    {
+     "month": 202207,
+     "searches": 0
+    },
+    {
+     "month": 202208,
+     "searches": 0
+    },
+    {
+     "month": 202209,
+     "searches": 0
+    },
+    {
+     "month": 202210,
+     "searches": 0
+    },
+    {
+     "month": 202211,
+     "searches": 319
+    },
+    {
+     "month": 202212,
+     "searches": 0
+    },
+    {
+     "month": 202301,
+     "searches": 0
+    },
+    {
+     "month": 202302,
+     "searches": 0
+    },
+    {
+     "month": 202303,
+     "searches": 0
+    },
+    {
+     "month": 202304,
+     "searches": 0
+    },
+    {
+     "month": 202305,
+     "searches": 0
+    },
+    {
+     "month": 202306,
+     "searches": 624
+    },
+    {
+     "month": 202307,
+     "searches": 1427
+    },
+    {
+     "month": 202308,
+     "searches": 669
+    },
+    {
+     "month": 202309,
+     "searches": 769
+    },
+    {
+     "month": 202310,
+     "searches": 0
+    },
+    {
+     "month": 202311,
+     "searches": 0
+    },
+    {
+     "month": 202312,
+     "searches": 0
+    },
+    {
+     "month": 202401,
+     "searches": 0
+    },
+    {
+     "month": 202402,
+     "searches": 0
+    },
+    {
+     "month": 202403,
+     "searches": 750
+    },
+    {
+     "month": 202404,
+     "searches": 0
+    },
+    {
+     "month": 202405,
+     "searches": 1173
+    },
+    {
+     "month": 202406,
+     "searches": 399
+    },
+    {
+     "month": 202407,
+     "searches": 3742
+    },
+    {
+     "month": 202408,
+     "searches": 2192
+    },
+    {
+     "month": 202409,
+     "searches": 1917
+    },
+    {
+     "month": 202410,
+     "searches": 2241
+    },
+    {
+     "month": 202411,
+     "searches": 2043
+    },
+    {
+     "month": 202412,
+     "searches": 2060
+    },
+    {
+     "month": 202501,
+     "searches": 3457
+    },
+    {
+     "month": 202502,
+     "searches": 2339
+    },
+    {
+     "month": 202503,
+     "searches": 2830
+    },
+    {
+     "month": 202504,
+     "searches": 1984
+    },
+    {
+     "month": 202505,
+     "searches": 2133
+    },
+    {
+     "month": 202506,
+     "searches": 2962
+    },
+    {
+     "month": 202507,
+     "searches": 4283
+    },
+    {
+     "month": 202508,
+     "searches": 3027
+    },
+    {
+     "month": 202509,
+     "searches": 4347
+    },
+    {
+     "month": 202510,
+     "searches": 4603
+    },
+    {
+     "month": 202511,
+     "searches": 4598
+    },
+    {
+     "month": 202512,
+     "searches": 4780
+    },
+    {
+     "month": 202601,
+     "searches": 5973
+    },
+    {
+     "month": 202602,
+     "searches": 6366
+    },
+    {
+     "month": 202603,
+     "searches": 8126
+    },
+    {
+     "month": 202604,
+     "searches": 8600
+    },
+    {
+     "month": 202605,
+     "searches": 9751
+    },
+    {
+     "month": 202606,
+     "searches": 10923
+    },
+    {
+     "month": 202607,
+     "searches": 9355
+    },
+    {
+     "month": 202608,
+     "searches": 8815
+    },
+    {
+     "month": 202609,
+     "searches": 7782
+    },
+    {
+     "month": 202610,
+     "searches": 8760
+    },
+    {
+     "month": 202611,
+     "searches": 9082
+    }
+   ]
+  },
+  {
+   "keyword": "padel schläger adidas",
+   "keywordCn": "阿迪达斯球拍",
+   "keywordJp": "パデル・ラケット・アディダス",
+   "marketPeriod": "N",
+   "searches": 6808,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 0
+    },
+    {
+     "month": 201710,
+     "searches": 0
+    },
+    {
+     "month": 201711,
+     "searches": 0
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 0
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 0
+    },
+    {
+     "month": 201804,
+     "searches": 0
+    },
+    {
+     "month": 201805,
+     "searches": 0
+    },
+    {
+     "month": 201806,
+     "searches": 0
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 0
+    },
+    {
+     "month": 201809,
+     "searches": 0
+    },
+    {
+     "month": 201810,
+     "searches": 0
+    },
+    {
+     "month": 201811,
+     "searches": 0
+    },
+    {
+     "month": 201812,
+     "searches": 0
+    },
+    {
+     "month": 201901,
+     "searches": 0
+    },
+    {
+     "month": 201902,
+     "searches": 0
+    },
+    {
+     "month": 201903,
+     "searches": 0
+    },
+    {
+     "month": 201904,
+     "searches": 0
+    },
+    {
+     "month": 201905,
+     "searches": 0
+    },
+    {
+     "month": 201906,
+     "searches": 0
+    },
+    {
+     "month": 201907,
+     "searches": 0
+    },
+    {
+     "month": 201908,
+     "searches": 0
+    },
+    {
+     "month": 201909,
+     "searches": 0
+    },
+    {
+     "month": 201910,
+     "searches": 0
+    },
+    {
+     "month": 201911,
+     "searches": 0
+    },
+    {
+     "month": 201912,
+     "searches": 0
+    },
+    {
+     "month": 202001,
+     "searches": 0
+    },
+    {
+     "month": 202002,
+     "searches": 0
+    },
+    {
+     "month": 202003,
+     "searches": 0
+    },
+    {
+     "month": 202004,
+     "searches": 0
+    },
+    {
+     "month": 202005,
+     "searches": 0
+    },
+    {
+     "month": 202006,
+     "searches": 0
+    },
+    {
+     "month": 202007,
+     "searches": 0
+    },
+    {
+     "month": 202008,
+     "searches": 0
+    },
+    {
+     "month": 202009,
+     "searches": 0
+    },
+    {
+     "month": 202010,
+     "searches": 0
+    },
+    {
+     "month": 202011,
+     "searches": 0
+    },
+    {
+     "month": 202012,
+     "searches": 0
+    },
+    {
+     "month": 202101,
+     "searches": 0
+    },
+    {
+     "month": 202102,
+     "searches": 0
+    },
+    {
+     "month": 202103,
+     "searches": 0
+    },
+    {
+     "month": 202104,
+     "searches": 0
+    },
+    {
+     "month": 202105,
+     "searches": 0
+    },
+    {
+     "month": 202106,
+     "searches": 0
+    },
+    {
+     "month": 202107,
+     "searches": 0
+    },
+    {
+     "month": 202108,
+     "searches": 0
+    },
+    {
+     "month": 202109,
+     "searches": 0
+    },
+    {
+     "month": 202110,
+     "searches": 0
+    },
+    {
+     "month": 202111,
+     "searches": 0
+    },
+    {
+     "month": 202112,
+     "searches": 0
+    },
+    {
+     "month": 202201,
+     "searches": 0
+    },
+    {
+     "month": 202202,
+     "searches": 0
+    },
+    {
+     "month": 202203,
+     "searches": 0
+    },
+    {
+     "month": 202204,
+     "searches": 0
+    },
+    {
+     "month": 202205,
+     "searches": 0
+    },
+    {
+     "month": 202206,
+     "searches": 0
+    },
+    {
+     "month": 202207,
+     "searches": 0
+    },
+    {
+     "month": 202208,
+     "searches": 0
+    },
+    {
+     "month": 202209,
+     "searches": 0
+    },
+    {
+     "month": 202210,
+     "searches": 0
+    },
+    {
+     "month": 202211,
+     "searches": 0
+    },
+    {
+     "month": 202212,
+     "searches": 0
+    },
+    {
+     "month": 202301,
+     "searches": 0
+    },
+    {
+     "month": 202302,
+     "searches": 0
+    },
+    {
+     "month": 202303,
+     "searches": 0
+    },
+    {
+     "month": 202304,
+     "searches": 0
+    },
+    {
+     "month": 202305,
+     "searches": 0
+    },
+    {
+     "month": 202306,
+     "searches": 0
+    },
+    {
+     "month": 202307,
+     "searches": 350
+    },
+    {
+     "month": 202308,
+     "searches": 0
+    },
+    {
+     "month": 202309,
+     "searches": 0
+    },
+    {
+     "month": 202310,
+     "searches": 0
+    },
+    {
+     "month": 202311,
+     "searches": 1
+    },
+    {
+     "month": 202312,
+     "searches": 1
+    },
+    {
+     "month": 202401,
+     "searches": 0
+    },
+    {
+     "month": 202402,
+     "searches": 0
+    },
+    {
+     "month": 202403,
+     "searches": 1
+    },
+    {
+     "month": 202404,
+     "searches": 0
+    },
+    {
+     "month": 202405,
+     "searches": 408
+    },
+    {
+     "month": 202406,
+     "searches": 1155
+    },
+    {
+     "month": 202407,
+     "searches": 2002
+    },
+    {
+     "month": 202408,
+     "searches": 1585
+    },
+    {
+     "month": 202409,
+     "searches": 1566
+    },
+    {
+     "month": 202410,
+     "searches": 953
+    },
+    {
+     "month": 202411,
+     "searches": 0
+    },
+    {
+     "month": 202412,
+     "searches": 981
+    },
+    {
+     "month": 202501,
+     "searches": 1863
+    },
+    {
+     "month": 202502,
+     "searches": 1494
+    },
+    {
+     "month": 202503,
+     "searches": 1661
+    },
+    {
+     "month": 202504,
+     "searches": 764
+    },
+    {
+     "month": 202505,
+     "searches": 998
+    },
+    {
+     "month": 202506,
+     "searches": 1805
+    },
+    {
+     "month": 202507,
+     "searches": 2738
+    },
+    {
+     "month": 202508,
+     "searches": 1922
+    },
+    {
+     "month": 202509,
+     "searches": 3105
+    },
+    {
+     "month": 202510,
+     "searches": 3235
+    },
+    {
+     "month": 202511,
+     "searches": 3545
+    },
+    {
+     "month": 202512,
+     "searches": 3665
+    },
+    {
+     "month": 202601,
+     "searches": 4470
+    },
+    {
+     "month": 202602,
+     "searches": 6836
+    },
+    {
+     "month": 202603,
+     "searches": 8686
+    },
+    {
+     "month": 202604,
+     "searches": 12494
+    },
+    {
+     "month": 202605,
+     "searches": 10752
+    },
+    {
+     "month": 202606,
+     "searches": 9849
+    },
+    {
+     "month": 202607,
+     "searches": 8413
+    },
+    {
+     "month": 202608,
+     "searches": 7933
+    },
+    {
+     "month": 202609,
+     "searches": 5896
+    },
+    {
+     "month": 202610,
+     "searches": 5869
+    },
+    {
+     "month": 202611,
+     "searches": 6808
+    }
+   ]
+  },
+  {
+   "keyword": "bat",
+   "keywordCn": "问",
+   "keywordJp": "尋ねた",
+   "marketPeriod": "S7,S8",
+   "searches": 41845,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 0
+    },
+    {
+     "month": 201710,
+     "searches": 0
+    },
+    {
+     "month": 201711,
+     "searches": 983
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 830
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 0
+    },
+    {
+     "month": 201804,
+     "searches": 0
+    },
+    {
+     "month": 201805,
+     "searches": 0
+    },
+    {
+     "month": 201806,
+     "searches": 0
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 1763
+    },
+    {
+     "month": 201809,
+     "searches": 1549
+    },
+    {
+     "month": 201810,
+     "searches": 2784
+    },
+    {
+     "month": 201811,
+     "searches": 1606
+    },
+    {
+     "month": 201812,
+     "searches": 1703
+    },
+    {
+     "month": 201901,
+     "searches": 2141
+    },
+    {
+     "month": 201902,
+     "searches": 2314
+    },
+    {
+     "month": 201903,
+     "searches": 34997
+    },
+    {
+     "month": 201904,
+     "searches": 27657
+    },
+    {
+     "month": 201905,
+     "searches": 6315
+    },
+    {
+     "month": 201906,
+     "searches": 7361
+    },
+    {
+     "month": 201907,
+     "searches": 8314
+    },
+    {
+     "month": 201908,
+     "searches": 37453
+    },
+    {
+     "month": 201909,
+     "searches": 13308
+    },
+    {
+     "month": 201910,
+     "searches": 29043
+    },
+    {
+     "month": 201911,
+     "searches": 43822
+    },
+    {
+     "month": 201912,
+     "searches": 40972
+    },
+    {
+     "month": 202001,
+     "searches": 31881
+    },
+    {
+     "month": 202002,
+     "searches": 39832
+    },
+    {
+     "month": 202003,
+     "searches": 30768
+    },
+    {
+     "month": 202004,
+     "searches": 22322
+    },
+    {
+     "month": 202005,
+     "searches": 26786
+    },
+    {
+     "month": 202006,
+     "searches": 24279
+    },
+    {
+     "month": 202007,
+     "searches": 28080
+    },
+    {
+     "month": 202008,
+     "searches": 29803
+    },
+    {
+     "month": 202009,
+     "searches": 28039
+    },
+    {
+     "month": 202010,
+     "searches": 20143
+    },
+    {
+     "month": 202011,
+     "searches": 17057
+    },
+    {
+     "month": 202012,
+     "searches": 17558
+    },
+    {
+     "month": 202101,
+     "searches": 14802
+    },
+    {
+     "month": 202102,
+     "searches": 13366
+    },
+    {
+     "month": 202103,
+     "searches": 14934
+    },
+    {
+     "month": 202104,
+     "searches": 14721
+    },
+    {
+     "month": 202105,
+     "searches": 17994
+    },
+    {
+     "month": 202106,
+     "searches": 9341
+    },
+    {
+     "month": 202107,
+     "searches": 13902
+    },
+    {
+     "month": 202108,
+     "searches": 25551
+    },
+    {
+     "month": 202109,
+     "searches": 31482
+    },
+    {
+     "month": 202110,
+     "searches": 26345
+    },
+    {
+     "month": 202111,
+     "searches": 15121
+    },
+    {
+     "month": 202112,
+     "searches": 8096
+    },
+    {
+     "month": 202201,
+     "searches": 11681
+    },
+    {
+     "month": 202202,
+     "searches": 15844
+    },
+    {
+     "month": 202203,
+     "searches": 24351
+    },
+    {
+     "month": 202204,
+     "searches": 19970
+    },
+    {
+     "month": 202205,
+     "searches": 19871
+    },
+    {
+     "month": 202206,
+     "searches": 19349
+    },
+    {
+     "month": 202207,
+     "searches": 20030
+    },
+    {
+     "month": 202208,
+     "searches": 12198
+    },
+    {
+     "month": 202209,
+     "searches": 8416
+    },
+    {
+     "month": 202210,
+     "searches": 9389
+    },
+    {
+     "month": 202211,
+     "searches": 11093
+    },
+    {
+     "month": 202212,
+     "searches": 19470
+    },
+    {
+     "month": 202301,
+     "searches": 22268
+    },
+    {
+     "month": 202302,
+     "searches": 23861
+    },
+    {
+     "month": 202303,
+     "searches": 13061
+    },
+    {
+     "month": 202304,
+     "searches": 13819
+    },
+    {
+     "month": 202305,
+     "searches": 11085
+    },
+    {
+     "month": 202306,
+     "searches": 12900
+    },
+    {
+     "month": 202307,
+     "searches": 11488
+    },
+    {
+     "month": 202308,
+     "searches": 58169
+    },
+    {
+     "month": 202309,
+     "searches": 66467
+    },
+    {
+     "month": 202310,
+     "searches": 58205
+    },
+    {
+     "month": 202311,
+     "searches": 30582
+    },
+    {
+     "month": 202312,
+     "searches": 35155
+    },
+    {
+     "month": 202401,
+     "searches": 34347
+    },
+    {
+     "month": 202402,
+     "searches": 44833
+    },
+    {
+     "month": 202403,
+     "searches": 51941
+    },
+    {
+     "month": 202404,
+     "searches": 74271
+    },
+    {
+     "month": 202405,
+     "searches": 57669
+    },
+    {
+     "month": 202406,
+     "searches": 40092
+    },
+    {
+     "month": 202407,
+     "searches": 27880
+    },
+    {
+     "month": 202408,
+     "searches": 66615
+    },
+    {
+     "month": 202409,
+     "searches": 26324
+    },
+    {
+     "month": 202410,
+     "searches": 20921
+    },
+    {
+     "month": 202411,
+     "searches": 17532
+    },
+    {
+     "month": 202412,
+     "searches": 18768
+    },
+    {
+     "month": 202501,
+     "searches": 17012
+    },
+    {
+     "month": 202502,
+     "searches": 16018
+    },
+    {
+     "month": 202503,
+     "searches": 11446
+    },
+    {
+     "month": 202504,
+     "searches": 8063
+    },
+    {
+     "month": 202505,
+     "searches": 8784
+    },
+    {
+     "month": 202506,
+     "searches": 7927
+    },
+    {
+     "month": 202507,
+     "searches": 13215
+    },
+    {
+     "month": 202508,
+     "searches": 13910
+    },
+    {
+     "month": 202509,
+     "searches": 13881
+    },
+    {
+     "month": 202510,
+     "searches": 11215
+    },
+    {
+     "month": 202511,
+     "searches": 14013
+    },
+    {
+     "month": 202512,
+     "searches": 13029
+    },
+    {
+     "month": 202601,
+     "searches": 9929
+    },
+    {
+     "month": 202602,
+     "searches": 6729
+    },
+    {
+     "month": 202603,
+     "searches": 5710
+    },
+    {
+     "month": 202604,
+     "searches": 16648
+    },
+    {
+     "month": 202605,
+     "searches": 28197
+    },
+    {
+     "month": 202606,
+     "searches": 39797
+    },
+    {
+     "month": 202607,
+     "searches": 54960
+    },
+    {
+     "month": 202608,
+     "searches": 64020
+    },
+    {
+     "month": 202609,
+     "searches": 50876
+    },
+    {
+     "month": 202610,
+     "searches": 50357
+    },
+    {
+     "month": 202611,
+     "searches": 41845
+    }
+   ]
+  }
+ ],
+ "top_products": [
+  {
+   "asin": "B0DNTTDKKB",
+   "avgPrice": 64.95,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/514m5QbNcbL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 1,
+   "rating": 4.8,
+   "revenue": 200866.5625,
+   "revenueShare": 0.1784,
+   "reviews": 572,
+   "sales": 3264,
+   "salesShare": 0.1345,
+   "title": "HEAD Evo Speed Padel Schläger"
+  },
+  {
+   "asin": "B0DQKMHGJT",
+   "avgPrice": 64.99,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/519RUC5pToL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 2,
+   "rating": 4.7,
+   "revenue": 77602.9765625,
+   "revenueShare": 0.0689,
+   "reviews": 309,
+   "sales": 1281,
+   "salesShare": 0.0528,
+   "title": "HEAD Radical Evo Padelschläger, blue/red, Amazon Exclusive"
+  },
+  {
+   "asin": "B0B5ZRBNVL",
+   "avgPrice": 69.95,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/61hwGthXviL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 3,
+   "rating": 4.7,
+   "revenue": 80881.7109375,
+   "revenueShare": 0.0719,
+   "reviews": 1173,
+   "sales": 1183,
+   "salesShare": 0.0487,
+   "title": "HEAD Evo Speed Padel Schläger 2023"
+  },
+  {
+   "asin": "B0FNRMWJF8",
+   "avgPrice": 53.85,
+   "highlight": "Träne | Fiberglas | Kopflastig | Allround | Anfänger",
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/61T5mdHeT5L._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 4,
+   "rating": 4.7,
+   "revenue": 56417.6015625,
+   "revenueShare": 0.0501,
+   "reviews": 209,
+   "sales": 953,
+   "salesShare": 0.0393,
+   "title": "Head Evo Extreme 2025 Padelschläger, Green,Yellow"
+  },
+  {
+   "asin": "B0CCYPBSDB",
+   "avgPrice": 6.89,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71AAB8qoxZL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 5,
+   "rating": 4.6,
+   "revenue": 5809.0,
+   "revenueShare": 0.0052,
+   "reviews": 467,
+   "sales": 785,
+   "salesShare": 0.0323,
+   "title": "RYZE Transparenter Padel Schläger Schutz - Glatte Oberfläche – Padelschläger Protektoren im 2er-Pack - Widerstandsfähiges und Elastisches Material - Einfach Anzubringen - Minimale Luftblasen"
+  },
+  {
+   "asin": "B0DX2JFXKP",
+   "avgPrice": 57.7,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/61vY2pcN0NL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 6,
+   "rating": 4.3,
+   "revenue": 42492.8984375,
+   "revenueShare": 0.0377,
+   "reviews": 163,
+   "sales": 719,
+   "salesShare": 0.0296,
+   "title": "Wilson Optix V1 Padel Racket | Padel-Schläger aus Glasfaser mit weichem Schaumstoff, bietet Dank Precision Hole-Technologie hohe Kontrolle im Match"
+  },
+  {
+   "asin": "B0G2LQD4HN",
+   "avgPrice": 44.95,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/61OS+fDopDL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 7,
+   "rating": 4.5,
+   "revenue": 32385.599609375,
+   "revenueShare": 0.0288,
+   "reviews": 17,
+   "sales": 692,
+   "salesShare": 0.0285,
+   "title": "DUNLOP Padel Bat Megamax Silber/Schwarz/Grün – Runde Form, Graphitrahmen – Mittlere Balance, Pro Eva-Kern – Für Anfänger"
+  },
+  {
+   "asin": "B08SW3HMT8",
+   "avgPrice": 3.99,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/61a3c7mc7xL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 8,
+   "rating": 4.6,
+   "revenue": 2733.14990234375,
+   "revenueShare": 0.0024,
+   "reviews": 546,
+   "sales": 685,
+   "salesShare": 0.0282,
+   "title": "Wilson Padel-Bälle"
+  },
+  {
+   "asin": "B0D4LXM7Q2",
+   "avgPrice": 5.95,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/61cZ4SX2QvL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 9,
+   "rating": 4.6,
+   "revenue": 3874.760009765625,
+   "revenueShare": 0.0034,
+   "reviews": 379,
+   "sales": 628,
+   "salesShare": 0.0259,
+   "title": "Wilson Unisex-Adult Premier Padel Paddel Bälle"
+  },
+  {
+   "asin": "B0D3ZFSH5T",
+   "avgPrice": 29.99,
+   "highlight": "Padel Bälle mit HV Filz für Hohe Sichtbarkeit. Premiumqualität. Für Training und Turniere. Langlebig und Schnell.",
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71C2EqcCBEL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 10,
+   "rating": 4.5,
+   "revenue": 17424.189453125,
+   "revenueShare": 0.0155,
+   "reviews": 464,
+   "sales": 581,
+   "salesShare": 0.0239,
+   "title": "Palbea PRO Padel - FIP Zugelassene Padel Bälle - 1 Karton x 6/12/24 Röhren."
+  },
+  {
+   "asin": "B0CGRV795T",
+   "avgPrice": 77.49,
+   "highlight": "Für Padel; Modell und Ausführung vor dem Kauf anhand der Angebotsangaben abgleichen",
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/512Pn57Gs3L._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 11,
+   "rating": 4.6,
+   "revenue": 33290.16015625,
+   "revenueShare": 0.0296,
+   "reviews": 558,
+   "sales": 472,
+   "salesShare": 0.0194,
+   "title": "HEAD Evo Extreme 2023 Padelschläger"
+  },
+  {
+   "asin": "B0HHS5XFFC",
+   "avgPrice": 13.99,
+   "highlight": "Padelbälle in wiederverschließbarer Dose – FIP-Norm, Nylon-Filz, synthetischer Kern, ideal für Indoor & Outdoor",
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71lHjVp7JlL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 12,
+   "rating": 4.8,
+   "revenue": 6561.31005859375,
+   "revenueShare": 0.0058,
+   "reviews": 12,
+   "sales": 469,
+   "salesShare": 0.0193,
+   "title": "Kyto Sports Padelbälle, FIP-Norm, Nylon-Filz, pink, in Dose"
+  },
+  {
+   "asin": "B0DHWHX9SG",
+   "avgPrice": 10.51,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/612KabXESzL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 13,
+   "rating": 4.6,
+   "revenue": 4421.64990234375,
+   "revenueShare": 0.0039,
+   "reviews": 306,
+   "sales": 463,
+   "salesShare": 0.0191,
+   "title": "Dose Mit 3 Bällen Head Padel Pro S +"
+  },
+  {
+   "asin": "B0DQKKT6Z3",
+   "avgPrice": 89.9,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/815CYIggL0L._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 14,
+   "rating": 4.6,
+   "revenue": 33209.16015625,
+   "revenueShare": 0.0295,
+   "reviews": 347,
+   "sales": 438,
+   "salesShare": 0.018,
+   "title": "Head Vibe Padelschläger"
+  },
+  {
+   "asin": "B00DOXH8K0",
+   "avgPrice": 21.93,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/61XNxBlhDsL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 15,
+   "rating": 4.7,
+   "revenue": 9642.91015625,
+   "revenueShare": 0.0086,
+   "reviews": 5789,
+   "sales": 433,
+   "salesShare": 0.0178,
+   "title": "H&N Hornet 4,50 mm Diabolo/Luftgewehrkugel"
+  },
+  {
+   "asin": "B0GT5C2SLW",
+   "avgPrice": 49.99,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/81eil4-gKXL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 16,
+   "rating": 4.5,
+   "revenue": 22432.94921875,
+   "revenueShare": 0.0199,
+   "reviews": 47,
+   "sales": 405,
+   "salesShare": 0.0167,
+   "title": "OTARO Padelschläger für Anfänger & Fortgeschrittene | Ultraleicht & ausbalanciert | Padel Schläger Carbon & Glasfaser mit Eva Kern für hohe Kontrolle und Power | Padel Racket mit komfortablem Griff"
+  },
+  {
+   "asin": "B0035Q8HYC",
+   "avgPrice": 16.3,
+   "highlight": "Hochglanzpolierte 6 mm BBs mit 0,20 g Gewicht, 5.000 Stück in praktischer Flasche",
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/51mykEFj7hL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 17,
+   "rating": 4.5,
+   "revenue": 6508.080078125,
+   "revenueShare": 0.0058,
+   "reviews": 3954,
+   "sales": 393,
+   "salesShare": 0.0162,
+   "title": "Walther Premium BBs Softair Munition, 6 mm, 0,20 g, 5.000 Stück"
+  },
+  {
+   "asin": "B0CCYNGMJM",
+   "avgPrice": 6.79,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71Uwi4EMvFL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 18,
+   "rating": 4.5,
+   "revenue": 2756.320068359375,
+   "revenueShare": 0.0024,
+   "reviews": 610,
+   "sales": 368,
+   "salesShare": 0.0152,
+   "title": "RYZE Transparenter Padel Schläger Schutz - Raue Oberfläche – Padelschläger Protektoren im 2er-Pack - Widerstandsfähiges und Elastisches Material - Einfach Anzubringen - Minimale Luftblasen"
+  },
+  {
+   "asin": "B0GFP4SGGH",
+   "avgPrice": 19.99,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/81+8sXz6U9L._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 19,
+   "rating": 4.6,
+   "revenue": 5933.33984375,
+   "revenueShare": 0.0053,
+   "reviews": 16,
+   "sales": 357,
+   "salesShare": 0.0147,
+   "title": "Fritz-Cell Set Airsoft Federdruck <0,5 Joule 6 mm inkl. 500 BB's 0,20 g"
+  },
+  {
+   "asin": "B0DMCPP6MF",
+   "avgPrice": 59.9,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/61xeZ8fsL7L._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 20,
+   "rating": 4.6,
+   "revenue": 19369.109375,
+   "revenueShare": 0.0172,
+   "reviews": 74,
+   "sales": 353,
+   "salesShare": 0.0145,
+   "title": "adidas Match Light 3.4 2025 Padelschläger Einheitsgröße"
+  }
+ ],
+ "enrich": {
+  "enriched_at": "2026-12-09T15:15:41",
+  "official": {
+   "returnRatio": 3.2796,
+   "avgReturnRatio": 4.2623,
+   "searchToPurchaseRatio": 3.1387,
+   "avgSearchToPurchaseRatio": 3.128,
+   "asinCount": 10478,
+   "topKeywords": [
+    {
+     "kw": "padel schläger",
+     "sv": 4982414
+    },
+    {
+     "kw": "padel bälle",
+     "sv": 695360
+    },
+    {
+     "kw": "head padel schläger",
+     "sv": 144567
+    },
+    {
+     "kw": "padel schläger head",
+     "sv": 98088
+    },
+    {
+     "kw": "nox at10 genius 18k",
+     "sv": 27343
+    }
+   ],
+   "weeklyTrend": [
+    {
+     "date": "2026-11-02",
+     "glanceViews": 63483,
+     "unitSold": 4485
+    },
+    {
+     "date": "2026-11-09",
+     "glanceViews": 85191,
+     "unitSold": 3818
+    },
+    {
+     "date": "2026-11-16",
+     "glanceViews": 128673,
+     "unitSold": 5938
+    },
+    {
+     "date": "2026-11-23",
+     "glanceViews": 121748,
+     "unitSold": 8742
+    }
+   ],
+   "dataStatus": "OK"
+  },
+  "structure": {
+   "note": "三方样本口径，items[0]近似匹配",
+   "newSalesRatio": 0.0104,
+   "newRatio": 0.06,
+   "newCount": 6,
+   "newAvgSales": 204,
+   "top3SellerCrn": 0.5434,
+   "top10SellerCrn": 0.8379,
+   "totalSales": 117721,
+   "totalProducts": 1643,
+   "avgPrice": 30.08,
+   "avgBsr": 11244
+  }
+ }
+}

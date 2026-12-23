@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T08:07:24",
+ "keywords": [
+  "Radierbare Gelstifte",
+  "Erasable Gel Pen",
+  "Radierbare Stifte"
+ ],
+ "results": [
+  {
+   "keyword": "Radierbare Gelstifte",
+   "source": "aba",
+   "searches": 5705,
+   "impressions": 170568,
+   "clicks": 2555,
+   "purchases": 162,
+   "purchaseRate": 0.0284000001847744,
+   "avgPrice": 8.99,
+   "searchRank": 48504,
+   "searchRankGrowthRate": -0.1082,
+   "top3Asins": [
+    "B0GWDHTZTG",
+    "B0F31FGM9F",
+    "B0F14592SZ"
+   ],
+   "top3ClickShare": [
+    0.0852,
+    0.0824,
+    0.0441
+   ],
+   "verdict": "PASS",
+   "note": "月搜索5705，均价€8.99，Top3点击集中度21%，购买率2.84%，排名环比-0.1%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-10-01",
+     "endDate": "2026-10-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "Radierbare Gelstifte",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [],
+     "abaSearchVolume": [],
+     "top3ClickShare": [],
+     "top3ConversionShare": []
+    }
+   }
+  },
+  {
+   "keyword": "Erasable Gel Pen",
+   "source": "aba",
+   "searches": 632,
+   "impressions": 18375,
+   "clicks": 241,
+   "purchases": 5,
+   "purchaseRate": 0.008700000122189522,
+   "avgPrice": 8.99,
+   "searchRank": 416884,
+   "searchRankGrowthRate": -1.0561,
+   "top3Asins": [
+    "B0F31FGM9F",
+    "B07FXRKJW4",
+    "B0DHVZB92P"
+   ],
+   "top3ClickShare": [
+    0.1143,
+    0.0857,
+    0.0857
+   ],
+   "verdict": "WEAK",
+   "note": "月搜索632，需求偏窄",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-10-01",
+     "endDate": "2026-10-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "Erasable Gel Pen",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [],
+     "abaSearchVolume": [],
+     "top3ClickShare": [],
+     "top3ConversionShare": []
+    }
+   }
+  },
+  {
+   "keyword": "Radierbare Stifte",
+   "source": "aba",
+   "searches": 11577,
+   "impressions": 341509,
+   "clicks": 5683,
+   "purchases": 371,
+   "purchaseRate": 0.03200000151991844,
+   "avgPrice": 8.99,
+   "searchRank": 22502,
+   "searchRankGrowthRate": -0.2859,
+   "top3Asins": [
+    "B0GWDHTZTG",
+    "B07FXRKJW4",
+    "B0F31FGM9F"
+   ],
+   "top3ClickShare": [
+    0.0906,
+    0.0723,
+    0.0592
+   ],
+   "verdict": "PASS",
+   "note": "月搜索11577，均价€8.99，Top3点击集中度22%，购买率3.20%，排名环比-0.3%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-10-01",
+     "endDate": "2026-10-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "Radierbare Stifte",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [],
+     "abaSearchVolume": [],
+     "top3ClickShare": [],
+     "top3ConversionShare": []
+    }
+   }
+  }
+ ]
+}

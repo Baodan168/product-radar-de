@@ -1,0 +1,497 @@
+{
+ "site": "DE",
+ "category": "Bedding",
+ "query": "bettwäsche",
+ "fetched_at": "2026-12-09T11:26:22",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "3167641:3340952031",
+  "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche",
+  "nodePath": [
+   "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche"
+  ],
+  "productCount": 13853
+ },
+ "nodes": [
+  {
+   "categoryId": "3167641:3340952031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche"
+   ],
+   "productCount": 13853
+  },
+  {
+   "categoryId": "3167641:3340952031:10399161",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Wohn- & Kuscheldecken",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Wohn- & Kuscheldecken"
+   ],
+   "productCount": 2568
+  },
+  {
+   "categoryId": "3167641:3340952031:3340964031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kissen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kissen"
+   ],
+   "productCount": 2560
+  },
+  {
+   "categoryId": "3167641:3340952031:22217712031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettbezüge & Sets",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettbezüge & Sets"
+   ],
+   "productCount": 2466
+  },
+  {
+   "categoryId": "3167641:3340952031:22217712031:293318011",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettbezüge & Sets:Bettwäsche-Sets",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettbezüge & Sets:Bettwäsche-Sets"
+   ],
+   "productCount": 2412
+  },
+  {
+   "categoryId": "3167641:3340952031:3340972031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettlaken & Kissenbezüge",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettlaken & Kissenbezüge"
+   ],
+   "productCount": 1648
+  },
+  {
+   "categoryId": "3167641:3340952031:3340978031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettzubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettzubehör"
+   ],
+   "productCount": 995
+  },
+  {
+   "categoryId": "3167641:3340952031:10398681",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettdecken",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettdecken"
+   ],
+   "productCount": 958
+  },
+  {
+   "categoryId": "3167641:3340952031:10399161:3340955031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Wohn- & Kuscheldecken:Kuscheldecke",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Wohn- & Kuscheldecken:Kuscheldecke"
+   ],
+   "productCount": 943
+  },
+  {
+   "categoryId": "3167641:3340952031:10399161:30029835031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Wohn- & Kuscheldecken:Tragbare Decken",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Wohn- & Kuscheldecken:Tragbare Decken"
+   ],
+   "productCount": 880
+  },
+  {
+   "categoryId": "3167641:3340952031:3340972031:388927011",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettlaken & Kissenbezüge:Kissenbezüge",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettlaken & Kissenbezüge:Kissenbezüge"
+   ],
+   "productCount": 848
+  },
+  {
+   "categoryId": "3167641:3340952031:3340988031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kinderbettausstattung",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kinderbettausstattung"
+   ],
+   "productCount": 777
+  },
+  {
+   "categoryId": "3167641:3340952031:3340964031:391454011",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kissen:Kopfkissen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kissen:Kopfkissen"
+   ],
+   "productCount": 738
+  },
+  {
+   "categoryId": "3167641:3340952031:3340972031:3340973031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettlaken & Kissenbezüge:Spannbetttücher",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettlaken & Kissenbezüge:Spannbetttücher"
+   ],
+   "productCount": 665
+  },
+  {
+   "categoryId": "3167641:3340952031:205726368031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Tagesdecken, Überwürfe & Sets",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Tagesdecken, Überwürfe & Sets"
+   ],
+   "productCount": 633
+  },
+  {
+   "categoryId": "3167641:3340952031:205726368031:359385031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Tagesdecken, Überwürfe & Sets:Tagesdecken",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Tagesdecken, Überwürfe & Sets:Tagesdecken"
+   ],
+   "productCount": 624
+  },
+  {
+   "categoryId": "3167641:3340952031:3340964031:3340969031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kissen:Nackenhörnchen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kissen:Nackenhörnchen"
+   ],
+   "productCount": 538
+  },
+  {
+   "categoryId": "3167641:3340952031:27005665031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Matratzenauflagen & Topper",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Matratzenauflagen & Topper"
+   ],
+   "productCount": 418
+  },
+  {
+   "categoryId": "3167641:3340952031:3340964031:3340967031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kissen:Beinkissen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kissen:Beinkissen"
+   ],
+   "productCount": 345
+  },
+  {
+   "categoryId": "3167641:3340952031:10399161:52173391031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Wohn- & Kuscheldecken:Elektrische Decken",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Wohn- & Kuscheldecken:Elektrische Decken"
+   ],
+   "productCount": 307
+  },
+  {
+   "categoryId": "3167641:3340952031:3341003031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Luftbetten & Luftbettzubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Luftbetten & Luftbettzubehör"
+   ],
+   "productCount": 292
+  },
+  {
+   "categoryId": "3167641:3340952031:3340978031:3340979031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettzubehör:Betterhöher",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettzubehör:Betterhöher"
+   ],
+   "productCount": 276
+  },
+  {
+   "categoryId": "3167641:3340952031:3340964031:3340968031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kissen:Lendenkissen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kissen:Lendenkissen"
+   ],
+   "productCount": 271
+  },
+  {
+   "categoryId": "3167641:3340952031:27005665031:27005668031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Matratzenauflagen & Topper:Matratzentopper",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Matratzenauflagen & Topper:Matratzentopper"
+   ],
+   "productCount": 271
+  },
+  {
+   "categoryId": "3167641:3340952031:3340978031:3340985031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettzubehör:Bettlakenspanner",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettzubehör:Bettlakenspanner"
+   ],
+   "productCount": 266
+  },
+  {
+   "categoryId": "3167641:3340952031:3340988031:3340989031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kinderbettausstattung:Bettwaren-Sets",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kinderbettausstattung:Bettwaren-Sets"
+   ],
+   "productCount": 260
+  },
+  {
+   "categoryId": "3167641:3340952031:3341003031:659891031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Luftbetten & Luftbettzubehör:Luftbetten",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Luftbetten & Luftbettzubehör:Luftbetten"
+   ],
+   "productCount": 256
+  },
+  {
+   "categoryId": "64187031:2860102031:15106314031:2860414031:2860416031",
+   "name": "Drogerie & Körperpflege:Medizinische Geräte & Verbrauchsmaterialien:Hauspflege:Inkontinenz:Bettwäsche & Mobiliarschutz",
+   "nodePath": [
+    "Drogerie & Körperpflege:Medizinische Geräte & Verbrauchsmaterialien:Hauspflege:Inkontinenz:Bettwäsche & Mobiliarschutz"
+   ],
+   "productCount": 243
+  },
+  {
+   "categoryId": "3167641:3340952031:3340964031:3340965031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kissen:Schwangerschafts- & Seitenschläferkissen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kissen:Schwangerschafts- & Seitenschläferkissen"
+   ],
+   "productCount": 223
+  },
+  {
+   "categoryId": "3167641:3340952031:3340964031:1390563031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kissen:Bücherkissen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kissen:Bücherkissen"
+   ],
+   "productCount": 214
+  },
+  {
+   "categoryId": "3167641:3340952031:3340978031:3340980031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettzubehör:Betttaschen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettzubehör:Betttaschen"
+   ],
+   "productCount": 209
+  },
+  {
+   "categoryId": "3167641:3340952031:10399161:52173388031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Wohn- & Kuscheldecken:Heizdecken & Wärmeunterbetten",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Wohn- & Kuscheldecken:Heizdecken & Wärmeunterbetten"
+   ],
+   "productCount": 199
+  },
+  {
+   "categoryId": "355007011:3968975031:3968976031:3968977031",
+   "name": "Baby:Baby- & Kleinkinderzimmer:Bettausstattung:Babybettwaren & -bettwäsche",
+   "nodePath": [
+    "Baby:Baby- & Kleinkinderzimmer:Bettausstattung:Babybettwaren & -bettwäsche"
+   ],
+   "productCount": 192
+  },
+  {
+   "categoryId": "3167641:3340952031:3340988031:3340990031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kinderbettausstattung:Decken",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kinderbettausstattung:Decken"
+   ],
+   "productCount": 174
+  },
+  {
+   "categoryId": "3167641:3340952031:27005664031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Matratzenschutz & Ummantelungen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Matratzenschutz & Ummantelungen"
+   ],
+   "productCount": 165
+  },
+  {
+   "categoryId": "3167641:3340952031:3340954031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettvolants",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettvolants"
+   ],
+   "productCount": 155
+  },
+  {
+   "categoryId": "64187031:2860102031:15106314031:2860414031:2860416031:26930409031",
+   "name": "Drogerie & Körperpflege:Medizinische Geräte & Verbrauchsmaterialien:Hauspflege:Inkontinenz:Bettwäsche & Mobiliarschutz:Wiederverwendbare Unterlagen",
+   "nodePath": [
+    "Drogerie & Körperpflege:Medizinische Geräte & Verbrauchsmaterialien:Hauspflege:Inkontinenz:Bettwäsche & Mobiliarschutz:Wiederverwendbare Unterlagen"
+   ],
+   "productCount": 124
+  },
+  {
+   "categoryId": "3167641:3340952031:3340978031:3340982031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettzubehör:Bettdeckenclips",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettzubehör:Bettdeckenclips"
+   ],
+   "productCount": 122
+  },
+  {
+   "categoryId": "355007011:3968975031:3968976031:3968977031:3968984031",
+   "name": "Baby:Baby- & Kleinkinderzimmer:Bettausstattung:Babybettwaren & -bettwäsche:Spannbetttücher & Laken",
+   "nodePath": [
+    "Baby:Baby- & Kleinkinderzimmer:Bettausstattung:Babybettwaren & -bettwäsche:Spannbetttücher & Laken"
+   ],
+   "productCount": 115
+  },
+  {
+   "categoryId": "3167641:3340952031:3340988031:542634031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kinderbettausstattung:Kinderkopfkissen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kinderbettausstattung:Kinderkopfkissen"
+   ],
+   "productCount": 114
+  },
+  {
+   "categoryId": "64187031:2860102031:15106314031:2860414031:2860416031:26930408031",
+   "name": "Drogerie & Körperpflege:Medizinische Geräte & Verbrauchsmaterialien:Hauspflege:Inkontinenz:Bettwäsche & Mobiliarschutz:Einwegunterlagen",
+   "nodePath": [
+    "Drogerie & Körperpflege:Medizinische Geräte & Verbrauchsmaterialien:Hauspflege:Inkontinenz:Bettwäsche & Mobiliarschutz:Einwegunterlagen"
+   ],
+   "productCount": 113
+  },
+  {
+   "categoryId": "340852031:445315031:13357914031:27975437031",
+   "name": "Haustier:Katzen:Katzenbetten, Decken & Möbel:Bettwäsche",
+   "nodePath": [
+    "Haustier:Katzen:Katzenbetten, Decken & Möbel:Bettwäsche"
+   ],
+   "productCount": 106
+  },
+  {
+   "categoryId": "340852031:445315031:13357914031:27975437031:13357915031",
+   "name": "Haustier:Katzen:Katzenbetten, Decken & Möbel:Bettwäsche:Decken",
+   "nodePath": [
+    "Haustier:Katzen:Katzenbetten, Decken & Möbel:Bettwäsche:Decken"
+   ],
+   "productCount": 106
+  },
+  {
+   "categoryId": "3167641:3340952031:3340988031:3340990031:30029853031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kinderbettausstattung:Decken:Überdecken",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kinderbettausstattung:Decken:Überdecken"
+   ],
+   "productCount": 105
+  },
+  {
+   "categoryId": "3167641:3340952031:27005665031:27005669031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Matratzenauflagen & Topper:Matratzenauflagen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Matratzenauflagen & Topper:Matratzenauflagen"
+   ],
+   "productCount": 105
+  },
+  {
+   "categoryId": "3167641:3340952031:27005664031:27005666031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Matratzenschutz & Ummantelungen:Matratzenauflagen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Matratzenschutz & Ummantelungen:Matratzenauflagen"
+   ],
+   "productCount": 105
+  },
+  {
+   "categoryId": "3167641:3340952031:3340953031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettvorhänge",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettvorhänge"
+   ],
+   "productCount": 102
+  },
+  {
+   "categoryId": "3167641:3340952031:10399161:52173389031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Wohn- & Kuscheldecken:Gewichtete Decken",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Wohn- & Kuscheldecken:Gewichtete Decken"
+   ],
+   "productCount": 97
+  },
+  {
+   "categoryId": "3167641:3340952031:3340972031:3340974031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettlaken & Kissenbezüge:Bettlaken",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettlaken & Kissenbezüge:Bettlaken"
+   ],
+   "productCount": 92
+  },
+  {
+   "categoryId": "3167641:3340952031:3340964031:3340970031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kissen:Antischnarchkissen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kissen:Antischnarchkissen"
+   ],
+   "productCount": 83
+  },
+  {
+   "categoryId": "3167641:3340952031:3340964031:3340966031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kissen:Nackenrollen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kissen:Nackenrollen"
+   ],
+   "productCount": 82
+  },
+  {
+   "categoryId": "3167641:3340952031:3340978031:3340986031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettzubehör:Liebesbrücken",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettzubehör:Liebesbrücken"
+   ],
+   "productCount": 80
+  },
+  {
+   "categoryId": "3167641:3340952031:3340988031:3340991031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kinderbettausstattung:Bettbezüge",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kinderbettausstattung:Bettbezüge"
+   ],
+   "productCount": 70
+  },
+  {
+   "categoryId": "3167641:3340952031:10399161:3340957031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Wohn- & Kuscheldecken:Bettüberwürfe",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Wohn- & Kuscheldecken:Bettüberwürfe"
+   ],
+   "productCount": 70
+  },
+  {
+   "categoryId": "3167641:3340952031:27005664031:27005667031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Matratzenschutz & Ummantelungen:Matratzen-Schutzhüllen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Matratzenschutz & Ummantelungen:Matratzen-Schutzhüllen"
+   ],
+   "productCount": 54
+  },
+  {
+   "categoryId": "3167641:3340952031:3340988031:3340993031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kinderbettausstattung:Tagesdecken",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Kinderbettausstattung:Tagesdecken"
+   ],
+   "productCount": 48
+  },
+  {
+   "categoryId": "3167641:3340952031:22217712031:3340959031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettbezüge & Sets:Bettbezüge",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettbezüge & Sets:Bettbezüge"
+   ],
+   "productCount": 47
+  },
+  {
+   "categoryId": "355007011:3968975031:3968976031:3968977031:3968980031",
+   "name": "Baby:Baby- & Kleinkinderzimmer:Bettausstattung:Babybettwaren & -bettwäsche:Bettwäsche-Sets",
+   "nodePath": [
+    "Baby:Baby- & Kleinkinderzimmer:Bettausstattung:Babybettwaren & -bettwäsche:Bettwäsche-Sets"
+   ],
+   "productCount": 46
+  },
+  {
+   "categoryId": "3167641:3340952031:30029833031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettläufer & Schals",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche:Bettläufer & Schals"
+   ],
+   "productCount": 43
+  },
+  {
+   "categoryId": "355007011:3968975031:3968976031:3968991031:3968994031",
+   "name": "Baby:Baby- & Kleinkinderzimmer:Bettausstattung:Kleinkindbettausstattung:Bettwäsche-Sets",
+   "nodePath": [
+    "Baby:Baby- & Kleinkinderzimmer:Bettausstattung:Kleinkindbettausstattung:Bettwäsche-Sets"
+   ],
+   "productCount": 32
+  }
+ ]
+}

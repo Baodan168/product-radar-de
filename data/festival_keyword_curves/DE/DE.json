@@ -1,0 +1,1098 @@
+{
+ "site": "DE",
+ "updated_at": "2026-12-09T12:42:38",
+ "results": {
+  "kürbis schnitz set": {
+   "keyword": "kürbis schnitz set",
+   "festival": "万圣节（Halloween）",
+   "date": "2026-10-31",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 0
+    },
+    {
+     "month": 202512,
+     "sv": 0
+    },
+    {
+     "month": 202601,
+     "sv": 0
+    },
+    {
+     "month": 202602,
+     "sv": 0
+    },
+    {
+     "month": 202603,
+     "sv": 0
+    },
+    {
+     "month": 202604,
+     "sv": 0
+    },
+    {
+     "month": 202605,
+     "sv": 0
+    },
+    {
+     "month": 202606,
+     "sv": 0
+    },
+    {
+     "month": 202607,
+     "sv": 0
+    },
+    {
+     "month": 202608,
+     "sv": 0
+    },
+    {
+     "month": 202609,
+     "sv": 0
+    },
+    {
+     "month": 202610,
+     "sv": 1435
+    }
+   ],
+   "ramp_start": 202610,
+   "lead_days": null
+  },
+  "laternen bastelset": {
+   "keyword": "laternen bastelset",
+   "festival": "圣马丁节（St. Martin / Laternenfest）",
+   "date": "2026-11-11",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 54533
+    },
+    {
+     "month": 202512,
+     "sv": 245
+    },
+    {
+     "month": 202601,
+     "sv": 0
+    },
+    {
+     "month": 202602,
+     "sv": 0
+    },
+    {
+     "month": 202603,
+     "sv": 0
+    },
+    {
+     "month": 202604,
+     "sv": 0
+    },
+    {
+     "month": 202605,
+     "sv": 0
+    },
+    {
+     "month": 202606,
+     "sv": 0
+    },
+    {
+     "month": 202607,
+     "sv": 0
+    },
+    {
+     "month": 202608,
+     "sv": 4628
+    },
+    {
+     "month": 202609,
+     "sv": 34732
+    },
+    {
+     "month": 202610,
+     "sv": 122995
+    },
+    {
+     "month": 202611,
+     "sv": 60252
+    }
+   ],
+   "ramp_start": 202610,
+   "lead_days": 30
+  },
+  "schubladenorganizer küche": {
+   "keyword": "schubladenorganizer küche",
+   "festival": "黑色星期五（Black Friday）",
+   "date": "2026-11-27",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 2181
+    },
+    {
+     "month": 202512,
+     "sv": 2702
+    },
+    {
+     "month": 202601,
+     "sv": 3938
+    },
+    {
+     "month": 202602,
+     "sv": 3442
+    },
+    {
+     "month": 202603,
+     "sv": 2694
+    },
+    {
+     "month": 202604,
+     "sv": 2371
+    },
+    {
+     "month": 202605,
+     "sv": 2151
+    },
+    {
+     "month": 202606,
+     "sv": 2021
+    },
+    {
+     "month": 202607,
+     "sv": 2524
+    },
+    {
+     "month": 202608,
+     "sv": 2911
+    },
+    {
+     "month": 202609,
+     "sv": 3263
+    },
+    {
+     "month": 202610,
+     "sv": 3100
+    },
+    {
+     "month": 202611,
+     "sv": 2457
+    }
+   ],
+   "ramp_start": 202512,
+   "lead_days": null
+  },
+  "adventskranz rohling": {
+   "keyword": "adventskranz rohling",
+   "festival": "降临节季（1. Advent + Adventskranz）",
+   "date": "2026-11-29",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 15190
+    },
+    {
+     "month": 202512,
+     "sv": 0
+    },
+    {
+     "month": 202601,
+     "sv": 0
+    },
+    {
+     "month": 202602,
+     "sv": 0
+    },
+    {
+     "month": 202603,
+     "sv": 0
+    },
+    {
+     "month": 202604,
+     "sv": 0
+    },
+    {
+     "month": 202605,
+     "sv": 0
+    },
+    {
+     "month": 202606,
+     "sv": 0
+    },
+    {
+     "month": 202607,
+     "sv": 0
+    },
+    {
+     "month": 202608,
+     "sv": 0
+    },
+    {
+     "month": 202609,
+     "sv": 0
+    },
+    {
+     "month": 202610,
+     "sv": 3844
+    },
+    {
+     "month": 202611,
+     "sv": 16125
+    }
+   ],
+   "ramp_start": 202611,
+   "lead_days": null
+  },
+  "nikolaus stiefel deko": {
+   "keyword": "weihnachtsstofe hängen",
+   "festival": "尼古拉斯日（Nikolaustag）",
+   "date": "2026-12-06",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "weihnachtskugeln set": {
+   "keyword": "weihnachtskugeln set",
+   "festival": "圣诞节 2027（Weihnachten）",
+   "date": "2027-12-25",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 12956
+    },
+    {
+     "month": 202512,
+     "sv": 11115
+    },
+    {
+     "month": 202601,
+     "sv": 0
+    },
+    {
+     "month": 202602,
+     "sv": 0
+    },
+    {
+     "month": 202603,
+     "sv": 0
+    },
+    {
+     "month": 202604,
+     "sv": 0
+    },
+    {
+     "month": 202605,
+     "sv": 0
+    },
+    {
+     "month": 202606,
+     "sv": 0
+    },
+    {
+     "month": 202607,
+     "sv": 0
+    },
+    {
+     "month": 202608,
+     "sv": 0
+    },
+    {
+     "month": 202609,
+     "sv": 685
+    },
+    {
+     "month": 202610,
+     "sv": 2963
+    },
+    {
+     "month": 202611,
+     "sv": 9880
+    }
+   ],
+   "ramp_start": null,
+   "lead_days": null
+  },
+  "silvester deko party": {
+   "keyword": "silvester deko party",
+   "festival": "跨年夜（Silvester）",
+   "date": "2026-12-31",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 0
+    },
+    {
+     "month": 202512,
+     "sv": 0
+    },
+    {
+     "month": 202601,
+     "sv": 0
+    },
+    {
+     "month": 202602,
+     "sv": 0
+    },
+    {
+     "month": 202603,
+     "sv": 0
+    },
+    {
+     "month": 202604,
+     "sv": 0
+    },
+    {
+     "month": 202605,
+     "sv": 0
+    },
+    {
+     "month": 202606,
+     "sv": 0
+    },
+    {
+     "month": 202607,
+     "sv": 0
+    },
+    {
+     "month": 202608,
+     "sv": 0
+    },
+    {
+     "month": 202609,
+     "sv": 0
+    },
+    {
+     "month": 202610,
+     "sv": 0
+    }
+   ],
+   "ramp_start": null,
+   "lead_days": null
+  },
+  "karneval gesicht tattoo": {
+   "keyword": "face gems fasching",
+   "festival": "狂欢节（Karneval / Fasching）",
+   "date": "2027-02-08",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "herz lichterkette": {
+   "keyword": "herz lichterkette",
+   "festival": "情人节（Valentinstag）",
+   "date": "2027-02-14",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 536
+    },
+    {
+     "month": 202512,
+     "sv": 836
+    },
+    {
+     "month": 202601,
+     "sv": 2138
+    },
+    {
+     "month": 202602,
+     "sv": 2284
+    },
+    {
+     "month": 202603,
+     "sv": 0
+    },
+    {
+     "month": 202604,
+     "sv": 0
+    },
+    {
+     "month": 202605,
+     "sv": 0
+    },
+    {
+     "month": 202606,
+     "sv": 0
+    },
+    {
+     "month": 202607,
+     "sv": 0
+    },
+    {
+     "month": 202608,
+     "sv": 0
+    },
+    {
+     "month": 202609,
+     "sv": 0
+    },
+    {
+     "month": 202610,
+     "sv": 1
+    },
+    {
+     "month": 202611,
+     "sv": 760
+    }
+   ],
+   "ramp_start": 202601,
+   "lead_days": 30
+  },
+  "ostereier deko set": {
+   "keyword": "eier zum aufhängen",
+   "festival": "复活节（Ostern）",
+   "date": "2027-03-28",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 0
+    },
+    {
+     "month": 202512,
+     "sv": 0
+    },
+    {
+     "month": 202601,
+     "sv": 0
+    },
+    {
+     "month": 202602,
+     "sv": 0
+    },
+    {
+     "month": 202603,
+     "sv": 2488
+    },
+    {
+     "month": 202604,
+     "sv": 0
+    },
+    {
+     "month": 202605,
+     "sv": 0
+    },
+    {
+     "month": 202606,
+     "sv": 0
+    },
+    {
+     "month": 202607,
+     "sv": 0
+    },
+    {
+     "month": 202608,
+     "sv": 0
+    },
+    {
+     "month": 202609,
+     "sv": 0
+    },
+    {
+     "month": 202610,
+     "sv": 0
+    }
+   ],
+   "ramp_start": 202603,
+   "lead_days": null
+  },
+  "picknickdecke faltbar": {
+   "keyword": "picknickdecke faltbar",
+   "festival": "父亲节/升天节（Vatertag）",
+   "date": "2027-05-06",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 0
+    },
+    {
+     "month": 202512,
+     "sv": 0
+    },
+    {
+     "month": 202601,
+     "sv": 0
+    },
+    {
+     "month": 202602,
+     "sv": 0
+    },
+    {
+     "month": 202603,
+     "sv": 0
+    },
+    {
+     "month": 202604,
+     "sv": 0
+    },
+    {
+     "month": 202605,
+     "sv": 0
+    },
+    {
+     "month": 202606,
+     "sv": 0
+    },
+    {
+     "month": 202607,
+     "sv": 0
+    },
+    {
+     "month": 202608,
+     "sv": 654
+    },
+    {
+     "month": 202609,
+     "sv": 0
+    },
+    {
+     "month": 202610,
+     "sv": 0
+    }
+   ],
+   "ramp_start": 202608,
+   "lead_days": null
+  },
+  "schmuckaufbewahrung damen": {
+   "keyword": "schmuckkasten klein",
+   "festival": "母亲节（Muttertag）",
+   "date": "2027-05-09",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 1300
+    },
+    {
+     "month": 202512,
+     "sv": 2121
+    },
+    {
+     "month": 202601,
+     "sv": 1188
+    },
+    {
+     "month": 202602,
+     "sv": 1340
+    },
+    {
+     "month": 202603,
+     "sv": 634
+    },
+    {
+     "month": 202604,
+     "sv": 0
+    },
+    {
+     "month": 202605,
+     "sv": 0
+    },
+    {
+     "month": 202606,
+     "sv": 0
+    },
+    {
+     "month": 202607,
+     "sv": 438
+    },
+    {
+     "month": 202608,
+     "sv": 433
+    },
+    {
+     "month": 202609,
+     "sv": 783
+    },
+    {
+     "month": 202610,
+     "sv": 0
+    },
+    {
+     "month": 202611,
+     "sv": 857
+    }
+   ],
+   "ramp_start": null,
+   "lead_days": null
+  },
+  "wochenplaner magnetisch": {
+   "keyword": "wochenplaner magnetisch",
+   "festival": "开学季（Schulanfang）",
+   "date": "2027-08-09",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 4071
+    },
+    {
+     "month": 202512,
+     "sv": 3652
+    },
+    {
+     "month": 202601,
+     "sv": 5759
+    },
+    {
+     "month": 202602,
+     "sv": 5304
+    },
+    {
+     "month": 202603,
+     "sv": 4357
+    },
+    {
+     "month": 202604,
+     "sv": 4209
+    },
+    {
+     "month": 202605,
+     "sv": 3894
+    },
+    {
+     "month": 202606,
+     "sv": 4029
+    },
+    {
+     "month": 202607,
+     "sv": 4339
+    },
+    {
+     "month": 202608,
+     "sv": 4960
+    },
+    {
+     "month": 202609,
+     "sv": 6412
+    },
+    {
+     "month": 202610,
+     "sv": 4646
+    },
+    {
+     "month": 202611,
+     "sv": 3952
+    }
+   ],
+   "ramp_start": 202601,
+   "lead_days": 210
+  },
+  "laubgreifer handschuh": {
+   "keyword": "laubkescher claws",
+   "festival": "秋园整理季（Herbst im Garten）",
+   "date": "2027-09-15",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "deutschland fahnenkette": {
+   "keyword": "deutschland fahnenkette",
+   "festival": "德国统一日（Tag der Deutschen Einheit）",
+   "date": "2027-10-03",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 0
+    },
+    {
+     "month": 202512,
+     "sv": 0
+    },
+    {
+     "month": 202601,
+     "sv": 0
+    },
+    {
+     "month": 202602,
+     "sv": 0
+    },
+    {
+     "month": 202603,
+     "sv": 0
+    },
+    {
+     "month": 202604,
+     "sv": 0
+    },
+    {
+     "month": 202605,
+     "sv": 0
+    },
+    {
+     "month": 202606,
+     "sv": 0
+    },
+    {
+     "month": 202607,
+     "sv": 0
+    },
+    {
+     "month": 202608,
+     "sv": 0
+    },
+    {
+     "month": 202609,
+     "sv": 0
+    },
+    {
+     "month": 202610,
+     "sv": 0
+    }
+   ],
+   "ramp_start": null,
+   "lead_days": null
+  },
+  "neujahrsdeko": {
+   "keyword": "neujahrsdeko",
+   "festival": "新年（Neujahr）",
+   "date": "2027-01-01",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 0
+    },
+    {
+     "month": 202512,
+     "sv": 1482
+    },
+    {
+     "month": 202601,
+     "sv": 0
+    },
+    {
+     "month": 202602,
+     "sv": 0
+    },
+    {
+     "month": 202603,
+     "sv": 0
+    },
+    {
+     "month": 202604,
+     "sv": 0
+    },
+    {
+     "month": 202605,
+     "sv": 0
+    },
+    {
+     "month": 202606,
+     "sv": 0
+    },
+    {
+     "month": 202607,
+     "sv": 0
+    },
+    {
+     "month": 202608,
+     "sv": 0
+    },
+    {
+     "month": 202609,
+     "sv": 0
+    },
+    {
+     "month": 202610,
+     "sv": 0
+    }
+   ],
+   "ramp_start": 202512,
+   "lead_days": 30
+  },
+  "hexenhut": {
+   "keyword": "hexenhut",
+   "festival": "瓦尔普吉斯之夜",
+   "date": "2027-04-30",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 3915
+    },
+    {
+     "month": 202512,
+     "sv": 3036
+    },
+    {
+     "month": 202601,
+     "sv": 12555
+    },
+    {
+     "month": 202602,
+     "sv": 14353
+    },
+    {
+     "month": 202603,
+     "sv": 2733
+    },
+    {
+     "month": 202604,
+     "sv": 6392
+    },
+    {
+     "month": 202605,
+     "sv": 3085
+    },
+    {
+     "month": 202606,
+     "sv": 3334
+    },
+    {
+     "month": 202607,
+     "sv": 3996
+    },
+    {
+     "month": 202608,
+     "sv": 8540
+    },
+    {
+     "month": 202609,
+     "sv": 20055
+    },
+    {
+     "month": 202610,
+     "sv": 61832
+    },
+    {
+     "month": 202611,
+     "sv": 4234
+    }
+   ],
+   "ramp_start": 202610,
+   "lead_days": 180
+  },
+  "grillbesteck": {
+   "keyword": "grillbesteck",
+   "festival": "夏至&烧烤季启动",
+   "date": "2027-06-21",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 4890
+    },
+    {
+     "month": 202512,
+     "sv": 7232
+    },
+    {
+     "month": 202601,
+     "sv": 3406
+    },
+    {
+     "month": 202602,
+     "sv": 4276
+    },
+    {
+     "month": 202603,
+     "sv": 11845
+    },
+    {
+     "month": 202604,
+     "sv": 13644
+    },
+    {
+     "month": 202605,
+     "sv": 15488
+    },
+    {
+     "month": 202606,
+     "sv": 12835
+    },
+    {
+     "month": 202607,
+     "sv": 11524
+    },
+    {
+     "month": 202608,
+     "sv": 8225
+    },
+    {
+     "month": 202609,
+     "sv": 4793
+    },
+    {
+     "month": 202610,
+     "sv": 3297
+    },
+    {
+     "month": 202611,
+     "sv": 4086
+    }
+   ],
+   "ramp_start": 202603,
+   "lead_days": 90
+  },
+  "schreibtisch organizer": {
+   "keyword": "schreibtisch organizer",
+   "festival": "亚马逊Prime Day",
+   "date": "2027-07-13",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 67981
+    },
+    {
+     "month": 202512,
+     "sv": 80824
+    },
+    {
+     "month": 202601,
+     "sv": 117054
+    },
+    {
+     "month": 202602,
+     "sv": 119160
+    },
+    {
+     "month": 202603,
+     "sv": 78673
+    },
+    {
+     "month": 202604,
+     "sv": 64839
+    },
+    {
+     "month": 202605,
+     "sv": 45861
+    },
+    {
+     "month": 202606,
+     "sv": 41113
+    },
+    {
+     "month": 202607,
+     "sv": 73748
+    },
+    {
+     "month": 202608,
+     "sv": 120377
+    },
+    {
+     "month": 202609,
+     "sv": 133651
+    },
+    {
+     "month": 202610,
+     "sv": 91183
+    },
+    {
+     "month": 202611,
+     "sv": 71399
+    }
+   ],
+   "ramp_start": 202608,
+   "lead_days": null
+  },
+  "packwürfel": {
+   "keyword": "packwürfel",
+   "festival": "黑五&网一",
+   "date": "2027-11-26",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 14209
+    },
+    {
+     "month": 202512,
+     "sv": 13762
+    },
+    {
+     "month": 202601,
+     "sv": 17044
+    },
+    {
+     "month": 202602,
+     "sv": 17979
+    },
+    {
+     "month": 202603,
+     "sv": 17800
+    },
+    {
+     "month": 202604,
+     "sv": 18409
+    },
+    {
+     "month": 202605,
+     "sv": 18329
+    },
+    {
+     "month": 202606,
+     "sv": 20390
+    },
+    {
+     "month": 202607,
+     "sv": 28786
+    },
+    {
+     "month": 202608,
+     "sv": 25590
+    },
+    {
+     "month": 202609,
+     "sv": 19602
+    },
+    {
+     "month": 202610,
+     "sv": 17270
+    },
+    {
+     "month": 202611,
+     "sv": 13916
+    }
+   ],
+   "ramp_start": 202602,
+   "lead_days": null
+  },
+  "isolierte flasche": {
+   "keyword": "thermosflasche",
+   "festival": "双十一（11.11）",
+   "date": "2027-11-11",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 56613
+    },
+    {
+     "month": 202512,
+     "sv": 44733
+    },
+    {
+     "month": 202601,
+     "sv": 37455
+    },
+    {
+     "month": 202602,
+     "sv": 26763
+    },
+    {
+     "month": 202603,
+     "sv": 23134
+    },
+    {
+     "month": 202604,
+     "sv": 22147
+    },
+    {
+     "month": 202605,
+     "sv": 24953
+    },
+    {
+     "month": 202606,
+     "sv": 38561
+    },
+    {
+     "month": 202607,
+     "sv": 43105
+    },
+    {
+     "month": 202608,
+     "sv": 54237
+    },
+    {
+     "month": 202609,
+     "sv": 54773
+    },
+    {
+     "month": 202610,
+     "sv": 40089
+    },
+    {
+     "month": 202611,
+     "sv": 38653
+    }
+   ],
+   "ramp_start": null,
+   "lead_days": null
+  }
+ }
+}

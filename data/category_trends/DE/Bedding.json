@@ -1,0 +1,5345 @@
+{
+ "site": "DE",
+ "category": "Bedding",
+ "categoryId": "3167641:3340952031",
+ "nodeName": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche",
+ "fetched_at": "2026-12-09T12:04:23",
+ "keyword_pool": {
+  "items": [
+   {
+    "keyword": "gewichtsdecke",
+    "keywordCn": "加重毯",
+    "keywordJp": "ウエイトブランケット",
+    "marketPeriod": "N",
+    "searches": 61116,
+    "trendList": []
+   },
+   {
+    "keyword": "katseye",
+    "keywordCn": "katseye",
+    "keywordJp": "カッツアイ",
+    "marketPeriod": "N",
+    "searches": 46378,
+    "trendList": []
+   },
+   {
+    "keyword": "tagesdecke",
+    "keywordCn": "床单",
+    "keywordJp": "ベッドカバー",
+    "marketPeriod": "N",
+    "searches": 28228,
+    "trendList": []
+   },
+   {
+    "keyword": "tagesdecke 220x240",
+    "keywordCn": "床罩220x240",
+    "keywordJp": "ベッドカバー 220x240",
+    "marketPeriod": "N",
+    "searches": 23571,
+    "trendList": []
+   },
+   {
+    "keyword": "tagesdecke 200x220",
+    "keywordCn": "床罩 200x220",
+    "keywordJp": "ベッドカバー200x220",
+    "marketPeriod": "N",
+    "searches": 17207,
+    "trendList": []
+   },
+   {
+    "keyword": "katseye lightstick",
+    "keywordCn": "Katseye 荧光棒",
+    "keywordJp": "カットセイ・ライトスティック",
+    "marketPeriod": "N",
+    "searches": 16277,
+    "trendList": []
+   },
+   {
+    "keyword": "katseye merch",
+    "keywordCn": "Katseye周边商品",
+    "keywordJp": "キャットアイ マーチ",
+    "marketPeriod": "N",
+    "searches": 15731,
+    "trendList": []
+   },
+   {
+    "keyword": "tagesdecke 240x260",
+    "keywordCn": "床罩 240x260",
+    "keywordJp": "ベッドカバー 240x260",
+    "marketPeriod": "N",
+    "searches": 12655,
+    "trendList": []
+   },
+   {
+    "keyword": "gewichtsdecke erwachsene",
+    "keywordCn": "体重毯成人",
+    "keywordJp": "ウェイトブランケット大人",
+    "marketPeriod": "S10,S11",
+    "searches": 13877,
+    "trendList": []
+   },
+   {
+    "keyword": "wasserbett conditioner",
+    "keywordCn": "水床空调",
+    "keywordJp": "ウォーターベッドコンディショナー",
+    "marketPeriod": "N",
+    "searches": 9005,
+    "trendList": []
+   },
+   {
+    "keyword": "baumwolldecke",
+    "keywordCn": "棉毯",
+    "keywordJp": "コットンブランケット",
+    "marketPeriod": "N",
+    "searches": 9705,
+    "trendList": []
+   },
+   {
+    "keyword": "katseye adventskalender",
+    "keywordCn": "Katseye倒计日历",
+    "keywordJp": "キャットアイ アドベントカレンダー",
+    "marketPeriod": "S11",
+    "searches": 10064,
+    "trendList": []
+   },
+   {
+    "keyword": "sofaüberwurf",
+    "keywordCn": "沙发扔",
+    "keywordJp": "ソファスロー",
+    "marketPeriod": "N",
+    "searches": 7602,
+    "trendList": []
+   },
+   {
+    "keyword": "sofa überwurf",
+    "keywordCn": "沙发扔",
+    "keywordJp": "ソファスロー",
+    "marketPeriod": "N",
+    "searches": 6268,
+    "trendList": []
+   },
+   {
+    "keyword": "bettüberwurf",
+    "keywordCn": "床单",
+    "keywordJp": "ベッドカバー",
+    "marketPeriod": "N",
+    "searches": 6756,
+    "trendList": []
+   },
+   {
+    "keyword": "conditioner",
+    "keywordCn": "条件",
+    "keywordJp": "コンディショナー",
+    "marketPeriod": "N",
+    "searches": 16335,
+    "trendList": []
+   },
+   {
+    "keyword": "harry potter bettwäsche",
+    "keywordCn": "哈里-波特的床单",
+    "keywordJp": "ハリー・ポッターのベッドリネン",
+    "marketPeriod": "S11",
+    "searches": 13017,
+    "trendList": []
+   },
+   {
+    "keyword": "katseye poster",
+    "keywordCn": "katseye 海报",
+    "keywordJp": "ケイティーアイ ポスター",
+    "marketPeriod": "N",
+    "searches": 5496,
+    "trendList": []
+   },
+   {
+    "keyword": "wolldecke 220x240",
+    "keywordCn": "羊毛毯220x240",
+    "keywordJp": "ウールブランケット 220x240",
+    "marketPeriod": "S10,S11",
+    "searches": 13743,
+    "trendList": []
+   },
+   {
+    "keyword": "bettüberwurf 220x240",
+    "keywordCn": "床罩220x240",
+    "keywordJp": "ベッドカバー 220x240",
+    "marketPeriod": "N",
+    "searches": 4742,
+    "trendList": []
+   },
+   {
+    "keyword": "katseye pullover",
+    "keywordCn": "Katseye 毛衣",
+    "keywordJp": "キャットアイ プルオーバー",
+    "marketPeriod": "N",
+    "searches": 4969,
+    "trendList": []
+   },
+   {
+    "keyword": "tagesdecken",
+    "keywordCn": "床单",
+    "keywordJp": "ベッドカバー",
+    "marketPeriod": "N",
+    "searches": 4457,
+    "trendList": []
+   },
+   {
+    "keyword": "koltuk örtüsü",
+    "keywordCn": "koltuk loküsü",
+    "keywordJp": "koltukloküsü",
+    "marketPeriod": "N",
+    "searches": 4644,
+    "trendList": []
+   },
+   {
+    "keyword": "wärmeunterbett 180x200",
+    "keywordCn": "热床垫 180x200",
+    "keywordJp": "サーマルブランケット180x200",
+    "marketPeriod": "S11",
+    "searches": 13828,
+    "trendList": []
+   },
+   {
+    "keyword": "betthusse",
+    "keywordCn": "床罩",
+    "keywordJp": "ベッドカバー",
+    "marketPeriod": "N",
+    "searches": 5290,
+    "trendList": []
+   },
+   {
+    "keyword": "tagesdecke beige",
+    "keywordCn": "米色床罩",
+    "keywordJp": "ベッドカバー・ベージュ",
+    "marketPeriod": "N",
+    "searches": 4224,
+    "trendList": []
+   },
+   {
+    "keyword": "wärmeunterbett 140x200",
+    "keywordCn": "保温毯140x200",
+    "keywordJp": "サーマルアンダーブランケット 140x200",
+    "marketPeriod": "S11",
+    "searches": 10909,
+    "trendList": []
+   },
+   {
+    "keyword": "wasserbett",
+    "keywordCn": "水床",
+    "keywordJp": "ウォーターベッド",
+    "marketPeriod": "N",
+    "searches": 3924,
+    "trendList": []
+   },
+   {
+    "keyword": "kuscheldecke 220x240",
+    "keywordCn": "毯子 220x240",
+    "keywordJp": "ブランケット220x240",
+    "marketPeriod": "N",
+    "searches": 20300,
+    "trendList": []
+   },
+   {
+    "keyword": "bettumrandung",
+    "keywordCn": "床围",
+    "keywordJp": "ベッドサラウンド",
+    "marketPeriod": "N",
+    "searches": 11005,
+    "trendList": []
+   },
+   {
+    "keyword": "throw blanket",
+    "keywordCn": "毛毯",
+    "keywordJp": "スローブランケット",
+    "marketPeriod": "N",
+    "searches": 3769,
+    "trendList": []
+   },
+   {
+    "keyword": "harry potter bettwäsche 135x200",
+    "keywordCn": "哈利波特床单 135x200",
+    "keywordJp": "ハリーポッター寝具135x200",
+    "marketPeriod": "S11",
+    "searches": 9234,
+    "trendList": []
+   },
+   {
+    "keyword": "sofadecke baumwolle",
+    "keywordCn": "纯棉沙发床",
+    "keywordJp": "綿のソファベッド",
+    "marketPeriod": "N",
+    "searches": 4140,
+    "trendList": []
+   },
+   {
+    "keyword": "schwere decke",
+    "keywordCn": "厚毯子",
+    "keywordJp": "重い毛布",
+    "marketPeriod": "N",
+    "searches": 3856,
+    "trendList": []
+   },
+   {
+    "keyword": "decke couch",
+    "keywordCn": "天花板沙发",
+    "keywordJp": "天井のソファ",
+    "marketPeriod": "N",
+    "searches": 4582,
+    "trendList": []
+   },
+   {
+    "keyword": "tagesdecke bett",
+    "keywordCn": "床罩床",
+    "keywordJp": "ベッドカバーベッド",
+    "marketPeriod": "N",
+    "searches": 3871,
+    "trendList": []
+   },
+   {
+    "keyword": "betthusse 180x200",
+    "keywordCn": "床罩 180x200",
+    "keywordJp": "ベッドカバー180x200",
+    "marketPeriod": "N",
+    "searches": 4267,
+    "trendList": []
+   },
+   {
+    "keyword": "bettrock",
+    "keywordCn": "被单",
+    "keywordJp": "ベッドスカート",
+    "marketPeriod": "N",
+    "searches": 4436,
+    "trendList": []
+   },
+   {
+    "keyword": "sofadecke",
+    "keywordCn": "沙发毯",
+    "keywordJp": "ソファーブランケット",
+    "marketPeriod": "N",
+    "searches": 19780,
+    "trendList": []
+   },
+   {
+    "keyword": "sofa decke",
+    "keywordCn": "沙发套",
+    "keywordJp": "ソファーカバー",
+    "marketPeriod": "N",
+    "searches": 9279,
+    "trendList": []
+   },
+   {
+    "keyword": "anti schnarch",
+    "keywordCn": "防鼾",
+    "keywordJp": "アンチスノア",
+    "marketPeriod": "S3",
+    "searches": 9936,
+    "trendList": []
+   },
+   {
+    "keyword": "tagesdecke baumwolle",
+    "keywordCn": "棉质床罩",
+    "keywordJp": "コットンベッドカバー",
+    "marketPeriod": "N",
+    "searches": 3630,
+    "trendList": []
+   },
+   {
+    "keyword": "decke baumwolle",
+    "keywordCn": "棉毯",
+    "keywordJp": "コットンブランケット",
+    "marketPeriod": "N",
+    "searches": 7380,
+    "trendList": []
+   },
+   {
+    "keyword": "matratzenhülle 90 x 200",
+    "keywordCn": "床垫套 90 x 200",
+    "keywordJp": "マットレスカバー90x 200",
+    "marketPeriod": "N",
+    "searches": 3717,
+    "trendList": []
+   },
+   {
+    "keyword": "matratzenhülle",
+    "keywordCn": "床垫套",
+    "keywordJp": "マットレスカバー",
+    "marketPeriod": "N",
+    "searches": 3906,
+    "trendList": []
+   },
+   {
+    "keyword": "wohndecke 220 x 240",
+    "keywordCn": "生活毯 220 x 240",
+    "keywordJp": "リビングブランケット220x 240",
+    "marketPeriod": "N",
+    "searches": 3051,
+    "trendList": []
+   },
+   {
+    "keyword": "baumwoll decke",
+    "keywordCn": "棉毯",
+    "keywordJp": "綿毛布",
+    "marketPeriod": "N",
+    "searches": 3030,
+    "trendList": []
+   },
+   {
+    "keyword": "wärmeunterbett 90x200",
+    "keywordCn": "热毯90x200",
+    "keywordJp": "ヒートアンダーブランケット90×200",
+    "marketPeriod": "S1,S11",
+    "searches": 16030,
+    "trendList": []
+   },
+   {
+    "keyword": "catseye",
+    "keywordCn": "猫眼",
+    "keywordJp": "キャットアイ",
+    "marketPeriod": "N",
+    "searches": 2756,
+    "trendList": []
+   },
+   {
+    "keyword": "decke 220x240",
+    "keywordCn": "天花板 220x240",
+    "keywordJp": "天井220x240",
+    "marketPeriod": "N",
+    "searches": 6084,
+    "trendList": []
+   }
+  ],
+  "total": 528,
+  "hasNext": true
+ },
+ "trendList": [
+  {
+   "keyword": "gewichtsdecke",
+   "keywordCn": "加重毯",
+   "keywordJp": "ウエイトブランケット",
+   "marketPeriod": "N",
+   "searches": 61116,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 0
+    },
+    {
+     "month": 201710,
+     "searches": 12298
+    },
+    {
+     "month": 201711,
+     "searches": 0
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 12940
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 9453
+    },
+    {
+     "month": 201804,
+     "searches": 11261
+    },
+    {
+     "month": 201805,
+     "searches": 11261
+    },
+    {
+     "month": 201806,
+     "searches": 13803
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 14350
+    },
+    {
+     "month": 201809,
+     "searches": 17838
+    },
+    {
+     "month": 201810,
+     "searches": 21528
+    },
+    {
+     "month": 201811,
+     "searches": 21461
+    },
+    {
+     "month": 201812,
+     "searches": 20692
+    },
+    {
+     "month": 201901,
+     "searches": 21711
+    },
+    {
+     "month": 201902,
+     "searches": 23455
+    },
+    {
+     "month": 201903,
+     "searches": 85591
+    },
+    {
+     "month": 201904,
+     "searches": 47531
+    },
+    {
+     "month": 201905,
+     "searches": 24677
+    },
+    {
+     "month": 201906,
+     "searches": 23501
+    },
+    {
+     "month": 201907,
+     "searches": 29623
+    },
+    {
+     "month": 201908,
+     "searches": 46492
+    },
+    {
+     "month": 201909,
+     "searches": 74794
+    },
+    {
+     "month": 201910,
+     "searches": 94405
+    },
+    {
+     "month": 201911,
+     "searches": 76356
+    },
+    {
+     "month": 201912,
+     "searches": 77251
+    },
+    {
+     "month": 202001,
+     "searches": 94301
+    },
+    {
+     "month": 202002,
+     "searches": 73421
+    },
+    {
+     "month": 202003,
+     "searches": 46353
+    },
+    {
+     "month": 202004,
+     "searches": 49118
+    },
+    {
+     "month": 202005,
+     "searches": 44203
+    },
+    {
+     "month": 202006,
+     "searches": 48919
+    },
+    {
+     "month": 202007,
+     "searches": 83509
+    },
+    {
+     "month": 202008,
+     "searches": 67007
+    },
+    {
+     "month": 202009,
+     "searches": 116407
+    },
+    {
+     "month": 202010,
+     "searches": 128837
+    },
+    {
+     "month": 202011,
+     "searches": 119977
+    },
+    {
+     "month": 202012,
+     "searches": 111514
+    },
+    {
+     "month": 202101,
+     "searches": 99793
+    },
+    {
+     "month": 202102,
+     "searches": 87980
+    },
+    {
+     "month": 202103,
+     "searches": 66421
+    },
+    {
+     "month": 202104,
+     "searches": 57939
+    },
+    {
+     "month": 202105,
+     "searches": 60482
+    },
+    {
+     "month": 202106,
+     "searches": 41183
+    },
+    {
+     "month": 202107,
+     "searches": 54740
+    },
+    {
+     "month": 202108,
+     "searches": 80177
+    },
+    {
+     "month": 202109,
+     "searches": 87336
+    },
+    {
+     "month": 202110,
+     "searches": 100492
+    },
+    {
+     "month": 202111,
+     "searches": 108573
+    },
+    {
+     "month": 202112,
+     "searches": 117585
+    },
+    {
+     "month": 202201,
+     "searches": 113591
+    },
+    {
+     "month": 202202,
+     "searches": 100257
+    },
+    {
+     "month": 202203,
+     "searches": 93309
+    },
+    {
+     "month": 202204,
+     "searches": 112202
+    },
+    {
+     "month": 202205,
+     "searches": 66124
+    },
+    {
+     "month": 202206,
+     "searches": 65887
+    },
+    {
+     "month": 202207,
+     "searches": 63644
+    },
+    {
+     "month": 202208,
+     "searches": 77767
+    },
+    {
+     "month": 202209,
+     "searches": 134220
+    },
+    {
+     "month": 202210,
+     "searches": 129399
+    },
+    {
+     "month": 202211,
+     "searches": 129879
+    },
+    {
+     "month": 202212,
+     "searches": 132840
+    },
+    {
+     "month": 202301,
+     "searches": 123158
+    },
+    {
+     "month": 202302,
+     "searches": 129264
+    },
+    {
+     "month": 202303,
+     "searches": 137207
+    },
+    {
+     "month": 202304,
+     "searches": 121963
+    },
+    {
+     "month": 202305,
+     "searches": 78408
+    },
+    {
+     "month": 202306,
+     "searches": 60796
+    },
+    {
+     "month": 202307,
+     "searches": 77379
+    },
+    {
+     "month": 202308,
+     "searches": 88440
+    },
+    {
+     "month": 202309,
+     "searches": 123334
+    },
+    {
+     "month": 202310,
+     "searches": 134526
+    },
+    {
+     "month": 202311,
+     "searches": 140251
+    },
+    {
+     "month": 202312,
+     "searches": 130193
+    },
+    {
+     "month": 202401,
+     "searches": 134168
+    },
+    {
+     "month": 202402,
+     "searches": 119993
+    },
+    {
+     "month": 202403,
+     "searches": 101351
+    },
+    {
+     "month": 202404,
+     "searches": 94141
+    },
+    {
+     "month": 202405,
+     "searches": 76274
+    },
+    {
+     "month": 202406,
+     "searches": 72938
+    },
+    {
+     "month": 202407,
+     "searches": 57984
+    },
+    {
+     "month": 202408,
+     "searches": 57298
+    },
+    {
+     "month": 202409,
+     "searches": 117118
+    },
+    {
+     "month": 202410,
+     "searches": 126689
+    },
+    {
+     "month": 202411,
+     "searches": 146189
+    },
+    {
+     "month": 202412,
+     "searches": 143314
+    },
+    {
+     "month": 202501,
+     "searches": 117710
+    },
+    {
+     "month": 202502,
+     "searches": 115383
+    },
+    {
+     "month": 202503,
+     "searches": 87347
+    },
+    {
+     "month": 202504,
+     "searches": 34749
+    },
+    {
+     "month": 202505,
+     "searches": 35473
+    },
+    {
+     "month": 202506,
+     "searches": 25998
+    },
+    {
+     "month": 202507,
+     "searches": 27891
+    },
+    {
+     "month": 202508,
+     "searches": 34663
+    },
+    {
+     "month": 202509,
+     "searches": 55635
+    },
+    {
+     "month": 202510,
+     "searches": 70387
+    },
+    {
+     "month": 202511,
+     "searches": 67185
+    },
+    {
+     "month": 202512,
+     "searches": 77155
+    },
+    {
+     "month": 202601,
+     "searches": 58546
+    },
+    {
+     "month": 202602,
+     "searches": 50436
+    },
+    {
+     "month": 202603,
+     "searches": 42040
+    },
+    {
+     "month": 202604,
+     "searches": 41078
+    },
+    {
+     "month": 202605,
+     "searches": 33718
+    },
+    {
+     "month": 202606,
+     "searches": 21499
+    },
+    {
+     "month": 202607,
+     "searches": 22927
+    },
+    {
+     "month": 202608,
+     "searches": 31543
+    },
+    {
+     "month": 202609,
+     "searches": 53011
+    },
+    {
+     "month": 202610,
+     "searches": 60883
+    },
+    {
+     "month": 202611,
+     "searches": 61116
+    }
+   ]
+  },
+  {
+   "keyword": "katseye",
+   "keywordCn": "katseye",
+   "keywordJp": "カッツアイ",
+   "marketPeriod": "N",
+   "searches": 46378,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 0
+    },
+    {
+     "month": 201710,
+     "searches": 0
+    },
+    {
+     "month": 201711,
+     "searches": 0
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 0
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 0
+    },
+    {
+     "month": 201804,
+     "searches": 0
+    },
+    {
+     "month": 201805,
+     "searches": 0
+    },
+    {
+     "month": 201806,
+     "searches": 0
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 0
+    },
+    {
+     "month": 201809,
+     "searches": 0
+    },
+    {
+     "month": 201810,
+     "searches": 0
+    },
+    {
+     "month": 201811,
+     "searches": 0
+    },
+    {
+     "month": 201812,
+     "searches": 0
+    },
+    {
+     "month": 201901,
+     "searches": 0
+    },
+    {
+     "month": 201902,
+     "searches": 0
+    },
+    {
+     "month": 201903,
+     "searches": 0
+    },
+    {
+     "month": 201904,
+     "searches": 0
+    },
+    {
+     "month": 201905,
+     "searches": 0
+    },
+    {
+     "month": 201906,
+     "searches": 0
+    },
+    {
+     "month": 201907,
+     "searches": 0
+    },
+    {
+     "month": 201908,
+     "searches": 0
+    },
+    {
+     "month": 201909,
+     "searches": 0
+    },
+    {
+     "month": 201910,
+     "searches": 0
+    },
+    {
+     "month": 201911,
+     "searches": 0
+    },
+    {
+     "month": 201912,
+     "searches": 0
+    },
+    {
+     "month": 202001,
+     "searches": 0
+    },
+    {
+     "month": 202002,
+     "searches": 0
+    },
+    {
+     "month": 202003,
+     "searches": 0
+    },
+    {
+     "month": 202004,
+     "searches": 0
+    },
+    {
+     "month": 202005,
+     "searches": 0
+    },
+    {
+     "month": 202006,
+     "searches": 0
+    },
+    {
+     "month": 202007,
+     "searches": 0
+    },
+    {
+     "month": 202008,
+     "searches": 0
+    },
+    {
+     "month": 202009,
+     "searches": 0
+    },
+    {
+     "month": 202010,
+     "searches": 0
+    },
+    {
+     "month": 202011,
+     "searches": 0
+    },
+    {
+     "month": 202012,
+     "searches": 0
+    },
+    {
+     "month": 202101,
+     "searches": 0
+    },
+    {
+     "month": 202102,
+     "searches": 0
+    },
+    {
+     "month": 202103,
+     "searches": 0
+    },
+    {
+     "month": 202104,
+     "searches": 0
+    },
+    {
+     "month": 202105,
+     "searches": 0
+    },
+    {
+     "month": 202106,
+     "searches": 0
+    },
+    {
+     "month": 202107,
+     "searches": 0
+    },
+    {
+     "month": 202108,
+     "searches": 0
+    },
+    {
+     "month": 202109,
+     "searches": 0
+    },
+    {
+     "month": 202110,
+     "searches": 0
+    },
+    {
+     "month": 202111,
+     "searches": 0
+    },
+    {
+     "month": 202112,
+     "searches": 0
+    },
+    {
+     "month": 202201,
+     "searches": 0
+    },
+    {
+     "month": 202202,
+     "searches": 0
+    },
+    {
+     "month": 202203,
+     "searches": 0
+    },
+    {
+     "month": 202204,
+     "searches": 0
+    },
+    {
+     "month": 202205,
+     "searches": 0
+    },
+    {
+     "month": 202206,
+     "searches": 0
+    },
+    {
+     "month": 202207,
+     "searches": 0
+    },
+    {
+     "month": 202208,
+     "searches": 0
+    },
+    {
+     "month": 202209,
+     "searches": 0
+    },
+    {
+     "month": 202210,
+     "searches": 0
+    },
+    {
+     "month": 202211,
+     "searches": 0
+    },
+    {
+     "month": 202212,
+     "searches": 0
+    },
+    {
+     "month": 202301,
+     "searches": 0
+    },
+    {
+     "month": 202302,
+     "searches": 0
+    },
+    {
+     "month": 202303,
+     "searches": 0
+    },
+    {
+     "month": 202304,
+     "searches": 0
+    },
+    {
+     "month": 202305,
+     "searches": 0
+    },
+    {
+     "month": 202306,
+     "searches": 0
+    },
+    {
+     "month": 202307,
+     "searches": 0
+    },
+    {
+     "month": 202308,
+     "searches": 0
+    },
+    {
+     "month": 202309,
+     "searches": 0
+    },
+    {
+     "month": 202310,
+     "searches": 0
+    },
+    {
+     "month": 202311,
+     "searches": 0
+    },
+    {
+     "month": 202312,
+     "searches": 0
+    },
+    {
+     "month": 202401,
+     "searches": 0
+    },
+    {
+     "month": 202402,
+     "searches": 0
+    },
+    {
+     "month": 202403,
+     "searches": 0
+    },
+    {
+     "month": 202404,
+     "searches": 0
+    },
+    {
+     "month": 202405,
+     "searches": 0
+    },
+    {
+     "month": 202406,
+     "searches": 0
+    },
+    {
+     "month": 202407,
+     "searches": 0
+    },
+    {
+     "month": 202408,
+     "searches": 3254
+    },
+    {
+     "month": 202409,
+     "searches": 2647
+    },
+    {
+     "month": 202410,
+     "searches": 1657
+    },
+    {
+     "month": 202411,
+     "searches": 446
+    },
+    {
+     "month": 202412,
+     "searches": 1298
+    },
+    {
+     "month": 202501,
+     "searches": 958
+    },
+    {
+     "month": 202502,
+     "searches": 0
+    },
+    {
+     "month": 202503,
+     "searches": 0
+    },
+    {
+     "month": 202504,
+     "searches": 0
+    },
+    {
+     "month": 202505,
+     "searches": 2821
+    },
+    {
+     "month": 202506,
+     "searches": 7948
+    },
+    {
+     "month": 202507,
+     "searches": 12523
+    },
+    {
+     "month": 202508,
+     "searches": 9961
+    },
+    {
+     "month": 202509,
+     "searches": 15145
+    },
+    {
+     "month": 202510,
+     "searches": 15539
+    },
+    {
+     "month": 202511,
+     "searches": 18478
+    },
+    {
+     "month": 202512,
+     "searches": 19641
+    },
+    {
+     "month": 202601,
+     "searches": 19964
+    },
+    {
+     "month": 202602,
+     "searches": 18774
+    },
+    {
+     "month": 202603,
+     "searches": 19239
+    },
+    {
+     "month": 202604,
+     "searches": 27616
+    },
+    {
+     "month": 202605,
+     "searches": 28576
+    },
+    {
+     "month": 202606,
+     "searches": 25646
+    },
+    {
+     "month": 202607,
+     "searches": 26858
+    },
+    {
+     "month": 202608,
+     "searches": 41625
+    },
+    {
+     "month": 202609,
+     "searches": 49193
+    },
+    {
+     "month": 202610,
+     "searches": 37729
+    },
+    {
+     "month": 202611,
+     "searches": 46378
+    }
+   ]
+  },
+  {
+   "keyword": "tagesdecke",
+   "keywordCn": "床单",
+   "keywordJp": "ベッドカバー",
+   "marketPeriod": "N",
+   "searches": 28228,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 193503
+    },
+    {
+     "month": 201710,
+     "searches": 177606
+    },
+    {
+     "month": 201711,
+     "searches": 194700
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 212722
+    },
+    {
+     "month": 201802,
+     "searches": 146883
+    },
+    {
+     "month": 201803,
+     "searches": 191942
+    },
+    {
+     "month": 201804,
+     "searches": 165650
+    },
+    {
+     "month": 201805,
+     "searches": 189706
+    },
+    {
+     "month": 201806,
+     "searches": 196053
+    },
+    {
+     "month": 201807,
+     "searches": 92968
+    },
+    {
+     "month": 201808,
+     "searches": 187913
+    },
+    {
+     "month": 201809,
+     "searches": 229937
+    },
+    {
+     "month": 201810,
+     "searches": 223738
+    },
+    {
+     "month": 201811,
+     "searches": 208204
+    },
+    {
+     "month": 201812,
+     "searches": 198676
+    },
+    {
+     "month": 201901,
+     "searches": 209573
+    },
+    {
+     "month": 201902,
+     "searches": 223522
+    },
+    {
+     "month": 201903,
+     "searches": 157550
+    },
+    {
+     "month": 201904,
+     "searches": 152927
+    },
+    {
+     "month": 201905,
+     "searches": 202858
+    },
+    {
+     "month": 201906,
+     "searches": 123871
+    },
+    {
+     "month": 201907,
+     "searches": 131881
+    },
+    {
+     "month": 201908,
+     "searches": 169308
+    },
+    {
+     "month": 201909,
+     "searches": 183528
+    },
+    {
+     "month": 201910,
+     "searches": 182034
+    },
+    {
+     "month": 201911,
+     "searches": 159593
+    },
+    {
+     "month": 201912,
+     "searches": 128599
+    },
+    {
+     "month": 202001,
+     "searches": 167258
+    },
+    {
+     "month": 202002,
+     "searches": 163179
+    },
+    {
+     "month": 202003,
+     "searches": 110064
+    },
+    {
+     "month": 202004,
+     "searches": 139687
+    },
+    {
+     "month": 202005,
+     "searches": 164978
+    },
+    {
+     "month": 202006,
+     "searches": 181163
+    },
+    {
+     "month": 202007,
+     "searches": 166191
+    },
+    {
+     "month": 202008,
+     "searches": 170751
+    },
+    {
+     "month": 202009,
+     "searches": 193752
+    },
+    {
+     "month": 202010,
+     "searches": 183470
+    },
+    {
+     "month": 202011,
+     "searches": 153655
+    },
+    {
+     "month": 202012,
+     "searches": 153549
+    },
+    {
+     "month": 202101,
+     "searches": 188230
+    },
+    {
+     "month": 202102,
+     "searches": 189553
+    },
+    {
+     "month": 202103,
+     "searches": 189071
+    },
+    {
+     "month": 202104,
+     "searches": 168516
+    },
+    {
+     "month": 202105,
+     "searches": 166761
+    },
+    {
+     "month": 202106,
+     "searches": 131472
+    },
+    {
+     "month": 202107,
+     "searches": 136478
+    },
+    {
+     "month": 202108,
+     "searches": 167974
+    },
+    {
+     "month": 202109,
+     "searches": 166139
+    },
+    {
+     "month": 202110,
+     "searches": 156476
+    },
+    {
+     "month": 202111,
+     "searches": 124831
+    },
+    {
+     "month": 202112,
+     "searches": 134787
+    },
+    {
+     "month": 202201,
+     "searches": 159230
+    },
+    {
+     "month": 202202,
+     "searches": 149387
+    },
+    {
+     "month": 202203,
+     "searches": 123588
+    },
+    {
+     "month": 202204,
+     "searches": 122340
+    },
+    {
+     "month": 202205,
+     "searches": 99451
+    },
+    {
+     "month": 202206,
+     "searches": 89425
+    },
+    {
+     "month": 202207,
+     "searches": 90168
+    },
+    {
+     "month": 202208,
+     "searches": 118219
+    },
+    {
+     "month": 202209,
+     "searches": 137880
+    },
+    {
+     "month": 202210,
+     "searches": 141783
+    },
+    {
+     "month": 202211,
+     "searches": 123166
+    },
+    {
+     "month": 202212,
+     "searches": 113799
+    },
+    {
+     "month": 202301,
+     "searches": 135970
+    },
+    {
+     "month": 202302,
+     "searches": 134925
+    },
+    {
+     "month": 202303,
+     "searches": 107560
+    },
+    {
+     "month": 202304,
+     "searches": 96145
+    },
+    {
+     "month": 202305,
+     "searches": 82348
+    },
+    {
+     "month": 202306,
+     "searches": 72264
+    },
+    {
+     "month": 202307,
+     "searches": 80680
+    },
+    {
+     "month": 202308,
+     "searches": 90823
+    },
+    {
+     "month": 202309,
+     "searches": 119926
+    },
+    {
+     "month": 202310,
+     "searches": 111287
+    },
+    {
+     "month": 202311,
+     "searches": 96633
+    },
+    {
+     "month": 202312,
+     "searches": 86584
+    },
+    {
+     "month": 202401,
+     "searches": 98795
+    },
+    {
+     "month": 202402,
+     "searches": 101409
+    },
+    {
+     "month": 202403,
+     "searches": 96708
+    },
+    {
+     "month": 202404,
+     "searches": 87078
+    },
+    {
+     "month": 202405,
+     "searches": 69027
+    },
+    {
+     "month": 202406,
+     "searches": 72169
+    },
+    {
+     "month": 202407,
+     "searches": 68279
+    },
+    {
+     "month": 202408,
+     "searches": 72514
+    },
+    {
+     "month": 202409,
+     "searches": 94846
+    },
+    {
+     "month": 202410,
+     "searches": 90123
+    },
+    {
+     "month": 202411,
+     "searches": 78301
+    },
+    {
+     "month": 202412,
+     "searches": 68710
+    },
+    {
+     "month": 202501,
+     "searches": 87021
+    },
+    {
+     "month": 202502,
+     "searches": 85731
+    },
+    {
+     "month": 202503,
+     "searches": 77356
+    },
+    {
+     "month": 202504,
+     "searches": 34065
+    },
+    {
+     "month": 202505,
+     "searches": 32693
+    },
+    {
+     "month": 202506,
+     "searches": 28902
+    },
+    {
+     "month": 202507,
+     "searches": 29137
+    },
+    {
+     "month": 202508,
+     "searches": 30467
+    },
+    {
+     "month": 202509,
+     "searches": 33469
+    },
+    {
+     "month": 202510,
+     "searches": 31630
+    },
+    {
+     "month": 202511,
+     "searches": 29636
+    },
+    {
+     "month": 202512,
+     "searches": 25550
+    },
+    {
+     "month": 202601,
+     "searches": 33726
+    },
+    {
+     "month": 202602,
+     "searches": 32654
+    },
+    {
+     "month": 202603,
+     "searches": 29606
+    },
+    {
+     "month": 202604,
+     "searches": 26526
+    },
+    {
+     "month": 202605,
+     "searches": 23061
+    },
+    {
+     "month": 202606,
+     "searches": 20941
+    },
+    {
+     "month": 202607,
+     "searches": 29306
+    },
+    {
+     "month": 202608,
+     "searches": 37366
+    },
+    {
+     "month": 202609,
+     "searches": 42851
+    },
+    {
+     "month": 202610,
+     "searches": 34677
+    },
+    {
+     "month": 202611,
+     "searches": 28228
+    }
+   ]
+  },
+  {
+   "keyword": "tagesdecke 220x240",
+   "keywordCn": "床罩220x240",
+   "keywordJp": "ベッドカバー 220x240",
+   "marketPeriod": "N",
+   "searches": 23571,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 17829
+    },
+    {
+     "month": 201710,
+     "searches": 87846
+    },
+    {
+     "month": 201711,
+     "searches": 98038
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 41212
+    },
+    {
+     "month": 201802,
+     "searches": 6152
+    },
+    {
+     "month": 201803,
+     "searches": 8890
+    },
+    {
+     "month": 201804,
+     "searches": 6861
+    },
+    {
+     "month": 201805,
+     "searches": 6459
+    },
+    {
+     "month": 201806,
+     "searches": 4717
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 4710
+    },
+    {
+     "month": 201809,
+     "searches": 2613
+    },
+    {
+     "month": 201810,
+     "searches": 5998
+    },
+    {
+     "month": 201811,
+     "searches": 6927
+    },
+    {
+     "month": 201812,
+     "searches": 6839
+    },
+    {
+     "month": 201901,
+     "searches": 7193
+    },
+    {
+     "month": 201902,
+     "searches": 3098
+    },
+    {
+     "month": 201903,
+     "searches": 3588
+    },
+    {
+     "month": 201904,
+     "searches": 7524
+    },
+    {
+     "month": 201905,
+     "searches": 20078
+    },
+    {
+     "month": 201906,
+     "searches": 18652
+    },
+    {
+     "month": 201907,
+     "searches": 21763
+    },
+    {
+     "month": 201908,
+     "searches": 27760
+    },
+    {
+     "month": 201909,
+     "searches": 34121
+    },
+    {
+     "month": 201910,
+     "searches": 36657
+    },
+    {
+     "month": 201911,
+     "searches": 39817
+    },
+    {
+     "month": 201912,
+     "searches": 50532
+    },
+    {
+     "month": 202001,
+     "searches": 52762
+    },
+    {
+     "month": 202002,
+     "searches": 53783
+    },
+    {
+     "month": 202003,
+     "searches": 45571
+    },
+    {
+     "month": 202004,
+     "searches": 59986
+    },
+    {
+     "month": 202005,
+     "searches": 89069
+    },
+    {
+     "month": 202006,
+     "searches": 87050
+    },
+    {
+     "month": 202007,
+     "searches": 82827
+    },
+    {
+     "month": 202008,
+     "searches": 79287
+    },
+    {
+     "month": 202009,
+     "searches": 89796
+    },
+    {
+     "month": 202010,
+     "searches": 79274
+    },
+    {
+     "month": 202011,
+     "searches": 70399
+    },
+    {
+     "month": 202012,
+     "searches": 70664
+    },
+    {
+     "month": 202101,
+     "searches": 86477
+    },
+    {
+     "month": 202102,
+     "searches": 87437
+    },
+    {
+     "month": 202103,
+     "searches": 87978
+    },
+    {
+     "month": 202104,
+     "searches": 86806
+    },
+    {
+     "month": 202105,
+     "searches": 89986
+    },
+    {
+     "month": 202106,
+     "searches": 63142
+    },
+    {
+     "month": 202107,
+     "searches": 74536
+    },
+    {
+     "month": 202108,
+     "searches": 83637
+    },
+    {
+     "month": 202109,
+     "searches": 83450
+    },
+    {
+     "month": 202110,
+     "searches": 78090
+    },
+    {
+     "month": 202111,
+     "searches": 65443
+    },
+    {
+     "month": 202112,
+     "searches": 70441
+    },
+    {
+     "month": 202201,
+     "searches": 80045
+    },
+    {
+     "month": 202202,
+     "searches": 80314
+    },
+    {
+     "month": 202203,
+     "searches": 69229
+    },
+    {
+     "month": 202204,
+     "searches": 63270
+    },
+    {
+     "month": 202205,
+     "searches": 63837
+    },
+    {
+     "month": 202206,
+     "searches": 55794
+    },
+    {
+     "month": 202207,
+     "searches": 54994
+    },
+    {
+     "month": 202208,
+     "searches": 69301
+    },
+    {
+     "month": 202209,
+     "searches": 84738
+    },
+    {
+     "month": 202210,
+     "searches": 76265
+    },
+    {
+     "month": 202211,
+     "searches": 74836
+    },
+    {
+     "month": 202212,
+     "searches": 64282
+    },
+    {
+     "month": 202301,
+     "searches": 77204
+    },
+    {
+     "month": 202302,
+     "searches": 79570
+    },
+    {
+     "month": 202303,
+     "searches": 86885
+    },
+    {
+     "month": 202304,
+     "searches": 79275
+    },
+    {
+     "month": 202305,
+     "searches": 68434
+    },
+    {
+     "month": 202306,
+     "searches": 63741
+    },
+    {
+     "month": 202307,
+     "searches": 67725
+    },
+    {
+     "month": 202308,
+     "searches": 79206
+    },
+    {
+     "month": 202309,
+     "searches": 68214
+    },
+    {
+     "month": 202310,
+     "searches": 73764
+    },
+    {
+     "month": 202311,
+     "searches": 66451
+    },
+    {
+     "month": 202312,
+     "searches": 60642
+    },
+    {
+     "month": 202401,
+     "searches": 78035
+    },
+    {
+     "month": 202402,
+     "searches": 78058
+    },
+    {
+     "month": 202403,
+     "searches": 67087
+    },
+    {
+     "month": 202404,
+     "searches": 72060
+    },
+    {
+     "month": 202405,
+     "searches": 64459
+    },
+    {
+     "month": 202406,
+     "searches": 67482
+    },
+    {
+     "month": 202407,
+     "searches": 64255
+    },
+    {
+     "month": 202408,
+     "searches": 68729
+    },
+    {
+     "month": 202409,
+     "searches": 78118
+    },
+    {
+     "month": 202410,
+     "searches": 73179
+    },
+    {
+     "month": 202411,
+     "searches": 69205
+    },
+    {
+     "month": 202412,
+     "searches": 62184
+    },
+    {
+     "month": 202501,
+     "searches": 79437
+    },
+    {
+     "month": 202502,
+     "searches": 70171
+    },
+    {
+     "month": 202503,
+     "searches": 70406
+    },
+    {
+     "month": 202504,
+     "searches": 30460
+    },
+    {
+     "month": 202505,
+     "searches": 30260
+    },
+    {
+     "month": 202506,
+     "searches": 27094
+    },
+    {
+     "month": 202507,
+     "searches": 29998
+    },
+    {
+     "month": 202508,
+     "searches": 29102
+    },
+    {
+     "month": 202509,
+     "searches": 30864
+    },
+    {
+     "month": 202510,
+     "searches": 29455
+    },
+    {
+     "month": 202511,
+     "searches": 25198
+    },
+    {
+     "month": 202512,
+     "searches": 22948
+    },
+    {
+     "month": 202601,
+     "searches": 27059
+    },
+    {
+     "month": 202602,
+     "searches": 29340
+    },
+    {
+     "month": 202603,
+     "searches": 24652
+    },
+    {
+     "month": 202604,
+     "searches": 26306
+    },
+    {
+     "month": 202605,
+     "searches": 23768
+    },
+    {
+     "month": 202606,
+     "searches": 20120
+    },
+    {
+     "month": 202607,
+     "searches": 20805
+    },
+    {
+     "month": 202608,
+     "searches": 23512
+    },
+    {
+     "month": 202609,
+     "searches": 26495
+    },
+    {
+     "month": 202610,
+     "searches": 27242
+    },
+    {
+     "month": 202611,
+     "searches": 23571
+    }
+   ]
+  },
+  {
+   "keyword": "tagesdecke 200x220",
+   "keywordCn": "床罩 200x220",
+   "keywordJp": "ベッドカバー200x220",
+   "marketPeriod": "N",
+   "searches": 17207,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 0
+    },
+    {
+     "month": 201710,
+     "searches": 0
+    },
+    {
+     "month": 201711,
+     "searches": 0
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 0
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 0
+    },
+    {
+     "month": 201804,
+     "searches": 0
+    },
+    {
+     "month": 201805,
+     "searches": 5811
+    },
+    {
+     "month": 201806,
+     "searches": 20813
+    },
+    {
+     "month": 201807,
+     "searches": 15631
+    },
+    {
+     "month": 201808,
+     "searches": 41249
+    },
+    {
+     "month": 201809,
+     "searches": 51800
+    },
+    {
+     "month": 201810,
+     "searches": 57091
+    },
+    {
+     "month": 201811,
+     "searches": 50330
+    },
+    {
+     "month": 201812,
+     "searches": 58080
+    },
+    {
+     "month": 201901,
+     "searches": 84473
+    },
+    {
+     "month": 201902,
+     "searches": 87409
+    },
+    {
+     "month": 201903,
+     "searches": 70018
+    },
+    {
+     "month": 201904,
+     "searches": 64037
+    },
+    {
+     "month": 201905,
+     "searches": 84167
+    },
+    {
+     "month": 201906,
+     "searches": 48184
+    },
+    {
+     "month": 201907,
+     "searches": 50233
+    },
+    {
+     "month": 201908,
+     "searches": 71128
+    },
+    {
+     "month": 201909,
+     "searches": 80255
+    },
+    {
+     "month": 201910,
+     "searches": 71229
+    },
+    {
+     "month": 201911,
+     "searches": 51932
+    },
+    {
+     "month": 201912,
+     "searches": 42663
+    },
+    {
+     "month": 202001,
+     "searches": 63833
+    },
+    {
+     "month": 202002,
+     "searches": 62567
+    },
+    {
+     "month": 202003,
+     "searches": 74185
+    },
+    {
+     "month": 202004,
+     "searches": 48967
+    },
+    {
+     "month": 202005,
+     "searches": 51879
+    },
+    {
+     "month": 202006,
+     "searches": 49991
+    },
+    {
+     "month": 202007,
+     "searches": 47512
+    },
+    {
+     "month": 202008,
+     "searches": 47090
+    },
+    {
+     "month": 202009,
+     "searches": 49179
+    },
+    {
+     "month": 202010,
+     "searches": 48201
+    },
+    {
+     "month": 202011,
+     "searches": 44014
+    },
+    {
+     "month": 202012,
+     "searches": 46399
+    },
+    {
+     "month": 202101,
+     "searches": 52623
+    },
+    {
+     "month": 202102,
+     "searches": 47681
+    },
+    {
+     "month": 202103,
+     "searches": 48638
+    },
+    {
+     "month": 202104,
+     "searches": 48867
+    },
+    {
+     "month": 202105,
+     "searches": 49740
+    },
+    {
+     "month": 202106,
+     "searches": 35376
+    },
+    {
+     "month": 202107,
+     "searches": 43687
+    },
+    {
+     "month": 202108,
+     "searches": 42759
+    },
+    {
+     "month": 202109,
+     "searches": 43909
+    },
+    {
+     "month": 202110,
+     "searches": 42831
+    },
+    {
+     "month": 202111,
+     "searches": 36283
+    },
+    {
+     "month": 202112,
+     "searches": 36175
+    },
+    {
+     "month": 202201,
+     "searches": 43830
+    },
+    {
+     "month": 202202,
+     "searches": 39277
+    },
+    {
+     "month": 202203,
+     "searches": 29256
+    },
+    {
+     "month": 202204,
+     "searches": 31007
+    },
+    {
+     "month": 202205,
+     "searches": 24136
+    },
+    {
+     "month": 202206,
+     "searches": 23852
+    },
+    {
+     "month": 202207,
+     "searches": 29528
+    },
+    {
+     "month": 202208,
+     "searches": 33810
+    },
+    {
+     "month": 202209,
+     "searches": 38840
+    },
+    {
+     "month": 202210,
+     "searches": 37660
+    },
+    {
+     "month": 202211,
+     "searches": 33438
+    },
+    {
+     "month": 202212,
+     "searches": 30734
+    },
+    {
+     "month": 202301,
+     "searches": 39781
+    },
+    {
+     "month": 202302,
+     "searches": 42930
+    },
+    {
+     "month": 202303,
+     "searches": 48225
+    },
+    {
+     "month": 202304,
+     "searches": 45805
+    },
+    {
+     "month": 202305,
+     "searches": 40074
+    },
+    {
+     "month": 202306,
+     "searches": 34745
+    },
+    {
+     "month": 202307,
+     "searches": 36179
+    },
+    {
+     "month": 202308,
+     "searches": 38535
+    },
+    {
+     "month": 202309,
+     "searches": 38438
+    },
+    {
+     "month": 202310,
+     "searches": 43617
+    },
+    {
+     "month": 202311,
+     "searches": 37187
+    },
+    {
+     "month": 202312,
+     "searches": 37027
+    },
+    {
+     "month": 202401,
+     "searches": 43801
+    },
+    {
+     "month": 202402,
+     "searches": 41418
+    },
+    {
+     "month": 202403,
+     "searches": 37871
+    },
+    {
+     "month": 202404,
+     "searches": 38988
+    },
+    {
+     "month": 202405,
+     "searches": 32163
+    },
+    {
+     "month": 202406,
+     "searches": 33589
+    },
+    {
+     "month": 202407,
+     "searches": 31419
+    },
+    {
+     "month": 202408,
+     "searches": 30454
+    },
+    {
+     "month": 202409,
+     "searches": 37307
+    },
+    {
+     "month": 202410,
+     "searches": 40233
+    },
+    {
+     "month": 202411,
+     "searches": 35921
+    },
+    {
+     "month": 202412,
+     "searches": 34846
+    },
+    {
+     "month": 202501,
+     "searches": 43947
+    },
+    {
+     "month": 202502,
+     "searches": 41689
+    },
+    {
+     "month": 202503,
+     "searches": 37098
+    },
+    {
+     "month": 202504,
+     "searches": 18745
+    },
+    {
+     "month": 202505,
+     "searches": 18677
+    },
+    {
+     "month": 202506,
+     "searches": 17769
+    },
+    {
+     "month": 202507,
+     "searches": 19584
+    },
+    {
+     "month": 202508,
+     "searches": 16754
+    },
+    {
+     "month": 202509,
+     "searches": 18323
+    },
+    {
+     "month": 202510,
+     "searches": 19135
+    },
+    {
+     "month": 202511,
+     "searches": 17330
+    },
+    {
+     "month": 202512,
+     "searches": 17442
+    },
+    {
+     "month": 202601,
+     "searches": 19001
+    },
+    {
+     "month": 202602,
+     "searches": 19567
+    },
+    {
+     "month": 202603,
+     "searches": 17738
+    },
+    {
+     "month": 202604,
+     "searches": 15701
+    },
+    {
+     "month": 202605,
+     "searches": 13432
+    },
+    {
+     "month": 202606,
+     "searches": 11791
+    },
+    {
+     "month": 202607,
+     "searches": 13938
+    },
+    {
+     "month": 202608,
+     "searches": 15402
+    },
+    {
+     "month": 202609,
+     "searches": 16769
+    },
+    {
+     "month": 202610,
+     "searches": 18173
+    },
+    {
+     "month": 202611,
+     "searches": 17207
+    }
+   ]
+  },
+  {
+   "keyword": "katseye lightstick",
+   "keywordCn": "Katseye 荧光棒",
+   "keywordJp": "カットセイ・ライトスティック",
+   "marketPeriod": "N",
+   "searches": 16277,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 0
+    },
+    {
+     "month": 201710,
+     "searches": 0
+    },
+    {
+     "month": 201711,
+     "searches": 0
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 0
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 0
+    },
+    {
+     "month": 201804,
+     "searches": 0
+    },
+    {
+     "month": 201805,
+     "searches": 0
+    },
+    {
+     "month": 201806,
+     "searches": 0
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 0
+    },
+    {
+     "month": 201809,
+     "searches": 0
+    },
+    {
+     "month": 201810,
+     "searches": 0
+    },
+    {
+     "month": 201811,
+     "searches": 0
+    },
+    {
+     "month": 201812,
+     "searches": 0
+    },
+    {
+     "month": 201901,
+     "searches": 0
+    },
+    {
+     "month": 201902,
+     "searches": 0
+    },
+    {
+     "month": 201903,
+     "searches": 0
+    },
+    {
+     "month": 201904,
+     "searches": 0
+    },
+    {
+     "month": 201905,
+     "searches": 0
+    },
+    {
+     "month": 201906,
+     "searches": 0
+    },
+    {
+     "month": 201907,
+     "searches": 0
+    },
+    {
+     "month": 201908,
+     "searches": 0
+    },
+    {
+     "month": 201909,
+     "searches": 0
+    },
+    {
+     "month": 201910,
+     "searches": 0
+    },
+    {
+     "month": 201911,
+     "searches": 0
+    },
+    {
+     "month": 201912,
+     "searches": 0
+    },
+    {
+     "month": 202001,
+     "searches": 0
+    },
+    {
+     "month": 202002,
+     "searches": 0
+    },
+    {
+     "month": 202003,
+     "searches": 0
+    },
+    {
+     "month": 202004,
+     "searches": 0
+    },
+    {
+     "month": 202005,
+     "searches": 0
+    },
+    {
+     "month": 202006,
+     "searches": 0
+    },
+    {
+     "month": 202007,
+     "searches": 0
+    },
+    {
+     "month": 202008,
+     "searches": 0
+    },
+    {
+     "month": 202009,
+     "searches": 0
+    },
+    {
+     "month": 202010,
+     "searches": 0
+    },
+    {
+     "month": 202011,
+     "searches": 0
+    },
+    {
+     "month": 202012,
+     "searches": 0
+    },
+    {
+     "month": 202101,
+     "searches": 0
+    },
+    {
+     "month": 202102,
+     "searches": 0
+    },
+    {
+     "month": 202103,
+     "searches": 0
+    },
+    {
+     "month": 202104,
+     "searches": 0
+    },
+    {
+     "month": 202105,
+     "searches": 0
+    },
+    {
+     "month": 202106,
+     "searches": 0
+    },
+    {
+     "month": 202107,
+     "searches": 0
+    },
+    {
+     "month": 202108,
+     "searches": 0
+    },
+    {
+     "month": 202109,
+     "searches": 0
+    },
+    {
+     "month": 202110,
+     "searches": 0
+    },
+    {
+     "month": 202111,
+     "searches": 0
+    },
+    {
+     "month": 202112,
+     "searches": 0
+    },
+    {
+     "month": 202201,
+     "searches": 0
+    },
+    {
+     "month": 202202,
+     "searches": 0
+    },
+    {
+     "month": 202203,
+     "searches": 0
+    },
+    {
+     "month": 202204,
+     "searches": 0
+    },
+    {
+     "month": 202205,
+     "searches": 0
+    },
+    {
+     "month": 202206,
+     "searches": 0
+    },
+    {
+     "month": 202207,
+     "searches": 0
+    },
+    {
+     "month": 202208,
+     "searches": 0
+    },
+    {
+     "month": 202209,
+     "searches": 0
+    },
+    {
+     "month": 202210,
+     "searches": 0
+    },
+    {
+     "month": 202211,
+     "searches": 0
+    },
+    {
+     "month": 202212,
+     "searches": 0
+    },
+    {
+     "month": 202301,
+     "searches": 0
+    },
+    {
+     "month": 202302,
+     "searches": 0
+    },
+    {
+     "month": 202303,
+     "searches": 0
+    },
+    {
+     "month": 202304,
+     "searches": 0
+    },
+    {
+     "month": 202305,
+     "searches": 0
+    },
+    {
+     "month": 202306,
+     "searches": 0
+    },
+    {
+     "month": 202307,
+     "searches": 0
+    },
+    {
+     "month": 202308,
+     "searches": 0
+    },
+    {
+     "month": 202309,
+     "searches": 0
+    },
+    {
+     "month": 202310,
+     "searches": 0
+    },
+    {
+     "month": 202311,
+     "searches": 0
+    },
+    {
+     "month": 202312,
+     "searches": 0
+    },
+    {
+     "month": 202401,
+     "searches": 0
+    },
+    {
+     "month": 202402,
+     "searches": 0
+    },
+    {
+     "month": 202403,
+     "searches": 0
+    },
+    {
+     "month": 202404,
+     "searches": 0
+    },
+    {
+     "month": 202405,
+     "searches": 0
+    },
+    {
+     "month": 202406,
+     "searches": 0
+    },
+    {
+     "month": 202407,
+     "searches": 0
+    },
+    {
+     "month": 202408,
+     "searches": 0
+    },
+    {
+     "month": 202409,
+     "searches": 0
+    },
+    {
+     "month": 202410,
+     "searches": 0
+    },
+    {
+     "month": 202411,
+     "searches": 0
+    },
+    {
+     "month": 202412,
+     "searches": 0
+    },
+    {
+     "month": 202501,
+     "searches": 0
+    },
+    {
+     "month": 202502,
+     "searches": 0
+    },
+    {
+     "month": 202503,
+     "searches": 0
+    },
+    {
+     "month": 202504,
+     "searches": 0
+    },
+    {
+     "month": 202505,
+     "searches": 0
+    },
+    {
+     "month": 202506,
+     "searches": 0
+    },
+    {
+     "month": 202507,
+     "searches": 1443
+    },
+    {
+     "month": 202508,
+     "searches": 1302
+    },
+    {
+     "month": 202509,
+     "searches": 2435
+    },
+    {
+     "month": 202510,
+     "searches": 3803
+    },
+    {
+     "month": 202511,
+     "searches": 4809
+    },
+    {
+     "month": 202512,
+     "searches": 3834
+    },
+    {
+     "month": 202601,
+     "searches": 5411
+    },
+    {
+     "month": 202602,
+     "searches": 5599
+    },
+    {
+     "month": 202603,
+     "searches": 5215
+    },
+    {
+     "month": 202604,
+     "searches": 9961
+    },
+    {
+     "month": 202605,
+     "searches": 15474
+    },
+    {
+     "month": 202606,
+     "searches": 9934
+    },
+    {
+     "month": 202607,
+     "searches": 12895
+    },
+    {
+     "month": 202608,
+     "searches": 15408
+    },
+    {
+     "month": 202609,
+     "searches": 17978
+    },
+    {
+     "month": 202610,
+     "searches": 11683
+    },
+    {
+     "month": 202611,
+     "searches": 16277
+    }
+   ]
+  },
+  {
+   "keyword": "katseye merch",
+   "keywordCn": "Katseye周边商品",
+   "keywordJp": "キャットアイ マーチ",
+   "marketPeriod": "N",
+   "searches": 15731,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 0
+    },
+    {
+     "month": 201710,
+     "searches": 0
+    },
+    {
+     "month": 201711,
+     "searches": 0
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 0
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 0
+    },
+    {
+     "month": 201804,
+     "searches": 0
+    },
+    {
+     "month": 201805,
+     "searches": 0
+    },
+    {
+     "month": 201806,
+     "searches": 0
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 0
+    },
+    {
+     "month": 201809,
+     "searches": 0
+    },
+    {
+     "month": 201810,
+     "searches": 0
+    },
+    {
+     "month": 201811,
+     "searches": 0
+    },
+    {
+     "month": 201812,
+     "searches": 0
+    },
+    {
+     "month": 201901,
+     "searches": 0
+    },
+    {
+     "month": 201902,
+     "searches": 0
+    },
+    {
+     "month": 201903,
+     "searches": 0
+    },
+    {
+     "month": 201904,
+     "searches": 0
+    },
+    {
+     "month": 201905,
+     "searches": 0
+    },
+    {
+     "month": 201906,
+     "searches": 0
+    },
+    {
+     "month": 201907,
+     "searches": 0
+    },
+    {
+     "month": 201908,
+     "searches": 0
+    },
+    {
+     "month": 201909,
+     "searches": 0
+    },
+    {
+     "month": 201910,
+     "searches": 0
+    },
+    {
+     "month": 201911,
+     "searches": 0
+    },
+    {
+     "month": 201912,
+     "searches": 0
+    },
+    {
+     "month": 202001,
+     "searches": 0
+    },
+    {
+     "month": 202002,
+     "searches": 0
+    },
+    {
+     "month": 202003,
+     "searches": 0
+    },
+    {
+     "month": 202004,
+     "searches": 0
+    },
+    {
+     "month": 202005,
+     "searches": 0
+    },
+    {
+     "month": 202006,
+     "searches": 0
+    },
+    {
+     "month": 202007,
+     "searches": 0
+    },
+    {
+     "month": 202008,
+     "searches": 0
+    },
+    {
+     "month": 202009,
+     "searches": 0
+    },
+    {
+     "month": 202010,
+     "searches": 0
+    },
+    {
+     "month": 202011,
+     "searches": 0
+    },
+    {
+     "month": 202012,
+     "searches": 0
+    },
+    {
+     "month": 202101,
+     "searches": 0
+    },
+    {
+     "month": 202102,
+     "searches": 0
+    },
+    {
+     "month": 202103,
+     "searches": 0
+    },
+    {
+     "month": 202104,
+     "searches": 0
+    },
+    {
+     "month": 202105,
+     "searches": 0
+    },
+    {
+     "month": 202106,
+     "searches": 0
+    },
+    {
+     "month": 202107,
+     "searches": 0
+    },
+    {
+     "month": 202108,
+     "searches": 0
+    },
+    {
+     "month": 202109,
+     "searches": 0
+    },
+    {
+     "month": 202110,
+     "searches": 0
+    },
+    {
+     "month": 202111,
+     "searches": 0
+    },
+    {
+     "month": 202112,
+     "searches": 0
+    },
+    {
+     "month": 202201,
+     "searches": 0
+    },
+    {
+     "month": 202202,
+     "searches": 0
+    },
+    {
+     "month": 202203,
+     "searches": 0
+    },
+    {
+     "month": 202204,
+     "searches": 0
+    },
+    {
+     "month": 202205,
+     "searches": 0
+    },
+    {
+     "month": 202206,
+     "searches": 0
+    },
+    {
+     "month": 202207,
+     "searches": 0
+    },
+    {
+     "month": 202208,
+     "searches": 0
+    },
+    {
+     "month": 202209,
+     "searches": 0
+    },
+    {
+     "month": 202210,
+     "searches": 0
+    },
+    {
+     "month": 202211,
+     "searches": 0
+    },
+    {
+     "month": 202212,
+     "searches": 0
+    },
+    {
+     "month": 202301,
+     "searches": 0
+    },
+    {
+     "month": 202302,
+     "searches": 0
+    },
+    {
+     "month": 202303,
+     "searches": 0
+    },
+    {
+     "month": 202304,
+     "searches": 0
+    },
+    {
+     "month": 202305,
+     "searches": 0
+    },
+    {
+     "month": 202306,
+     "searches": 0
+    },
+    {
+     "month": 202307,
+     "searches": 0
+    },
+    {
+     "month": 202308,
+     "searches": 0
+    },
+    {
+     "month": 202309,
+     "searches": 0
+    },
+    {
+     "month": 202310,
+     "searches": 0
+    },
+    {
+     "month": 202311,
+     "searches": 0
+    },
+    {
+     "month": 202312,
+     "searches": 0
+    },
+    {
+     "month": 202401,
+     "searches": 0
+    },
+    {
+     "month": 202402,
+     "searches": 0
+    },
+    {
+     "month": 202403,
+     "searches": 0
+    },
+    {
+     "month": 202404,
+     "searches": 0
+    },
+    {
+     "month": 202405,
+     "searches": 0
+    },
+    {
+     "month": 202406,
+     "searches": 0
+    },
+    {
+     "month": 202407,
+     "searches": 0
+    },
+    {
+     "month": 202408,
+     "searches": 0
+    },
+    {
+     "month": 202409,
+     "searches": 0
+    },
+    {
+     "month": 202410,
+     "searches": 0
+    },
+    {
+     "month": 202411,
+     "searches": 0
+    },
+    {
+     "month": 202412,
+     "searches": 0
+    },
+    {
+     "month": 202501,
+     "searches": 0
+    },
+    {
+     "month": 202502,
+     "searches": 0
+    },
+    {
+     "month": 202503,
+     "searches": 0
+    },
+    {
+     "month": 202504,
+     "searches": 0
+    },
+    {
+     "month": 202505,
+     "searches": 0
+    },
+    {
+     "month": 202506,
+     "searches": 0
+    },
+    {
+     "month": 202507,
+     "searches": 1996
+    },
+    {
+     "month": 202508,
+     "searches": 2307
+    },
+    {
+     "month": 202509,
+     "searches": 4920
+    },
+    {
+     "month": 202510,
+     "searches": 5278
+    },
+    {
+     "month": 202511,
+     "searches": 8495
+    },
+    {
+     "month": 202512,
+     "searches": 9836
+    },
+    {
+     "month": 202601,
+     "searches": 8655
+    },
+    {
+     "month": 202602,
+     "searches": 8020
+    },
+    {
+     "month": 202603,
+     "searches": 8537
+    },
+    {
+     "month": 202604,
+     "searches": 12464
+    },
+    {
+     "month": 202605,
+     "searches": 13467
+    },
+    {
+     "month": 202606,
+     "searches": 11412
+    },
+    {
+     "month": 202607,
+     "searches": 9332
+    },
+    {
+     "month": 202608,
+     "searches": 13646
+    },
+    {
+     "month": 202609,
+     "searches": 16849
+    },
+    {
+     "month": 202610,
+     "searches": 11280
+    },
+    {
+     "month": 202611,
+     "searches": 15731
+    }
+   ]
+  },
+  {
+   "keyword": "tagesdecke 240x260",
+   "keywordCn": "床罩 240x260",
+   "keywordJp": "ベッドカバー 240x260",
+   "marketPeriod": "N",
+   "searches": 12655,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 0
+    },
+    {
+     "month": 201710,
+     "searches": 7577
+    },
+    {
+     "month": 201711,
+     "searches": 8513
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 4565
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 0
+    },
+    {
+     "month": 201804,
+     "searches": 0
+    },
+    {
+     "month": 201805,
+     "searches": 0
+    },
+    {
+     "month": 201806,
+     "searches": 0
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 0
+    },
+    {
+     "month": 201809,
+     "searches": 13584
+    },
+    {
+     "month": 201810,
+     "searches": 63166
+    },
+    {
+     "month": 201811,
+     "searches": 22472
+    },
+    {
+     "month": 201812,
+     "searches": 30935
+    },
+    {
+     "month": 201901,
+     "searches": 38343
+    },
+    {
+     "month": 201902,
+     "searches": 41430
+    },
+    {
+     "month": 201903,
+     "searches": 10780
+    },
+    {
+     "month": 201904,
+     "searches": 8987
+    },
+    {
+     "month": 201905,
+     "searches": 9407
+    },
+    {
+     "month": 201906,
+     "searches": 3590
+    },
+    {
+     "month": 201907,
+     "searches": 6128
+    },
+    {
+     "month": 201908,
+     "searches": 5152
+    },
+    {
+     "month": 201909,
+     "searches": 4995
+    },
+    {
+     "month": 201910,
+     "searches": 7457
+    },
+    {
+     "month": 201911,
+     "searches": 5283
+    },
+    {
+     "month": 201912,
+     "searches": 1323
+    },
+    {
+     "month": 202001,
+     "searches": 3869
+    },
+    {
+     "month": 202002,
+     "searches": 1882
+    },
+    {
+     "month": 202003,
+     "searches": 4012
+    },
+    {
+     "month": 202004,
+     "searches": 703
+    },
+    {
+     "month": 202005,
+     "searches": 4519
+    },
+    {
+     "month": 202006,
+     "searches": 5190
+    },
+    {
+     "month": 202007,
+     "searches": 8813
+    },
+    {
+     "month": 202008,
+     "searches": 9484
+    },
+    {
+     "month": 202009,
+     "searches": 21994
+    },
+    {
+     "month": 202010,
+     "searches": 29493
+    },
+    {
+     "month": 202011,
+     "searches": 30760
+    },
+    {
+     "month": 202012,
+     "searches": 26500
+    },
+    {
+     "month": 202101,
+     "searches": 36282
+    },
+    {
+     "month": 202102,
+     "searches": 34326
+    },
+    {
+     "month": 202103,
+     "searches": 37035
+    },
+    {
+     "month": 202104,
+     "searches": 40798
+    },
+    {
+     "month": 202105,
+     "searches": 35041
+    },
+    {
+     "month": 202106,
+     "searches": 21029
+    },
+    {
+     "month": 202107,
+     "searches": 26174
+    },
+    {
+     "month": 202108,
+     "searches": 32293
+    },
+    {
+     "month": 202109,
+     "searches": 33029
+    },
+    {
+     "month": 202110,
+     "searches": 34129
+    },
+    {
+     "month": 202111,
+     "searches": 30187
+    },
+    {
+     "month": 202112,
+     "searches": 27971
+    },
+    {
+     "month": 202201,
+     "searches": 39961
+    },
+    {
+     "month": 202202,
+     "searches": 37122
+    },
+    {
+     "month": 202203,
+     "searches": 26684
+    },
+    {
+     "month": 202204,
+     "searches": 26787
+    },
+    {
+     "month": 202205,
+     "searches": 27254
+    },
+    {
+     "month": 202206,
+     "searches": 19991
+    },
+    {
+     "month": 202207,
+     "searches": 26338
+    },
+    {
+     "month": 202208,
+     "searches": 27331
+    },
+    {
+     "month": 202209,
+     "searches": 29322
+    },
+    {
+     "month": 202210,
+     "searches": 37297
+    },
+    {
+     "month": 202211,
+     "searches": 38704
+    },
+    {
+     "month": 202212,
+     "searches": 34111
+    },
+    {
+     "month": 202301,
+     "searches": 40636
+    },
+    {
+     "month": 202302,
+     "searches": 36112
+    },
+    {
+     "month": 202303,
+     "searches": 34669
+    },
+    {
+     "month": 202304,
+     "searches": 28349
+    },
+    {
+     "month": 202305,
+     "searches": 23325
+    },
+    {
+     "month": 202306,
+     "searches": 21418
+    },
+    {
+     "month": 202307,
+     "searches": 25338
+    },
+    {
+     "month": 202308,
+     "searches": 28593
+    },
+    {
+     "month": 202309,
+     "searches": 27516
+    },
+    {
+     "month": 202310,
+     "searches": 28173
+    },
+    {
+     "month": 202311,
+     "searches": 29118
+    },
+    {
+     "month": 202312,
+     "searches": 22981
+    },
+    {
+     "month": 202401,
+     "searches": 29451
+    },
+    {
+     "month": 202402,
+     "searches": 28950
+    },
+    {
+     "month": 202403,
+     "searches": 25847
+    },
+    {
+     "month": 202404,
+     "searches": 23508
+    },
+    {
+     "month": 202405,
+     "searches": 22612
+    },
+    {
+     "month": 202406,
+     "searches": 21246
+    },
+    {
+     "month": 202407,
+     "searches": 21423
+    },
+    {
+     "month": 202408,
+     "searches": 21774
+    },
+    {
+     "month": 202409,
+     "searches": 25670
+    },
+    {
+     "month": 202410,
+     "searches": 27379
+    },
+    {
+     "month": 202411,
+     "searches": 23647
+    },
+    {
+     "month": 202412,
+     "searches": 20849
+    },
+    {
+     "month": 202501,
+     "searches": 27619
+    },
+    {
+     "month": 202502,
+     "searches": 26214
+    },
+    {
+     "month": 202503,
+     "searches": 23199
+    },
+    {
+     "month": 202504,
+     "searches": 9958
+    },
+    {
+     "month": 202505,
+     "searches": 11656
+    },
+    {
+     "month": 202506,
+     "searches": 10815
+    },
+    {
+     "month": 202507,
+     "searches": 11263
+    },
+    {
+     "month": 202508,
+     "searches": 9669
+    },
+    {
+     "month": 202509,
+     "searches": 13375
+    },
+    {
+     "month": 202510,
+     "searches": 14473
+    },
+    {
+     "month": 202511,
+     "searches": 13866
+    },
+    {
+     "month": 202512,
+     "searches": 12475
+    },
+    {
+     "month": 202601,
+     "searches": 14091
+    },
+    {
+     "month": 202602,
+     "searches": 15210
+    },
+    {
+     "month": 202603,
+     "searches": 12079
+    },
+    {
+     "month": 202604,
+     "searches": 12065
+    },
+    {
+     "month": 202605,
+     "searches": 9759
+    },
+    {
+     "month": 202606,
+     "searches": 8489
+    },
+    {
+     "month": 202607,
+     "searches": 11734
+    },
+    {
+     "month": 202608,
+     "searches": 13398
+    },
+    {
+     "month": 202609,
+     "searches": 14496
+    },
+    {
+     "month": 202610,
+     "searches": 13909
+    },
+    {
+     "month": 202611,
+     "searches": 12655
+    }
+   ]
+  },
+  {
+   "keyword": "gewichtsdecke erwachsene",
+   "keywordCn": "体重毯成人",
+   "keywordJp": "ウェイトブランケット大人",
+   "marketPeriod": "S10,S11",
+   "searches": 13877,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 0
+    },
+    {
+     "month": 201710,
+     "searches": 0
+    },
+    {
+     "month": 201711,
+     "searches": 0
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 6625
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 0
+    },
+    {
+     "month": 201804,
+     "searches": 0
+    },
+    {
+     "month": 201805,
+     "searches": 0
+    },
+    {
+     "month": 201806,
+     "searches": 0
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 0
+    },
+    {
+     "month": 201809,
+     "searches": 0
+    },
+    {
+     "month": 201810,
+     "searches": 0
+    },
+    {
+     "month": 201811,
+     "searches": 0
+    },
+    {
+     "month": 201812,
+     "searches": 0
+    },
+    {
+     "month": 201901,
+     "searches": 0
+    },
+    {
+     "month": 201902,
+     "searches": 0
+    },
+    {
+     "month": 201903,
+     "searches": 0
+    },
+    {
+     "month": 201904,
+     "searches": 0
+    },
+    {
+     "month": 201905,
+     "searches": 0
+    },
+    {
+     "month": 201906,
+     "searches": 0
+    },
+    {
+     "month": 201907,
+     "searches": 0
+    },
+    {
+     "month": 201908,
+     "searches": 0
+    },
+    {
+     "month": 201909,
+     "searches": 0
+    },
+    {
+     "month": 201910,
+     "searches": 0
+    },
+    {
+     "month": 201911,
+     "searches": 0
+    },
+    {
+     "month": 201912,
+     "searches": 0
+    },
+    {
+     "month": 202001,
+     "searches": 0
+    },
+    {
+     "month": 202002,
+     "searches": 0
+    },
+    {
+     "month": 202003,
+     "searches": 0
+    },
+    {
+     "month": 202004,
+     "searches": 0
+    },
+    {
+     "month": 202005,
+     "searches": 0
+    },
+    {
+     "month": 202006,
+     "searches": 0
+    },
+    {
+     "month": 202007,
+     "searches": 0
+    },
+    {
+     "month": 202008,
+     "searches": 0
+    },
+    {
+     "month": 202009,
+     "searches": 0
+    },
+    {
+     "month": 202010,
+     "searches": 0
+    },
+    {
+     "month": 202011,
+     "searches": 2167
+    },
+    {
+     "month": 202012,
+     "searches": 1889
+    },
+    {
+     "month": 202101,
+     "searches": 0
+    },
+    {
+     "month": 202102,
+     "searches": 0
+    },
+    {
+     "month": 202103,
+     "searches": 0
+    },
+    {
+     "month": 202104,
+     "searches": 0
+    },
+    {
+     "month": 202105,
+     "searches": 0
+    },
+    {
+     "month": 202106,
+     "searches": 0
+    },
+    {
+     "month": 202107,
+     "searches": 0
+    },
+    {
+     "month": 202108,
+     "searches": 0
+    },
+    {
+     "month": 202109,
+     "searches": 0
+    },
+    {
+     "month": 202110,
+     "searches": 1915
+    },
+    {
+     "month": 202111,
+     "searches": 0
+    },
+    {
+     "month": 202112,
+     "searches": 774
+    },
+    {
+     "month": 202201,
+     "searches": 612
+    },
+    {
+     "month": 202202,
+     "searches": 0
+    },
+    {
+     "month": 202203,
+     "searches": 0
+    },
+    {
+     "month": 202204,
+     "searches": 0
+    },
+    {
+     "month": 202205,
+     "searches": 0
+    },
+    {
+     "month": 202206,
+     "searches": 0
+    },
+    {
+     "month": 202207,
+     "searches": 0
+    },
+    {
+     "month": 202208,
+     "searches": 832
+    },
+    {
+     "month": 202209,
+     "searches": 782
+    },
+    {
+     "month": 202210,
+     "searches": 0
+    },
+    {
+     "month": 202211,
+     "searches": 409
+    },
+    {
+     "month": 202212,
+     "searches": 0
+    },
+    {
+     "month": 202301,
+     "searches": 579
+    },
+    {
+     "month": 202302,
+     "searches": 0
+    },
+    {
+     "month": 202303,
+     "searches": 0
+    },
+    {
+     "month": 202304,
+     "searches": 0
+    },
+    {
+     "month": 202305,
+     "searches": 0
+    },
+    {
+     "month": 202306,
+     "searches": 0
+    },
+    {
+     "month": 202307,
+     "searches": 0
+    },
+    {
+     "month": 202308,
+     "searches": 0
+    },
+    {
+     "month": 202309,
+     "searches": 0
+    },
+    {
+     "month": 202310,
+     "searches": 1
+    },
+    {
+     "month": 202311,
+     "searches": 1
+    },
+    {
+     "month": 202312,
+     "searches": 503
+    },
+    {
+     "month": 202401,
+     "searches": 1
+    },
+    {
+     "month": 202402,
+     "searches": 0
+    },
+    {
+     "month": 202403,
+     "searches": 0
+    },
+    {
+     "month": 202404,
+     "searches": 0
+    },
+    {
+     "month": 202405,
+     "searches": 0
+    },
+    {
+     "month": 202406,
+     "searches": 0
+    },
+    {
+     "month": 202407,
+     "searches": 0
+    },
+    {
+     "month": 202408,
+     "searches": 0
+    },
+    {
+     "month": 202409,
+     "searches": 0
+    },
+    {
+     "month": 202410,
+     "searches": 0
+    },
+    {
+     "month": 202411,
+     "searches": 865
+    },
+    {
+     "month": 202412,
+     "searches": 1248
+    },
+    {
+     "month": 202501,
+     "searches": 1
+    },
+    {
+     "month": 202502,
+     "searches": 1
+    },
+    {
+     "month": 202503,
+     "searches": 0
+    },
+    {
+     "month": 202504,
+     "searches": 0
+    },
+    {
+     "month": 202505,
+     "searches": 0
+    },
+    {
+     "month": 202506,
+     "searches": 0
+    },
+    {
+     "month": 202507,
+     "searches": 495
+    },
+    {
+     "month": 202508,
+     "searches": 0
+    },
+    {
+     "month": 202509,
+     "searches": 1149
+    },
+    {
+     "month": 202510,
+     "searches": 2084
+    },
+    {
+     "month": 202511,
+     "searches": 2122
+    },
+    {
+     "month": 202512,
+     "searches": 2194
+    },
+    {
+     "month": 202601,
+     "searches": 1724
+    },
+    {
+     "month": 202602,
+     "searches": 1277
+    },
+    {
+     "month": 202603,
+     "searches": 1728
+    },
+    {
+     "month": 202604,
+     "searches": 3282
+    },
+    {
+     "month": 202605,
+     "searches": 4104
+    },
+    {
+     "month": 202606,
+     "searches": 2780
+    },
+    {
+     "month": 202607,
+     "searches": 4380
+    },
+    {
+     "month": 202608,
+     "searches": 6871
+    },
+    {
+     "month": 202609,
+     "searches": 11306
+    },
+    {
+     "month": 202610,
+     "searches": 14011
+    },
+    {
+     "month": 202611,
+     "searches": 13877
+    }
+   ]
+  },
+  {
+   "keyword": "wasserbett conditioner",
+   "keywordCn": "水床空调",
+   "keywordJp": "ウォーターベッドコンディショナー",
+   "marketPeriod": "N",
+   "searches": 9005,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 0
+    },
+    {
+     "month": 201710,
+     "searches": 11870
+    },
+    {
+     "month": 201711,
+     "searches": 14861
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 15950
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 6870
+    },
+    {
+     "month": 201804,
+     "searches": 14003
+    },
+    {
+     "month": 201805,
+     "searches": 9747
+    },
+    {
+     "month": 201806,
+     "searches": 11519
+    },
+    {
+     "month": 201807,
+     "searches": 9987
+    },
+    {
+     "month": 201808,
+     "searches": 10082
+    },
+    {
+     "month": 201809,
+     "searches": 7957
+    },
+    {
+     "month": 201810,
+     "searches": 7050
+    },
+    {
+     "month": 201811,
+     "searches": 6923
+    },
+    {
+     "month": 201812,
+     "searches": 6738
+    },
+    {
+     "month": 201901,
+     "searches": 11903
+    },
+    {
+     "month": 201902,
+     "searches": 10764
+    },
+    {
+     "month": 201903,
+     "searches": 15773
+    },
+    {
+     "month": 201904,
+     "searches": 15808
+    },
+    {
+     "month": 201905,
+     "searches": 15932
+    },
+    {
+     "month": 201906,
+     "searches": 14299
+    },
+    {
+     "month": 201907,
+     "searches": 14270
+    },
+    {
+     "month": 201908,
+     "searches": 20327
+    },
+    {
+     "month": 201909,
+     "searches": 25452
+    },
+    {
+     "month": 201910,
+     "searches": 25188
+    },
+    {
+     "month": 201911,
+     "searches": 20137
+    },
+    {
+     "month": 201912,
+     "searches": 23657
+    },
+    {
+     "month": 202001,
+     "searches": 27936
+    },
+    {
+     "month": 202002,
+     "searches": 24110
+    },
+    {
+     "month": 202003,
+     "searches": 21498
+    },
+    {
+     "month": 202004,
+     "searches": 12889
+    },
+    {
+     "month": 202005,
+     "searches": 19610
+    },
+    {
+     "month": 202006,
+     "searches": 22234
+    },
+    {
+     "month": 202007,
+     "searches": 20900
+    },
+    {
+     "month": 202008,
+     "searches": 21319
+    },
+    {
+     "month": 202009,
+     "searches": 21054
+    },
+    {
+     "month": 202010,
+     "searches": 22870
+    },
+    {
+     "month": 202011,
+     "searches": 17027
+    },
+    {
+     "month": 202012,
+     "searches": 18224
+    },
+    {
+     "month": 202101,
+     "searches": 21468
+    },
+    {
+     "month": 202102,
+     "searches": 18872
+    },
+    {
+     "month": 202103,
+     "searches": 16925
+    },
+    {
+     "month": 202104,
+     "searches": 16566
+    },
+    {
+     "month": 202105,
+     "searches": 17947
+    },
+    {
+     "month": 202106,
+     "searches": 26067
+    },
+    {
+     "month": 202107,
+     "searches": 27281
+    },
+    {
+     "month": 202108,
+     "searches": 6564
+    },
+    {
+     "month": 202109,
+     "searches": 12674
+    },
+    {
+     "month": 202110,
+     "searches": 15281
+    },
+    {
+     "month": 202111,
+     "searches": 14945
+    },
+    {
+     "month": 202112,
+     "searches": 15472
+    },
+    {
+     "month": 202201,
+     "searches": 20752
+    },
+    {
+     "month": 202202,
+     "searches": 19103
+    },
+    {
+     "month": 202203,
+     "searches": 24112
+    },
+    {
+     "month": 202204,
+     "searches": 18444
+    },
+    {
+     "month": 202205,
+     "searches": 19962
+    },
+    {
+     "month": 202206,
+     "searches": 19905
+    },
+    {
+     "month": 202207,
+     "searches": 19051
+    },
+    {
+     "month": 202208,
+     "searches": 20110
+    },
+    {
+     "month": 202209,
+     "searches": 20026
+    },
+    {
+     "month": 202210,
+     "searches": 19976
+    },
+    {
+     "month": 202211,
+     "searches": 16700
+    },
+    {
+     "month": 202212,
+     "searches": 16034
+    },
+    {
+     "month": 202301,
+     "searches": 21563
+    },
+    {
+     "month": 202302,
+     "searches": 19361
+    },
+    {
+     "month": 202303,
+     "searches": 19948
+    },
+    {
+     "month": 202304,
+     "searches": 18688
+    },
+    {
+     "month": 202305,
+     "searches": 17691
+    },
+    {
+     "month": 202306,
+     "searches": 18219
+    },
+    {
+     "month": 202307,
+     "searches": 19283
+    },
+    {
+     "month": 202308,
+     "searches": 17921
+    },
+    {
+     "month": 202309,
+     "searches": 16743
+    },
+    {
+     "month": 202310,
+     "searches": 16344
+    },
+    {
+     "month": 202311,
+     "searches": 14993
+    },
+    {
+     "month": 202312,
+     "searches": 15050
+    },
+    {
+     "month": 202401,
+     "searches": 19450
+    },
+    {
+     "month": 202402,
+     "searches": 20079
+    },
+    {
+     "month": 202403,
+     "searches": 18226
+    },
+    {
+     "month": 202404,
+     "searches": 18713
+    },
+    {
+     "month": 202405,
+     "searches": 17818
+    },
+    {
+     "month": 202406,
+     "searches": 19036
+    },
+    {
+     "month": 202407,
+     "searches": 18153
+    },
+    {
+     "month": 202408,
+     "searches": 19785
+    },
+    {
+     "month": 202409,
+     "searches": 18802
+    },
+    {
+     "month": 202410,
+     "searches": 16703
+    },
+    {
+     "month": 202411,
+     "searches": 15125
+    },
+    {
+     "month": 202412,
+     "searches": 16340
+    },
+    {
+     "month": 202501,
+     "searches": 21513
+    },
+    {
+     "month": 202502,
+     "searches": 19368
+    },
+    {
+     "month": 202503,
+     "searches": 17791
+    },
+    {
+     "month": 202504,
+     "searches": 9135
+    },
+    {
+     "month": 202505,
+     "searches": 9210
+    },
+    {
+     "month": 202506,
+     "searches": 9710
+    },
+    {
+     "month": 202507,
+     "searches": 9509
+    },
+    {
+     "month": 202508,
+     "searches": 7482
+    },
+    {
+     "month": 202509,
+     "searches": 11360
+    },
+    {
+     "month": 202510,
+     "searches": 9975
+    },
+    {
+     "month": 202511,
+     "searches": 9139
+    },
+    {
+     "month": 202512,
+     "searches": 9044
+    },
+    {
+     "month": 202601,
+     "searches": 12226
+    },
+    {
+     "month": 202602,
+     "searches": 11041
+    },
+    {
+     "month": 202603,
+     "searches": 10131
+    },
+    {
+     "month": 202604,
+     "searches": 11756
+    },
+    {
+     "month": 202605,
+     "searches": 9445
+    },
+    {
+     "month": 202606,
+     "searches": 9089
+    },
+    {
+     "month": 202607,
+     "searches": 8906
+    },
+    {
+     "month": 202608,
+     "searches": 9726
+    },
+    {
+     "month": 202609,
+     "searches": 12070
+    },
+    {
+     "month": 202610,
+     "searches": 10009
+    },
+    {
+     "month": 202611,
+     "searches": 9005
+    }
+   ]
+  }
+ ],
+ "top_products": [
+  {
+   "asin": "B000O71C88",
+   "avgPrice": 17.35,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/81bAHASuPOL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 1,
+   "rating": 4.7,
+   "revenue": 15632.349609375,
+   "revenueShare": 0.1162,
+   "reviews": 6442,
+   "sales": 901,
+   "salesShare": 0.2205,
+   "title": "AguaNova 4x 250ml Wasserbett Konditionierer Conditioner"
+  },
+  {
+   "asin": "B09KY12TCZ",
+   "avgPrice": 15.99,
+   "highlight": "Dicker Kunststoff mit Reißverschluss und verstärkten Nähten – wasserdichter Bezug für Umzug und Aufbewahrung von Matratzen",
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/81jM+tJihHL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 2,
+   "rating": 4.6,
+   "revenue": 11288.9404296875,
+   "revenueShare": 0.0839,
+   "reviews": 6776,
+   "sales": 706,
+   "salesShare": 0.1727,
+   "title": "Wrappybag Schützende Matratzenhülle aus Kunststoff - matratzenhülle 90x200"
+  },
+  {
+   "asin": "B09KVG1TVM",
+   "avgPrice": 47.9,
+   "highlight": "Heizdecke Wärmebettunterlage fürs Bett | Doppeltbett Wärmedecke Unterbett 3 Heizstufen mit Überhitzungsschutz, waschbar",
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/81YPVyJ5qNL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 3,
+   "rating": 4.2,
+   "revenue": 15325.2001953125,
+   "revenueShare": 0.114,
+   "reviews": 81,
+   "sales": 324,
+   "salesShare": 0.0793,
+   "title": "sinnlein® Wärmeunterbett 160x140cm mit Abschaltautomatik 2 Temperaturzonen"
+  },
+  {
+   "asin": "B0H1N5X41K",
+   "avgPrice": 19.98,
+   "highlight": "Fleecedecke für Couch, Warme Wohndecke für 4 Jahreszeiten",
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71Ro3gorr3L._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 4,
+   "rating": 3.6,
+   "revenue": 5694.2998046875,
+   "revenueShare": 0.0423,
+   "reviews": 23,
+   "sales": 285,
+   "salesShare": 0.0697,
+   "title": "Katsseye Decke Bettwäsche 130x150 cm,Katsseye Merch Kuscheldecke für Fans"
+  },
+  {
+   "asin": "B0DW4MQHP6",
+   "avgPrice": 72.64,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/81GAOQs4OvL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 5,
+   "rating": 4.2,
+   "revenue": 16030.2197265625,
+   "revenueShare": 0.1192,
+   "reviews": 97,
+   "sales": 194,
+   "salesShare": 0.0475,
+   "title": "2-in-1 Gewichtsdecke 155x220 cm 5kg Zusammenknöpfen von Schwerer Decke + Sommerdecke durch Druckknöpfe - 100% Oeko-Tex Zertifiziert - Heavy Weighted Blanket - Schwere Decke zum Schlafen"
+  },
+  {
+   "asin": "B0BBFYB2NC",
+   "avgPrice": 18.9,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71rUGJaqi4L._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 6,
+   "rating": 4.4,
+   "revenue": 2835.0,
+   "revenueShare": 0.0211,
+   "reviews": 166,
+   "sales": 150,
+   "salesShare": 0.0367,
+   "title": "Janine Kissenbezug Mako Satin Kissenhülle Uni Colors 40 x 60 cm Bernstein"
+  },
+  {
+   "asin": "B01KS5PDZ8",
+   "avgPrice": 39.95,
+   "highlight": "Öko-Tex, Allergiker geeignet, Weiche Microfaser (100% Polyester), Atmungsaktiv, Pflegeleichtes Steppbett Set",
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71eY2FebBcL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 7,
+   "rating": 4.3,
+   "revenue": 5473.14990234375,
+   "revenueShare": 0.0407,
+   "reviews": 2113,
+   "sales": 137,
+   "salesShare": 0.0335,
+   "title": "Bettdecken Set 2x 135x200 cm mit 2 Kopfkissen 80x80 cm, 4-teilig, Ganzjahr"
+  },
+  {
+   "asin": "B0HGMS4BKC",
+   "avgPrice": 29.9,
+   "highlight": "Magische Hogwarts Bettwäsche mit Wendeseite, Reißverschluss & Öko-Tex Standard 100 – für kleine und große Harry Potter Fans",
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/81jEumccj1L._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 8,
+   "rating": 4.7,
+   "revenue": 4096.2998046875,
+   "revenueShare": 0.0305,
+   "reviews": 9,
+   "sales": 137,
+   "salesShare": 0.0335,
+   "title": "Harry Potter Bettwäsche 135x200 cm – Hogwarts, Mikrofaser, 2-teilig"
+  },
+  {
+   "asin": "B0HMLLQHL5",
+   "avgPrice": 79.99,
+   "highlight": "2-teiliges Betten Set, Decke 135x200cm mit Federn & Daunen, Kissen 80x80cm mit Federn, 100% Baumwoll Bezug, Ganzjahresdecke",
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71OSMyIWIHL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 9,
+   "rating": 5.0,
+   "revenue": 10638.669921875,
+   "revenueShare": 0.0791,
+   "reviews": 1,
+   "sales": 133,
+   "salesShare": 0.0325,
+   "title": "KNERST Ganzjahres-Bettenset - Bettdecke 135x200 cm + Federkissen 80x80 cm"
+  },
+  {
+   "asin": "B0H1MT8C3C",
+   "avgPrice": 44.95,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/61Z0FydpICL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 10,
+   "rating": 4.2,
+   "revenue": 5798.5498046875,
+   "revenueShare": 0.0431,
+   "reviews": 115,
+   "sales": 129,
+   "salesShare": 0.0316,
+   "title": "LAYNENBURG Premium Lyocell Bettwäsche in 135x200 + Kissenbezug 80x80 cm - 100% Lyocell Tencel aus u.a Eukalyptus – Oeko-TEX 100 - warme Winter-Bettwäsche mit Reißverschluss (grau)"
+  },
+  {
+   "asin": "B08JBV8DN8",
+   "avgPrice": 21.99,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/917+9cw00VL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 11,
+   "rating": 4.3,
+   "revenue": 2015.8800048828125,
+   "revenueShare": 0.015,
+   "reviews": 304,
+   "sales": 107,
+   "salesShare": 0.0262,
+   "title": "Catalonia Kariert Sherpa Decke Weihnachts Kuscheldecke, Reversibel Superweich Warm Bequem Fuzzy Snuggle Micro Fleece Plüsch Büffel Karo Würfe für Bettwäsche Couch TV 150 x 130 cm"
+  },
+  {
+   "asin": "B0GGR9W1VF",
+   "avgPrice": 19.95,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/81GA6SgrT-L._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 12,
+   "rating": 4.6,
+   "revenue": 1975.050048828125,
+   "revenueShare": 0.0147,
+   "reviews": 220,
+   "sales": 99,
+   "salesShare": 0.0242,
+   "title": "BrandMac Bluey & Bingo Junior Bettwäsche-Set | Bettbezug 100x135 cm mit Kissenbezug 40x60 cm | Offizielles Bluey Baby Bettwäsche-Set | Farbenfrohes Cartoon-Design"
+  },
+  {
+   "asin": "B0H5D4966T",
+   "avgPrice": 42.88,
+   "imageUrl": "https://m.media-amazon.com/images/I/411o84msOEL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 13,
+   "rating": 1.0,
+   "revenue": 3859.199951171875,
+   "revenueShare": 0.0287,
+   "reviews": 2,
+   "sales": 90,
+   "salesShare": 0.022,
+   "title": "LIUXIN Flauschiges Bettbezug-Set im Bohemian-Stil, knitterfrei, für alle Jahreszeiten, mit Bettbezug und Kissenbezug, Doppelbett, Queensize-Bettbezug-Set"
+  },
+  {
+   "asin": "B0HMRP7X41",
+   "avgPrice": 24.98,
+   "highlight": "Atmungsaktiv, Integriertes Design, Für Reisen & Zuhause, 3-in-1 Set, Alltags-Nutzung",
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71za0U1Vk-L._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 14,
+   "rating": 0.0,
+   "revenue": 2088.239990234375,
+   "revenueShare": 0.0155,
+   "reviews": 0,
+   "sales": 84,
+   "salesShare": 0.0206,
+   "title": "Reise-Schlafset mit Kissen, Augenmaske und Armstütze"
+  },
+  {
+   "asin": "B0HMRGJ6XT",
+   "avgPrice": 89.98,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71sM9DShPZL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 15,
+   "rating": 4.2,
+   "revenue": 4067.3798828125,
+   "revenueShare": 0.0302,
+   "reviews": 5,
+   "sales": 47,
+   "salesShare": 0.0115,
+   "title": "Leyof Magic Splashy Bettdecke, Sleep Easy Bettdecke mit Kissenbezügen, Weiche Ganzjahresdecke, Pflegeleicht & Waschbar, Waschbare Decke für Zuhause, Camping & Outdoor (Orange,200 * 200)"
+  },
+  {
+   "asin": "B0DQ1BCL7L",
+   "avgPrice": 38.82,
+   "highlight": "2 in 1 Doppelseitige Dünne Sommerdecke Baumwolle für heiße, Kühlende Decke für Menschen Bettüberwurf Babydecke Kuscheldecke",
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/811-mgekK7L._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 16,
+   "rating": 4.4,
+   "revenue": 1746.9000244140625,
+   "revenueShare": 0.013,
+   "reviews": 5054,
+   "sales": 45,
+   "salesShare": 0.011,
+   "title": "Luxear Selbstkühlende Decke, Arc-Chill Q-Max 0,5 Kühldecke, 220x240cm-Grau"
+  },
+  {
+   "asin": "B0H86GMLYS",
+   "avgPrice": 7.99,
+   "highlight": "Flanell Fleecedecke,Weich und bequem,Geeignet für Sofas,Wohnzimmer, Feiertagsdekorationen und Partys.",
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/81Ny+fmY4IL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 17,
+   "rating": 3.4,
+   "revenue": 359.54998779296875,
+   "revenueShare": 0.0027,
+   "reviews": 3,
+   "sales": 45,
+   "salesShare": 0.011,
+   "title": "Halloween Decke(130x150cm)Mit Kürbissen,Fledermäusen,Halloween Bettwäsche"
+  },
+  {
+   "asin": "B0H1N7PFF7",
+   "avgPrice": 19.98,
+   "highlight": "Fleecedecke für Couch, Warme Wohndecke für 4 Jahreszeiten",
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71fNzaqY2qL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 18,
+   "rating": 3.0,
+   "revenue": 699.2999877929688,
+   "revenueShare": 0.0052,
+   "reviews": 4,
+   "sales": 35,
+   "salesShare": 0.0086,
+   "title": "Enhyppen Decke Bettwäsche 130x150 cm,Enhyppen Merch Kuscheldecke für Fans"
+  },
+  {
+   "asin": "B0DRYK78DY",
+   "avgPrice": 45.59,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/81kaJTdOm3L._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 19,
+   "rating": 4.2,
+   "revenue": 1459.7900390625,
+   "revenueShare": 0.0109,
+   "reviews": 92,
+   "sales": 31,
+   "salesShare": 0.0076,
+   "title": "KEAYOO Musselin Bettwäsche mit einem Kissenbezug 80x80 cm aus 100% Baumwolle - Traumhaft weiche (Matchagrün, 155x220cm)"
+  },
+  {
+   "asin": "B00IMHV46C",
+   "avgPrice": 79.9,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/31B-mg43bWL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 20,
+   "rating": 4.6,
+   "revenue": 2317.10009765625,
+   "revenueShare": 0.0172,
+   "reviews": 134,
+   "sales": 29,
+   "salesShare": 0.0071,
+   "title": "Träumeland EinziehdeckenSET Tencel, Größe 100 x 135 cm + 40 x 60 cm, weiß"
+  }
+ ],
+ "enrich": {
+  "enriched_at": "2026-12-09T15:07:34",
+  "official": {
+   "returnRatio": 5.8191,
+   "avgReturnRatio": 4.0235,
+   "searchToPurchaseRatio": 3.32663,
+   "avgSearchToPurchaseRatio": 3.565,
+   "asinCount": 139282,
+   "topKeywords": [
+    {
+     "kw": "katseye",
+     "sv": 84212
+    },
+    {
+     "kw": "tagesdecke",
+     "sv": 49868
+    },
+    {
+     "kw": "gewichtsdecke",
+     "sv": 41545
+    },
+    {
+     "kw": "tagesdecke 220x240",
+     "sv": 34127
+    },
+    {
+     "kw": "wasserbett conditioner",
+     "sv": 8268
+    },
+    {
+     "kw": "gewichtsdecke 155x220",
+     "sv": 3859
+    },
+    {
+     "kw": "matratzenhülle",
+     "sv": 2813
+    },
+    {
+     "kw": "wasserbetten konditionierer",
+     "sv": 1865
+    },
+    {
+     "kw": "conditioner wasserbetten",
+     "sv": 1306
+    },
+    {
+     "kw": "conditioner wasserbett",
+     "sv": 247
+    }
+   ],
+   "weeklyTrend": [
+    {
+     "date": "2026-10-26",
+     "glanceViews": 10948,
+     "unitSold": 624
+    },
+    {
+     "date": "2026-11-02",
+     "glanceViews": 10895,
+     "unitSold": 673
+    },
+    {
+     "date": "2026-11-09",
+     "glanceViews": 12347,
+     "unitSold": 645
+    },
+    {
+     "date": "2026-11-16",
+     "glanceViews": 13535,
+     "unitSold": 704
+    }
+   ],
+   "dataStatus": "OK"
+  },
+  "structure": {
+   "note": "三方样本口径，items[0]近似匹配",
+   "newSalesRatio": 0.0036,
+   "newRatio": 0.01,
+   "newCount": 1,
+   "newAvgSales": 2444,
+   "top3SellerCrn": 0.4347,
+   "top10SellerCrn": 0.7406,
+   "totalSales": 683305,
+   "totalProducts": 1014,
+   "avgPrice": 25.0,
+   "avgBsr": 1647
+  }
+ }
+}

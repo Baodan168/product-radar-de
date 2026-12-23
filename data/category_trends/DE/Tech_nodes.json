@@ -1,0 +1,497 @@
+{
+ "site": "DE",
+ "category": "Tech",
+ "query": "computer zubehör",
+ "fetched_at": "2026-12-09T11:27:09",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "340843031:427958031",
+  "name": "Computer & Zubehör:Computer-Zubehör",
+  "nodePath": [
+   "Computer & Zubehör:Computer-Zubehör"
+  ],
+  "productCount": 25155
+ },
+ "nodes": [
+  {
+   "categoryId": "340843031",
+   "name": "Computer & Zubehör",
+   "nodePath": [
+    "Computer & Zubehör"
+   ],
+   "productCount": 54930
+  },
+  {
+   "categoryId": "340843031:427958031",
+   "name": "Computer & Zubehör:Computer-Zubehör",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör"
+   ],
+   "productCount": 25155
+  },
+  {
+   "categoryId": "340843031:17441410031",
+   "name": "Computer & Zubehör:Drucker & Zubehör",
+   "nodePath": [
+    "Computer & Zubehör:Drucker & Zubehör"
+   ],
+   "productCount": 12496
+  },
+  {
+   "categoryId": "340843031:17441410031:430052031",
+   "name": "Computer & Zubehör:Drucker & Zubehör:Drucker Zubehör",
+   "nodePath": [
+    "Computer & Zubehör:Drucker & Zubehör:Drucker Zubehör"
+   ],
+   "productCount": 11744
+  },
+  {
+   "categoryId": "340843031:427958031:22209181031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Kabel & Zubehör",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Kabel & Zubehör"
+   ],
+   "productCount": 7399
+  },
+  {
+   "categoryId": "340843031:427958031:22209181031:430057031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Kabel & Zubehör:Kabel",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Kabel & Zubehör:Kabel"
+   ],
+   "productCount": 6825
+  },
+  {
+   "categoryId": "340843031:427956031",
+   "name": "Computer & Zubehör:Komponenten & Ersatzteile",
+   "nodePath": [
+    "Computer & Zubehör:Komponenten & Ersatzteile"
+   ],
+   "productCount": 6094
+  },
+  {
+   "categoryId": "340843031:427958031:430066031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Laptop-Zubehör",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Laptop-Zubehör"
+   ],
+   "productCount": 5611
+  },
+  {
+   "categoryId": "340843031:17441410031:430052031:430080031",
+   "name": "Computer & Zubehör:Drucker & Zubehör:Drucker Zubehör:Toner",
+   "nodePath": [
+    "Computer & Zubehör:Drucker & Zubehör:Drucker Zubehör:Toner"
+   ],
+   "productCount": 5328
+  },
+  {
+   "categoryId": "340843031:17441410031:430052031:34253562031",
+   "name": "Computer & Zubehör:Drucker & Zubehör:Drucker Zubehör:Tintenpatronen für Drucker",
+   "nodePath": [
+    "Computer & Zubehör:Drucker & Zubehör:Drucker Zubehör:Tintenpatronen für Drucker"
+   ],
+   "productCount": 5210
+  },
+  {
+   "categoryId": "340843031:427956031:17453196031",
+   "name": "Computer & Zubehör:Komponenten & Ersatzteile:Interne Komponenten & Hardware",
+   "nodePath": [
+    "Computer & Zubehör:Komponenten & Ersatzteile:Interne Komponenten & Hardware"
+   ],
+   "productCount": 4453
+  },
+  {
+   "categoryId": "340843031:427958031:815131031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Tablet-Zubehör",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Tablet-Zubehör"
+   ],
+   "productCount": 4426
+  },
+  {
+   "categoryId": "340843031:427958031:22209181031:430057031:430093031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Kabel & Zubehör:Kabel:USB-Kabel",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Kabel & Zubehör:Kabel:USB-Kabel"
+   ],
+   "productCount": 4177
+  },
+  {
+   "categoryId": "340843031:429867031",
+   "name": "Computer & Zubehör:Mäuse, Tastaturen & Eingabegeräte",
+   "nodePath": [
+    "Computer & Zubehör:Mäuse, Tastaturen & Eingabegeräte"
+   ],
+   "productCount": 3094
+  },
+  {
+   "categoryId": "340843031:429870031",
+   "name": "Computer & Zubehör:Netzwerk",
+   "nodePath": [
+    "Computer & Zubehör:Netzwerk"
+   ],
+   "productCount": 2768
+  },
+  {
+   "categoryId": "340843031:427956031:17453196031:430175031",
+   "name": "Computer & Zubehör:Komponenten & Ersatzteile:Interne Komponenten & Hardware:PC-Kühlung & Lüfter",
+   "nodePath": [
+    "Computer & Zubehör:Komponenten & Ersatzteile:Interne Komponenten & Hardware:PC-Kühlung & Lüfter"
+   ],
+   "productCount": 2162
+  },
+  {
+   "categoryId": "340843031:427958031:815131031:815145031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Tablet-Zubehör:Taschen & Hüllen",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Tablet-Zubehör:Taschen & Hüllen"
+   ],
+   "productCount": 2065
+  },
+  {
+   "categoryId": "340843031:427958031:815131031:815145031:815150031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Tablet-Zubehör:Taschen & Hüllen:Hüllen",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Tablet-Zubehör:Taschen & Hüllen:Hüllen"
+   ],
+   "productCount": 1937
+  },
+  {
+   "categoryId": "340843031:427958031:430066031:6411155031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Laptop-Zubehör:Ladegeräte & Dockingstationen",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Laptop-Zubehör:Ladegeräte & Dockingstationen"
+   ],
+   "productCount": 1895
+  },
+  {
+   "categoryId": "340843031:427958031:430066031:430119031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Laptop-Zubehör:Laptop-Taschen",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Laptop-Zubehör:Laptop-Taschen"
+   ],
+   "productCount": 1765
+  },
+  {
+   "categoryId": "340843031:17449504031",
+   "name": "Computer & Zubehör:Datenspeicher",
+   "nodePath": [
+    "Computer & Zubehör:Datenspeicher"
+   ],
+   "productCount": 1700
+  },
+  {
+   "categoryId": "340843031:427958031:430066031:6411155031:430116031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Laptop-Zubehör:Ladegeräte & Dockingstationen:Ladegeräte & Netzteile",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Laptop-Zubehör:Ladegeräte & Dockingstationen:Ladegeräte & Netzteile"
+   ],
+   "productCount": 1529
+  },
+  {
+   "categoryId": "340843031:427958031:430049031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Adapter",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Adapter"
+   ],
+   "productCount": 1335
+  },
+  {
+   "categoryId": "340843031:17449504031:17449507031",
+   "name": "Computer & Zubehör:Datenspeicher:Externe Datenspeicher",
+   "nodePath": [
+    "Computer & Zubehör:Datenspeicher:Externe Datenspeicher"
+   ],
+   "productCount": 1199
+  },
+  {
+   "categoryId": "340843031:429867031:430065031",
+   "name": "Computer & Zubehör:Mäuse, Tastaturen & Eingabegeräte:Tastatur- & Maus-Zubehör",
+   "nodePath": [
+    "Computer & Zubehör:Mäuse, Tastaturen & Eingabegeräte:Tastatur- & Maus-Zubehör"
+   ],
+   "productCount": 1198
+  },
+  {
+   "categoryId": "340843031:427958031:16106312031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Audio & Video Zubehör",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Audio & Video Zubehör"
+   ],
+   "productCount": 1086
+  },
+  {
+   "categoryId": "340843031:427958031:5224515031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Festplatten-Zubehör",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Festplatten-Zubehör"
+   ],
+   "productCount": 989
+  },
+  {
+   "categoryId": "340843031:429868031",
+   "name": "Computer & Zubehör:Monitore",
+   "nodePath": [
+    "Computer & Zubehör:Monitore"
+   ],
+   "productCount": 966
+  },
+  {
+   "categoryId": "340843031:427958031:22209181031:430057031:430083031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Kabel & Zubehör:Kabel:Ethernet-Kabel",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Kabel & Zubehör:Kabel:Ethernet-Kabel"
+   ],
+   "productCount": 960
+  },
+  {
+   "categoryId": "340843031:427956031:17453195031",
+   "name": "Computer & Zubehör:Komponenten & Ersatzteile:Externe PC-Komponenten",
+   "nodePath": [
+    "Computer & Zubehör:Komponenten & Ersatzteile:Externe PC-Komponenten"
+   ],
+   "productCount": 898
+  },
+  {
+   "categoryId": "340843031:427958031:7124925031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Zubehör für Speicherkarten",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Zubehör für Speicherkarten"
+   ],
+   "productCount": 892
+  },
+  {
+   "categoryId": "340843031:427958031:430059031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Monitor-Zubehör",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Monitor-Zubehör"
+   ],
+   "productCount": 877
+  },
+  {
+   "categoryId": "340843031:429870031:29561350031",
+   "name": "Computer & Zubehör:Netzwerk:Netzwerkadapter",
+   "nodePath": [
+    "Computer & Zubehör:Netzwerk:Netzwerkadapter"
+   ],
+   "productCount": 862
+  },
+  {
+   "categoryId": "340843031:427958031:9638138031",
+   "name": "Computer & Zubehör:Computer-Zubehör:USB-Gadgets",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:USB-Gadgets"
+   ],
+   "productCount": 819
+  },
+  {
+   "categoryId": "340843031:429867031:430065031:430110031",
+   "name": "Computer & Zubehör:Mäuse, Tastaturen & Eingabegeräte:Tastatur- & Maus-Zubehör:Mauspads",
+   "nodePath": [
+    "Computer & Zubehör:Mäuse, Tastaturen & Eingabegeräte:Tastatur- & Maus-Zubehör:Mauspads"
+   ],
+   "productCount": 818
+  },
+  {
+   "categoryId": "340843031:17441410031:427955031",
+   "name": "Computer & Zubehör:Drucker & Zubehör:Drucker",
+   "nodePath": [
+    "Computer & Zubehör:Drucker & Zubehör:Drucker"
+   ],
+   "productCount": 749
+  },
+  {
+   "categoryId": "340843031:427958031:815131031:815149031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Tablet-Zubehör:Docks & Ständer",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Tablet-Zubehör:Docks & Ständer"
+   ],
+   "productCount": 735
+  },
+  {
+   "categoryId": "340843031:427956031:17453196031:430172031",
+   "name": "Computer & Zubehör:Komponenten & Ersatzteile:Interne Komponenten & Hardware:Mainboards",
+   "nodePath": [
+    "Computer & Zubehör:Komponenten & Ersatzteile:Interne Komponenten & Hardware:Mainboards"
+   ],
+   "productCount": 725
+  },
+  {
+   "categoryId": "340843031:427958031:430049031:430074031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Adapter:USB-Adapter",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Adapter:USB-Adapter"
+   ],
+   "productCount": 719
+  },
+  {
+   "categoryId": "340843031:427958031:430064031",
+   "name": "Computer & Zubehör:Computer-Zubehör:USB-Hubs",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:USB-Hubs"
+   ],
+   "productCount": 715
+  },
+  {
+   "categoryId": "340843031:427957031",
+   "name": "Computer & Zubehör:Laptops",
+   "nodePath": [
+    "Computer & Zubehör:Laptops"
+   ],
+   "productCount": 684
+  },
+  {
+   "categoryId": "340843031:429874031",
+   "name": "Computer & Zubehör:Tablet PCs",
+   "nodePath": [
+    "Computer & Zubehör:Tablet PCs"
+   ],
+   "productCount": 678
+  },
+  {
+   "categoryId": "340843031:429867031:430218031",
+   "name": "Computer & Zubehör:Mäuse, Tastaturen & Eingabegeräte:Mäuse",
+   "nodePath": [
+    "Computer & Zubehör:Mäuse, Tastaturen & Eingabegeräte:Mäuse"
+   ],
+   "productCount": 661
+  },
+  {
+   "categoryId": "340843031:427957031:30117761031",
+   "name": "Computer & Zubehör:Laptops:Normale Laptops",
+   "nodePath": [
+    "Computer & Zubehör:Laptops:Normale Laptops"
+   ],
+   "productCount": 657
+  },
+  {
+   "categoryId": "340843031:429867031:430221031",
+   "name": "Computer & Zubehör:Mäuse, Tastaturen & Eingabegeräte:Tastaturen",
+   "nodePath": [
+    "Computer & Zubehör:Mäuse, Tastaturen & Eingabegeräte:Tastaturen"
+   ],
+   "productCount": 642
+  },
+  {
+   "categoryId": "340843031:427958031:430066031:430119031:1696197031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Laptop-Zubehör:Laptop-Taschen:Rucksäcke",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Laptop-Zubehör:Laptop-Taschen:Rucksäcke"
+   ],
+   "productCount": 627
+  },
+  {
+   "categoryId": "340843031:427958031:815131031:1499978031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Tablet-Zubehör:Tastaturen",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Tablet-Zubehör:Tastaturen"
+   ],
+   "productCount": 616
+  },
+  {
+   "categoryId": "340843031:427956031:17453196031:430175031:430200031",
+   "name": "Computer & Zubehör:Komponenten & Ersatzteile:Interne Komponenten & Hardware:PC-Kühlung & Lüfter:Gehäuselüfter",
+   "nodePath": [
+    "Computer & Zubehör:Komponenten & Ersatzteile:Interne Komponenten & Hardware:PC-Kühlung & Lüfter:Gehäuselüfter"
+   ],
+   "productCount": 611
+  },
+  {
+   "categoryId": "340843031:17441410031:430052031:6095071031",
+   "name": "Computer & Zubehör:Drucker & Zubehör:Drucker Zubehör:Bildtrommeln",
+   "nodePath": [
+    "Computer & Zubehör:Drucker & Zubehör:Drucker Zubehör:Bildtrommeln"
+   ],
+   "productCount": 592
+  },
+  {
+   "categoryId": "340843031:427958031:430066031:430118031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Laptop-Zubehör:Laptop-Akkus",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Laptop-Zubehör:Laptop-Akkus"
+   ],
+   "productCount": 562
+  },
+  {
+   "categoryId": "340843031:427958031:16106312031:429875031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Audio & Video Zubehör:Webcams, Headsets & Mikrofone",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Audio & Video Zubehör:Webcams, Headsets & Mikrofone"
+   ],
+   "productCount": 556
+  },
+  {
+   "categoryId": "340843031:427958031:9638138031:9638139031",
+   "name": "Computer & Zubehör:Computer-Zubehör:USB-Gadgets:USB-Ventilatoren",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:USB-Gadgets:USB-Ventilatoren"
+   ],
+   "productCount": 516
+  },
+  {
+   "categoryId": "340843031:427956031:17453196031:430175031:430205031",
+   "name": "Computer & Zubehör:Komponenten & Ersatzteile:Interne Komponenten & Hardware:PC-Kühlung & Lüfter:Wasserkühlung",
+   "nodePath": [
+    "Computer & Zubehör:Komponenten & Ersatzteile:Interne Komponenten & Hardware:PC-Kühlung & Lüfter:Wasserkühlung"
+   ],
+   "productCount": 512
+  },
+  {
+   "categoryId": "340843031:427954031",
+   "name": "Computer & Zubehör:Desktop-PCs",
+   "nodePath": [
+    "Computer & Zubehör:Desktop-PCs"
+   ],
+   "productCount": 505
+  },
+  {
+   "categoryId": "340843031:429870031:430150031",
+   "name": "Computer & Zubehör:Netzwerk:Netzwerk-Switches",
+   "nodePath": [
+    "Computer & Zubehör:Netzwerk:Netzwerk-Switches"
+   ],
+   "productCount": 503
+  },
+  {
+   "categoryId": "340843031:427958031:815131031:815147031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Tablet-Zubehör:Displayschutz",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Tablet-Zubehör:Displayschutz"
+   ],
+   "productCount": 492
+  },
+  {
+   "categoryId": "340843031:427958031:7124925031:430130031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Zubehör für Speicherkarten:Externe Kartenlesegeräte",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Zubehör für Speicherkarten:Externe Kartenlesegeräte"
+   ],
+   "productCount": 476
+  },
+  {
+   "categoryId": "340843031:427958031:430066031:430119031:1696196031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Laptop-Zubehör:Laptop-Taschen:Hüllen",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Laptop-Zubehör:Laptop-Taschen:Hüllen"
+   ],
+   "productCount": 458
+  },
+  {
+   "categoryId": "340843031:427958031:22209181031:430057031:430090031",
+   "name": "Computer & Zubehör:Computer-Zubehör:Kabel & Zubehör:Kabel:SATA-Kabel",
+   "nodePath": [
+    "Computer & Zubehör:Computer-Zubehör:Kabel & Zubehör:Kabel:SATA-Kabel"
+   ],
+   "productCount": 456
+  },
+  {
+   "categoryId": "340843031:429872031",
+   "name": "Computer & Zubehör:Scanner & Zubehör",
+   "nodePath": [
+    "Computer & Zubehör:Scanner & Zubehör"
+   ],
+   "productCount": 456
+  }
+ ]
+}

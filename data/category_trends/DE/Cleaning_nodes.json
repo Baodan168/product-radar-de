@@ -1,0 +1,495 @@
+{
+ "site": "DE",
+ "category": "Cleaning",
+ "query": "haushalt reinigung",
+ "fetched_at": "2026-12-09T11:25:38",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "3167641:3597048031",
+  "name": "Küche, Haushalt & Wohnen:Haushaltsreiniger & Staubsauger"
+ },
+ "nodes": [
+  {
+   "categoryId": "3167641",
+   "name": "Küche, Haushalt & Wohnen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen"
+   ],
+   "productCount": 499526
+  },
+  {
+   "categoryId": "3167641:20679858031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen"
+   ],
+   "productCount": 129652
+  },
+  {
+   "categoryId": "3167641:368114031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten"
+   ],
+   "productCount": 129093
+  },
+  {
+   "categoryId": "3167641:3510351",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko"
+   ],
+   "productCount": 100373
+  },
+  {
+   "categoryId": "3167641:3517801",
+   "name": "Küche, Haushalt & Wohnen:Möbel",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Möbel"
+   ],
+   "productCount": 34541
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation"
+   ],
+   "productCount": 29892
+  },
+  {
+   "categoryId": "3167641:368114031:2993231031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe"
+   ],
+   "productCount": 29254
+  },
+  {
+   "categoryId": "3167641:3510351:2970812031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko"
+   ],
+   "productCount": 24866
+  },
+  {
+   "categoryId": "3167641:20679858031:3311201",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Küchenhelfer & Kochzubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Küchenhelfer & Kochzubehör"
+   ],
+   "productCount": 24354
+  },
+  {
+   "categoryId": "3167641:368114031:15346831031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration"
+   ],
+   "productCount": 23732
+  },
+  {
+   "categoryId": "3167641:20679858031:3310821",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Geschirr, Besteck & Gläser",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Geschirr, Besteck & Gläser"
+   ],
+   "productCount": 22891
+  },
+  {
+   "categoryId": "3167641:3597048031",
+   "name": "Küche, Haushalt & Wohnen:Haushaltsreiniger & Staubsauger",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Haushaltsreiniger & Staubsauger"
+   ],
+   "productCount": 22358
+  },
+  {
+   "categoryId": "3167641:3437522031",
+   "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation"
+   ],
+   "productCount": 20790
+  },
+  {
+   "categoryId": "3167641:10739781",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung"
+   ],
+   "productCount": 17011
+  },
+  {
+   "categoryId": "3167641:368114031:2992927031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Perlenweben & Schmuckherstellung",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Perlenweben & Schmuckherstellung"
+   ],
+   "productCount": 15789
+  },
+  {
+   "categoryId": "3167641:3510351:2970773031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Dekoartikel",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Dekoartikel"
+   ],
+   "productCount": 15344
+  },
+  {
+   "categoryId": "3167641:20679858031:3311261",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Backen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Backen"
+   ],
+   "productCount": 14806
+  },
+  {
+   "categoryId": "3167641:3340952031",
+   "name": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche"
+   ],
+   "productCount": 13853
+  },
+  {
+   "categoryId": "3167641:10739781:389978011",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires"
+   ],
+   "productCount": 13846
+  },
+  {
+   "categoryId": "3167641:3169321",
+   "name": "Küche, Haushalt & Wohnen:Elektrische Küchengeräte",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Elektrische Küchengeräte"
+   ],
+   "productCount": 13087
+  },
+  {
+   "categoryId": "3167641:3597048031:3597097031",
+   "name": "Küche, Haushalt & Wohnen:Haushaltsreiniger & Staubsauger:Staubsaugerzubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Haushaltsreiniger & Staubsauger:Staubsaugerzubehör"
+   ],
+   "productCount": 11590
+  },
+  {
+   "categoryId": "3167641:368114031:2993231031:2993236031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Nähzubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Nähzubehör"
+   ],
+   "productCount": 11559
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3311661",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung"
+   ],
+   "productCount": 11015
+  },
+  {
+   "categoryId": "3167641:20679858031:3310781",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Kaffee, Tee & Espresso",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Kaffee, Tee & Espresso"
+   ],
+   "productCount": 10825
+  },
+  {
+   "categoryId": "3167641:20679858031:3311261:3311301",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Backen:Zubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Backen:Zubehör"
+   ],
+   "productCount": 10494
+  },
+  {
+   "categoryId": "3167641:20679858031:3312051",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Barzubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Barzubehör"
+   ],
+   "productCount": 10469
+  },
+  {
+   "categoryId": "3167641:368114031:2993231031:2993281031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Borten & Ornamente",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Borten & Ornamente"
+   ],
+   "productCount": 9739
+  },
+  {
+   "categoryId": "3167641:368114031:15346831031:15346832031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration:Dekorationen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration:Dekorationen"
+   ],
+   "productCount": 9370
+  },
+  {
+   "categoryId": "3167641:20679858031:3311651",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Küchentextilien",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Küchentextilien"
+   ],
+   "productCount": 8969
+  },
+  {
+   "categoryId": "3167641:3510351:3312131",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kerzen & Kerzenhalter",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kerzen & Kerzenhalter"
+   ],
+   "productCount": 8753
+  },
+  {
+   "categoryId": "3167641:20679858031:3310821:3311101",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Geschirr, Besteck & Gläser:Gläser & Trinkgeschirr",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Geschirr, Besteck & Gläser:Gläser & Trinkgeschirr"
+   ],
+   "productCount": 8689
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3437592031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Halter & Einsätze",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Halter & Einsätze"
+   ],
+   "productCount": 8408
+  },
+  {
+   "categoryId": "3167641:3517801:343488011",
+   "name": "Küche, Haushalt & Wohnen:Möbel:Wohnzimmer",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Möbel:Wohnzimmer"
+   ],
+   "productCount": 8312
+  },
+  {
+   "categoryId": "3167641:3437522031:524447031",
+   "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Kleideraufbewahrung & Organisation",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Kleideraufbewahrung & Organisation"
+   ],
+   "productCount": 8044
+  },
+  {
+   "categoryId": "3167641:20679858031:3310821:3310911",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Geschirr, Besteck & Gläser:Geschirr & Serviergeschirr",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Geschirr, Besteck & Gläser:Geschirr & Serviergeschirr"
+   ],
+   "productCount": 7765
+  },
+  {
+   "categoryId": "3167641:3517801:2871860031",
+   "name": "Küche, Haushalt & Wohnen:Möbel:Arbeitszimmer",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Möbel:Arbeitszimmer"
+   ],
+   "productCount": 7481
+  },
+  {
+   "categoryId": "3167641:3677546031",
+   "name": "Küche, Haushalt & Wohnen:Heizen & Kühlen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Heizen & Kühlen"
+   ],
+   "productCount": 7355
+  },
+  {
+   "categoryId": "3167641:3510351:675238031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kunstblumen & -pflanzen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kunstblumen & -pflanzen"
+   ],
+   "productCount": 7333
+  },
+  {
+   "categoryId": "3167641:3510351:2970812031:2970825031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Zierschmuck",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Zierschmuck"
+   ],
+   "productCount": 7103
+  },
+  {
+   "categoryId": "3167641:368114031:2993205031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Scrapbooking",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Scrapbooking"
+   ],
+   "productCount": 7014
+  },
+  {
+   "categoryId": "3167641:3517801:343464011",
+   "name": "Küche, Haushalt & Wohnen:Möbel:Schlafzimmer",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Möbel:Schlafzimmer"
+   ],
+   "productCount": 6888
+  },
+  {
+   "categoryId": "3167641:368114031:2992822031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Bastel- & Malmaterialien",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Bastel- & Malmaterialien"
+   ],
+   "productCount": 6056
+  },
+  {
+   "categoryId": "3167641:368114031:2993043031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Häkeln & Stricken",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Häkeln & Stricken"
+   ],
+   "productCount": 6039
+  },
+  {
+   "categoryId": "78191031:82400031",
+   "name": "Auto & Motorrad:Reinigung & Pflege",
+   "nodePath": [
+    "Auto & Motorrad:Reinigung & Pflege"
+   ],
+   "productCount": 5739
+  },
+  {
+   "categoryId": "3167641:20664492031",
+   "name": "Küche, Haushalt & Wohnen:Waschen & Bügeln",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Waschen & Bügeln"
+   ],
+   "productCount": 5704
+  },
+  {
+   "categoryId": "3167641:3437522031:3437523031",
+   "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Körbe & Behälter",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Körbe & Behälter"
+   ],
+   "productCount": 5503
+  },
+  {
+   "categoryId": "3167641:3510351:2970812031:16295031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Weihnachtlicher Baumschmuck",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Weihnachtlicher Baumschmuck"
+   ],
+   "productCount": 5433
+  },
+  {
+   "categoryId": "3167641:3597048031:3597097031:3597115031",
+   "name": "Küche, Haushalt & Wohnen:Haushaltsreiniger & Staubsauger:Staubsaugerzubehör:Ersatzteile",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Haushaltsreiniger & Staubsauger:Staubsaugerzubehör:Ersatzteile"
+   ],
+   "productCount": 5370
+  },
+  {
+   "categoryId": "3167641:368114031:2992927031:2992933031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Perlenweben & Schmuckherstellung:Schmuckperlen & Zubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Perlenweben & Schmuckherstellung:Schmuckperlen & Zubehör"
+   ],
+   "productCount": 5298
+  },
+  {
+   "categoryId": "3167641:3510351:26288088031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Fotoalben, Rahmen & Zubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Fotoalben, Rahmen & Zubehör"
+   ],
+   "productCount": 5298
+  },
+  {
+   "categoryId": "3167641:20679858031:3094896031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Kochen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Kochen"
+   ],
+   "productCount": 5153
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273884031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender"
+   ],
+   "productCount": 5133
+  },
+  {
+   "categoryId": "3167641:3510351:3312131:2970851031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kerzen & Kerzenhalter:Kerzenhalter",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kerzen & Kerzenhalter:Kerzenhalter"
+   ],
+   "productCount": 5132
+  },
+  {
+   "categoryId": "3167641:3169321:3495053031",
+   "name": "Küche, Haushalt & Wohnen:Elektrische Küchengeräte:Ersatzteile & Zubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Elektrische Küchengeräte:Ersatzteile & Zubehör"
+   ],
+   "productCount": 4769
+  },
+  {
+   "categoryId": "3167641:3510351:359302031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Fensterdekoration",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Fensterdekoration"
+   ],
+   "productCount": 4730
+  },
+  {
+   "categoryId": "3167641:20679858031:3310821:3311101:3098733031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Geschirr, Besteck & Gläser:Gläser & Trinkgeschirr:Tassen & Untertassen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Geschirr, Besteck & Gläser:Gläser & Trinkgeschirr:Tassen & Untertassen"
+   ],
+   "productCount": 4715
+  },
+  {
+   "categoryId": "3167641:3510351:359305031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Zierkissen & -hüllen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Zierkissen & -hüllen"
+   ],
+   "productCount": 4532
+  },
+  {
+   "categoryId": "3167641:3510351:11055271",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Teppiche, Dämm- & Schutzmatten",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Teppiche, Dämm- & Schutzmatten"
+   ],
+   "productCount": 4400
+  },
+  {
+   "categoryId": "3167641:368114031:2993120031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Papier & Papierkunst",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Papier & Papierkunst"
+   ],
+   "productCount": 4375
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:2699174031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Einkaufskörbe & -taschen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Einkaufskörbe & -taschen"
+   ],
+   "productCount": 4313
+  }
+ ],
+ "picked_by": "manual-2026-12-09",
+ "note": "含吸尘器，需求分析仅参考非电器子集"
+}

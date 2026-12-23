@@ -1,0 +1,5338 @@
+{
+ "site": "DE",
+ "category": "Party",
+ "categoryId": "12950651:359480031",
+ "nodeName": "Spielzeug:Party & Dekoration",
+ "fetched_at": "2026-12-09T12:10:33",
+ "keyword_pool": {
+  "items": [
+   {
+    "keyword": "helium gasflasche",
+    "keywordCn": "氦气瓶",
+    "keywordJp": "ヘリウムガスボンベ",
+    "marketPeriod": "N",
+    "searches": 43070,
+    "trendList": []
+   },
+   {
+    "keyword": "helium balloon gas",
+    "keywordCn": "氦气球气体",
+    "keywordJp": "ヘリウムバルーンガス",
+    "marketPeriod": "N",
+    "searches": 23390,
+    "trendList": []
+   },
+   {
+    "keyword": "weihnachtsmütze",
+    "keywordCn": "圣诞帽",
+    "keywordJp": "クリスマス・ハット",
+    "marketPeriod": "S11",
+    "searches": 59279,
+    "trendList": []
+   },
+   {
+    "keyword": "helium",
+    "keywordCn": "氦气",
+    "keywordJp": "ヘリウム",
+    "marketPeriod": "N",
+    "searches": 19502,
+    "trendList": []
+   },
+   {
+    "keyword": "weihnachtsmützen",
+    "keywordCn": "圣诞帽",
+    "keywordJp": "クリスマス・キャップ",
+    "marketPeriod": "S11",
+    "searches": 19028,
+    "trendList": []
+   },
+   {
+    "keyword": "harry potter deko",
+    "keywordCn": "哈里-波特的装饰",
+    "keywordJp": "ハリー・ポッターのデコレーション",
+    "marketPeriod": "N",
+    "searches": 19116,
+    "trendList": []
+   },
+   {
+    "keyword": "ballongas",
+    "keywordCn": "气球气体",
+    "keywordJp": "バルーンガス",
+    "marketPeriod": "N",
+    "searches": 9869,
+    "trendList": []
+   },
+   {
+    "keyword": "luftballons",
+    "keywordCn": "气球",
+    "keywordJp": "バルーン",
+    "marketPeriod": "N",
+    "searches": 34090,
+    "trendList": []
+   },
+   {
+    "keyword": "haarschmuck",
+    "keywordCn": "发饰",
+    "keywordJp": "髪の毛の装飾品",
+    "marketPeriod": "N",
+    "searches": 18673,
+    "trendList": []
+   },
+   {
+    "keyword": "helium ballons",
+    "keywordCn": "氦气球",
+    "keywordJp": "ヘリウム風船",
+    "marketPeriod": "N",
+    "searches": 9249,
+    "trendList": []
+   },
+   {
+    "keyword": "haarreif",
+    "keywordCn": "有毛的",
+    "keywordJp": "ヘアリー",
+    "marketPeriod": "N",
+    "searches": 17559,
+    "trendList": []
+   },
+   {
+    "keyword": "haarreif weihnachten",
+    "keywordCn": "头带圣诞节",
+    "keywordJp": "ヘッドバンドクリスマス",
+    "marketPeriod": "S11",
+    "searches": 13420,
+    "trendList": []
+   },
+   {
+    "keyword": "weihnachtshaarreifen erwachsene",
+    "keywordCn": "圣诞发箍成人",
+    "keywordJp": "クリスマスヘアフープ大人",
+    "marketPeriod": "N",
+    "searches": 11525,
+    "trendList": []
+   },
+   {
+    "keyword": "weihnachts haarreif",
+    "keywordCn": "圣诞头带",
+    "keywordJp": "クリスマスのヘッドバンド",
+    "marketPeriod": "S11",
+    "searches": 12084,
+    "trendList": []
+   },
+   {
+    "keyword": "gasflasche",
+    "keywordCn": "气瓶",
+    "keywordJp": "ガスボトル",
+    "marketPeriod": "N",
+    "searches": 7310,
+    "trendList": []
+   },
+   {
+    "keyword": "helium gasflasche klein",
+    "keywordCn": "氦气瓶小",
+    "keywordJp": "ヘリウムガスボンベ小",
+    "marketPeriod": "N",
+    "searches": 6437,
+    "trendList": []
+   },
+   {
+    "keyword": "weihnachtsmützen erwachsene",
+    "keywordCn": "圣诞帽成人",
+    "keywordJp": "クリスマス帽子大人",
+    "marketPeriod": "N",
+    "searches": 12462,
+    "trendList": []
+   },
+   {
+    "keyword": "haarreifen",
+    "keywordCn": "有毛的",
+    "keywordJp": "ヘアリー",
+    "marketPeriod": "N",
+    "searches": 13020,
+    "trendList": []
+   },
+   {
+    "keyword": "rentier haarreif",
+    "keywordCn": "驯鹿头带",
+    "keywordJp": "トナカイの毛皮",
+    "marketPeriod": "S11",
+    "searches": 9877,
+    "trendList": []
+   },
+   {
+    "keyword": "geburtstagszug",
+    "keywordCn": "生日火车",
+    "keywordJp": "バースデー・トレイン",
+    "marketPeriod": "N",
+    "searches": 11961,
+    "trendList": []
+   },
+   {
+    "keyword": "weihnachts haarschmuck",
+    "keywordCn": "圣诞发饰",
+    "keywordJp": "クリスマスヘアアクセサリー",
+    "marketPeriod": "N",
+    "searches": 9461,
+    "trendList": []
+   },
+   {
+    "keyword": "merry glow christmas projector",
+    "keywordCn": "欢乐发光圣诞投影仪",
+    "keywordJp": "メリー グロー クリスマス プロジェクター",
+    "marketPeriod": "S10",
+    "searches": 12557,
+    "trendList": []
+   },
+   {
+    "keyword": "haarreif weihnachten erwachsene",
+    "keywordCn": "头带圣诞成人",
+    "keywordJp": "ヘッドバンドクリスマス大人",
+    "marketPeriod": "N",
+    "searches": 7816,
+    "trendList": []
+   },
+   {
+    "keyword": "plastikkugeln zum befüllen",
+    "keywordCn": "填充用塑料球",
+    "keywordJp": "充填用プラスチックボール",
+    "marketPeriod": "S11",
+    "searches": 11424,
+    "trendList": []
+   },
+   {
+    "keyword": "kugeln zum befüllen",
+    "keywordCn": "要填充的球",
+    "keywordJp": "満たすボール",
+    "marketPeriod": "S11",
+    "searches": 11708,
+    "trendList": []
+   },
+   {
+    "keyword": "luftballonpumpe",
+    "keywordCn": "气囊泵",
+    "keywordJp": "バルーンポンプ",
+    "marketPeriod": "N",
+    "searches": 9405,
+    "trendList": []
+   },
+   {
+    "keyword": "haarreifen weihnachten",
+    "keywordCn": "头带圣诞节",
+    "keywordJp": "ヘッドバンドクリスマス",
+    "marketPeriod": "N",
+    "searches": 6627,
+    "trendList": []
+   },
+   {
+    "keyword": "laternenstab kinder led",
+    "keywordCn": "灯笼棒儿童带领",
+    "keywordJp": "ランタンスティックチルドレンリード",
+    "marketPeriod": "S11",
+    "searches": 23753,
+    "trendList": []
+   },
+   {
+    "keyword": "haarschmuck weihnachten",
+    "keywordCn": "圣诞发饰",
+    "keywordJp": "クリスマスの髪飾り",
+    "marketPeriod": "N",
+    "searches": 7108,
+    "trendList": []
+   },
+   {
+    "keyword": "haarsträhnen kinder",
+    "keywordCn": "一缕头发的孩子",
+    "keywordJp": "髪の子供たちのストランド",
+    "marketPeriod": "N",
+    "searches": 7709,
+    "trendList": []
+   },
+   {
+    "keyword": "peppa wutz geburtstagsdeko",
+    "keywordCn": "小猪佩奇生日装饰",
+    "keywordJp": "ペッパピッグの誕生日の飾り",
+    "marketPeriod": "N",
+    "searches": 6878,
+    "trendList": []
+   },
+   {
+    "keyword": "kopfschmuck weihnachten",
+    "keywordCn": "圣诞头饰",
+    "keywordJp": "クリスマスの頭飾り",
+    "marketPeriod": "N",
+    "searches": 5467,
+    "trendList": []
+   },
+   {
+    "keyword": "weihnachts kopfschmuck erwachsene",
+    "keywordCn": "圣诞头饰成人",
+    "keywordJp": "クリスマスの頭飾りの大人",
+    "marketPeriod": "N",
+    "searches": 5402,
+    "trendList": []
+   },
+   {
+    "keyword": "hel",
+    "keywordCn": "嘿嘿",
+    "keywordJp": "ヘル",
+    "marketPeriod": "S10",
+    "searches": 6437,
+    "trendList": []
+   },
+   {
+    "keyword": "weihnachtshaarreif",
+    "keywordCn": "圣诞发饰",
+    "keywordJp": "クリスマスヘアサークレット",
+    "marketPeriod": "N",
+    "searches": 4958,
+    "trendList": []
+   },
+   {
+    "keyword": "haarschmuck mädchen",
+    "keywordCn": "发饰女孩",
+    "keywordJp": "ヘアジュエリーガール",
+    "marketPeriod": "N",
+    "searches": 17001,
+    "trendList": []
+   },
+   {
+    "keyword": "weihnachtsmütze kinder",
+    "keywordCn": "圣诞老人帽子孩子",
+    "keywordJp": "サンタ帽子の子供たち",
+    "marketPeriod": "N",
+    "searches": 16407,
+    "trendList": []
+   },
+   {
+    "keyword": "goki geburtstagskerzen",
+    "keywordCn": "goki生日蜡烛",
+    "keywordJp": "ゴキバースデーキャンドル",
+    "marketPeriod": "N",
+    "searches": 7577,
+    "trendList": []
+   },
+   {
+    "keyword": "ballonpumpe",
+    "keywordCn": "气囊泵",
+    "keywordJp": "バルーンポンプ",
+    "marketPeriod": "N",
+    "searches": 6024,
+    "trendList": []
+   },
+   {
+    "keyword": "weihnachts accessoires",
+    "keywordCn": "圣诞饰品",
+    "keywordJp": "クリスマスアクセサリー",
+    "marketPeriod": "N",
+    "searches": 6290,
+    "trendList": []
+   },
+   {
+    "keyword": "geburtstagszug holz",
+    "keywordCn": "木制生日火车",
+    "keywordJp": "木製バースデートレイン",
+    "marketPeriod": "N",
+    "searches": 6224,
+    "trendList": []
+   },
+   {
+    "keyword": "ballons geburtstag",
+    "keywordCn": "气球生日",
+    "keywordJp": "風船の誕生日",
+    "marketPeriod": "N",
+    "searches": 7465,
+    "trendList": []
+   },
+   {
+    "keyword": "hellium gas flasche",
+    "keywordCn": "氦气瓶",
+    "keywordJp": "ヘリウムガスボトル",
+    "marketPeriod": "N",
+    "searches": 3055,
+    "trendList": []
+   },
+   {
+    "keyword": "gas",
+    "keywordCn": "气体",
+    "keywordJp": "ガス",
+    "marketPeriod": "N",
+    "searches": 7225,
+    "trendList": []
+   },
+   {
+    "keyword": "grimms holzspielzeug",
+    "keywordCn": "严氏木制玩具",
+    "keywordJp": "グリムスの木のおもちゃ",
+    "marketPeriod": "N",
+    "searches": 14272,
+    "trendList": []
+   },
+   {
+    "keyword": "1. geburtstag mädchen",
+    "keywordCn": "1岁生日的女孩",
+    "keywordJp": "1st birthday girl",
+    "marketPeriod": "N",
+    "searches": 6553,
+    "trendList": []
+   },
+   {
+    "keyword": "helium gas",
+    "keywordCn": "氦气",
+    "keywordJp": "ヘリウムガス",
+    "marketPeriod": "N",
+    "searches": 2854,
+    "trendList": []
+   },
+   {
+    "keyword": "ballons",
+    "keywordCn": "气球",
+    "keywordJp": "バルーン",
+    "marketPeriod": "N",
+    "searches": 14252,
+    "trendList": []
+   },
+   {
+    "keyword": "harry potter geburtstags deko",
+    "keywordCn": "哈利波特生日装饰",
+    "keywordJp": "ハリーポッターの誕生日デコ",
+    "marketPeriod": "S1,S2",
+    "searches": 4568,
+    "trendList": []
+   },
+   {
+    "keyword": "laternenstab",
+    "keywordCn": "灯笼",
+    "keywordJp": "ランタンスティック",
+    "marketPeriod": "S11",
+    "searches": 120404,
+    "trendList": []
+   }
+  ],
+  "total": 1110,
+  "hasNext": true
+ },
+ "trendList": [
+  {
+   "keyword": "helium gasflasche",
+   "keywordCn": "氦气瓶",
+   "keywordJp": "ヘリウムガスボンベ",
+   "marketPeriod": "N",
+   "searches": 43070,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 0
+    },
+    {
+     "month": 201710,
+     "searches": 0
+    },
+    {
+     "month": 201711,
+     "searches": 0
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 0
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 0
+    },
+    {
+     "month": 201804,
+     "searches": 23501
+    },
+    {
+     "month": 201805,
+     "searches": 3157
+    },
+    {
+     "month": 201806,
+     "searches": 3245
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 3277
+    },
+    {
+     "month": 201809,
+     "searches": 1677
+    },
+    {
+     "month": 201810,
+     "searches": 1202
+    },
+    {
+     "month": 201811,
+     "searches": 1290
+    },
+    {
+     "month": 201812,
+     "searches": 968
+    },
+    {
+     "month": 201901,
+     "searches": 1850
+    },
+    {
+     "month": 201902,
+     "searches": 1225
+    },
+    {
+     "month": 201903,
+     "searches": 0
+    },
+    {
+     "month": 201904,
+     "searches": 0
+    },
+    {
+     "month": 201905,
+     "searches": 2087
+    },
+    {
+     "month": 201906,
+     "searches": 1540
+    },
+    {
+     "month": 201907,
+     "searches": 1
+    },
+    {
+     "month": 201908,
+     "searches": 0
+    },
+    {
+     "month": 201909,
+     "searches": 1476
+    },
+    {
+     "month": 201910,
+     "searches": 1318
+    },
+    {
+     "month": 201911,
+     "searches": 1365
+    },
+    {
+     "month": 201912,
+     "searches": 0
+    },
+    {
+     "month": 202001,
+     "searches": 0
+    },
+    {
+     "month": 202002,
+     "searches": 0
+    },
+    {
+     "month": 202003,
+     "searches": 0
+    },
+    {
+     "month": 202004,
+     "searches": 2139
+    },
+    {
+     "month": 202005,
+     "searches": 19467
+    },
+    {
+     "month": 202006,
+     "searches": 13856
+    },
+    {
+     "month": 202007,
+     "searches": 3353
+    },
+    {
+     "month": 202008,
+     "searches": 2286
+    },
+    {
+     "month": 202009,
+     "searches": 5385
+    },
+    {
+     "month": 202010,
+     "searches": 7166
+    },
+    {
+     "month": 202011,
+     "searches": 11894
+    },
+    {
+     "month": 202012,
+     "searches": 18369
+    },
+    {
+     "month": 202101,
+     "searches": 28973
+    },
+    {
+     "month": 202102,
+     "searches": 30241
+    },
+    {
+     "month": 202103,
+     "searches": 30898
+    },
+    {
+     "month": 202104,
+     "searches": 31214
+    },
+    {
+     "month": 202105,
+     "searches": 30679
+    },
+    {
+     "month": 202106,
+     "searches": 43889
+    },
+    {
+     "month": 202107,
+     "searches": 50214
+    },
+    {
+     "month": 202108,
+     "searches": 52980
+    },
+    {
+     "month": 202109,
+     "searches": 66635
+    },
+    {
+     "month": 202110,
+     "searches": 59291
+    },
+    {
+     "month": 202111,
+     "searches": 39407
+    },
+    {
+     "month": 202112,
+     "searches": 40952
+    },
+    {
+     "month": 202201,
+     "searches": 56117
+    },
+    {
+     "month": 202202,
+     "searches": 60369
+    },
+    {
+     "month": 202203,
+     "searches": 52079
+    },
+    {
+     "month": 202204,
+     "searches": 60015
+    },
+    {
+     "month": 202205,
+     "searches": 96573
+    },
+    {
+     "month": 202206,
+     "searches": 165848
+    },
+    {
+     "month": 202207,
+     "searches": 144471
+    },
+    {
+     "month": 202208,
+     "searches": 166673
+    },
+    {
+     "month": 202209,
+     "searches": 146103
+    },
+    {
+     "month": 202210,
+     "searches": 117689
+    },
+    {
+     "month": 202211,
+     "searches": 81856
+    },
+    {
+     "month": 202212,
+     "searches": 77245
+    },
+    {
+     "month": 202301,
+     "searches": 131868
+    },
+    {
+     "month": 202302,
+     "searches": 130930
+    },
+    {
+     "month": 202303,
+     "searches": 154080
+    },
+    {
+     "month": 202304,
+     "searches": 159810
+    },
+    {
+     "month": 202305,
+     "searches": 171031
+    },
+    {
+     "month": 202306,
+     "searches": 166309
+    },
+    {
+     "month": 202307,
+     "searches": 151635
+    },
+    {
+     "month": 202308,
+     "searches": 164115
+    },
+    {
+     "month": 202309,
+     "searches": 150755
+    },
+    {
+     "month": 202310,
+     "searches": 114483
+    },
+    {
+     "month": 202311,
+     "searches": 87592
+    },
+    {
+     "month": 202312,
+     "searches": 82171
+    },
+    {
+     "month": 202401,
+     "searches": 134415
+    },
+    {
+     "month": 202402,
+     "searches": 151674
+    },
+    {
+     "month": 202403,
+     "searches": 137251
+    },
+    {
+     "month": 202404,
+     "searches": 151108
+    },
+    {
+     "month": 202405,
+     "searches": 142644
+    },
+    {
+     "month": 202406,
+     "searches": 164705
+    },
+    {
+     "month": 202407,
+     "searches": 146870
+    },
+    {
+     "month": 202408,
+     "searches": 152536
+    },
+    {
+     "month": 202409,
+     "searches": 151529
+    },
+    {
+     "month": 202410,
+     "searches": 123444
+    },
+    {
+     "month": 202411,
+     "searches": 84498
+    },
+    {
+     "month": 202412,
+     "searches": 79010
+    },
+    {
+     "month": 202501,
+     "searches": 131304
+    },
+    {
+     "month": 202502,
+     "searches": 147131
+    },
+    {
+     "month": 202503,
+     "searches": 130102
+    },
+    {
+     "month": 202504,
+     "searches": 76360
+    },
+    {
+     "month": 202505,
+     "searches": 94864
+    },
+    {
+     "month": 202506,
+     "searches": 93070
+    },
+    {
+     "month": 202507,
+     "searches": 79599
+    },
+    {
+     "month": 202508,
+     "searches": 97201
+    },
+    {
+     "month": 202509,
+     "searches": 112931
+    },
+    {
+     "month": 202510,
+     "searches": 71300
+    },
+    {
+     "month": 202511,
+     "searches": 50581
+    },
+    {
+     "month": 202512,
+     "searches": 48574
+    },
+    {
+     "month": 202601,
+     "searches": 86002
+    },
+    {
+     "month": 202602,
+     "searches": 96521
+    },
+    {
+     "month": 202603,
+     "searches": 81898
+    },
+    {
+     "month": 202604,
+     "searches": 87016
+    },
+    {
+     "month": 202605,
+     "searches": 80873
+    },
+    {
+     "month": 202606,
+     "searches": 67616
+    },
+    {
+     "month": 202607,
+     "searches": 85541
+    },
+    {
+     "month": 202608,
+     "searches": 93167
+    },
+    {
+     "month": 202609,
+     "searches": 96543
+    },
+    {
+     "month": 202610,
+     "searches": 61268
+    },
+    {
+     "month": 202611,
+     "searches": 43070
+    }
+   ]
+  },
+  {
+   "keyword": "helium balloon gas",
+   "keywordCn": "氦气球气体",
+   "keywordJp": "ヘリウムバルーンガス",
+   "marketPeriod": "N",
+   "searches": 23390,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 1790
+    },
+    {
+     "month": 201710,
+     "searches": 0
+    },
+    {
+     "month": 201711,
+     "searches": 0
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 90181
+    },
+    {
+     "month": 201802,
+     "searches": 125759
+    },
+    {
+     "month": 201803,
+     "searches": 132297
+    },
+    {
+     "month": 201804,
+     "searches": 152956
+    },
+    {
+     "month": 201805,
+     "searches": 172021
+    },
+    {
+     "month": 201806,
+     "searches": 181547
+    },
+    {
+     "month": 201807,
+     "searches": 130679
+    },
+    {
+     "month": 201808,
+     "searches": 195435
+    },
+    {
+     "month": 201809,
+     "searches": 162079
+    },
+    {
+     "month": 201810,
+     "searches": 144487
+    },
+    {
+     "month": 201811,
+     "searches": 96432
+    },
+    {
+     "month": 201812,
+     "searches": 86864
+    },
+    {
+     "month": 201901,
+     "searches": 136885
+    },
+    {
+     "month": 201902,
+     "searches": 166277
+    },
+    {
+     "month": 201903,
+     "searches": 190517
+    },
+    {
+     "month": 201904,
+     "searches": 193413
+    },
+    {
+     "month": 201905,
+     "searches": 178726
+    },
+    {
+     "month": 201906,
+     "searches": 193625
+    },
+    {
+     "month": 201907,
+     "searches": 205997
+    },
+    {
+     "month": 201908,
+     "searches": 206926
+    },
+    {
+     "month": 201909,
+     "searches": 175525
+    },
+    {
+     "month": 201910,
+     "searches": 151968
+    },
+    {
+     "month": 201911,
+     "searches": 98733
+    },
+    {
+     "month": 201912,
+     "searches": 99838
+    },
+    {
+     "month": 202001,
+     "searches": 162531
+    },
+    {
+     "month": 202002,
+     "searches": 180755
+    },
+    {
+     "month": 202003,
+     "searches": 95418
+    },
+    {
+     "month": 202004,
+     "searches": 111104
+    },
+    {
+     "month": 202005,
+     "searches": 164628
+    },
+    {
+     "month": 202006,
+     "searches": 201479
+    },
+    {
+     "month": 202007,
+     "searches": 213709
+    },
+    {
+     "month": 202008,
+     "searches": 215808
+    },
+    {
+     "month": 202009,
+     "searches": 221592
+    },
+    {
+     "month": 202010,
+     "searches": 138619
+    },
+    {
+     "month": 202011,
+     "searches": 97387
+    },
+    {
+     "month": 202012,
+     "searches": 127802
+    },
+    {
+     "month": 202101,
+     "searches": 196241
+    },
+    {
+     "month": 202102,
+     "searches": 205841
+    },
+    {
+     "month": 202103,
+     "searches": 186598
+    },
+    {
+     "month": 202104,
+     "searches": 205220
+    },
+    {
+     "month": 202105,
+     "searches": 193308
+    },
+    {
+     "month": 202106,
+     "searches": 200217
+    },
+    {
+     "month": 202107,
+     "searches": 219182
+    },
+    {
+     "month": 202108,
+     "searches": 218480
+    },
+    {
+     "month": 202109,
+     "searches": 210893
+    },
+    {
+     "month": 202110,
+     "searches": 163844
+    },
+    {
+     "month": 202111,
+     "searches": 115092
+    },
+    {
+     "month": 202112,
+     "searches": 107981
+    },
+    {
+     "month": 202201,
+     "searches": 162646
+    },
+    {
+     "month": 202202,
+     "searches": 165873
+    },
+    {
+     "month": 202203,
+     "searches": 168302
+    },
+    {
+     "month": 202204,
+     "searches": 181265
+    },
+    {
+     "month": 202205,
+     "searches": 162041
+    },
+    {
+     "month": 202206,
+     "searches": 3149
+    },
+    {
+     "month": 202207,
+     "searches": 78966
+    },
+    {
+     "month": 202208,
+     "searches": 95347
+    },
+    {
+     "month": 202209,
+     "searches": 88890
+    },
+    {
+     "month": 202210,
+     "searches": 87149
+    },
+    {
+     "month": 202211,
+     "searches": 68675
+    },
+    {
+     "month": 202212,
+     "searches": 62278
+    },
+    {
+     "month": 202301,
+     "searches": 100879
+    },
+    {
+     "month": 202302,
+     "searches": 120541
+    },
+    {
+     "month": 202303,
+     "searches": 108457
+    },
+    {
+     "month": 202304,
+     "searches": 110690
+    },
+    {
+     "month": 202305,
+     "searches": 121871
+    },
+    {
+     "month": 202306,
+     "searches": 120576
+    },
+    {
+     "month": 202307,
+     "searches": 96888
+    },
+    {
+     "month": 202308,
+     "searches": 118485
+    },
+    {
+     "month": 202309,
+     "searches": 109174
+    },
+    {
+     "month": 202310,
+     "searches": 78036
+    },
+    {
+     "month": 202311,
+     "searches": 55538
+    },
+    {
+     "month": 202312,
+     "searches": 51479
+    },
+    {
+     "month": 202401,
+     "searches": 88260
+    },
+    {
+     "month": 202402,
+     "searches": 92383
+    },
+    {
+     "month": 202403,
+     "searches": 79018
+    },
+    {
+     "month": 202404,
+     "searches": 98349
+    },
+    {
+     "month": 202405,
+     "searches": 89162
+    },
+    {
+     "month": 202406,
+     "searches": 95238
+    },
+    {
+     "month": 202407,
+     "searches": 91110
+    },
+    {
+     "month": 202408,
+     "searches": 96837
+    },
+    {
+     "month": 202409,
+     "searches": 111701
+    },
+    {
+     "month": 202410,
+     "searches": 75745
+    },
+    {
+     "month": 202411,
+     "searches": 54100
+    },
+    {
+     "month": 202412,
+     "searches": 51101
+    },
+    {
+     "month": 202501,
+     "searches": 89462
+    },
+    {
+     "month": 202502,
+     "searches": 96373
+    },
+    {
+     "month": 202503,
+     "searches": 86052
+    },
+    {
+     "month": 202504,
+     "searches": 44448
+    },
+    {
+     "month": 202505,
+     "searches": 53432
+    },
+    {
+     "month": 202506,
+     "searches": 52578
+    },
+    {
+     "month": 202507,
+     "searches": 49781
+    },
+    {
+     "month": 202508,
+     "searches": 53023
+    },
+    {
+     "month": 202509,
+     "searches": 52092
+    },
+    {
+     "month": 202510,
+     "searches": 39114
+    },
+    {
+     "month": 202511,
+     "searches": 27902
+    },
+    {
+     "month": 202512,
+     "searches": 26980
+    },
+    {
+     "month": 202601,
+     "searches": 44630
+    },
+    {
+     "month": 202602,
+     "searches": 47199
+    },
+    {
+     "month": 202603,
+     "searches": 40799
+    },
+    {
+     "month": 202604,
+     "searches": 41602
+    },
+    {
+     "month": 202605,
+     "searches": 42913
+    },
+    {
+     "month": 202606,
+     "searches": 36884
+    },
+    {
+     "month": 202607,
+     "searches": 44007
+    },
+    {
+     "month": 202608,
+     "searches": 48946
+    },
+    {
+     "month": 202609,
+     "searches": 47182
+    },
+    {
+     "month": 202610,
+     "searches": 32306
+    },
+    {
+     "month": 202611,
+     "searches": 23390
+    }
+   ]
+  },
+  {
+   "keyword": "weihnachtsmütze",
+   "keywordCn": "圣诞帽",
+   "keywordJp": "クリスマス・ハット",
+   "marketPeriod": "S11",
+   "searches": 59279,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 8464
+    },
+    {
+     "month": 201710,
+     "searches": 40820
+    },
+    {
+     "month": 201711,
+     "searches": 115972
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 7162
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 0
+    },
+    {
+     "month": 201804,
+     "searches": 0
+    },
+    {
+     "month": 201805,
+     "searches": 0
+    },
+    {
+     "month": 201806,
+     "searches": 0
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 8021
+    },
+    {
+     "month": 201809,
+     "searches": 17083
+    },
+    {
+     "month": 201810,
+     "searches": 38434
+    },
+    {
+     "month": 201811,
+     "searches": 125699
+    },
+    {
+     "month": 201812,
+     "searches": 150199
+    },
+    {
+     "month": 201901,
+     "searches": 5750
+    },
+    {
+     "month": 201902,
+     "searches": 0
+    },
+    {
+     "month": 201903,
+     "searches": 0
+    },
+    {
+     "month": 201904,
+     "searches": 0
+    },
+    {
+     "month": 201905,
+     "searches": 1322
+    },
+    {
+     "month": 201906,
+     "searches": 3576
+    },
+    {
+     "month": 201907,
+     "searches": 5003
+    },
+    {
+     "month": 201908,
+     "searches": 12500
+    },
+    {
+     "month": 201909,
+     "searches": 26714
+    },
+    {
+     "month": 201910,
+     "searches": 54939
+    },
+    {
+     "month": 201911,
+     "searches": 137773
+    },
+    {
+     "month": 201912,
+     "searches": 89768
+    },
+    {
+     "month": 202001,
+     "searches": 5069
+    },
+    {
+     "month": 202002,
+     "searches": 1967
+    },
+    {
+     "month": 202003,
+     "searches": 1820
+    },
+    {
+     "month": 202004,
+     "searches": 0
+    },
+    {
+     "month": 202005,
+     "searches": 830
+    },
+    {
+     "month": 202006,
+     "searches": 0
+    },
+    {
+     "month": 202007,
+     "searches": 684
+    },
+    {
+     "month": 202008,
+     "searches": 3888
+    },
+    {
+     "month": 202009,
+     "searches": 15123
+    },
+    {
+     "month": 202010,
+     "searches": 31165
+    },
+    {
+     "month": 202011,
+     "searches": 593
+    },
+    {
+     "month": 202012,
+     "searches": 985
+    },
+    {
+     "month": 202101,
+     "searches": 3584
+    },
+    {
+     "month": 202102,
+     "searches": 0
+    },
+    {
+     "month": 202103,
+     "searches": 0
+    },
+    {
+     "month": 202104,
+     "searches": 593
+    },
+    {
+     "month": 202105,
+     "searches": 860
+    },
+    {
+     "month": 202106,
+     "searches": 1942
+    },
+    {
+     "month": 202107,
+     "searches": 2329
+    },
+    {
+     "month": 202108,
+     "searches": 6767
+    },
+    {
+     "month": 202109,
+     "searches": 14953
+    },
+    {
+     "month": 202110,
+     "searches": 40458
+    },
+    {
+     "month": 202111,
+     "searches": 141064
+    },
+    {
+     "month": 202112,
+     "searches": 206149
+    },
+    {
+     "month": 202201,
+     "searches": 4386
+    },
+    {
+     "month": 202202,
+     "searches": 0
+    },
+    {
+     "month": 202203,
+     "searches": 585
+    },
+    {
+     "month": 202204,
+     "searches": 0
+    },
+    {
+     "month": 202205,
+     "searches": 1550
+    },
+    {
+     "month": 202206,
+     "searches": 2025
+    },
+    {
+     "month": 202207,
+     "searches": 4078
+    },
+    {
+     "month": 202208,
+     "searches": 7297
+    },
+    {
+     "month": 202209,
+     "searches": 16686
+    },
+    {
+     "month": 202210,
+     "searches": 37004
+    },
+    {
+     "month": 202211,
+     "searches": 160584
+    },
+    {
+     "month": 202212,
+     "searches": 232736
+    },
+    {
+     "month": 202301,
+     "searches": 6208
+    },
+    {
+     "month": 202302,
+     "searches": 891
+    },
+    {
+     "month": 202303,
+     "searches": 680
+    },
+    {
+     "month": 202304,
+     "searches": 0
+    },
+    {
+     "month": 202305,
+     "searches": 1352
+    },
+    {
+     "month": 202306,
+     "searches": 1942
+    },
+    {
+     "month": 202307,
+     "searches": 2036
+    },
+    {
+     "month": 202308,
+     "searches": 4789
+    },
+    {
+     "month": 202309,
+     "searches": 12490
+    },
+    {
+     "month": 202310,
+     "searches": 34427
+    },
+    {
+     "month": 202311,
+     "searches": 138119
+    },
+    {
+     "month": 202312,
+     "searches": 201731
+    },
+    {
+     "month": 202401,
+     "searches": 4083
+    },
+    {
+     "month": 202402,
+     "searches": 496
+    },
+    {
+     "month": 202403,
+     "searches": 0
+    },
+    {
+     "month": 202404,
+     "searches": 0
+    },
+    {
+     "month": 202405,
+     "searches": 0
+    },
+    {
+     "month": 202406,
+     "searches": 832
+    },
+    {
+     "month": 202407,
+     "searches": 2096
+    },
+    {
+     "month": 202408,
+     "searches": 4681
+    },
+    {
+     "month": 202409,
+     "searches": 13744
+    },
+    {
+     "month": 202410,
+     "searches": 33734
+    },
+    {
+     "month": 202411,
+     "searches": 133963
+    },
+    {
+     "month": 202412,
+     "searches": 218587
+    },
+    {
+     "month": 202501,
+     "searches": 2906
+    },
+    {
+     "month": 202502,
+     "searches": 1190
+    },
+    {
+     "month": 202503,
+     "searches": 0
+    },
+    {
+     "month": 202504,
+     "searches": 0
+    },
+    {
+     "month": 202505,
+     "searches": 0
+    },
+    {
+     "month": 202506,
+     "searches": 775
+    },
+    {
+     "month": 202507,
+     "searches": 1354
+    },
+    {
+     "month": 202508,
+     "searches": 1500
+    },
+    {
+     "month": 202509,
+     "searches": 6212
+    },
+    {
+     "month": 202510,
+     "searches": 14925
+    },
+    {
+     "month": 202511,
+     "searches": 55418
+    },
+    {
+     "month": 202512,
+     "searches": 137764
+    },
+    {
+     "month": 202601,
+     "searches": 2602
+    },
+    {
+     "month": 202602,
+     "searches": 998
+    },
+    {
+     "month": 202603,
+     "searches": 0
+    },
+    {
+     "month": 202604,
+     "searches": 0
+    },
+    {
+     "month": 202605,
+     "searches": 0
+    },
+    {
+     "month": 202606,
+     "searches": 1146
+    },
+    {
+     "month": 202607,
+     "searches": 1255
+    },
+    {
+     "month": 202608,
+     "searches": 3254
+    },
+    {
+     "month": 202609,
+     "searches": 6800
+    },
+    {
+     "month": 202610,
+     "searches": 15873
+    },
+    {
+     "month": 202611,
+     "searches": 59279
+    }
+   ]
+  },
+  {
+   "keyword": "helium",
+   "keywordCn": "氦气",
+   "keywordJp": "ヘリウム",
+   "marketPeriod": "N",
+   "searches": 19502,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 179281
+    },
+    {
+     "month": 201710,
+     "searches": 133258
+    },
+    {
+     "month": 201711,
+     "searches": 88904
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 160895
+    },
+    {
+     "month": 201802,
+     "searches": 151624
+    },
+    {
+     "month": 201803,
+     "searches": 136248
+    },
+    {
+     "month": 201804,
+     "searches": 143122
+    },
+    {
+     "month": 201805,
+     "searches": 169390
+    },
+    {
+     "month": 201806,
+     "searches": 180717
+    },
+    {
+     "month": 201807,
+     "searches": 90539
+    },
+    {
+     "month": 201808,
+     "searches": 160111
+    },
+    {
+     "month": 201809,
+     "searches": 168055
+    },
+    {
+     "month": 201810,
+     "searches": 144709
+    },
+    {
+     "month": 201811,
+     "searches": 97001
+    },
+    {
+     "month": 201812,
+     "searches": 113069
+    },
+    {
+     "month": 201901,
+     "searches": 182996
+    },
+    {
+     "month": 201902,
+     "searches": 247405
+    },
+    {
+     "month": 201903,
+     "searches": 164175
+    },
+    {
+     "month": 201904,
+     "searches": 164700
+    },
+    {
+     "month": 201905,
+     "searches": 176494
+    },
+    {
+     "month": 201906,
+     "searches": 154979
+    },
+    {
+     "month": 201907,
+     "searches": 171345
+    },
+    {
+     "month": 201908,
+     "searches": 188464
+    },
+    {
+     "month": 201909,
+     "searches": 174210
+    },
+    {
+     "month": 201910,
+     "searches": 155393
+    },
+    {
+     "month": 201911,
+     "searches": 92868
+    },
+    {
+     "month": 201912,
+     "searches": 100612
+    },
+    {
+     "month": 202001,
+     "searches": 141811
+    },
+    {
+     "month": 202002,
+     "searches": 128391
+    },
+    {
+     "month": 202003,
+     "searches": 74730
+    },
+    {
+     "month": 202004,
+     "searches": 70329
+    },
+    {
+     "month": 202005,
+     "searches": 113744
+    },
+    {
+     "month": 202006,
+     "searches": 138363
+    },
+    {
+     "month": 202007,
+     "searches": 141968
+    },
+    {
+     "month": 202008,
+     "searches": 143436
+    },
+    {
+     "month": 202009,
+     "searches": 140689
+    },
+    {
+     "month": 202010,
+     "searches": 89034
+    },
+    {
+     "month": 202011,
+     "searches": 59071
+    },
+    {
+     "month": 202012,
+     "searches": 78891
+    },
+    {
+     "month": 202101,
+     "searches": 127204
+    },
+    {
+     "month": 202102,
+     "searches": 112652
+    },
+    {
+     "month": 202103,
+     "searches": 119446
+    },
+    {
+     "month": 202104,
+     "searches": 121123
+    },
+    {
+     "month": 202105,
+     "searches": 114441
+    },
+    {
+     "month": 202106,
+     "searches": 123216
+    },
+    {
+     "month": 202107,
+     "searches": 148193
+    },
+    {
+     "month": 202108,
+     "searches": 127155
+    },
+    {
+     "month": 202109,
+     "searches": 118205
+    },
+    {
+     "month": 202110,
+     "searches": 89451
+    },
+    {
+     "month": 202111,
+     "searches": 60305
+    },
+    {
+     "month": 202112,
+     "searches": 59069
+    },
+    {
+     "month": 202201,
+     "searches": 78968
+    },
+    {
+     "month": 202202,
+     "searches": 87899
+    },
+    {
+     "month": 202203,
+     "searches": 82350
+    },
+    {
+     "month": 202204,
+     "searches": 90848
+    },
+    {
+     "month": 202205,
+     "searches": 120809
+    },
+    {
+     "month": 202206,
+     "searches": 115090
+    },
+    {
+     "month": 202207,
+     "searches": 88105
+    },
+    {
+     "month": 202208,
+     "searches": 99830
+    },
+    {
+     "month": 202209,
+     "searches": 86706
+    },
+    {
+     "month": 202210,
+     "searches": 71116
+    },
+    {
+     "month": 202211,
+     "searches": 51277
+    },
+    {
+     "month": 202212,
+     "searches": 50276
+    },
+    {
+     "month": 202301,
+     "searches": 74369
+    },
+    {
+     "month": 202302,
+     "searches": 75340
+    },
+    {
+     "month": 202303,
+     "searches": 74659
+    },
+    {
+     "month": 202304,
+     "searches": 75644
+    },
+    {
+     "month": 202305,
+     "searches": 83445
+    },
+    {
+     "month": 202306,
+     "searches": 85651
+    },
+    {
+     "month": 202307,
+     "searches": 69225
+    },
+    {
+     "month": 202308,
+     "searches": 75850
+    },
+    {
+     "month": 202309,
+     "searches": 69783
+    },
+    {
+     "month": 202310,
+     "searches": 53651
+    },
+    {
+     "month": 202311,
+     "searches": 40192
+    },
+    {
+     "month": 202312,
+     "searches": 37360
+    },
+    {
+     "month": 202401,
+     "searches": 56926
+    },
+    {
+     "month": 202402,
+     "searches": 66562
+    },
+    {
+     "month": 202403,
+     "searches": 57158
+    },
+    {
+     "month": 202404,
+     "searches": 66849
+    },
+    {
+     "month": 202405,
+     "searches": 63765
+    },
+    {
+     "month": 202406,
+     "searches": 68136
+    },
+    {
+     "month": 202407,
+     "searches": 62102
+    },
+    {
+     "month": 202408,
+     "searches": 69348
+    },
+    {
+     "month": 202409,
+     "searches": 68557
+    },
+    {
+     "month": 202410,
+     "searches": 53235
+    },
+    {
+     "month": 202411,
+     "searches": 39642
+    },
+    {
+     "month": 202412,
+     "searches": 38312
+    },
+    {
+     "month": 202501,
+     "searches": 63431
+    },
+    {
+     "month": 202502,
+     "searches": 67492
+    },
+    {
+     "month": 202503,
+     "searches": 57311
+    },
+    {
+     "month": 202504,
+     "searches": 27273
+    },
+    {
+     "month": 202505,
+     "searches": 33796
+    },
+    {
+     "month": 202506,
+     "searches": 32791
+    },
+    {
+     "month": 202507,
+     "searches": 28347
+    },
+    {
+     "month": 202508,
+     "searches": 31289
+    },
+    {
+     "month": 202509,
+     "searches": 33055
+    },
+    {
+     "month": 202510,
+     "searches": 25687
+    },
+    {
+     "month": 202511,
+     "searches": 20008
+    },
+    {
+     "month": 202512,
+     "searches": 20491
+    },
+    {
+     "month": 202601,
+     "searches": 27160
+    },
+    {
+     "month": 202602,
+     "searches": 30144
+    },
+    {
+     "month": 202603,
+     "searches": 26187
+    },
+    {
+     "month": 202604,
+     "searches": 27573
+    },
+    {
+     "month": 202605,
+     "searches": 26611
+    },
+    {
+     "month": 202606,
+     "searches": 24517
+    },
+    {
+     "month": 202607,
+     "searches": 25751
+    },
+    {
+     "month": 202608,
+     "searches": 29309
+    },
+    {
+     "month": 202609,
+     "searches": 31989
+    },
+    {
+     "month": 202610,
+     "searches": 21689
+    },
+    {
+     "month": 202611,
+     "searches": 19502
+    }
+   ]
+  },
+  {
+   "keyword": "weihnachtsmützen",
+   "keywordCn": "圣诞帽",
+   "keywordJp": "クリスマス・キャップ",
+   "marketPeriod": "S11",
+   "searches": 19028,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 3753
+    },
+    {
+     "month": 201710,
+     "searches": 7429
+    },
+    {
+     "month": 201711,
+     "searches": 39135
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 0
+    },
+    {
+     "month": 201802,
+     "searches": 0
+    },
+    {
+     "month": 201803,
+     "searches": 0
+    },
+    {
+     "month": 201804,
+     "searches": 0
+    },
+    {
+     "month": 201805,
+     "searches": 0
+    },
+    {
+     "month": 201806,
+     "searches": 0
+    },
+    {
+     "month": 201807,
+     "searches": 0
+    },
+    {
+     "month": 201808,
+     "searches": 0
+    },
+    {
+     "month": 201809,
+     "searches": 3185
+    },
+    {
+     "month": 201810,
+     "searches": 15153
+    },
+    {
+     "month": 201811,
+     "searches": 40369
+    },
+    {
+     "month": 201812,
+     "searches": 40111
+    },
+    {
+     "month": 201901,
+     "searches": 0
+    },
+    {
+     "month": 201902,
+     "searches": 0
+    },
+    {
+     "month": 201903,
+     "searches": 0
+    },
+    {
+     "month": 201904,
+     "searches": 0
+    },
+    {
+     "month": 201905,
+     "searches": 0
+    },
+    {
+     "month": 201906,
+     "searches": 0
+    },
+    {
+     "month": 201907,
+     "searches": 0
+    },
+    {
+     "month": 201908,
+     "searches": 0
+    },
+    {
+     "month": 201909,
+     "searches": 2081
+    },
+    {
+     "month": 201910,
+     "searches": 11786
+    },
+    {
+     "month": 201911,
+     "searches": 38948
+    },
+    {
+     "month": 201912,
+     "searches": 13640
+    },
+    {
+     "month": 202001,
+     "searches": 0
+    },
+    {
+     "month": 202002,
+     "searches": 0
+    },
+    {
+     "month": 202003,
+     "searches": 0
+    },
+    {
+     "month": 202004,
+     "searches": 0
+    },
+    {
+     "month": 202005,
+     "searches": 0
+    },
+    {
+     "month": 202006,
+     "searches": 0
+    },
+    {
+     "month": 202007,
+     "searches": 0
+    },
+    {
+     "month": 202008,
+     "searches": 0
+    },
+    {
+     "month": 202009,
+     "searches": 2660
+    },
+    {
+     "month": 202010,
+     "searches": 8905
+    },
+    {
+     "month": 202011,
+     "searches": 32487
+    },
+    {
+     "month": 202012,
+     "searches": 50551
+    },
+    {
+     "month": 202101,
+     "searches": 0
+    },
+    {
+     "month": 202102,
+     "searches": 0
+    },
+    {
+     "month": 202103,
+     "searches": 0
+    },
+    {
+     "month": 202104,
+     "searches": 0
+    },
+    {
+     "month": 202105,
+     "searches": 0
+    },
+    {
+     "month": 202106,
+     "searches": 0
+    },
+    {
+     "month": 202107,
+     "searches": 0
+    },
+    {
+     "month": 202108,
+     "searches": 763
+    },
+    {
+     "month": 202109,
+     "searches": 3025
+    },
+    {
+     "month": 202110,
+     "searches": 13168
+    },
+    {
+     "month": 202111,
+     "searches": 42403
+    },
+    {
+     "month": 202112,
+     "searches": 61420
+    },
+    {
+     "month": 202201,
+     "searches": 0
+    },
+    {
+     "month": 202202,
+     "searches": 0
+    },
+    {
+     "month": 202203,
+     "searches": 0
+    },
+    {
+     "month": 202204,
+     "searches": 0
+    },
+    {
+     "month": 202205,
+     "searches": 0
+    },
+    {
+     "month": 202206,
+     "searches": 0
+    },
+    {
+     "month": 202207,
+     "searches": 0
+    },
+    {
+     "month": 202208,
+     "searches": 873
+    },
+    {
+     "month": 202209,
+     "searches": 3469
+    },
+    {
+     "month": 202210,
+     "searches": 12232
+    },
+    {
+     "month": 202211,
+     "searches": 52850
+    },
+    {
+     "month": 202212,
+     "searches": 67705
+    },
+    {
+     "month": 202301,
+     "searches": 0
+    },
+    {
+     "month": 202302,
+     "searches": 0
+    },
+    {
+     "month": 202303,
+     "searches": 0
+    },
+    {
+     "month": 202304,
+     "searches": 0
+    },
+    {
+     "month": 202305,
+     "searches": 0
+    },
+    {
+     "month": 202306,
+     "searches": 0
+    },
+    {
+     "month": 202307,
+     "searches": 0
+    },
+    {
+     "month": 202308,
+     "searches": 428
+    },
+    {
+     "month": 202309,
+     "searches": 3881
+    },
+    {
+     "month": 202310,
+     "searches": 12143
+    },
+    {
+     "month": 202311,
+     "searches": 42356
+    },
+    {
+     "month": 202312,
+     "searches": 42830
+    },
+    {
+     "month": 202401,
+     "searches": 0
+    },
+    {
+     "month": 202402,
+     "searches": 0
+    },
+    {
+     "month": 202403,
+     "searches": 0
+    },
+    {
+     "month": 202404,
+     "searches": 0
+    },
+    {
+     "month": 202405,
+     "searches": 0
+    },
+    {
+     "month": 202406,
+     "searches": 0
+    },
+    {
+     "month": 202407,
+     "searches": 0
+    },
+    {
+     "month": 202408,
+     "searches": 0
+    },
+    {
+     "month": 202409,
+     "searches": 6144
+    },
+    {
+     "month": 202410,
+     "searches": 15650
+    },
+    {
+     "month": 202411,
+     "searches": 44251
+    },
+    {
+     "month": 202412,
+     "searches": 56949
+    },
+    {
+     "month": 202501,
+     "searches": 651
+    },
+    {
+     "month": 202502,
+     "searches": 0
+    },
+    {
+     "month": 202503,
+     "searches": 0
+    },
+    {
+     "month": 202504,
+     "searches": 0
+    },
+    {
+     "month": 202505,
+     "searches": 0
+    },
+    {
+     "month": 202506,
+     "searches": 0
+    },
+    {
+     "month": 202507,
+     "searches": 0
+    },
+    {
+     "month": 202508,
+     "searches": 1
+    },
+    {
+     "month": 202509,
+     "searches": 2722
+    },
+    {
+     "month": 202510,
+     "searches": 6527
+    },
+    {
+     "month": 202511,
+     "searches": 18640
+    },
+    {
+     "month": 202512,
+     "searches": 22463
+    },
+    {
+     "month": 202601,
+     "searches": 0
+    },
+    {
+     "month": 202602,
+     "searches": 0
+    },
+    {
+     "month": 202603,
+     "searches": 0
+    },
+    {
+     "month": 202604,
+     "searches": 0
+    },
+    {
+     "month": 202605,
+     "searches": 0
+    },
+    {
+     "month": 202606,
+     "searches": 0
+    },
+    {
+     "month": 202607,
+     "searches": 0
+    },
+    {
+     "month": 202608,
+     "searches": 0
+    },
+    {
+     "month": 202609,
+     "searches": 2685
+    },
+    {
+     "month": 202610,
+     "searches": 6196
+    },
+    {
+     "month": 202611,
+     "searches": 19028
+    }
+   ]
+  },
+  {
+   "keyword": "harry potter deko",
+   "keywordCn": "哈里-波特的装饰",
+   "keywordJp": "ハリー・ポッターのデコレーション",
+   "marketPeriod": "N",
+   "searches": 19116,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 8041
+    },
+    {
+     "month": 201710,
+     "searches": 18143
+    },
+    {
+     "month": 201711,
+     "searches": 16046
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 15079
+    },
+    {
+     "month": 201802,
+     "searches": 15319
+    },
+    {
+     "month": 201803,
+     "searches": 17209
+    },
+    {
+     "month": 201804,
+     "searches": 15248
+    },
+    {
+     "month": 201805,
+     "searches": 15252
+    },
+    {
+     "month": 201806,
+     "searches": 15901
+    },
+    {
+     "month": 201807,
+     "searches": 9683
+    },
+    {
+     "month": 201808,
+     "searches": 28807
+    },
+    {
+     "month": 201809,
+     "searches": 29288
+    },
+    {
+     "month": 201810,
+     "searches": 36786
+    },
+    {
+     "month": 201811,
+     "searches": 30853
+    },
+    {
+     "month": 201812,
+     "searches": 26596
+    },
+    {
+     "month": 201901,
+     "searches": 35792
+    },
+    {
+     "month": 201902,
+     "searches": 31910
+    },
+    {
+     "month": 201903,
+     "searches": 15662
+    },
+    {
+     "month": 201904,
+     "searches": 15570
+    },
+    {
+     "month": 201905,
+     "searches": 14086
+    },
+    {
+     "month": 201906,
+     "searches": 10993
+    },
+    {
+     "month": 201907,
+     "searches": 15729
+    },
+    {
+     "month": 201908,
+     "searches": 20097
+    },
+    {
+     "month": 201909,
+     "searches": 24306
+    },
+    {
+     "month": 201910,
+     "searches": 26675
+    },
+    {
+     "month": 201911,
+     "searches": 22210
+    },
+    {
+     "month": 201912,
+     "searches": 18754
+    },
+    {
+     "month": 202001,
+     "searches": 18882
+    },
+    {
+     "month": 202002,
+     "searches": 17849
+    },
+    {
+     "month": 202003,
+     "searches": 20055
+    },
+    {
+     "month": 202004,
+     "searches": 17807
+    },
+    {
+     "month": 202005,
+     "searches": 15432
+    },
+    {
+     "month": 202006,
+     "searches": 16341
+    },
+    {
+     "month": 202007,
+     "searches": 19490
+    },
+    {
+     "month": 202008,
+     "searches": 21903
+    },
+    {
+     "month": 202009,
+     "searches": 45277
+    },
+    {
+     "month": 202010,
+     "searches": 37023
+    },
+    {
+     "month": 202011,
+     "searches": 28083
+    },
+    {
+     "month": 202012,
+     "searches": 24701
+    },
+    {
+     "month": 202101,
+     "searches": 30319
+    },
+    {
+     "month": 202102,
+     "searches": 26945
+    },
+    {
+     "month": 202103,
+     "searches": 24582
+    },
+    {
+     "month": 202104,
+     "searches": 27014
+    },
+    {
+     "month": 202105,
+     "searches": 26564
+    },
+    {
+     "month": 202106,
+     "searches": 19542
+    },
+    {
+     "month": 202107,
+     "searches": 30215
+    },
+    {
+     "month": 202108,
+     "searches": 40926
+    },
+    {
+     "month": 202109,
+     "searches": 39856
+    },
+    {
+     "month": 202110,
+     "searches": 38506
+    },
+    {
+     "month": 202111,
+     "searches": 38128
+    },
+    {
+     "month": 202112,
+     "searches": 37463
+    },
+    {
+     "month": 202201,
+     "searches": 49754
+    },
+    {
+     "month": 202202,
+     "searches": 41230
+    },
+    {
+     "month": 202203,
+     "searches": 34344
+    },
+    {
+     "month": 202204,
+     "searches": 28138
+    },
+    {
+     "month": 202205,
+     "searches": 35304
+    },
+    {
+     "month": 202206,
+     "searches": 32010
+    },
+    {
+     "month": 202207,
+     "searches": 28715
+    },
+    {
+     "month": 202208,
+     "searches": 57500
+    },
+    {
+     "month": 202209,
+     "searches": 65531
+    },
+    {
+     "month": 202210,
+     "searches": 65535
+    },
+    {
+     "month": 202211,
+     "searches": 47998
+    },
+    {
+     "month": 202212,
+     "searches": 39106
+    },
+    {
+     "month": 202301,
+     "searches": 43082
+    },
+    {
+     "month": 202302,
+     "searches": 48617
+    },
+    {
+     "month": 202303,
+     "searches": 34052
+    },
+    {
+     "month": 202304,
+     "searches": 29929
+    },
+    {
+     "month": 202305,
+     "searches": 33065
+    },
+    {
+     "month": 202306,
+     "searches": 30897
+    },
+    {
+     "month": 202307,
+     "searches": 32236
+    },
+    {
+     "month": 202308,
+     "searches": 46342
+    },
+    {
+     "month": 202309,
+     "searches": 67778
+    },
+    {
+     "month": 202310,
+     "searches": 66154
+    },
+    {
+     "month": 202311,
+     "searches": 45328
+    },
+    {
+     "month": 202312,
+     "searches": 37463
+    },
+    {
+     "month": 202401,
+     "searches": 42016
+    },
+    {
+     "month": 202402,
+     "searches": 36917
+    },
+    {
+     "month": 202403,
+     "searches": 26819
+    },
+    {
+     "month": 202404,
+     "searches": 34513
+    },
+    {
+     "month": 202405,
+     "searches": 35827
+    },
+    {
+     "month": 202406,
+     "searches": 33795
+    },
+    {
+     "month": 202407,
+     "searches": 31059
+    },
+    {
+     "month": 202408,
+     "searches": 46228
+    },
+    {
+     "month": 202409,
+     "searches": 69261
+    },
+    {
+     "month": 202410,
+     "searches": 59526
+    },
+    {
+     "month": 202411,
+     "searches": 45113
+    },
+    {
+     "month": 202412,
+     "searches": 43464
+    },
+    {
+     "month": 202501,
+     "searches": 36491
+    },
+    {
+     "month": 202502,
+     "searches": 26635
+    },
+    {
+     "month": 202503,
+     "searches": 30311
+    },
+    {
+     "month": 202504,
+     "searches": 16913
+    },
+    {
+     "month": 202505,
+     "searches": 17198
+    },
+    {
+     "month": 202506,
+     "searches": 16000
+    },
+    {
+     "month": 202507,
+     "searches": 17415
+    },
+    {
+     "month": 202508,
+     "searches": 17852
+    },
+    {
+     "month": 202509,
+     "searches": 21424
+    },
+    {
+     "month": 202510,
+     "searches": 22036
+    },
+    {
+     "month": 202511,
+     "searches": 19224
+    },
+    {
+     "month": 202512,
+     "searches": 17759
+    },
+    {
+     "month": 202601,
+     "searches": 16294
+    },
+    {
+     "month": 202602,
+     "searches": 12588
+    },
+    {
+     "month": 202603,
+     "searches": 13158
+    },
+    {
+     "month": 202604,
+     "searches": 13284
+    },
+    {
+     "month": 202605,
+     "searches": 10422
+    },
+    {
+     "month": 202606,
+     "searches": 8750
+    },
+    {
+     "month": 202607,
+     "searches": 12692
+    },
+    {
+     "month": 202608,
+     "searches": 17451
+    },
+    {
+     "month": 202609,
+     "searches": 21204
+    },
+    {
+     "month": 202610,
+     "searches": 19675
+    },
+    {
+     "month": 202611,
+     "searches": 19116
+    }
+   ]
+  },
+  {
+   "keyword": "ballongas",
+   "keywordCn": "气球气体",
+   "keywordJp": "バルーンガス",
+   "marketPeriod": "N",
+   "searches": 9869,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 46375
+    },
+    {
+     "month": 201710,
+     "searches": 34937
+    },
+    {
+     "month": 201711,
+     "searches": 23891
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 25379
+    },
+    {
+     "month": 201802,
+     "searches": 31331
+    },
+    {
+     "month": 201803,
+     "searches": 34658
+    },
+    {
+     "month": 201804,
+     "searches": 42042
+    },
+    {
+     "month": 201805,
+     "searches": 48138
+    },
+    {
+     "month": 201806,
+     "searches": 50949
+    },
+    {
+     "month": 201807,
+     "searches": 26221
+    },
+    {
+     "month": 201808,
+     "searches": 45696
+    },
+    {
+     "month": 201809,
+     "searches": 44252
+    },
+    {
+     "month": 201810,
+     "searches": 32656
+    },
+    {
+     "month": 201811,
+     "searches": 22380
+    },
+    {
+     "month": 201812,
+     "searches": 20921
+    },
+    {
+     "month": 201901,
+     "searches": 35737
+    },
+    {
+     "month": 201902,
+     "searches": 40604
+    },
+    {
+     "month": 201903,
+     "searches": 41496
+    },
+    {
+     "month": 201904,
+     "searches": 48035
+    },
+    {
+     "month": 201905,
+     "searches": 52881
+    },
+    {
+     "month": 201906,
+     "searches": 50525
+    },
+    {
+     "month": 201907,
+     "searches": 60095
+    },
+    {
+     "month": 201908,
+     "searches": 57751
+    },
+    {
+     "month": 201909,
+     "searches": 51111
+    },
+    {
+     "month": 201910,
+     "searches": 41843
+    },
+    {
+     "month": 201911,
+     "searches": 26500
+    },
+    {
+     "month": 201912,
+     "searches": 26787
+    },
+    {
+     "month": 202001,
+     "searches": 38591
+    },
+    {
+     "month": 202002,
+     "searches": 43837
+    },
+    {
+     "month": 202003,
+     "searches": 27484
+    },
+    {
+     "month": 202004,
+     "searches": 22321
+    },
+    {
+     "month": 202005,
+     "searches": 35499
+    },
+    {
+     "month": 202006,
+     "searches": 46641
+    },
+    {
+     "month": 202007,
+     "searches": 55814
+    },
+    {
+     "month": 202008,
+     "searches": 51577
+    },
+    {
+     "month": 202009,
+     "searches": 58024
+    },
+    {
+     "month": 202010,
+     "searches": 32603
+    },
+    {
+     "month": 202011,
+     "searches": 22896
+    },
+    {
+     "month": 202012,
+     "searches": 30545
+    },
+    {
+     "month": 202101,
+     "searches": 45056
+    },
+    {
+     "month": 202102,
+     "searches": 44023
+    },
+    {
+     "month": 202103,
+     "searches": 43540
+    },
+    {
+     "month": 202104,
+     "searches": 45101
+    },
+    {
+     "month": 202105,
+     "searches": 46881
+    },
+    {
+     "month": 202106,
+     "searches": 44950
+    },
+    {
+     "month": 202107,
+     "searches": 58400
+    },
+    {
+     "month": 202108,
+     "searches": 54220
+    },
+    {
+     "month": 202109,
+     "searches": 47744
+    },
+    {
+     "month": 202110,
+     "searches": 35085
+    },
+    {
+     "month": 202111,
+     "searches": 21458
+    },
+    {
+     "month": 202112,
+     "searches": 25524
+    },
+    {
+     "month": 202201,
+     "searches": 34647
+    },
+    {
+     "month": 202202,
+     "searches": 41344
+    },
+    {
+     "month": 202203,
+     "searches": 40155
+    },
+    {
+     "month": 202204,
+     "searches": 38764
+    },
+    {
+     "month": 202205,
+     "searches": 42538
+    },
+    {
+     "month": 202206,
+     "searches": 45034
+    },
+    {
+     "month": 202207,
+     "searches": 48094
+    },
+    {
+     "month": 202208,
+     "searches": 49895
+    },
+    {
+     "month": 202209,
+     "searches": 40479
+    },
+    {
+     "month": 202210,
+     "searches": 31296
+    },
+    {
+     "month": 202211,
+     "searches": 22516
+    },
+    {
+     "month": 202212,
+     "searches": 22294
+    },
+    {
+     "month": 202301,
+     "searches": 32628
+    },
+    {
+     "month": 202302,
+     "searches": 34325
+    },
+    {
+     "month": 202303,
+     "searches": 31780
+    },
+    {
+     "month": 202304,
+     "searches": 32363
+    },
+    {
+     "month": 202305,
+     "searches": 36446
+    },
+    {
+     "month": 202306,
+     "searches": 41769
+    },
+    {
+     "month": 202307,
+     "searches": 35978
+    },
+    {
+     "month": 202308,
+     "searches": 39626
+    },
+    {
+     "month": 202309,
+     "searches": 36269
+    },
+    {
+     "month": 202310,
+     "searches": 26417
+    },
+    {
+     "month": 202311,
+     "searches": 20566
+    },
+    {
+     "month": 202312,
+     "searches": 19366
+    },
+    {
+     "month": 202401,
+     "searches": 28890
+    },
+    {
+     "month": 202402,
+     "searches": 35796
+    },
+    {
+     "month": 202403,
+     "searches": 33728
+    },
+    {
+     "month": 202404,
+     "searches": 40158
+    },
+    {
+     "month": 202405,
+     "searches": 35914
+    },
+    {
+     "month": 202406,
+     "searches": 41489
+    },
+    {
+     "month": 202407,
+     "searches": 45136
+    },
+    {
+     "month": 202408,
+     "searches": 41864
+    },
+    {
+     "month": 202409,
+     "searches": 39482
+    },
+    {
+     "month": 202410,
+     "searches": 28455
+    },
+    {
+     "month": 202411,
+     "searches": 19477
+    },
+    {
+     "month": 202412,
+     "searches": 16932
+    },
+    {
+     "month": 202501,
+     "searches": 27868
+    },
+    {
+     "month": 202502,
+     "searches": 38067
+    },
+    {
+     "month": 202503,
+     "searches": 31835
+    },
+    {
+     "month": 202504,
+     "searches": 18100
+    },
+    {
+     "month": 202505,
+     "searches": 18864
+    },
+    {
+     "month": 202506,
+     "searches": 19807
+    },
+    {
+     "month": 202507,
+     "searches": 20992
+    },
+    {
+     "month": 202508,
+     "searches": 18316
+    },
+    {
+     "month": 202509,
+     "searches": 20155
+    },
+    {
+     "month": 202510,
+     "searches": 15936
+    },
+    {
+     "month": 202511,
+     "searches": 14322
+    },
+    {
+     "month": 202512,
+     "searches": 14222
+    },
+    {
+     "month": 202601,
+     "searches": 18078
+    },
+    {
+     "month": 202602,
+     "searches": 17217
+    },
+    {
+     "month": 202603,
+     "searches": 17271
+    },
+    {
+     "month": 202604,
+     "searches": 16935
+    },
+    {
+     "month": 202605,
+     "searches": 17198
+    },
+    {
+     "month": 202606,
+     "searches": 15084
+    },
+    {
+     "month": 202607,
+     "searches": 17491
+    },
+    {
+     "month": 202608,
+     "searches": 16941
+    },
+    {
+     "month": 202609,
+     "searches": 17325
+    },
+    {
+     "month": 202610,
+     "searches": 14160
+    },
+    {
+     "month": 202611,
+     "searches": 9869
+    }
+   ]
+  },
+  {
+   "keyword": "luftballons",
+   "keywordCn": "气球",
+   "keywordJp": "バルーン",
+   "marketPeriod": "N",
+   "searches": 34090,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 111418
+    },
+    {
+     "month": 201710,
+     "searches": 95249
+    },
+    {
+     "month": 201711,
+     "searches": 66382
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 134841
+    },
+    {
+     "month": 201802,
+     "searches": 125721
+    },
+    {
+     "month": 201803,
+     "searches": 172752
+    },
+    {
+     "month": 201804,
+     "searches": 168733
+    },
+    {
+     "month": 201805,
+     "searches": 195930
+    },
+    {
+     "month": 201806,
+     "searches": 207408
+    },
+    {
+     "month": 201807,
+     "searches": 82247
+    },
+    {
+     "month": 201808,
+     "searches": 174733
+    },
+    {
+     "month": 201809,
+     "searches": 180198
+    },
+    {
+     "month": 201810,
+     "searches": 149213
+    },
+    {
+     "month": 201811,
+     "searches": 113695
+    },
+    {
+     "month": 201812,
+     "searches": 82812
+    },
+    {
+     "month": 201901,
+     "searches": 167485
+    },
+    {
+     "month": 201902,
+     "searches": 204883
+    },
+    {
+     "month": 201903,
+     "searches": 202746
+    },
+    {
+     "month": 201904,
+     "searches": 193556
+    },
+    {
+     "month": 201905,
+     "searches": 203929
+    },
+    {
+     "month": 201906,
+     "searches": 198896
+    },
+    {
+     "month": 201907,
+     "searches": 203966
+    },
+    {
+     "month": 201908,
+     "searches": 213012
+    },
+    {
+     "month": 201909,
+     "searches": 211213
+    },
+    {
+     "month": 201910,
+     "searches": 189278
+    },
+    {
+     "month": 201911,
+     "searches": 125818
+    },
+    {
+     "month": 201912,
+     "searches": 98083
+    },
+    {
+     "month": 202001,
+     "searches": 172102
+    },
+    {
+     "month": 202002,
+     "searches": 196007
+    },
+    {
+     "month": 202003,
+     "searches": 154162
+    },
+    {
+     "month": 202004,
+     "searches": 133828
+    },
+    {
+     "month": 202005,
+     "searches": 151854
+    },
+    {
+     "month": 202006,
+     "searches": 187302
+    },
+    {
+     "month": 202007,
+     "searches": 206945
+    },
+    {
+     "month": 202008,
+     "searches": 203565
+    },
+    {
+     "month": 202009,
+     "searches": 217539
+    },
+    {
+     "month": 202010,
+     "searches": 149872
+    },
+    {
+     "month": 202011,
+     "searches": 85499
+    },
+    {
+     "month": 202012,
+     "searches": 91910
+    },
+    {
+     "month": 202101,
+     "searches": 206961
+    },
+    {
+     "month": 202102,
+     "searches": 246570
+    },
+    {
+     "month": 202103,
+     "searches": 209425
+    },
+    {
+     "month": 202104,
+     "searches": 191696
+    },
+    {
+     "month": 202105,
+     "searches": 203230
+    },
+    {
+     "month": 202106,
+     "searches": 193550
+    },
+    {
+     "month": 202107,
+     "searches": 218881
+    },
+    {
+     "month": 202108,
+     "searches": 209610
+    },
+    {
+     "month": 202109,
+     "searches": 197883
+    },
+    {
+     "month": 202110,
+     "searches": 158289
+    },
+    {
+     "month": 202111,
+     "searches": 98471
+    },
+    {
+     "month": 202112,
+     "searches": 82109
+    },
+    {
+     "month": 202201,
+     "searches": 149893
+    },
+    {
+     "month": 202202,
+     "searches": 202317
+    },
+    {
+     "month": 202203,
+     "searches": 176498
+    },
+    {
+     "month": 202204,
+     "searches": 178710
+    },
+    {
+     "month": 202205,
+     "searches": 201869
+    },
+    {
+     "month": 202206,
+     "searches": 214143
+    },
+    {
+     "month": 202207,
+     "searches": 176078
+    },
+    {
+     "month": 202208,
+     "searches": 190992
+    },
+    {
+     "month": 202209,
+     "searches": 162121
+    },
+    {
+     "month": 202210,
+     "searches": 126041
+    },
+    {
+     "month": 202211,
+     "searches": 95376
+    },
+    {
+     "month": 202212,
+     "searches": 74638
+    },
+    {
+     "month": 202301,
+     "searches": 174457
+    },
+    {
+     "month": 202302,
+     "searches": 182118
+    },
+    {
+     "month": 202303,
+     "searches": 137336
+    },
+    {
+     "month": 202304,
+     "searches": 133151
+    },
+    {
+     "month": 202305,
+     "searches": 162510
+    },
+    {
+     "month": 202306,
+     "searches": 148044
+    },
+    {
+     "month": 202307,
+     "searches": 125767
+    },
+    {
+     "month": 202308,
+     "searches": 141529
+    },
+    {
+     "month": 202309,
+     "searches": 133339
+    },
+    {
+     "month": 202310,
+     "searches": 99447
+    },
+    {
+     "month": 202311,
+     "searches": 69264
+    },
+    {
+     "month": 202312,
+     "searches": 58069
+    },
+    {
+     "month": 202401,
+     "searches": 141636
+    },
+    {
+     "month": 202402,
+     "searches": 142121
+    },
+    {
+     "month": 202403,
+     "searches": 117056
+    },
+    {
+     "month": 202404,
+     "searches": 139695
+    },
+    {
+     "month": 202405,
+     "searches": 138147
+    },
+    {
+     "month": 202406,
+     "searches": 151761
+    },
+    {
+     "month": 202407,
+     "searches": 122037
+    },
+    {
+     "month": 202408,
+     "searches": 126428
+    },
+    {
+     "month": 202409,
+     "searches": 129434
+    },
+    {
+     "month": 202410,
+     "searches": 91927
+    },
+    {
+     "month": 202411,
+     "searches": 69535
+    },
+    {
+     "month": 202412,
+     "searches": 61540
+    },
+    {
+     "month": 202501,
+     "searches": 117751
+    },
+    {
+     "month": 202502,
+     "searches": 166549
+    },
+    {
+     "month": 202503,
+     "searches": 128809
+    },
+    {
+     "month": 202504,
+     "searches": 56795
+    },
+    {
+     "month": 202505,
+     "searches": 71495
+    },
+    {
+     "month": 202506,
+     "searches": 74160
+    },
+    {
+     "month": 202507,
+     "searches": 60482
+    },
+    {
+     "month": 202508,
+     "searches": 59726
+    },
+    {
+     "month": 202509,
+     "searches": 62964
+    },
+    {
+     "month": 202510,
+     "searches": 45143
+    },
+    {
+     "month": 202511,
+     "searches": 29071
+    },
+    {
+     "month": 202512,
+     "searches": 27366
+    },
+    {
+     "month": 202601,
+     "searches": 63300
+    },
+    {
+     "month": 202602,
+     "searches": 86020
+    },
+    {
+     "month": 202603,
+     "searches": 51523
+    },
+    {
+     "month": 202604,
+     "searches": 54805
+    },
+    {
+     "month": 202605,
+     "searches": 56176
+    },
+    {
+     "month": 202606,
+     "searches": 53148
+    },
+    {
+     "month": 202607,
+     "searches": 58091
+    },
+    {
+     "month": 202608,
+     "searches": 60934
+    },
+    {
+     "month": 202609,
+     "searches": 69610
+    },
+    {
+     "month": 202610,
+     "searches": 50415
+    },
+    {
+     "month": 202611,
+     "searches": 34090
+    }
+   ]
+  },
+  {
+   "keyword": "haarschmuck",
+   "keywordCn": "发饰",
+   "keywordJp": "髪の毛の装飾品",
+   "marketPeriod": "N",
+   "searches": 18673,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 184235
+    },
+    {
+     "month": 201710,
+     "searches": 150243
+    },
+    {
+     "month": 201711,
+     "searches": 110828
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 192102
+    },
+    {
+     "month": 201802,
+     "searches": 236171
+    },
+    {
+     "month": 201803,
+     "searches": 177111
+    },
+    {
+     "month": 201804,
+     "searches": 167493
+    },
+    {
+     "month": 201805,
+     "searches": 161007
+    },
+    {
+     "month": 201806,
+     "searches": 184680
+    },
+    {
+     "month": 201807,
+     "searches": 34821
+    },
+    {
+     "month": 201808,
+     "searches": 183267
+    },
+    {
+     "month": 201809,
+     "searches": 136966
+    },
+    {
+     "month": 201810,
+     "searches": 117201
+    },
+    {
+     "month": 201811,
+     "searches": 86004
+    },
+    {
+     "month": 201812,
+     "searches": 89405
+    },
+    {
+     "month": 201901,
+     "searches": 124622
+    },
+    {
+     "month": 201902,
+     "searches": 146815
+    },
+    {
+     "month": 201903,
+     "searches": 124470
+    },
+    {
+     "month": 201904,
+     "searches": 131194
+    },
+    {
+     "month": 201905,
+     "searches": 187890
+    },
+    {
+     "month": 201906,
+     "searches": 128334
+    },
+    {
+     "month": 201907,
+     "searches": 86817
+    },
+    {
+     "month": 201908,
+     "searches": 130687
+    },
+    {
+     "month": 201909,
+     "searches": 111105
+    },
+    {
+     "month": 201910,
+     "searches": 83555
+    },
+    {
+     "month": 201911,
+     "searches": 61229
+    },
+    {
+     "month": 201912,
+     "searches": 61349
+    },
+    {
+     "month": 202001,
+     "searches": 91140
+    },
+    {
+     "month": 202002,
+     "searches": 97169
+    },
+    {
+     "month": 202003,
+     "searches": 47632
+    },
+    {
+     "month": 202004,
+     "searches": 47714
+    },
+    {
+     "month": 202005,
+     "searches": 57204
+    },
+    {
+     "month": 202006,
+     "searches": 62529
+    },
+    {
+     "month": 202007,
+     "searches": 77121
+    },
+    {
+     "month": 202008,
+     "searches": 72043
+    },
+    {
+     "month": 202009,
+     "searches": 79440
+    },
+    {
+     "month": 202010,
+     "searches": 54035
+    },
+    {
+     "month": 202011,
+     "searches": 46497
+    },
+    {
+     "month": 202012,
+     "searches": 51651
+    },
+    {
+     "month": 202101,
+     "searches": 61284
+    },
+    {
+     "month": 202102,
+     "searches": 62000
+    },
+    {
+     "month": 202103,
+     "searches": 75459
+    },
+    {
+     "month": 202104,
+     "searches": 88390
+    },
+    {
+     "month": 202105,
+     "searches": 97458
+    },
+    {
+     "month": 202106,
+     "searches": 126004
+    },
+    {
+     "month": 202107,
+     "searches": 159795
+    },
+    {
+     "month": 202108,
+     "searches": 145179
+    },
+    {
+     "month": 202109,
+     "searches": 114946
+    },
+    {
+     "month": 202110,
+     "searches": 87031
+    },
+    {
+     "month": 202111,
+     "searches": 53026
+    },
+    {
+     "month": 202112,
+     "searches": 53345
+    },
+    {
+     "month": 202201,
+     "searches": 72395
+    },
+    {
+     "month": 202202,
+     "searches": 91061
+    },
+    {
+     "month": 202203,
+     "searches": 96031
+    },
+    {
+     "month": 202204,
+     "searches": 119934
+    },
+    {
+     "month": 202205,
+     "searches": 140014
+    },
+    {
+     "month": 202206,
+     "searches": 144814
+    },
+    {
+     "month": 202207,
+     "searches": 114536
+    },
+    {
+     "month": 202208,
+     "searches": 120212
+    },
+    {
+     "month": 202209,
+     "searches": 97960
+    },
+    {
+     "month": 202210,
+     "searches": 81844
+    },
+    {
+     "month": 202211,
+     "searches": 59219
+    },
+    {
+     "month": 202212,
+     "searches": 62576
+    },
+    {
+     "month": 202301,
+     "searches": 96370
+    },
+    {
+     "month": 202302,
+     "searches": 124336
+    },
+    {
+     "month": 202303,
+     "searches": 137317
+    },
+    {
+     "month": 202304,
+     "searches": 163829
+    },
+    {
+     "month": 202305,
+     "searches": 162898
+    },
+    {
+     "month": 202306,
+     "searches": 157420
+    },
+    {
+     "month": 202307,
+     "searches": 135694
+    },
+    {
+     "month": 202308,
+     "searches": 119147
+    },
+    {
+     "month": 202309,
+     "searches": 94658
+    },
+    {
+     "month": 202310,
+     "searches": 61389
+    },
+    {
+     "month": 202311,
+     "searches": 45406
+    },
+    {
+     "month": 202312,
+     "searches": 51327
+    },
+    {
+     "month": 202401,
+     "searches": 74495
+    },
+    {
+     "month": 202402,
+     "searches": 78177
+    },
+    {
+     "month": 202403,
+     "searches": 70199
+    },
+    {
+     "month": 202404,
+     "searches": 82057
+    },
+    {
+     "month": 202405,
+     "searches": 81199
+    },
+    {
+     "month": 202406,
+     "searches": 96453
+    },
+    {
+     "month": 202407,
+     "searches": 82554
+    },
+    {
+     "month": 202408,
+     "searches": 75033
+    },
+    {
+     "month": 202409,
+     "searches": 68561
+    },
+    {
+     "month": 202410,
+     "searches": 55413
+    },
+    {
+     "month": 202411,
+     "searches": 38094
+    },
+    {
+     "month": 202412,
+     "searches": 41307
+    },
+    {
+     "month": 202501,
+     "searches": 55756
+    },
+    {
+     "month": 202502,
+     "searches": 68930
+    },
+    {
+     "month": 202503,
+     "searches": 59753
+    },
+    {
+     "month": 202504,
+     "searches": 35755
+    },
+    {
+     "month": 202505,
+     "searches": 41304
+    },
+    {
+     "month": 202506,
+     "searches": 41791
+    },
+    {
+     "month": 202507,
+     "searches": 38730
+    },
+    {
+     "month": 202508,
+     "searches": 29541
+    },
+    {
+     "month": 202509,
+     "searches": 24487
+    },
+    {
+     "month": 202510,
+     "searches": 22377
+    },
+    {
+     "month": 202511,
+     "searches": 19167
+    },
+    {
+     "month": 202512,
+     "searches": 20406
+    },
+    {
+     "month": 202601,
+     "searches": 23478
+    },
+    {
+     "month": 202602,
+     "searches": 29999
+    },
+    {
+     "month": 202603,
+     "searches": 36595
+    },
+    {
+     "month": 202604,
+     "searches": 45733
+    },
+    {
+     "month": 202605,
+     "searches": 58248
+    },
+    {
+     "month": 202606,
+     "searches": 41436
+    },
+    {
+     "month": 202607,
+     "searches": 50514
+    },
+    {
+     "month": 202608,
+     "searches": 32563
+    },
+    {
+     "month": 202609,
+     "searches": 26073
+    },
+    {
+     "month": 202610,
+     "searches": 22428
+    },
+    {
+     "month": 202611,
+     "searches": 18673
+    }
+   ]
+  },
+  {
+   "keyword": "helium ballons",
+   "keywordCn": "氦气球",
+   "keywordJp": "ヘリウム風船",
+   "marketPeriod": "N",
+   "searches": 9249,
+   "trendList": [
+    {
+     "month": 201709,
+     "searches": 11754
+    },
+    {
+     "month": 201710,
+     "searches": 5351
+    },
+    {
+     "month": 201711,
+     "searches": 0
+    },
+    {
+     "month": 201712,
+     "searches": 0
+    },
+    {
+     "month": 201801,
+     "searches": 22015
+    },
+    {
+     "month": 201802,
+     "searches": 18323
+    },
+    {
+     "month": 201803,
+     "searches": 24966
+    },
+    {
+     "month": 201804,
+     "searches": 29474
+    },
+    {
+     "month": 201805,
+     "searches": 33331
+    },
+    {
+     "month": 201806,
+     "searches": 37817
+    },
+    {
+     "month": 201807,
+     "searches": 13901
+    },
+    {
+     "month": 201808,
+     "searches": 43024
+    },
+    {
+     "month": 201809,
+     "searches": 27174
+    },
+    {
+     "month": 201810,
+     "searches": 17303
+    },
+    {
+     "month": 201811,
+     "searches": 12198
+    },
+    {
+     "month": 201812,
+     "searches": 12955
+    },
+    {
+     "month": 201901,
+     "searches": 20236
+    },
+    {
+     "month": 201902,
+     "searches": 21547
+    },
+    {
+     "month": 201903,
+     "searches": 24236
+    },
+    {
+     "month": 201904,
+     "searches": 33855
+    },
+    {
+     "month": 201905,
+     "searches": 25611
+    },
+    {
+     "month": 201906,
+     "searches": 29400
+    },
+    {
+     "month": 201907,
+     "searches": 30890
+    },
+    {
+     "month": 201908,
+     "searches": 36794
+    },
+    {
+     "month": 201909,
+     "searches": 39369
+    },
+    {
+     "month": 201910,
+     "searches": 36518
+    },
+    {
+     "month": 201911,
+     "searches": 21166
+    },
+    {
+     "month": 201912,
+     "searches": 20322
+    },
+    {
+     "month": 202001,
+     "searches": 31630
+    },
+    {
+     "month": 202002,
+     "searches": 34118
+    },
+    {
+     "month": 202003,
+     "searches": 31930
+    },
+    {
+     "month": 202004,
+     "searches": 34606
+    },
+    {
+     "month": 202005,
+     "searches": 43381
+    },
+    {
+     "month": 202006,
+     "searches": 53370
+    },
+    {
+     "month": 202007,
+     "searches": 54893
+    },
+    {
+     "month": 202008,
+     "searches": 58635
+    },
+    {
+     "month": 202009,
+     "searches": 66252
+    },
+    {
+     "month": 202010,
+     "searches": 44721
+    },
+    {
+     "month": 202011,
+     "searches": 22394
+    },
+    {
+     "month": 202012,
+     "searches": 22917
+    },
+    {
+     "month": 202101,
+     "searches": 35782
+    },
+    {
+     "month": 202102,
+     "searches": 39285
+    },
+    {
+     "month": 202103,
+     "searches": 39492
+    },
+    {
+     "month": 202104,
+     "searches": 46412
+    },
+    {
+     "month": 202105,
+     "searches": 48587
+    },
+    {
+     "month": 202106,
+     "searches": 48864
+    },
+    {
+     "month": 202107,
+     "searches": 55822
+    },
+    {
+     "month": 202108,
+     "searches": 50236
+    },
+    {
+     "month": 202109,
+     "searches": 47754
+    },
+    {
+     "month": 202110,
+     "searches": 28904
+    },
+    {
+     "month": 202111,
+     "searches": 18652
+    },
+    {
+     "month": 202112,
+     "searches": 17590
+    },
+    {
+     "month": 202201,
+     "searches": 29401
+    },
+    {
+     "month": 202202,
+     "searches": 34832
+    },
+    {
+     "month": 202203,
+     "searches": 34877
+    },
+    {
+     "month": 202204,
+     "searches": 39339
+    },
+    {
+     "month": 202205,
+     "searches": 58022
+    },
+    {
+     "month": 202206,
+     "searches": 60550
+    },
+    {
+     "month": 202207,
+     "searches": 42343
+    },
+    {
+     "month": 202208,
+     "searches": 46108
+    },
+    {
+     "month": 202209,
+     "searches": 34315
+    },
+    {
+     "month": 202210,
+     "searches": 25228
+    },
+    {
+     "month": 202211,
+     "searches": 17513
+    },
+    {
+     "month": 202212,
+     "searches": 15847
+    },
+    {
+     "month": 202301,
+     "searches": 29556
+    },
+    {
+     "month": 202302,
+     "searches": 34254
+    },
+    {
+     "month": 202303,
+     "searches": 27687
+    },
+    {
+     "month": 202304,
+     "searches": 28594
+    },
+    {
+     "month": 202305,
+     "searches": 35285
+    },
+    {
+     "month": 202306,
+     "searches": 34519
+    },
+    {
+     "month": 202307,
+     "searches": 27221
+    },
+    {
+     "month": 202308,
+     "searches": 26687
+    },
+    {
+     "month": 202309,
+     "searches": 22538
+    },
+    {
+     "month": 202310,
+     "searches": 16878
+    },
+    {
+     "month": 202311,
+     "searches": 12709
+    },
+    {
+     "month": 202312,
+     "searches": 9461
+    },
+    {
+     "month": 202401,
+     "searches": 19497
+    },
+    {
+     "month": 202402,
+     "searches": 20114
+    },
+    {
+     "month": 202403,
+     "searches": 19941
+    },
+    {
+     "month": 202404,
+     "searches": 21763
+    },
+    {
+     "month": 202405,
+     "searches": 24388
+    },
+    {
+     "month": 202406,
+     "searches": 27501
+    },
+    {
+     "month": 202407,
+     "searches": 22824
+    },
+    {
+     "month": 202408,
+     "searches": 24901
+    },
+    {
+     "month": 202409,
+     "searches": 24116
+    },
+    {
+     "month": 202410,
+     "searches": 18141
+    },
+    {
+     "month": 202411,
+     "searches": 11821
+    },
+    {
+     "month": 202412,
+     "searches": 12144
+    },
+    {
+     "month": 202501,
+     "searches": 20994
+    },
+    {
+     "month": 202502,
+     "searches": 24912
+    },
+    {
+     "month": 202503,
+     "searches": 22565
+    },
+    {
+     "month": 202504,
+     "searches": 13482
+    },
+    {
+     "month": 202505,
+     "searches": 16928
+    },
+    {
+     "month": 202506,
+     "searches": 16709
+    },
+    {
+     "month": 202507,
+     "searches": 15995
+    },
+    {
+     "month": 202508,
+     "searches": 12802
+    },
+    {
+     "month": 202509,
+     "searches": 14040
+    },
+    {
+     "month": 202510,
+     "searches": 12256
+    },
+    {
+     "month": 202511,
+     "searches": 8146
+    },
+    {
+     "month": 202512,
+     "searches": 8410
+    },
+    {
+     "month": 202601,
+     "searches": 13499
+    },
+    {
+     "month": 202602,
+     "searches": 14524
+    },
+    {
+     "month": 202603,
+     "searches": 13907
+    },
+    {
+     "month": 202604,
+     "searches": 13818
+    },
+    {
+     "month": 202605,
+     "searches": 14396
+    },
+    {
+     "month": 202606,
+     "searches": 13038
+    },
+    {
+     "month": 202607,
+     "searches": 14923
+    },
+    {
+     "month": 202608,
+     "searches": 15721
+    },
+    {
+     "month": 202609,
+     "searches": 15729
+    },
+    {
+     "month": 202610,
+     "searches": 12931
+    },
+    {
+     "month": 202611,
+     "searches": 9249
+    }
+   ]
+  }
+ ],
+ "top_products": [
+  {
+   "asin": "B0F63PSQ3M",
+   "avgPrice": 37.97,
+   "highlight": "Ballongas | Helium für Luftballons | bis zu 50 Ballons | Fülldüse inklusive | Geburtstag, Hochzeit & Party",
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71HZIpPLUVL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 1,
+   "rating": 4.3,
+   "revenue": 118352.4921875,
+   "revenueShare": 0.4253,
+   "reviews": 462,
+   "sales": 3117,
+   "salesShare": 0.2763,
+   "title": "Ballongas [für bis zu 50 Luftballons] Helium Gasflasche 400 L"
+  },
+  {
+   "asin": "B09V5PV44T",
+   "avgPrice": 25.48,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71LrgHukHAL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 2,
+   "rating": 4.7,
+   "revenue": 37123.37890625,
+   "revenueShare": 0.1334,
+   "reviews": 484,
+   "sales": 1323,
+   "salesShare": 0.1173,
+   "title": "Bieco Geburtstagszug Holz - Berry Look 0-99 Jahre - Junge - Mädchen 1 geburtstag Geburtstagsring Geburtstagsteller Geburtstagskranz Kerzen Geburtstagskerze"
+  },
+  {
+   "asin": "B0FR3GZ6DR",
+   "avgPrice": 30.9,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71cZx5D0hJL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 3,
+   "rating": 4.4,
+   "revenue": 40509.8984375,
+   "revenueShare": 0.1456,
+   "reviews": 3316,
+   "sales": 1311,
+   "salesShare": 0.1162,
+   "title": "Helium Gasflasche + 100 Luftballons ÖKO-TEST \"SEHR GUT\" • für ca. 30 Ballons ✓ garantierte 200l Ballongas ✓ Ballons MADE IN EU ✓ Helium Balloon Gas • praktisches Füllsystem für Party, Geburtstag uvm."
+  },
+  {
+   "asin": "B07XMDRQSJ",
+   "avgPrice": 20.99,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/810L750p5xL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 4,
+   "rating": 4.4,
+   "revenue": 16804.259765625,
+   "revenueShare": 0.0604,
+   "reviews": 183,
+   "sales": 891,
+   "salesShare": 0.079,
+   "title": "JOYIN 12 Packungen Weihnachts-Stirnbänder mit verschiedenen Designs, Weihnachts-Kopfbedeckungen, Feiertags-Stirnbänder, Accessoires für Damen, Herren, Kinder, Weihnachtsfeiern, Weihnachtsfeiertage"
+  },
+  {
+   "asin": "B0DT8L529K",
+   "avgPrice": 15.99,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71QOnd+1TSL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 5,
+   "rating": 4.4,
+   "revenue": 9210.1201171875,
+   "revenueShare": 0.0331,
+   "reviews": 3,
+   "sales": 564,
+   "salesShare": 0.05,
+   "title": "50 Stück Ostern Transparent Kunststoffkugel: 38MM durchsichtige Befüllen Acrylkugeln Befüllbare teilbar in 2 Hälften Bastelkugeln Kleine Runde Kapseln Behälter für Ostern Partys DIY Dekorationen"
+  },
+  {
+   "asin": "B0GSZ4Z1R2",
+   "avgPrice": 6.99,
+   "highlight": "Haarverlängerung Haarsträhnen zum Einklipsen aus Kunsthaar zum Einflechten, Party Zubehör für Mädchen und Kinder (Series B)",
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/81nf5veyx6L._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 6,
+   "rating": 4.3,
+   "revenue": 3543.929931640625,
+   "revenueShare": 0.0127,
+   "reviews": 271,
+   "sales": 507,
+   "salesShare": 0.0449,
+   "title": "42 Stück Bunte Haarsträhnen Kinder mit Haarclips und Haarflecht"
+  },
+  {
+   "asin": "B0CHHXNJY7",
+   "avgPrice": 7.89,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71epRLD9POL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 7,
+   "rating": 4.0,
+   "revenue": 3437.280029296875,
+   "revenueShare": 0.0124,
+   "reviews": 60,
+   "sales": 462,
+   "salesShare": 0.041,
+   "title": "Ursus 18790002F - Laternen Bastelset, Twinkle Star, Pink, ca. 19,3 x 18,3 x 8 cm, Set zum Erstellen einer selbstgebastelten Stern-Laterne, aus Karton 350 g/m² und Transparentpapier 110 g/m²"
+  },
+  {
+   "asin": "B0CXLTSLQC",
+   "avgPrice": 17.99,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/81ANtuyUR2L._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 8,
+   "rating": 4.7,
+   "revenue": 5615.22021484375,
+   "revenueShare": 0.0202,
+   "reviews": 365,
+   "sales": 299,
+   "salesShare": 0.0265,
+   "title": "Harry Geburtstag Deko,Magischer Wizard Partygeschirr Set,82 Stück Wizard Pappteller Becher, Servietten, Tischdecke und Happy Birthday Banner für Kindergeburtstag Party Dekoration 20 Gäste"
+  },
+  {
+   "asin": "B0DMFF94QD",
+   "avgPrice": 30.99,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71ZaOZzeHaL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 9,
+   "rating": 4.2,
+   "revenue": 6106.5,
+   "revenueShare": 0.0219,
+   "reviews": 180,
+   "sales": 207,
+   "salesShare": 0.0183,
+   "title": "30pcs LED Leuchtstäbe Schaumstoff,Leuchtstab,Leuchtstäbe Party - Schaumstoff und LED - Weihnachten Party,Für Hochzeiten,Partys,Geburtstage,Feste"
+  },
+  {
+   "asin": "B0D848L67K",
+   "avgPrice": 7.95,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71MlFvIGvqL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 10,
+   "rating": 4.4,
+   "revenue": 1423.050048828125,
+   "revenueShare": 0.0051,
+   "reviews": 112,
+   "sales": 179,
+   "salesShare": 0.0159,
+   "title": "h2i Eissterne | 4 Stück | 120 Sek. Brenndauer | Eisfontäne, Sprühkerze, Wunderkerze - Highlight für Events, Party, Hochzeit, Geburtstag | Tischfeuerwerk & Deko für Flaschen & Torten | Kat F1"
+  },
+  {
+   "asin": "B07BGSW6BT",
+   "avgPrice": 11.19,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/716bMyQRCvL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 11,
+   "rating": 4.4,
+   "revenue": 1678.5,
+   "revenueShare": 0.006,
+   "reviews": 1158,
+   "sales": 150,
+   "salesShare": 0.0133,
+   "title": "JZK 20x Spirograph Lineal Drawing Set, 10x Geometrisches Lineal + 10x Mehrfarbiger Kugelschreiber für Kindergeburtstag Party Geschenk Mitgebsel"
+  },
+  {
+   "asin": "B07XGG2TMX",
+   "avgPrice": 16.98,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/61QXmmzojnL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 12,
+   "rating": 4.4,
+   "revenue": 2149.139892578125,
+   "revenueShare": 0.0077,
+   "reviews": 398,
+   "sales": 147,
+   "salesShare": 0.013,
+   "title": "Weihnachten Leuchten blinkend im Dunkeln leuchten Halskette LED Glühbirnen für Kinder und Erwachsene, Xmas Geburtstag Hochzeit Party Supplies begünstigt Zubehör Dekoration (3 Pack)"
+  },
+  {
+   "asin": "B0FL1ZNW91",
+   "avgPrice": 11.99,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/61WpEoDoxbL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 13,
+   "rating": 3.9,
+   "revenue": 1630.6400146484375,
+   "revenueShare": 0.0059,
+   "reviews": 181,
+   "sales": 136,
+   "salesShare": 0.0121,
+   "title": "Glücksrad zum Drehen 8 Slots Glücksrad zum Selbstgestalten Gluecksrad Gluecksrad Mehrzweck mit Ständer Farbe Tisch-Roulette-Spinner für Lotteriespiele Wortspiele Karneval Party"
+  },
+  {
+   "asin": "B0DG2BYM58",
+   "avgPrice": 17.99,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/81EhEvqxJkL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 14,
+   "rating": 3.9,
+   "revenue": 2410.659912109375,
+   "revenueShare": 0.0087,
+   "reviews": 153,
+   "sales": 134,
+   "salesShare": 0.0119,
+   "title": "24 Stück Leuchtstab Glasfaser,Leuchtstäbe Partyzubehör,Leuchtstäbe Bunte,LED Leuchtstäbe Glow in The Darkness Stick Partyzubehör,Glasfaser Leuchtstab für Erwachsener Weihnachten,Konzert,Hochzeit"
+  },
+  {
+   "asin": "B0D35RGCYD",
+   "avgPrice": 3.99,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/51FXYoj0JaL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 15,
+   "rating": 4.0,
+   "revenue": 406.9800109863281,
+   "revenueShare": 0.0015,
+   "reviews": 39,
+   "sales": 102,
+   "salesShare": 0.009,
+   "title": "FLYPOP'S - Fallschirmspringer zum Werfen - Spielzeug für Kinder - 032513 Plastik - Kermesse - Kinderspielzeug - Geschenk - Geburtstag - 10 cm - Ab 3 Jahren"
+  },
+  {
+   "asin": "B0FWRQR1HR",
+   "avgPrice": 5.99,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/717SEjToOYL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 16,
+   "rating": 4.5,
+   "revenue": 569.280029296875,
+   "revenueShare": 0.002,
+   "reviews": 41,
+   "sales": 96,
+   "salesShare": 0.0085,
+   "title": "Geldgeschenk Geburtstag Aus Holz Mit Reagenzgläser Happy Birthday Geldgeschenke Kreative Geldverpackung Geschenkidee Für Damen Herren Jungen Mädchen"
+  },
+  {
+   "asin": "B0DZWWR7W3",
+   "avgPrice": 19.99,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/815dWhVD5oL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 17,
+   "rating": 4.4,
+   "revenue": 1927.3800048828125,
+   "revenueShare": 0.0069,
+   "reviews": 34,
+   "sales": 91,
+   "salesShare": 0.0081,
+   "title": "96pcs Bowling Mitgebsel Kindergeburtstag Medaillen Bowling Bowlingkugel Schlüsselanhänger Mitgebsel Tüten Sticker Give Aways für Mitbringsel Kinder Bowling Piñata Füllung Gastgeschenke"
+  },
+  {
+   "asin": "B0F6VJ19RJ",
+   "avgPrice": 4.99,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/51OuouoNxpL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 18,
+   "rating": 4.5,
+   "revenue": 429.1400146484375,
+   "revenueShare": 0.0015,
+   "reviews": 27,
+   "sales": 86,
+   "salesShare": 0.0076,
+   "title": "Folat 27488 Prinzessin Geburtstag Deko Rosa - Buchstabengirlande Set - Pretty Princess - 1,5 Meter - Prinzessinparty"
+  },
+  {
+   "asin": "B08KT62S1D",
+   "avgPrice": 7.99,
+   "highlight": "Mädchen Stirnbänder Mit Einhorn,Geburtstag Diadem,Kopfzubehör Party,Dekoration,Haardekoration,Kopfschmuck für Mädchen",
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/61b0Lvh1iOL._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 19,
+   "rating": 4.3,
+   "revenue": 623.219970703125,
+   "revenueShare": 0.0022,
+   "reviews": 69,
+   "sales": 78,
+   "salesShare": 0.0069,
+   "title": "3 Stück Einhorn Stirnbänder für Mädchen,Stirnbänders Mit Ohren Und Blumen"
+  },
+  {
+   "asin": "B0BZ7V71V4",
+   "avgPrice": 8.59,
+   "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71F7YPkF2-L._AC_US200_.jpg",
+   "newProducts": 0,
+   "products": 1,
+   "ranking": 20,
+   "rating": 4.4,
+   "revenue": 644.25,
+   "revenueShare": 0.0023,
+   "reviews": 2,
+   "sales": 75,
+   "salesShare": 0.0066,
+   "title": "10 Stück Dinosaurier Strohhalm Kinder, Wiederverwendbare Plastik Strohhalme Lockige, Party Trinkhalme Kinder, Geburtstagsfeier Dekorationen Party Zubehör"
+  }
+ ],
+ "enrich": {
+  "enriched_at": "2026-12-09T15:13:32",
+  "official": {
+   "returnRatio": 2.1496,
+   "avgReturnRatio": 3.0611,
+   "searchToPurchaseRatio": 3.55288,
+   "avgSearchToPurchaseRatio": 3.084,
+   "asinCount": 4745,
+   "topKeywords": [
+    {
+     "kw": "helium gasflasche",
+     "sv": 517580
+    },
+    {
+     "kw": "helium balloon gas",
+     "sv": 244534
+    },
+    {
+     "kw": "helium",
+     "sv": 163883
+    },
+    {
+     "kw": "geburtstagszug",
+     "sv": 119788
+    },
+    {
+     "kw": "ballongas",
+     "sv": 65800
+    },
+    {
+     "kw": "geburtstagszug holz",
+     "sv": 51975
+    },
+    {
+     "kw": "helium gasflasche klein",
+     "sv": 23990
+    },
+    {
+     "kw": "geburtstagszug mädchen",
+     "sv": 13813
+    },
+    {
+     "kw": "hellium gas flasche",
+     "sv": 8496
+    },
+    {
+     "kw": "ballongas helium für 50 ballons",
+     "sv": 6277
+    }
+   ],
+   "weeklyTrend": [
+    {
+     "date": "2026-10-26",
+     "glanceViews": 25039,
+     "unitSold": 2338
+    },
+    {
+     "date": "2026-11-02",
+     "glanceViews": 26571,
+     "unitSold": 2547
+    },
+    {
+     "date": "2026-11-09",
+     "glanceViews": 23680,
+     "unitSold": 2587
+    },
+    {
+     "date": "2026-11-16",
+     "glanceViews": 28196,
+     "unitSold": 2719
+    }
+   ],
+   "dataStatus": "OK"
+  },
+  "structure": {
+   "note": "三方样本口径，items[0]近似匹配",
+   "newSalesRatio": 0.014,
+   "newRatio": 0.03,
+   "newCount": 3,
+   "newAvgSales": 649,
+   "top3SellerCrn": 0.2355,
+   "top10SellerCrn": 0.5046,
+   "totalSales": 138621,
+   "totalProducts": 32941,
+   "avgPrice": 7.95,
+   "avgBsr": 17424
+  }
+ }
+}

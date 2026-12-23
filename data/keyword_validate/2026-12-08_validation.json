@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T08:01:28",
+ "keywords": [
+  "Lunchbecher",
+  "Bentobox",
+  "Müllbeutel"
+ ],
+ "results": [
+  {
+   "keyword": "Lunchbecher",
+   "source": "related",
+   "relatedTop": [
+    {
+     "kw": "lunchbecher",
+     "searches": null,
+     "purchaseRate": null
+    }
+   ],
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  },
+  {
+   "keyword": "Bentobox",
+   "source": "aba",
+   "searches": 3478,
+   "impressions": 86328,
+   "clicks": 1387,
+   "purchases": 134,
+   "purchaseRate": 0.03880000114440918,
+   "avgPrice": 13.99,
+   "searchRank": 95896,
+   "searchRankGrowthRate": -0.2799,
+   "top3Asins": [
+    "B0D57TY249",
+    "B0CPXQLSS9",
+    "B0848VKNN4"
+   ],
+   "top3ClickShare": [
+    0.1255,
+    0.0699,
+    0.0642
+   ],
+   "verdict": "PASS",
+   "note": "月搜索3478，均价€13.99，Top3点击集中度26%，购买率3.88%，排名环比-0.3%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "Bentobox",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [],
+     "abaSearchVolume": [],
+     "top3ClickShare": [],
+     "top3ConversionShare": []
+    }
+   }
+  },
+  {
+   "keyword": "Müllbeutel",
+   "source": "aba",
+   "searches": 18438,
+   "impressions": 470352,
+   "clicks": 8807,
+   "purchases": 1364,
+   "purchaseRate": 0.07400000095367432,
+   "avgPrice": 10.1,
+   "searchRank": 7913,
+   "searchRankGrowthRate": -0.2133,
+   "top3Asins": [
+    "B0CJBTZPL3",
+    "B0BCJSYT5Z",
+    "B0BCJRQTJB"
+   ],
+   "top3ClickShare": [
+    0.2058,
+    0.1387,
+    0.0649
+   ],
+   "verdict": "PASS",
+   "note": "月搜索18438，均价€10.10，Top3点击集中度41%，购买率7.40%，排名环比-0.2%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "Müllbeutel",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [],
+     "abaSearchVolume": [],
+     "top3ClickShare": [],
+     "top3ConversionShare": []
+    }
+   }
+  }
+ ]
+}

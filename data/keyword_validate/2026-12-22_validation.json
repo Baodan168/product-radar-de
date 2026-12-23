@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T08:08:44",
+ "keywords": [
+  "Padel Bälle"
+ ],
+ "results": [
+  {
+   "keyword": "Padel Bälle",
+   "source": "aba",
+   "searches": 44822,
+   "impressions": 1034500,
+   "clicks": 19743,
+   "purchases": 4137,
+   "purchaseRate": 0.09220000356435776,
+   "avgPrice": 13.99,
+   "searchRank": 2005,
+   "searchRankGrowthRate": -0.1226,
+   "top3Asins": [
+    "B0D3DT1Q7H",
+    "B0CKY23K4Q",
+    "B0HDQVC29S"
+   ],
+   "top3ClickShare": [
+    0.151,
+    0.1079,
+    0.1007
+   ],
+   "verdict": "PASS",
+   "note": "月搜索44822，均价€13.99，Top3点击集中度36%，购买率9.22%，排名环比-0.1%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "Padel Bälle",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [],
+     "abaSearchVolume": [],
+     "top3ClickShare": [],
+     "top3ConversionShare": []
+    }
+   }
+  }
+ ]
+}

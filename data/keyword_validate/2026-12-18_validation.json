@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T08:11:31",
+ "keywords": [
+  "Ostereierbaum",
+  "Osterdeko",
+  "Ostereierollen"
+ ],
+ "results": [
+  {
+   "keyword": "Ostereierbaum",
+   "source": "related",
+   "relatedTop": [
+    {
+     "kw": "ostereierbaum",
+     "searches": null,
+     "purchaseRate": null
+    }
+   ],
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  },
+  {
+   "keyword": "Osterdeko",
+   "source": "aba",
+   "searches": 1740,
+   "impressions": 40721,
+   "clicks": 674,
+   "purchases": 18,
+   "purchaseRate": 0.010400000028312206,
+   "avgPrice": 9.99,
+   "searchRank": 211065,
+   "searchRankGrowthRate": 0.0,
+   "top3Asins": [
+    "B0DRFBF7TR",
+    "B0G58WQFV4",
+    "B0DR8K683G"
+   ],
+   "top3ClickShare": [
+    0.0479,
+    0.0479,
+    0.0449
+   ],
+   "verdict": "PASS",
+   "note": "月搜索1740，均价€9.99，Top3点击集中度14%，购买率1.04%，排名环比+0.0%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "Osterdeko",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [],
+     "abaSearchVolume": [],
+     "top3ClickShare": [],
+     "top3ConversionShare": []
+    }
+   }
+  },
+  {
+   "keyword": "Ostereierollen",
+   "source": null,
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  }
+ ]
+}

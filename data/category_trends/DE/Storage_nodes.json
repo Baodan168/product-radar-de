@@ -1,0 +1,497 @@
+{
+ "site": "DE",
+ "category": "Storage",
+ "query": "aufbewahrung",
+ "fetched_at": "2026-12-09T11:26:01",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "3167641:3437522031",
+  "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation",
+  "nodePath": [
+   "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation"
+  ],
+  "productCount": 20790
+ },
+ "nodes": [
+  {
+   "categoryId": "3167641:20679858031:3437570031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation"
+   ],
+   "productCount": 29892
+  },
+  {
+   "categoryId": "3167641:3437522031",
+   "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation"
+   ],
+   "productCount": 20790
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3311661",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung"
+   ],
+   "productCount": 11015
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3437592031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Halter & Einsätze",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Halter & Einsätze"
+   ],
+   "productCount": 8408
+  },
+  {
+   "categoryId": "3167641:3437522031:524447031",
+   "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Kleideraufbewahrung & Organisation",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Kleideraufbewahrung & Organisation"
+   ],
+   "productCount": 8044
+  },
+  {
+   "categoryId": "3167641:3437522031:3437523031",
+   "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Körbe & Behälter",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Körbe & Behälter"
+   ],
+   "productCount": 5503
+  },
+  {
+   "categoryId": "11961464031:12419322031:342103011:3769033031",
+   "name": "Fashion:Schuh-, Schmuck- & Uhren-Accessoires:Schmuckzubehör:Aufbewahrung",
+   "nodePath": [
+    "Fashion:Schuh-, Schmuck- & Uhren-Accessoires:Schmuckzubehör:Aufbewahrung"
+   ],
+   "productCount": 4865
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:2699174031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Einkaufskörbe & -taschen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Einkaufskörbe & -taschen"
+   ],
+   "productCount": 4313
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3311661:3437581031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung:Vorratsbehälter",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung:Vorratsbehälter"
+   ],
+   "productCount": 4124
+  },
+  {
+   "categoryId": "3167641:3437522031:3437565031",
+   "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Wandhaken",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Wandhaken"
+   ],
+   "productCount": 3747
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3311661:3437578031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung:Lebensmitteltransport",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung:Lebensmitteltransport"
+   ],
+   "productCount": 3493
+  },
+  {
+   "categoryId": "3167641:3437522031:3437619031",
+   "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Regale & Ablagen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Regale & Ablagen"
+   ],
+   "productCount": 2853
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3326781",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Thermosgefäße",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Thermosgefäße"
+   ],
+   "productCount": 2317
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:2699174031:2699175031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Einkaufskörbe & -taschen:Einkaufstaschen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Einkaufskörbe & -taschen:Einkaufstaschen"
+   ],
+   "productCount": 2144
+  },
+  {
+   "categoryId": "11961464031:12419322031:342103011:3769033031:3769035031",
+   "name": "Fashion:Schuh-, Schmuck- & Uhren-Accessoires:Schmuckzubehör:Aufbewahrung:Schmuckkästen",
+   "nodePath": [
+    "Fashion:Schuh-, Schmuck- & Uhren-Accessoires:Schmuckzubehör:Aufbewahrung:Schmuckkästen"
+   ],
+   "productCount": 1998
+  },
+  {
+   "categoryId": "3167641:3437522031:3437523031:3437531031",
+   "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Körbe & Behälter:Aufbewahrungsboxen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Körbe & Behälter:Aufbewahrungsboxen"
+   ],
+   "productCount": 1960
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3311661:3437581031:3437584031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung:Vorratsbehälter:Vorratsdosen-Sets",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung:Vorratsbehälter:Vorratsdosen-Sets"
+   ],
+   "productCount": 1850
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3326781:22959870031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Thermosgefäße:Thermos-Trinkbehälter",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Thermosgefäße:Thermos-Trinkbehälter"
+   ],
+   "productCount": 1818
+  },
+  {
+   "categoryId": "3167641:368114031:2993033031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Aufbewahrung, Möbel & Transport",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Aufbewahrung, Möbel & Transport"
+   ],
+   "productCount": 1758
+  },
+  {
+   "categoryId": "3167641:3437522031:3437523031:3437526031",
+   "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Körbe & Behälter:Aufbewahrungskörbe",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Körbe & Behälter:Aufbewahrungskörbe"
+   ],
+   "productCount": 1751
+  },
+  {
+   "categoryId": "3167641:3437522031:524447031:27019576031",
+   "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Kleideraufbewahrung & Organisation:Schuhregale & -schränke",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Kleideraufbewahrung & Organisation:Schuhregale & -schränke"
+   ],
+   "productCount": 1750
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3437571031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Dressing- & Gewürzspender",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Dressing- & Gewürzspender"
+   ],
+   "productCount": 1670
+  },
+  {
+   "categoryId": "3167641:3437522031:3437619031:2970933031",
+   "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Regale & Ablagen:Schweberegale",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Regale & Ablagen:Schweberegale"
+   ],
+   "productCount": 1624
+  },
+  {
+   "categoryId": "12950651:28167154031:4771926031",
+   "name": "Spielzeug:Sammelspielzeuge:Setzkästen & Aufbewahrung",
+   "nodePath": [
+    "Spielzeug:Sammelspielzeuge:Setzkästen & Aufbewahrung"
+   ],
+   "productCount": 1620
+  },
+  {
+   "categoryId": "3167641:3437522031:3437523031:3437526031:3437528031",
+   "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Körbe & Behälter:Aufbewahrungskörbe:Regalkörbe",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Körbe & Behälter:Aufbewahrungskörbe:Regalkörbe"
+   ],
+   "productCount": 1599
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3311661:3437581031:3311691",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung:Vorratsbehälter:Vorratsdosen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung:Vorratsbehälter:Vorratsdosen"
+   ],
+   "productCount": 1553
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3437592031:524460031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Halter & Einsätze:Abtropfhalter & -ständer",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Halter & Einsätze:Abtropfhalter & -ständer"
+   ],
+   "productCount": 1542
+  },
+  {
+   "categoryId": "12950651:28167154031:4771926031:4771935031",
+   "name": "Spielzeug:Sammelspielzeuge:Setzkästen & Aufbewahrung:Sammelkartenalben & Boxen",
+   "nodePath": [
+    "Spielzeug:Sammelspielzeuge:Setzkästen & Aufbewahrung:Sammelkartenalben & Boxen"
+   ],
+   "productCount": 1518
+  },
+  {
+   "categoryId": "3167641:3437522031:3437565031:3437569031",
+   "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Wandhaken:Mehrzweckhaken",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Wandhaken:Mehrzweckhaken"
+   ],
+   "productCount": 1396
+  },
+  {
+   "categoryId": "10925031:300256031",
+   "name": "Garten:Gartenhäuser & Aufbewahrung",
+   "nodePath": [
+    "Garten:Gartenhäuser & Aufbewahrung"
+   ],
+   "productCount": 1340
+  },
+  {
+   "categoryId": "3167641:3437522031:3437523031:3437524031",
+   "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Körbe & Behälter:Aufbewahrungsbehälter mit Deckel",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Körbe & Behälter:Aufbewahrungsbehälter mit Deckel"
+   ],
+   "productCount": 1325
+  },
+  {
+   "categoryId": "3167641:3437522031:524447031:524450031",
+   "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Kleideraufbewahrung & Organisation:Kleiderbügel",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Kleideraufbewahrung & Organisation:Kleiderbügel"
+   ],
+   "productCount": 1310
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3437588031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Konservieren",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Konservieren"
+   ],
+   "productCount": 1276
+  },
+  {
+   "categoryId": "11961464031:12419322031:342103011:3769033031:3769038031",
+   "name": "Fashion:Schuh-, Schmuck- & Uhren-Accessoires:Schmuckzubehör:Aufbewahrung:Schmuckständer",
+   "nodePath": [
+    "Fashion:Schuh-, Schmuck- & Uhren-Accessoires:Schmuckzubehör:Aufbewahrung:Schmuckständer"
+   ],
+   "productCount": 1274
+  },
+  {
+   "categoryId": "3167641:3437522031:3437565031:3437566031",
+   "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Wandhaken:Kleiderhaken",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Wandhaken:Kleiderhaken"
+   ],
+   "productCount": 1274
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3311661:3437587031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung:Glasbehälter & Töpfe",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung:Glasbehälter & Töpfe"
+   ],
+   "productCount": 1200
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3311661:3437578031:3437580031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung:Lebensmitteltransport:Lunch-Boxen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung:Lebensmitteltransport:Lunch-Boxen"
+   ],
+   "productCount": 1092
+  },
+  {
+   "categoryId": "3167641:368114031:2993033031:2992851031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Aufbewahrung, Möbel & Transport:Behälter, Aufbewahrung & Transport",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Aufbewahrung, Möbel & Transport:Behälter, Aufbewahrung & Transport"
+   ],
+   "productCount": 1072
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3437592031:3437602031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Halter & Einsätze:Gewürzregale",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Halter & Einsätze:Gewürzregale"
+   ],
+   "productCount": 1009
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3326781:22959870031:22959872031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Thermosgefäße:Thermos-Trinkbehälter:Tassen & Becher",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Thermosgefäße:Thermos-Trinkbehälter:Tassen & Becher"
+   ],
+   "productCount": 936
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:30029840031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Küche Aufbewahrung & Organisation Zubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Küche Aufbewahrung & Organisation Zubehör"
+   ],
+   "productCount": 847
+  },
+  {
+   "categoryId": "20679858031:3437570031",
+   "name": "Küche, Kochen & Backen:Aufbewahrung & Organisation",
+   "nodePath": [
+    "Küche, Kochen & Backen:Aufbewahrung & Organisation"
+   ],
+   "productCount": 834
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:2699174031:22830144031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Einkaufskörbe & -taschen:Wiederverwendbare Produktbeutel",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Einkaufskörbe & -taschen:Wiederverwendbare Produktbeutel"
+   ],
+   "productCount": 817
+  },
+  {
+   "categoryId": "20679858031:3437570031:3437592031",
+   "name": "Küche, Kochen & Backen:Aufbewahrung & Organisation:Halter & Einsätze",
+   "nodePath": [
+    "Küche, Kochen & Backen:Aufbewahrung & Organisation:Halter & Einsätze"
+   ],
+   "productCount": 808
+  },
+  {
+   "categoryId": "3167641:368114031:2993033031:2992851031:2992860031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Aufbewahrung, Möbel & Transport:Behälter, Aufbewahrung & Transport:Aufbewahrung",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Aufbewahrung, Möbel & Transport:Behälter, Aufbewahrung & Transport:Aufbewahrung"
+   ],
+   "productCount": 794
+  },
+  {
+   "categoryId": "355007011:3968975031:3969028031:3969029031",
+   "name": "Baby:Baby- & Kleinkinderzimmer:Möbel für Baby- & Kleinkinderzimmer:Aufbewahrung",
+   "nodePath": [
+    "Baby:Baby- & Kleinkinderzimmer:Möbel für Baby- & Kleinkinderzimmer:Aufbewahrung"
+   ],
+   "productCount": 776
+  },
+  {
+   "categoryId": "3167641:3437522031:524447031:3437546031",
+   "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Kleideraufbewahrung & Organisation:Hängeregal",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Kleideraufbewahrung & Organisation:Hängeregal"
+   ],
+   "productCount": 743
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3326781:22959870031:3340877031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Thermosgefäße:Thermos-Trinkbehälter:Thermosflaschen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Thermosgefäße:Thermos-Trinkbehälter:Thermosflaschen"
+   ],
+   "productCount": 743
+  },
+  {
+   "categoryId": "11961464031:12419322031:198798031:198801031",
+   "name": "Fashion:Schuh-, Schmuck- & Uhren-Accessoires:Uhrenzubehör:Aufbewahrung",
+   "nodePath": [
+    "Fashion:Schuh-, Schmuck- & Uhren-Accessoires:Uhrenzubehör:Aufbewahrung"
+   ],
+   "productCount": 740
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3311661:3437578031:3437575031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung:Lebensmitteltransport:Bento Boxen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung:Lebensmitteltransport:Bento Boxen"
+   ],
+   "productCount": 733
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3437588031:524464031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Konservieren:Einmachgläser",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Konservieren:Einmachgläser"
+   ],
+   "productCount": 731
+  },
+  {
+   "categoryId": "3167641:3437522031:524447031:3437555031",
+   "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Kleideraufbewahrung & Organisation:Kleiderschrankzubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Kleideraufbewahrung & Organisation:Kleiderschrankzubehör"
+   ],
+   "productCount": 692
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3437592031:13944746031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Halter & Einsätze:Weinregale & -schränke",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Halter & Einsätze:Weinregale & -schränke"
+   ],
+   "productCount": 685
+  },
+  {
+   "categoryId": "3167641:3437522031:524447031:27019576031:3437560031",
+   "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Kleideraufbewahrung & Organisation:Schuhregale & -schränke:Schuhablagen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Kleideraufbewahrung & Organisation:Schuhregale & -schränke:Schuhablagen"
+   ],
+   "productCount": 677
+  },
+  {
+   "categoryId": "3167641:3437522031:524447031:524453031",
+   "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Kleideraufbewahrung & Organisation:Vakuum-Platzsparer",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Kleideraufbewahrung & Organisation:Vakuum-Platzsparer"
+   ],
+   "productCount": 676
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3311661:3437578031:3437579031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung:Lebensmitteltransport:Lunch-Taschen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung:Lebensmitteltransport:Lunch-Taschen"
+   ],
+   "productCount": 676
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3311661:3311671",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung:Brotkästen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung:Brotkästen"
+   ],
+   "productCount": 629
+  },
+  {
+   "categoryId": "11961464031:12419322031:342103011:3769033031:3769039031",
+   "name": "Fashion:Schuh-, Schmuck- & Uhren-Accessoires:Schmuckzubehör:Aufbewahrung:Schmucktabletts",
+   "nodePath": [
+    "Fashion:Schuh-, Schmuck- & Uhren-Accessoires:Schmuckzubehör:Aufbewahrung:Schmucktabletts"
+   ],
+   "productCount": 625
+  },
+  {
+   "categoryId": "3167641:3437522031:524447031:3437538031",
+   "name": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Kleideraufbewahrung & Organisation:Schubladeneinsätze",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation:Kleideraufbewahrung & Organisation:Schubladeneinsätze"
+   ],
+   "productCount": 612
+  },
+  {
+   "categoryId": "3167641:20679858031:3437570031:3311661:3437578031:524467031",
+   "name": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung:Lebensmitteltransport:Kuchenbehälter",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Küche, Kochen & Backen:Aufbewahrung & Organisation:Lebensmittelaufbewahrung:Lebensmitteltransport:Kuchenbehälter"
+   ],
+   "productCount": 607
+  }
+ ]
+}

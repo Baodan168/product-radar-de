@@ -1,0 +1,118 @@
+{
+ "site": "DE",
+ "category": "Travel",
+ "query": "reisezubehör",
+ "fetched_at": "2026-12-09T11:27:19",
+ "total_nodes": 13,
+ "picked": {
+  "categoryId": "11961464031:12709636031",
+  "name": "Fashion:Koffer, Rucksäcke & Taschen"
+ },
+ "nodes": [
+  {
+   "categoryId": "9699311031:10733075031:10733099031:10733208031",
+   "name": "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Geldbörsen & Taschenzubehör",
+   "nodePath": [
+    "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Geldbörsen & Taschenzubehör"
+   ],
+   "productCount": 33
+  },
+  {
+   "categoryId": "9699311031:10733075031:10733099031:10733208031:10733534031",
+   "name": "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Geldbörsen & Taschenzubehör:Geldbörsen",
+   "nodePath": [
+    "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Geldbörsen & Taschenzubehör:Geldbörsen"
+   ],
+   "productCount": 12
+  },
+  {
+   "categoryId": "9699311031:10733075031:10733099031:10733207031",
+   "name": "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Gepäck",
+   "nodePath": [
+    "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Gepäck"
+   ],
+   "productCount": 10
+  },
+  {
+   "categoryId": "9699311031:10733075031:10733099031:10733208031:10733542031",
+   "name": "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Geldbörsen & Taschenzubehör:Zigaretten-Etuis",
+   "nodePath": [
+    "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Geldbörsen & Taschenzubehör:Zigaretten-Etuis"
+   ],
+   "productCount": 6
+  },
+  {
+   "categoryId": "9699311031:10733075031:10733099031:10733209031",
+   "name": "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Reisezubehör",
+   "nodePath": [
+    "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Reisezubehör"
+   ],
+   "productCount": 6
+  },
+  {
+   "categoryId": "9699311031:10733075031:10733099031:10733210031:10733562031",
+   "name": "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Taschen:Modische Hüfttaschen",
+   "nodePath": [
+    "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Taschen:Modische Hüfttaschen"
+   ],
+   "productCount": 4
+  },
+  {
+   "categoryId": "9699311031:10733075031:10733099031:10733209031:10733555031",
+   "name": "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Reisezubehör:Reisepasshüllen",
+   "nodePath": [
+    "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Reisezubehör:Reisepasshüllen"
+   ],
+   "productCount": 3
+  },
+  {
+   "categoryId": "9699311031:10733075031:10733099031",
+   "name": "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör",
+   "nodePath": [
+    "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "9699311031:10733075031:10733099031:10733210031",
+   "name": "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Taschen",
+   "nodePath": [
+    "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Taschen"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "9699311031:10733075031:10733099031:10733208031:10733533031",
+   "name": "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Geldbörsen & Taschenzubehör:Ausweis- & Kartenhüllen",
+   "nodePath": [
+    "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Geldbörsen & Taschenzubehör:Ausweis- & Kartenhüllen"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "9699311031:10733075031:10733099031:10733209031:10733548031",
+   "name": "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Reisezubehör:Kosmetiktaschen",
+   "nodePath": [
+    "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Reisezubehör:Kosmetiktaschen"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "9699311031:10733075031:10733099031:10733209031:10733550031",
+   "name": "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Reisezubehör:Kulturbeutel",
+   "nodePath": [
+    "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Reisezubehör:Kulturbeutel"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "9699311031:10733075031:10733099031:10733210031:10733564031",
+   "name": "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Taschen:Schultaschen & Rucksäcke",
+   "nodePath": [
+    "Handmade Produkte:Bekleidung, Schuhe & Accessoires:Gepäck- & Reisezubehör:Taschen:Schultaschen & Rucksäcke"
+   ],
+   "productCount": 1
+  }
+ ],
+ "picked_by": "manual-2026-12-09"
+}

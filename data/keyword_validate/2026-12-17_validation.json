@@ -1,0 +1,548 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T08:00:03",
+ "keywords": [
+  "karnevalsmütze",
+  "partyhüte",
+  "karneval deko"
+ ],
+ "results": [
+  {
+   "keyword": "karnevalsmütze",
+   "source": "related",
+   "relatedTop": [
+    {
+     "kw": "karnevalsmütze schiffchen",
+     "searches": null,
+     "purchaseRate": null
+    },
+    {
+     "kw": "karnevalsmütze herren",
+     "searches": null,
+     "purchaseRate": null
+    },
+    {
+     "kw": "karnevalsmütze damen",
+     "searches": null,
+     "purchaseRate": null
+    }
+   ],
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  },
+  {
+   "keyword": "partyhüte",
+   "source": "aba",
+   "searches": 4163,
+   "impressions": 118314,
+   "clicks": 1731,
+   "purchases": 162,
+   "purchaseRate": 0.039000000804662704,
+   "avgPrice": 6.99,
+   "searchRank": 69911,
+   "searchRankGrowthRate": -0.3311,
+   "top3Asins": [
+    "B08PP3QSWD",
+    "B08V51SNF1",
+    "B0DXPS5KQC"
+   ],
+   "top3ClickShare": [
+    0.118,
+    0.0776,
+    0.0638
+   ],
+   "verdict": "PASS",
+   "note": "月搜索4163，均价€6.99，Top3点击集中度26%，购买率3.90%，排名环比-0.3%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "partyhüte",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 92725
+      },
+      {
+       "date": "2025-12-01",
+       "value": 60712
+      },
+      {
+       "date": "2026-01-01",
+       "value": 30674
+      },
+      {
+       "date": "2026-02-01",
+       "value": 30522
+      },
+      {
+       "date": "2026-03-01",
+       "value": 58630
+      },
+      {
+       "date": "2026-04-01",
+       "value": 59867
+      },
+      {
+       "date": "2026-05-01",
+       "value": 59004
+      },
+      {
+       "date": "2026-06-01",
+       "value": 53372
+      },
+      {
+       "date": "2026-07-01",
+       "value": 40937
+      },
+      {
+       "date": "2026-08-01",
+       "value": 46126
+      },
+      {
+       "date": "2026-09-01",
+       "value": 39135
+      },
+      {
+       "date": "2026-10-01",
+       "value": 52522
+      },
+      {
+       "date": "2026-11-01",
+       "value": 69911
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 3447
+      },
+      {
+       "date": "2025-12-01",
+       "value": 4577
+      },
+      {
+       "date": "2026-01-01",
+       "value": 8376
+      },
+      {
+       "date": "2026-02-01",
+       "value": 8384
+      },
+      {
+       "date": "2026-03-01",
+       "value": 4789
+      },
+      {
+       "date": "2026-04-01",
+       "value": 4730
+      },
+      {
+       "date": "2026-05-01",
+       "value": 4678
+      },
+      {
+       "date": "2026-06-01",
+       "value": 5127
+      },
+      {
+       "date": "2026-07-01",
+       "value": 6658
+      },
+      {
+       "date": "2026-08-01",
+       "value": 5953
+      },
+      {
+       "date": "2026-09-01",
+       "value": 6917
+      },
+      {
+       "date": "2026-10-01",
+       "value": 5233
+      },
+      {
+       "date": "2026-11-01",
+       "value": 4163
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.2466
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.2758
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.2538
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.2491
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.23240000000000002
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.2285
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.24
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.2652
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.262
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.2882
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.294
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.2288
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.2594
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.2485
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.254
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.24209999999999998
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.2619
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.219
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.2397
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.1651
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.1602
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.21899999999999997
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.2803
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.23789999999999997
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.16449999999999998
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.21989999999999998
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "karneval deko",
+   "source": "aba",
+   "searches": 1289,
+   "impressions": 34371,
+   "clicks": 508,
+   "purchases": 36,
+   "purchaseRate": 0.028200000524520874,
+   "avgPrice": 8.39,
+   "searchRank": 268228,
+   "searchRankGrowthRate": 0.0,
+   "top3Asins": [
+    "B0DF7MKRGY",
+    "B0B9MRZ7LR",
+    "B09GK4N9Y3"
+   ],
+   "top3ClickShare": [
+    0.053,
+    0.053,
+    0.0492
+   ],
+   "verdict": "PASS",
+   "note": "月搜索1289，均价€8.39，Top3点击集中度16%，购买率2.82%，排名环比+0.0%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "karneval deko",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 678918
+      },
+      {
+       "date": "2025-12-01",
+       "value": 398090
+      },
+      {
+       "date": "2026-01-01",
+       "value": 5553
+      },
+      {
+       "date": "2026-02-01",
+       "value": 6663
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0
+      },
+      {
+       "date": "2026-11-01",
+       "value": 268228
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 1
+      },
+      {
+       "date": "2025-12-01",
+       "value": 701
+      },
+      {
+       "date": "2026-01-01",
+       "value": 21719
+      },
+      {
+       "date": "2026-02-01",
+       "value": 20447
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0
+      },
+      {
+       "date": "2026-11-01",
+       "value": 1289
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.3333
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.2051
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.1227
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.1779
+      },
+      {
+       "date": "2026-03-01",
+       "value": null
+      },
+      {
+       "date": "2026-04-01",
+       "value": null
+      },
+      {
+       "date": "2026-05-01",
+       "value": null
+      },
+      {
+       "date": "2026-06-01",
+       "value": null
+      },
+      {
+       "date": "2026-07-01",
+       "value": null
+      },
+      {
+       "date": "2026-08-01",
+       "value": null
+      },
+      {
+       "date": "2026-09-01",
+       "value": null
+      },
+      {
+       "date": "2026-10-01",
+       "value": null
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.1552
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.0
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.2858
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.0397
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.1232
+      },
+      {
+       "date": "2026-03-01",
+       "value": null
+      },
+      {
+       "date": "2026-04-01",
+       "value": null
+      },
+      {
+       "date": "2026-05-01",
+       "value": null
+      },
+      {
+       "date": "2026-06-01",
+       "value": null
+      },
+      {
+       "date": "2026-07-01",
+       "value": null
+      },
+      {
+       "date": "2026-08-01",
+       "value": null
+      },
+      {
+       "date": "2026-09-01",
+       "value": null
+      },
+      {
+       "date": "2026-10-01",
+       "value": null
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.08940000000000001
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,438 @@
+{
+ "site": "DE",
+ "category": "DIY",
+ "query": "werkzeug",
+ "fetched_at": "2026-12-09T11:25:04",
+ "total_nodes": 53,
+ "picked": {
+  "categoryId": "80084031:2076939031",
+  "name": "Baumarkt:Elektro- & Handwerkzeuge"
+ },
+ "nodes": [
+  {
+   "categoryId": "16435051:18175158031:16435211:190549011",
+   "name": "Sport & Freizeit:Sport:Radsport:Werkzeug & Flickzeug",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Radsport:Werkzeug & Flickzeug"
+   ],
+   "productCount": 3202
+  },
+  {
+   "categoryId": "16435051:18175158031:16435211:190549011:190953011",
+   "name": "Sport & Freizeit:Sport:Radsport:Werkzeug & Flickzeug:Werkzeuge",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Radsport:Werkzeug & Flickzeug:Werkzeuge"
+   ],
+   "productCount": 1604
+  },
+  {
+   "categoryId": "12950651:5228883031:14494864031:14494977031",
+   "name": "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug",
+   "nodePath": [
+    "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug"
+   ],
+   "productCount": 1102
+  },
+  {
+   "categoryId": "3167641:368114031:2992958031:2992959031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Töpferei:Werkzeug",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Töpferei:Werkzeug"
+   ],
+   "productCount": 730
+  },
+  {
+   "categoryId": "80084031:2076939031:2076948031:2077179031",
+   "name": "Baumarkt:Elektro- & Handwerkzeuge:Handwerkzeuge:Werkzeug-Sets",
+   "nodePath": [
+    "Baumarkt:Elektro- & Handwerkzeuge:Handwerkzeuge:Werkzeug-Sets"
+   ],
+   "productCount": 584
+  },
+  {
+   "categoryId": "16435051:18175158031:16435211:190549011:190952011",
+   "name": "Sport & Freizeit:Sport:Radsport:Werkzeug & Flickzeug:Reparaturmaterial",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Radsport:Werkzeug & Flickzeug:Reparaturmaterial"
+   ],
+   "productCount": 556
+  },
+  {
+   "categoryId": "16435051:26047886031:16435131:458749031:458753031",
+   "name": "Sport & Freizeit:Jagen & Angeln:Angeln:Lockmittel:Werkzeug",
+   "nodePath": [
+    "Sport & Freizeit:Jagen & Angeln:Angeln:Lockmittel:Werkzeug"
+   ],
+   "productCount": 507
+  },
+  {
+   "categoryId": "16435051:18175158031:16435211:190549011:456890031",
+   "name": "Sport & Freizeit:Sport:Radsport:Werkzeug & Flickzeug:Werkzeugsets",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Radsport:Werkzeug & Flickzeug:Werkzeugsets"
+   ],
+   "productCount": 364
+  },
+  {
+   "categoryId": "84230031:122881031:26061755031:26061761031",
+   "name": "Kosmetik:Zubehör:Hautpflege Zubehör:Werkzeug zur Entfernung von Mitessern & Schönheitsfehlern",
+   "nodePath": [
+    "Kosmetik:Zubehör:Hautpflege Zubehör:Werkzeug zur Entfernung von Mitessern & Schönheitsfehlern"
+   ],
+   "productCount": 362
+  },
+  {
+   "categoryId": "12950651:5228883031:14494864031:14494977031:360500031",
+   "name": "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Motoren",
+   "nodePath": [
+    "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Motoren"
+   ],
+   "productCount": 336
+  },
+  {
+   "categoryId": "3167641:368114031:2993205031:2993218031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Scrapbooking:Scrapbooking-Werkzeug",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Scrapbooking:Scrapbooking-Werkzeug"
+   ],
+   "productCount": 316
+  },
+  {
+   "categoryId": "12950651:5228883031:14494864031:14494977031:360495031",
+   "name": "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Zubehör zu Bausätzen",
+   "nodePath": [
+    "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Zubehör zu Bausätzen"
+   ],
+   "productCount": 255
+  },
+  {
+   "categoryId": "3167641:368114031:2992927031:2992932031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Perlenweben & Schmuckherstellung:Perlenweben-Werkzeug",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Perlenweben & Schmuckherstellung:Perlenweben-Werkzeug"
+   ],
+   "productCount": 246
+  },
+  {
+   "categoryId": "16435051:18175158031:16435211:190549011:235311011",
+   "name": "Sport & Freizeit:Sport:Radsport:Werkzeug & Flickzeug:Reinigungsmittel",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Radsport:Werkzeug & Flickzeug:Reinigungsmittel"
+   ],
+   "productCount": 235
+  },
+  {
+   "categoryId": "16435051:18175158031:16435211:190549011:235339011",
+   "name": "Sport & Freizeit:Sport:Radsport:Werkzeug & Flickzeug:Montageständer",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Radsport:Werkzeug & Flickzeug:Montageständer"
+   ],
+   "productCount": 160
+  },
+  {
+   "categoryId": "16435051:18175158031:3024257031:3024314031:3024391031:3024394031",
+   "name": "Sport & Freizeit:Sport:Wintersport:Skifahren:Pflege & Reinigung:Werkzeug",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Wintersport:Skifahren:Pflege & Reinigung:Werkzeug"
+   ],
+   "productCount": 135
+  },
+  {
+   "categoryId": "12950651:5228883031:14494864031:14494977031:14495039031",
+   "name": "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Farben",
+   "nodePath": [
+    "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Farben"
+   ],
+   "productCount": 129
+  },
+  {
+   "categoryId": "12950651:5228883031:14494864031:14494977031:5228885031",
+   "name": "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Werkzeuge",
+   "nodePath": [
+    "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Werkzeuge"
+   ],
+   "productCount": 112
+  },
+  {
+   "categoryId": "16435051:18175158031:16435211:190549011:4108668031",
+   "name": "Sport & Freizeit:Sport:Radsport:Werkzeug & Flickzeug:Multifunktionswerkzeug",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Radsport:Werkzeug & Flickzeug:Multifunktionswerkzeug"
+   ],
+   "productCount": 110
+  },
+  {
+   "categoryId": "5866098031:15917335031:15917357031:15917373031",
+   "name": "Gewerbe, Industrie & Wissenschaft:Landwirtschaftliche Geräte & Zubehör:Forstwirtschaft:Werkzeug & Ausrüstung",
+   "nodePath": [
+    "Gewerbe, Industrie & Wissenschaft:Landwirtschaftliche Geräte & Zubehör:Forstwirtschaft:Werkzeug & Ausrüstung"
+   ],
+   "productCount": 106
+  },
+  {
+   "categoryId": "562066:1384526031:364918031:21529476031:15387000031",
+   "name": "Elektronik & Foto:Handys & Zubehör:Zubehör:Wartung, Instandhaltung & Reparaturen:Werkzeug & Zubehör für SIM-Karte",
+   "nodePath": [
+    "Elektronik & Foto:Handys & Zubehör:Zubehör:Wartung, Instandhaltung & Reparaturen:Werkzeug & Zubehör für SIM-Karte"
+   ],
+   "productCount": 90
+  },
+  {
+   "categoryId": "16435051:18175158031:16435211:190549011:4108669031",
+   "name": "Sport & Freizeit:Sport:Radsport:Werkzeug & Flickzeug:Öle",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Radsport:Werkzeug & Flickzeug:Öle"
+   ],
+   "productCount": 83
+  },
+  {
+   "categoryId": "16435051:18175158031:16435211:190549011:456889031",
+   "name": "Sport & Freizeit:Sport:Radsport:Werkzeug & Flickzeug:Schmierfette",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Radsport:Werkzeug & Flickzeug:Schmierfette"
+   ],
+   "productCount": 73
+  },
+  {
+   "categoryId": "12950651:5228883031:14494864031:14494977031:360497031",
+   "name": "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Ladegeräte & Stromquellen",
+   "nodePath": [
+    "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Ladegeräte & Stromquellen"
+   ],
+   "productCount": 64
+  },
+  {
+   "categoryId": "12950651:5228883031:14494864031:14494977031:360501031",
+   "name": "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Oberflächenmaterial & Finishing",
+   "nodePath": [
+    "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Oberflächenmaterial & Finishing"
+   ],
+   "productCount": 51
+  },
+  {
+   "categoryId": "5866098031:15917335031:15917357031:15917373031:15917376031",
+   "name": "Gewerbe, Industrie & Wissenschaft:Landwirtschaftliche Geräte & Zubehör:Forstwirtschaft:Werkzeug & Ausrüstung:Fällheber & -keile",
+   "nodePath": [
+    "Gewerbe, Industrie & Wissenschaft:Landwirtschaftliche Geräte & Zubehör:Forstwirtschaft:Werkzeug & Ausrüstung:Fällheber & -keile"
+   ],
+   "productCount": 41
+  },
+  {
+   "categoryId": "12950651:5228883031:14494864031:14494977031:14495036031",
+   "name": "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Hobby Werkzeug Sets",
+   "nodePath": [
+    "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Hobby Werkzeug Sets"
+   ],
+   "productCount": 41
+  },
+  {
+   "categoryId": "5866098031:15917335031:15917357031:15917373031:15917379031",
+   "name": "Gewerbe, Industrie & Wissenschaft:Landwirtschaftliche Geräte & Zubehör:Forstwirtschaft:Werkzeug & Ausrüstung:Haken & Zangen",
+   "nodePath": [
+    "Gewerbe, Industrie & Wissenschaft:Landwirtschaftliche Geräte & Zubehör:Forstwirtschaft:Werkzeug & Ausrüstung:Haken & Zangen"
+   ],
+   "productCount": 36
+  },
+  {
+   "categoryId": "3167641:368114031:2993120031:2993165031:2993168031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Papier & Papierkunst:Prägedruck:Werkzeug-Sets",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Papier & Papierkunst:Prägedruck:Werkzeug-Sets"
+   ],
+   "productCount": 31
+  },
+  {
+   "categoryId": "12950651:5228883031:14494864031:14494977031:14495037031",
+   "name": "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Vergrößerungswerkzeuge",
+   "nodePath": [
+    "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Vergrößerungswerkzeuge"
+   ],
+   "productCount": 24
+  },
+  {
+   "categoryId": "12950651:5228883031:14494864031:14494977031:360499031",
+   "name": "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Messgeräte & Werkzeuge",
+   "nodePath": [
+    "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Messgeräte & Werkzeuge"
+   ],
+   "productCount": 23
+  },
+  {
+   "categoryId": "12950651:5228883031:14494864031:14494977031:14495035031",
+   "name": "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Klebstoffe",
+   "nodePath": [
+    "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Klebstoffe"
+   ],
+   "productCount": 22
+  },
+  {
+   "categoryId": "12950651:5228883031:14494864031:14494977031:360501031:52173592031",
+   "name": "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Oberflächenmaterial & Finishing:Aufkleber",
+   "nodePath": [
+    "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Oberflächenmaterial & Finishing:Aufkleber"
+   ],
+   "productCount": 21
+  },
+  {
+   "categoryId": "84230031:2975644031:2975674031:27201308031:27201310031",
+   "name": "Kosmetik:Maniküre & Pediküre:Werkzeuge & Zubehör:Zubehör zur Nagelhautpflege:Werkzeug-Sets für die Nagelhaut",
+   "nodePath": [
+    "Kosmetik:Maniküre & Pediküre:Werkzeuge & Zubehör:Zubehör zur Nagelhautpflege:Werkzeug-Sets für die Nagelhaut"
+   ],
+   "productCount": 20
+  },
+  {
+   "categoryId": "5866098031:15917335031:15917357031:15917373031:15917374031",
+   "name": "Gewerbe, Industrie & Wissenschaft:Landwirtschaftliche Geräte & Zubehör:Forstwirtschaft:Werkzeug & Ausrüstung:Zubehör",
+   "nodePath": [
+    "Gewerbe, Industrie & Wissenschaft:Landwirtschaftliche Geräte & Zubehör:Forstwirtschaft:Werkzeug & Ausrüstung:Zubehör"
+   ],
+   "productCount": 15
+  },
+  {
+   "categoryId": "5866098031:15917335031:15917357031:15917373031:15917380031",
+   "name": "Gewerbe, Industrie & Wissenschaft:Landwirtschaftliche Geräte & Zubehör:Forstwirtschaft:Werkzeug & Ausrüstung:Brechstangen",
+   "nodePath": [
+    "Gewerbe, Industrie & Wissenschaft:Landwirtschaftliche Geräte & Zubehör:Forstwirtschaft:Werkzeug & Ausrüstung:Brechstangen"
+   ],
+   "productCount": 12
+  },
+  {
+   "categoryId": "12950651:5228883031:14494864031:358607031:358616031",
+   "name": "Spielzeug:Hobbys:Modellbau:Modelleisenbahn:Werkzeug & Reinigung",
+   "nodePath": [
+    "Spielzeug:Hobbys:Modellbau:Modelleisenbahn:Werkzeug & Reinigung"
+   ],
+   "productCount": 12
+  },
+  {
+   "categoryId": "12950651:5228883031:14494864031:14494977031:360496031",
+   "name": "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Luftschrauben",
+   "nodePath": [
+    "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Luftschrauben"
+   ],
+   "productCount": 12
+  },
+  {
+   "categoryId": "16435051:4256280031:26174445031",
+   "name": "Sport & Freizeit:Fan-Shop:Werkzeug & Heimwerkerbedarf",
+   "nodePath": [
+    "Sport & Freizeit:Fan-Shop:Werkzeug & Heimwerkerbedarf"
+   ],
+   "productCount": 9
+  },
+  {
+   "categoryId": "5866098031:15917335031:15917382031",
+   "name": "Gewerbe, Industrie & Wissenschaft:Landwirtschaftliche Geräte & Zubehör:Werkzeug",
+   "nodePath": [
+    "Gewerbe, Industrie & Wissenschaft:Landwirtschaftliche Geräte & Zubehör:Werkzeug"
+   ],
+   "productCount": 8
+  },
+  {
+   "categoryId": "12950651:5228883031:14494864031:14494977031:360498031",
+   "name": "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Kraftstoffe & Öle",
+   "nodePath": [
+    "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Kraftstoffe & Öle"
+   ],
+   "productCount": 8
+  },
+  {
+   "categoryId": "16435051:4256280031:26174445031:26174499031",
+   "name": "Sport & Freizeit:Fan-Shop:Werkzeug & Heimwerkerbedarf:Nachtlichter",
+   "nodePath": [
+    "Sport & Freizeit:Fan-Shop:Werkzeug & Heimwerkerbedarf:Nachtlichter"
+   ],
+   "productCount": 8
+  },
+  {
+   "categoryId": "12950651:5228883031:14494864031:14494977031:360501031:52173593031",
+   "name": "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Oberflächenmaterial & Finishing:Obere Beschichtungen",
+   "nodePath": [
+    "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Oberflächenmaterial & Finishing:Obere Beschichtungen"
+   ],
+   "productCount": 6
+  },
+  {
+   "categoryId": "16435051:4256280031:26174445031:26174500031",
+   "name": "Sport & Freizeit:Fan-Shop:Werkzeug & Heimwerkerbedarf:Feuerzeuge",
+   "nodePath": [
+    "Sport & Freizeit:Fan-Shop:Werkzeug & Heimwerkerbedarf:Feuerzeuge"
+   ],
+   "productCount": 6
+  },
+  {
+   "categoryId": "12950651:5228883031:14494864031:14494977031:14495038031",
+   "name": "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Malwerkzeuge",
+   "nodePath": [
+    "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Malwerkzeuge"
+   ],
+   "productCount": 3
+  },
+  {
+   "categoryId": "301051:21579504031:21579588031",
+   "name": "Stores:Mengenrabatte auf ausgewählte Produkte:Handwerk, Werkzeug & Installation",
+   "nodePath": [
+    "Stores:Mengenrabatte auf ausgewählte Produkte:Handwerk, Werkzeug & Installation"
+   ],
+   "productCount": 3
+  },
+  {
+   "categoryId": "12950651:5228883031:14494864031:14494977031:14495038031:52173597031",
+   "name": "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Malwerkzeuge:Abdeckband",
+   "nodePath": [
+    "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Malwerkzeuge:Abdeckband"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "12950651:5228883031:14494864031:14494977031:360501031:52173595031",
+   "name": "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Oberflächenmaterial & Finishing:Oberflächengrundierungen",
+   "nodePath": [
+    "Spielzeug:Hobbys:Modellbau:Zubehör, Hardware & Werkzeug:Oberflächenmaterial & Finishing:Oberflächengrundierungen"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "80084031:11474514031",
+   "name": "Baumarkt:Stanley Werkzeug 30% reduziert",
+   "nodePath": [
+    "Baumarkt:Stanley Werkzeug 30% reduziert"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "5866098031:6587769031:6587945031:6587948031:6587987031",
+   "name": "Gewerbe, Industrie & Wissenschaft:Labor- & wissenschaftlich genutzte Produkte:Laborbedarf & Verbrauchsmaterialien:Laborgeräte:Werkzeug-Sätze",
+   "nodePath": [
+    "Gewerbe, Industrie & Wissenschaft:Labor- & wissenschaftlich genutzte Produkte:Laborbedarf & Verbrauchsmaterialien:Laborgeräte:Werkzeug-Sätze"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "16435051:4256280031:26174445031:26174505031",
+   "name": "Sport & Freizeit:Fan-Shop:Werkzeug & Heimwerkerbedarf:Handwerkzeug",
+   "nodePath": [
+    "Sport & Freizeit:Fan-Shop:Werkzeug & Heimwerkerbedarf:Handwerkzeug"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "16435051:4256280031:26174445031:26174502031",
+   "name": "Sport & Freizeit:Fan-Shop:Werkzeug & Heimwerkerbedarf:Maßbänder",
+   "nodePath": [
+    "Sport & Freizeit:Fan-Shop:Werkzeug & Heimwerkerbedarf:Maßbänder"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "16435051:4256280031:26174445031:26174504031",
+   "name": "Sport & Freizeit:Fan-Shop:Werkzeug & Heimwerkerbedarf:Schrank- & Möbelknöpfe",
+   "nodePath": [
+    "Sport & Freizeit:Fan-Shop:Werkzeug & Heimwerkerbedarf:Schrank- & Möbelknöpfe"
+   ],
+   "productCount": 1
+  }
+ ],
+ "picked_by": "manual-2026-12-09"
+}

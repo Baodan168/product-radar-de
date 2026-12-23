@@ -1,0 +1,497 @@
+{
+ "site": "DE",
+ "category": "Home",
+ "query": "wohnaccessoires",
+ "fetched_at": "2026-12-09T11:26:45",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "3167641:3510351",
+  "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko",
+  "nodePath": [
+   "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko"
+  ],
+  "productCount": 100373
+ },
+ "nodes": [
+  {
+   "categoryId": "3167641:3510351",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko"
+   ],
+   "productCount": 100373
+  },
+  {
+   "categoryId": "3167641:3510351:2970812031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko"
+   ],
+   "productCount": 24866
+  },
+  {
+   "categoryId": "3167641:3510351:2970773031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Dekoartikel",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Dekoartikel"
+   ],
+   "productCount": 15344
+  },
+  {
+   "categoryId": "3167641:3510351:3312131",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kerzen & Kerzenhalter",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kerzen & Kerzenhalter"
+   ],
+   "productCount": 8753
+  },
+  {
+   "categoryId": "3167641:3510351:675238031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kunstblumen & -pflanzen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kunstblumen & -pflanzen"
+   ],
+   "productCount": 7333
+  },
+  {
+   "categoryId": "3167641:3510351:2970812031:2970825031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Zierschmuck",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Zierschmuck"
+   ],
+   "productCount": 7103
+  },
+  {
+   "categoryId": "3167641:3510351:2970812031:16295031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Weihnachtlicher Baumschmuck",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Weihnachtlicher Baumschmuck"
+   ],
+   "productCount": 5433
+  },
+  {
+   "categoryId": "3167641:3510351:26288088031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Fotoalben, Rahmen & Zubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Fotoalben, Rahmen & Zubehör"
+   ],
+   "productCount": 5298
+  },
+  {
+   "categoryId": "3167641:3510351:3312131:2970851031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kerzen & Kerzenhalter:Kerzenhalter",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kerzen & Kerzenhalter:Kerzenhalter"
+   ],
+   "productCount": 5132
+  },
+  {
+   "categoryId": "3167641:3510351:359302031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Fensterdekoration",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Fensterdekoration"
+   ],
+   "productCount": 4730
+  },
+  {
+   "categoryId": "3167641:3510351:359305031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Zierkissen & -hüllen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Zierkissen & -hüllen"
+   ],
+   "productCount": 4532
+  },
+  {
+   "categoryId": "3167641:3510351:11055271",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Teppiche, Dämm- & Schutzmatten",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Teppiche, Dämm- & Schutzmatten"
+   ],
+   "productCount": 4400
+  },
+  {
+   "categoryId": "3167641:3510351:26288088031:3312111",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Fotoalben, Rahmen & Zubehör:Bilderrahmen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Fotoalben, Rahmen & Zubehör:Bilderrahmen"
+   ],
+   "productCount": 3972
+  },
+  {
+   "categoryId": "3167641:3510351:675238031:675250031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kunstblumen & -pflanzen:Blumen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kunstblumen & -pflanzen:Blumen"
+   ],
+   "productCount": 3519
+  },
+  {
+   "categoryId": "3167641:3510351:359304031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Gardinenstangen & Zubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Gardinenstangen & Zubehör"
+   ],
+   "productCount": 3188
+  },
+  {
+   "categoryId": "3167641:3510351:26288088031:3312111:16233742031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Fotoalben, Rahmen & Zubehör:Bilderrahmen:Wand- & Tischrahmen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Fotoalben, Rahmen & Zubehör:Bilderrahmen:Wand- & Tischrahmen"
+   ],
+   "productCount": 3139
+  },
+  {
+   "categoryId": "3167641:3510351:2970773031:2970785031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Dekoartikel:Aufkleber",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Dekoartikel:Aufkleber"
+   ],
+   "productCount": 3129
+  },
+  {
+   "categoryId": "3167641:3510351:340709011",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Wand- & Türschilder",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Wand- & Türschilder"
+   ],
+   "productCount": 2825
+  },
+  {
+   "categoryId": "3167641:3510351:2970773031:2970780031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Dekoartikel:Skulpturen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Dekoartikel:Skulpturen"
+   ],
+   "productCount": 2766
+  },
+  {
+   "categoryId": "3167641:3510351:2970812031:16295031:2970828031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Weihnachtlicher Baumschmuck:Anhänger",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Weihnachtlicher Baumschmuck:Anhänger"
+   ],
+   "productCount": 2749
+  },
+  {
+   "categoryId": "3167641:3510351:359305031:3341000031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Zierkissen & -hüllen:Zierkissenbezüge",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Zierkissen & -hüllen:Zierkissenbezüge"
+   ],
+   "productCount": 2748
+  },
+  {
+   "categoryId": "3167641:3510351:2970812031:2970816031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Adventskalender",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Adventskalender"
+   ],
+   "productCount": 2640
+  },
+  {
+   "categoryId": "3167641:3510351:675238031:2970835031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kunstblumen & -pflanzen:Pflanzen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kunstblumen & -pflanzen:Pflanzen"
+   ],
+   "productCount": 2636
+  },
+  {
+   "categoryId": "3167641:3510351:2970773031:2970792031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Dekoartikel:Sammlerstücke",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Dekoartikel:Sammlerstücke"
+   ],
+   "productCount": 2551
+  },
+  {
+   "categoryId": "3167641:3510351:2970802031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Raumdüfte",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Raumdüfte"
+   ],
+   "productCount": 2543
+  },
+  {
+   "categoryId": "3167641:3510351:3312131:3312141",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kerzen & Kerzenhalter:Kerzen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kerzen & Kerzenhalter:Kerzen"
+   ],
+   "productCount": 2486
+  },
+  {
+   "categoryId": "3167641:3510351:2970812031:2970816031:52173591031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Adventskalender:Dekorative Adventskalender",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Adventskalender:Dekorative Adventskalender"
+   ],
+   "productCount": 2402
+  },
+  {
+   "categoryId": "3167641:3510351:359306031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Hussen, Auflagen & Überwürfe",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Hussen, Auflagen & Überwürfe"
+   ],
+   "productCount": 2366
+  },
+  {
+   "categoryId": "3167641:3510351:3510371",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Uhren & Wecker",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Uhren & Wecker"
+   ],
+   "productCount": 2356
+  },
+  {
+   "categoryId": "3167641:3510351:2970812031:2970833031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Kränze & Girlanden",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Kränze & Girlanden"
+   ],
+   "productCount": 2301
+  },
+  {
+   "categoryId": "3167641:3510351:11055271:359298031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Teppiche, Dämm- & Schutzmatten:Teppiche Gegend",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Teppiche, Dämm- & Schutzmatten:Teppiche Gegend"
+   ],
+   "productCount": 2288
+  },
+  {
+   "categoryId": "3167641:3510351:3312131:2970851031:3312151",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kerzen & Kerzenhalter:Kerzenhalter:Kerzenständer",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kerzen & Kerzenhalter:Kerzenhalter:Kerzenständer"
+   ],
+   "productCount": 2282
+  },
+  {
+   "categoryId": "3167641:3510351:359302031:2970916031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Fensterdekoration:Vorhänge",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Fensterdekoration:Vorhänge"
+   ],
+   "productCount": 2248
+  },
+  {
+   "categoryId": "3167641:3510351:2970812031:16295031:2970826031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Weihnachtlicher Baumschmuck:Kugeln",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Weihnachtlicher Baumschmuck:Kugeln"
+   ],
+   "productCount": 2112
+  },
+  {
+   "categoryId": "3167641:3510351:2970773031:2970792031:309983031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Dekoartikel:Sammlerstücke:Figuren",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Dekoartikel:Sammlerstücke:Figuren"
+   ],
+   "productCount": 2092
+  },
+  {
+   "categoryId": "3167641:3510351:3312241",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Vasen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Vasen"
+   ],
+   "productCount": 2078
+  },
+  {
+   "categoryId": "3167641:3510351:359302031:2970908031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Fensterdekoration:Rollos & Jalousien",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Fensterdekoration:Rollos & Jalousien"
+   ],
+   "productCount": 1925
+  },
+  {
+   "categoryId": "3167641:3510351:2970773031:2970785031:2970799031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Dekoartikel:Aufkleber:Fensterbilder",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Dekoartikel:Aufkleber:Fensterbilder"
+   ],
+   "productCount": 1874
+  },
+  {
+   "categoryId": "3167641:3510351:2970812031:2970818031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Schleifen & Bänder",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Schleifen & Bänder"
+   ],
+   "productCount": 1856
+  },
+  {
+   "categoryId": "3167641:3510351:359302031:2970916031:2970918031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Fensterdekoration:Vorhänge:Schiebevorhänge",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Fensterdekoration:Vorhänge:Schiebevorhänge"
+   ],
+   "productCount": 1578
+  },
+  {
+   "categoryId": "3167641:3510351:2970812031:675234031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Künstliche Weihnachtsbäume",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Künstliche Weihnachtsbäume"
+   ],
+   "productCount": 1525
+  },
+  {
+   "categoryId": "3167641:3510351:2970812031:2970833031:26969989031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Kränze & Girlanden:Girlanden",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Saisonale Deko:Kränze & Girlanden:Girlanden"
+   ],
+   "productCount": 1451
+  },
+  {
+   "categoryId": "3167641:3510351:2970773031:2970780031:2970782031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Dekoartikel:Skulpturen:Statuen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Dekoartikel:Skulpturen:Statuen"
+   ],
+   "productCount": 1434
+  },
+  {
+   "categoryId": "3167641:3510351:3312381",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Spiegel",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Spiegel"
+   ],
+   "productCount": 1375
+  },
+  {
+   "categoryId": "3167641:3510351:3312131:2970851031:3312161",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kerzen & Kerzenhalter:Kerzenhalter:Teelichthalter",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kerzen & Kerzenhalter:Kerzenhalter:Teelichthalter"
+   ],
+   "productCount": 1367
+  },
+  {
+   "categoryId": "3167641:3510351:340675011",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Magnete",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Magnete"
+   ],
+   "productCount": 1364
+  },
+  {
+   "categoryId": "3167641:3510351:10173851",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Boxen & Kästen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Boxen & Kästen"
+   ],
+   "productCount": 1339
+  },
+  {
+   "categoryId": "3167641:3510351:2970773031:2970780031:2970783031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Dekoartikel:Skulpturen:Wandskulpturen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Dekoartikel:Skulpturen:Wandskulpturen"
+   ],
+   "productCount": 1209
+  },
+  {
+   "categoryId": "3167641:3510351:3312131:2970840031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kerzen & Kerzenhalter:Kerzenzubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Kerzen & Kerzenhalter:Kerzenzubehör"
+   ],
+   "productCount": 1127
+  },
+  {
+   "categoryId": "3167641:3510351:2970773031:2970797031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Dekoartikel:Ständer & Stützen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Dekoartikel:Ständer & Stützen"
+   ],
+   "productCount": 1104
+  },
+  {
+   "categoryId": "3167641:3510351:359305031:3341002031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Zierkissen & -hüllen:Zierkissen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Zierkissen & -hüllen:Zierkissen"
+   ],
+   "productCount": 1066
+  },
+  {
+   "categoryId": "3167641:3510351:2970802031:2970809031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Raumdüfte:Räucherstäbchenhalter",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Raumdüfte:Räucherstäbchenhalter"
+   ],
+   "productCount": 1052
+  },
+  {
+   "categoryId": "3167641:3510351:26470767031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Getrocknete & konservierte Flora",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Getrocknete & konservierte Flora"
+   ],
+   "productCount": 1049
+  },
+  {
+   "categoryId": "3167641:3510351:11055271:359300031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Teppiche, Dämm- & Schutzmatten:Läufer",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Teppiche, Dämm- & Schutzmatten:Läufer"
+   ],
+   "productCount": 1038
+  },
+  {
+   "categoryId": "3167641:3510351:359299031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Fußmatten",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Fußmatten"
+   ],
+   "productCount": 970
+  },
+  {
+   "categoryId": "3167641:3510351:3510371:327483011",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Uhren & Wecker:Wecker",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Uhren & Wecker:Wecker"
+   ],
+   "productCount": 952
+  },
+  {
+   "categoryId": "3167641:3510351:3510371:172036031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Uhren & Wecker:Wanduhren",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Uhren & Wecker:Wanduhren"
+   ],
+   "productCount": 946
+  },
+  {
+   "categoryId": "3167641:3510351:2970773031:2970790031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Dekoartikel:Kränze",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Dekoartikel:Kränze"
+   ],
+   "productCount": 906
+  },
+  {
+   "categoryId": "3167641:3510351:359306031:2970868031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Hussen, Auflagen & Überwürfe:Hussen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Hussen, Auflagen & Überwürfe:Hussen"
+   ],
+   "productCount": 889
+  },
+  {
+   "categoryId": "3167641:3510351:359302031:2970908031:359303031",
+   "name": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Fensterdekoration:Rollos & Jalousien:Seitenzug- & Springrollos",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko:Fensterdekoration:Rollos & Jalousien:Seitenzug- & Springrollos"
+   ],
+   "productCount": 864
+  }
+ ]
+}

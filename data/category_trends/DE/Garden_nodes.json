@@ -1,0 +1,497 @@
+{
+ "site": "DE",
+ "category": "Garden",
+ "query": "garten",
+ "fetched_at": "2026-12-09T11:24:54",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "10925031:26389519031",
+  "name": "Garten:Garten- & Bewässerungsgeräte",
+  "nodePath": [
+   "Garten:Garten- & Bewässerungsgeräte"
+  ],
+  "productCount": 23239
+ },
+ "nodes": [
+  {
+   "categoryId": "10925031",
+   "name": "Garten",
+   "nodePath": [
+    "Garten"
+   ],
+   "productCount": 115277
+  },
+  {
+   "categoryId": "10925031:26389519031",
+   "name": "Garten:Garten- & Bewässerungsgeräte",
+   "nodePath": [
+    "Garten:Garten- & Bewässerungsgeräte"
+   ],
+   "productCount": 23239
+  },
+  {
+   "categoryId": "10925031:11718751",
+   "name": "Garten:Gartenmöbel & Zubehör",
+   "nodePath": [
+    "Garten:Gartenmöbel & Zubehör"
+   ],
+   "productCount": 21500
+  },
+  {
+   "categoryId": "10925031:120589031",
+   "name": "Garten:Rasenmäher & Elektrische Gartenwerkzeuge",
+   "nodePath": [
+    "Garten:Rasenmäher & Elektrische Gartenwerkzeuge"
+   ],
+   "productCount": 17298
+  },
+  {
+   "categoryId": "10925031:4288403031",
+   "name": "Garten:Gartenarbeit",
+   "nodePath": [
+    "Garten:Gartenarbeit"
+   ],
+   "productCount": 16858
+  },
+  {
+   "categoryId": "10925031:26389519031:120549031",
+   "name": "Garten:Garten- & Bewässerungsgeräte:Bewässerung & Schlauchsysteme",
+   "nodePath": [
+    "Garten:Garten- & Bewässerungsgeräte:Bewässerung & Schlauchsysteme"
+   ],
+   "productCount": 10307
+  },
+  {
+   "categoryId": "10925031:11047531",
+   "name": "Garten:Gartendeko",
+   "nodePath": [
+    "Garten:Gartendeko"
+   ],
+   "productCount": 9365
+  },
+  {
+   "categoryId": "10925031:4288403031:337174011",
+   "name": "Garten:Gartenarbeit:Pflanzenschutz & Schädlingsbekämpfung",
+   "nodePath": [
+    "Garten:Gartenarbeit:Pflanzenschutz & Schädlingsbekämpfung"
+   ],
+   "productCount": 8525
+  },
+  {
+   "categoryId": "10925031:11048731",
+   "name": "Garten:Grills & Zubehör",
+   "nodePath": [
+    "Garten:Grills & Zubehör"
+   ],
+   "productCount": 7732
+  },
+  {
+   "categoryId": "10925031:345218011",
+   "name": "Garten:Pools, Gartensaunas & Whirlpools",
+   "nodePath": [
+    "Garten:Pools, Gartensaunas & Whirlpools"
+   ],
+   "productCount": 6617
+  },
+  {
+   "categoryId": "10925031:26389519031:11048511",
+   "name": "Garten:Garten- & Bewässerungsgeräte:Pflanzengefäße & Gefäßzubehör",
+   "nodePath": [
+    "Garten:Garten- & Bewässerungsgeräte:Pflanzengefäße & Gefäßzubehör"
+   ],
+   "productCount": 5649
+  },
+  {
+   "categoryId": "10925031:26389519031:120571031",
+   "name": "Garten:Garten- & Bewässerungsgeräte:Gartengeräte",
+   "nodePath": [
+    "Garten:Garten- & Bewässerungsgeräte:Gartengeräte"
+   ],
+   "productCount": 5364
+  },
+  {
+   "categoryId": "10925031:120589031:120859031",
+   "name": "Garten:Rasenmäher & Elektrische Gartenwerkzeuge:Rasenmäherersatzteile",
+   "nodePath": [
+    "Garten:Rasenmäher & Elektrische Gartenwerkzeuge:Rasenmäherersatzteile"
+   ],
+   "productCount": 5261
+  },
+  {
+   "categoryId": "10925031:120589031:4464834031",
+   "name": "Garten:Rasenmäher & elektrische Gartenwerkzeuge:Zubehör für elektrische Gartenwerkzeuge",
+   "nodePath": [
+    "Garten:Rasenmäher & elektrische Gartenwerkzeuge:Zubehör für elektrische Gartenwerkzeuge"
+   ],
+   "productCount": 4601
+  },
+  {
+   "categoryId": "10925031:11718751:27928030031",
+   "name": "Garten:Gartenmöbel & Zubehör:Terrassen Sitzmöbel",
+   "nodePath": [
+    "Garten:Gartenmöbel & Zubehör:Terrassen Sitzmöbel"
+   ],
+   "productCount": 4490
+  },
+  {
+   "categoryId": "10925031:11047531:4339563031",
+   "name": "Garten:Gartendeko:Figuren & Statuen",
+   "nodePath": [
+    "Garten:Gartendeko:Figuren & Statuen"
+   ],
+   "productCount": 4326
+  },
+  {
+   "categoryId": "10925031:120589031:4464871031",
+   "name": "Garten:Rasenmäher & Elektrische Gartenwerkzeuge:Elektrische Gartenwerkzeuge",
+   "nodePath": [
+    "Garten:Rasenmäher & Elektrische Gartenwerkzeuge:Elektrische Gartenwerkzeuge"
+   ],
+   "productCount": 4305
+  },
+  {
+   "categoryId": "10925031:11048731:14083181",
+   "name": "Garten:Grills & Zubehör:Grillzubehör",
+   "nodePath": [
+    "Garten:Grills & Zubehör:Grillzubehör"
+   ],
+   "productCount": 4270
+  },
+  {
+   "categoryId": "10925031:26389519031:120549031:4288553031",
+   "name": "Garten:Garten- & Bewässerungsgeräte:Bewässerung & Schlauchsysteme:Gartenschläuche & Zubehör",
+   "nodePath": [
+    "Garten:Garten- & Bewässerungsgeräte:Bewässerung & Schlauchsysteme:Gartenschläuche & Zubehör"
+   ],
+   "productCount": 4218
+  },
+  {
+   "categoryId": "10925031:120589031:120859031:4464798031",
+   "name": "Garten:Rasenmäher & Elektrische Gartenwerkzeuge:Rasenmäherersatzteile:Ersatzteile",
+   "nodePath": [
+    "Garten:Rasenmäher & Elektrische Gartenwerkzeuge:Rasenmäherersatzteile:Ersatzteile"
+   ],
+   "productCount": 3995
+  },
+  {
+   "categoryId": "10925031:11718751:12963831",
+   "name": "Garten:Gartenmöbel & Zubehör:Auflagen & Polster",
+   "nodePath": [
+    "Garten:Gartenmöbel & Zubehör:Auflagen & Polster"
+   ],
+   "productCount": 3673
+  },
+  {
+   "categoryId": "10925031:4288403031:4288430031",
+   "name": "Garten:Gartenarbeit:Gartengestaltung & Rankhilfen",
+   "nodePath": [
+    "Garten:Gartenarbeit:Gartengestaltung & Rankhilfen"
+   ],
+   "productCount": 3332
+  },
+  {
+   "categoryId": "10925031:11718751:27928028031",
+   "name": "Garten:Gartenmöbel & Zubehör:Schirme & Sonnenschutz",
+   "nodePath": [
+    "Garten:Gartenmöbel & Zubehör:Schirme & Sonnenschutz"
+   ],
+   "productCount": 3242
+  },
+  {
+   "categoryId": "10925031:11048251",
+   "name": "Garten:Teiche & Zubehör",
+   "nodePath": [
+    "Garten:Teiche & Zubehör"
+   ],
+   "productCount": 3118
+  },
+  {
+   "categoryId": "10925031:11718751:12963831:12963841",
+   "name": "Garten:Gartenmöbel & Zubehör:Auflagen & Polster:Bänke",
+   "nodePath": [
+    "Garten:Gartenmöbel & Zubehör:Auflagen & Polster:Bänke"
+   ],
+   "productCount": 3087
+  },
+  {
+   "categoryId": "10925031:26389519031:120549031:4288553031:4288555031",
+   "name": "Garten:Garten- & Bewässerungsgeräte:Bewässerung & Schlauchsysteme:Gartenschläuche & Zubehör:Ventile & Verbindungen",
+   "nodePath": [
+    "Garten:Garten- & Bewässerungsgeräte:Bewässerung & Schlauchsysteme:Gartenschläuche & Zubehör:Ventile & Verbindungen"
+   ],
+   "productCount": 3024
+  },
+  {
+   "categoryId": "10925031:470883031",
+   "name": "Garten:Wildtiere",
+   "nodePath": [
+    "Garten:Wildtiere"
+   ],
+   "productCount": 2927
+  },
+  {
+   "categoryId": "10925031:4288403031:4288446031",
+   "name": "Garten:Gartenarbeit:Gewächshäuser & Ausrüstung zur Anzucht",
+   "nodePath": [
+    "Garten:Gartenarbeit:Gewächshäuser & Ausrüstung zur Anzucht"
+   ],
+   "productCount": 2509
+  },
+  {
+   "categoryId": "10925031:470883031:4380814031",
+   "name": "Garten:Wildtiere:Wildvögel",
+   "nodePath": [
+    "Garten:Wildtiere:Wildvögel"
+   ],
+   "productCount": 2275
+  },
+  {
+   "categoryId": "10925031:4288403031:337174011:11048341",
+   "name": "Garten:Gartenarbeit:Pflanzenschutz & Schädlingsbekämpfung:Insektenabwehr",
+   "nodePath": [
+    "Garten:Gartenarbeit:Pflanzenschutz & Schädlingsbekämpfung:Insektenabwehr"
+   ],
+   "productCount": 2212
+  },
+  {
+   "categoryId": "10925031:11718751:12964011",
+   "name": "Garten:Gartenmöbel & Zubehör:Tische",
+   "nodePath": [
+    "Garten:Gartenmöbel & Zubehör:Tische"
+   ],
+   "productCount": 2067
+  },
+  {
+   "categoryId": "10925031:11048451",
+   "name": "Garten:Blumen & Pflanzen",
+   "nodePath": [
+    "Garten:Blumen & Pflanzen"
+   ],
+   "productCount": 2040
+  },
+  {
+   "categoryId": "10925031:13301761",
+   "name": "Garten:Heizstrahler & Feuerstellen",
+   "nodePath": [
+    "Garten:Heizstrahler & Feuerstellen"
+   ],
+   "productCount": 1893
+  },
+  {
+   "categoryId": "10925031:26389519031:11048511:11048621",
+   "name": "Garten:Garten- & Bewässerungsgeräte:Pflanzengefäße & Gefäßzubehör:Töpfe",
+   "nodePath": [
+    "Garten:Garten- & Bewässerungsgeräte:Pflanzengefäße & Gefäßzubehör:Töpfe"
+   ],
+   "productCount": 1732
+  },
+  {
+   "categoryId": "10925031:11718751:16278421",
+   "name": "Garten:Gartenmöbel & Zubehör:Abdeckhauben & Hüllen",
+   "nodePath": [
+    "Garten:Gartenmöbel & Zubehör:Abdeckhauben & Hüllen"
+   ],
+   "productCount": 1721
+  },
+  {
+   "categoryId": "10925031:11718751:404587011",
+   "name": "Garten:Gartenmöbel & Zubehör:Gartenmöbel-Sets",
+   "nodePath": [
+    "Garten:Gartenmöbel & Zubehör:Gartenmöbel-Sets"
+   ],
+   "productCount": 1641
+  },
+  {
+   "categoryId": "10925031:26389519031:11048511:4288512031",
+   "name": "Garten:Garten- & Bewässerungsgeräte:Pflanzengefäße & Gefäßzubehör:Zubehör",
+   "nodePath": [
+    "Garten:Garten- & Bewässerungsgeräte:Pflanzengefäße & Gefäßzubehör:Zubehör"
+   ],
+   "productCount": 1515
+  },
+  {
+   "categoryId": "10925031:345218011:345223011",
+   "name": "Garten:Pools, Gartensaunas & Whirlpools:Reinigungszubehör",
+   "nodePath": [
+    "Garten:Pools, Gartensaunas & Whirlpools:Reinigungszubehör"
+   ],
+   "productCount": 1463
+  },
+  {
+   "categoryId": "10925031:120589031:4464834031:120865031",
+   "name": "Garten:Rasenmäher & Elektrische Gartenwerkzeuge:Zubehör für elektrische Gartenwerkzeuge:Rasentrimmerzubehör",
+   "nodePath": [
+    "Garten:Rasenmäher & Elektrische Gartenwerkzeuge:Zubehör für elektrische Gartenwerkzeuge:Rasentrimmerzubehör"
+   ],
+   "productCount": 1463
+  },
+  {
+   "categoryId": "10925031:120589031:4464871031:4464872031",
+   "name": "Garten:Rasenmäher & Elektrische Gartenwerkzeuge:Elektrische Gartenwerkzeuge:Kettensägen",
+   "nodePath": [
+    "Garten:Rasenmäher & Elektrische Gartenwerkzeuge:Elektrische Gartenwerkzeuge:Kettensägen"
+   ],
+   "productCount": 1462
+  },
+  {
+   "categoryId": "10925031:26389519031:120549031:4288544031",
+   "name": "Garten:Garten- & Bewässerungsgeräte:Bewässerung & Schlauchsysteme:Automatische Bewässerung",
+   "nodePath": [
+    "Garten:Garten- & Bewässerungsgeräte:Bewässerung & Schlauchsysteme:Automatische Bewässerung"
+   ],
+   "productCount": 1445
+  },
+  {
+   "categoryId": "10925031:11047531:4339563031:4339567031",
+   "name": "Garten:Gartendeko:Figuren & Statuen:Statuen",
+   "nodePath": [
+    "Garten:Gartendeko:Figuren & Statuen:Statuen"
+   ],
+   "productCount": 1443
+  },
+  {
+   "categoryId": "10925031:11718751:12971991",
+   "name": "Garten:Gartenmöbel & Zubehör:Hängematten, Hängesessel & Zubehör",
+   "nodePath": [
+    "Garten:Gartenmöbel & Zubehör:Hängematten, Hängesessel & Zubehör"
+   ],
+   "productCount": 1385
+  },
+  {
+   "categoryId": "10925031:345218011:4375651031",
+   "name": "Garten:Pools, Gartensaunas & Whirlpools:Filter, Pumpen & Zubehör",
+   "nodePath": [
+    "Garten:Pools, Gartensaunas & Whirlpools:Filter, Pumpen & Zubehör"
+   ],
+   "productCount": 1353
+  },
+  {
+   "categoryId": "10925031:11047741",
+   "name": "Garten:Thermometer & Wetterstationen",
+   "nodePath": [
+    "Garten:Thermometer & Wetterstationen"
+   ],
+   "productCount": 1350
+  },
+  {
+   "categoryId": "10925031:300256031",
+   "name": "Garten:Gartenhäuser & Aufbewahrung",
+   "nodePath": [
+    "Garten:Gartenhäuser & Aufbewahrung"
+   ],
+   "productCount": 1340
+  },
+  {
+   "categoryId": "10925031:26389519031:120549031:120553031",
+   "name": "Garten:Garten- & Bewässerungsgeräte:Bewässerung & Schlauchsysteme:Düsen & Spritzen",
+   "nodePath": [
+    "Garten:Garten- & Bewässerungsgeräte:Bewässerung & Schlauchsysteme:Düsen & Spritzen"
+   ],
+   "productCount": 1325
+  },
+  {
+   "categoryId": "10925031:4288403031:337174011:4288530031",
+   "name": "Garten:Gartenarbeit:Pflanzenschutz & Schädlingsbekämpfung:Abdeckplanen",
+   "nodePath": [
+    "Garten:Gartenarbeit:Pflanzenschutz & Schädlingsbekämpfung:Abdeckplanen"
+   ],
+   "productCount": 1313
+  },
+  {
+   "categoryId": "10925031:470883031:4380814031:470892031",
+   "name": "Garten:Wildtiere:Wildvögel:Futterstationen",
+   "nodePath": [
+    "Garten:Wildtiere:Wildvögel:Futterstationen"
+   ],
+   "productCount": 1284
+  },
+  {
+   "categoryId": "10925031:11718751:27928028031:4366417031",
+   "name": "Garten:Gartenmöbel & Zubehör:Schirme & Sonnenschutz:Sonnensegel",
+   "nodePath": [
+    "Garten:Gartenmöbel & Zubehör:Schirme & Sonnenschutz:Sonnensegel"
+   ],
+   "productCount": 1273
+  },
+  {
+   "categoryId": "10925031:120589031:4464834031:4464850031",
+   "name": "Garten:Rasenmäher & Elektrische Gartenwerkzeuge:Zubehör für elektrische Gartenwerkzeuge:Hochdruckreinigerzubehör",
+   "nodePath": [
+    "Garten:Rasenmäher & Elektrische Gartenwerkzeuge:Zubehör für elektrische Gartenwerkzeuge:Hochdruckreinigerzubehör"
+   ],
+   "productCount": 1243
+  },
+  {
+   "categoryId": "10925031:11047531:4339563031:4339618031",
+   "name": "Garten:Gartendeko:Figuren & Statuen:Sonnenfänger",
+   "nodePath": [
+    "Garten:Gartendeko:Figuren & Statuen:Sonnenfänger"
+   ],
+   "productCount": 1224
+  },
+  {
+   "categoryId": "10925031:120589031:4464775031",
+   "name": "Garten:Rasenmäher & Elektrische Gartenwerkzeuge:Generatoren & Mobile Stromversorgung",
+   "nodePath": [
+    "Garten:Rasenmäher & Elektrische Gartenwerkzeuge:Generatoren & Mobile Stromversorgung"
+   ],
+   "productCount": 1218
+  },
+  {
+   "categoryId": "10925031:120589031:4464834031:4464836031",
+   "name": "Garten:Rasenmäher & Elektrische Gartenwerkzeuge:Zubehör für elektrische Gartenwerkzeuge:Kettensägenzubehör",
+   "nodePath": [
+    "Garten:Rasenmäher & Elektrische Gartenwerkzeuge:Zubehör für elektrische Gartenwerkzeuge:Kettensägenzubehör"
+   ],
+   "productCount": 1194
+  },
+  {
+   "categoryId": "10925031:11718751:27928030031:12963941",
+   "name": "Garten:Gartenmöbel & Zubehör:Terrassen Sitzmöbel:Liegen",
+   "nodePath": [
+    "Garten:Gartenmöbel & Zubehör:Terrassen Sitzmöbel:Liegen"
+   ],
+   "productCount": 1154
+  },
+  {
+   "categoryId": "10925031:11718751:27928030031:12963921",
+   "name": "Garten:Gartenmöbel & Zubehör:Terrassen Sitzmöbel:Stühle & Strandkörbe",
+   "nodePath": [
+    "Garten:Gartenmöbel & Zubehör:Terrassen Sitzmöbel:Stühle & Strandkörbe"
+   ],
+   "productCount": 1086
+  },
+  {
+   "categoryId": "10925031:11048731:4371486031",
+   "name": "Garten:Grills & Zubehör:Grills & Smoker",
+   "nodePath": [
+    "Garten:Grills & Zubehör:Grills & Smoker"
+   ],
+   "productCount": 1016
+  },
+  {
+   "categoryId": "10925031:11718751:3024067031",
+   "name": "Garten:Gartenmöbel & Zubehör:Pavillons",
+   "nodePath": [
+    "Garten:Gartenmöbel & Zubehör:Pavillons"
+   ],
+   "productCount": 1003
+  },
+  {
+   "categoryId": "10925031:4288403031:337174011:11048351",
+   "name": "Garten:Gartenarbeit:Pflanzenschutz & Schädlingsbekämpfung:Haus- & Wildtierabwehr",
+   "nodePath": [
+    "Garten:Gartenarbeit:Pflanzenschutz & Schädlingsbekämpfung:Haus- & Wildtierabwehr"
+   ],
+   "productCount": 988
+  },
+  {
+   "categoryId": "10925031:120589031:28045426031",
+   "name": "Garten:Rasenmäher & Elektrische Gartenwerkzeuge:Laubgebläse, Staubsauger & Zubehör",
+   "nodePath": [
+    "Garten:Rasenmäher & Elektrische Gartenwerkzeuge:Laubgebläse, Staubsauger & Zubehör"
+   ],
+   "productCount": 935
+  }
+ ]
+}

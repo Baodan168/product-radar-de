@@ -1,0 +1,142 @@
+{
+ "site": "DE",
+ "category": "Pets",
+ "query": "haustierbedarf",
+ "fetched_at": "2026-12-09T11:26:35",
+ "total_nodes": 16,
+ "picked": {
+  "categoryId": "340852031:445314031",
+  "name": "Haustier:Hunde（最大子类作需求代理）"
+ },
+ "nodes": [
+  {
+   "categoryId": "9699311031:10733078031",
+   "name": "Handmade Produkte:Haustierbedarf",
+   "nodePath": [
+    "Handmade Produkte:Haustierbedarf"
+   ],
+   "productCount": 116
+  },
+  {
+   "categoryId": "9699311031:10733078031:14209918031",
+   "name": "Handmade Produkte:Haustierbedarf:Hunde",
+   "nodePath": [
+    "Handmade Produkte:Haustierbedarf:Hunde"
+   ],
+   "productCount": 98
+  },
+  {
+   "categoryId": "9699311031:10733078031:14209918031:14209927031",
+   "name": "Handmade Produkte:Haustierbedarf:Hunde:Halsbänder, Laufgeschirr & Leinen",
+   "nodePath": [
+    "Handmade Produkte:Haustierbedarf:Hunde:Halsbänder, Laufgeschirr & Leinen"
+   ],
+   "productCount": 61
+  },
+  {
+   "categoryId": "9699311031:10733078031:14209918031:14209927031:14209947031",
+   "name": "Handmade Produkte:Haustierbedarf:Hunde:Halsbänder, Laufgeschirr & Leinen:Halsbänder",
+   "nodePath": [
+    "Handmade Produkte:Haustierbedarf:Hunde:Halsbänder, Laufgeschirr & Leinen:Halsbänder"
+   ],
+   "productCount": 27
+  },
+  {
+   "categoryId": "9699311031:10733078031:14209918031:14209927031:14209949031",
+   "name": "Handmade Produkte:Haustierbedarf:Hunde:Halsbänder, Laufgeschirr & Leinen:Leinen",
+   "nodePath": [
+    "Handmade Produkte:Haustierbedarf:Hunde:Halsbänder, Laufgeschirr & Leinen:Leinen"
+   ],
+   "productCount": 17
+  },
+  {
+   "categoryId": "9699311031:10733078031:14209918031:14209941031",
+   "name": "Handmade Produkte:Haustierbedarf:Hunde:Betten & Möbel",
+   "nodePath": [
+    "Handmade Produkte:Haustierbedarf:Hunde:Betten & Möbel"
+   ],
+   "productCount": 14
+  },
+  {
+   "categoryId": "9699311031:10733078031:14209918031:14209925031",
+   "name": "Handmade Produkte:Haustierbedarf:Hunde:Bekleidung & Accessoires",
+   "nodePath": [
+    "Handmade Produkte:Haustierbedarf:Hunde:Bekleidung & Accessoires"
+   ],
+   "productCount": 10
+  },
+  {
+   "categoryId": "9699311031:10733078031:14209919031",
+   "name": "Handmade Produkte:Haustierbedarf:Katzen",
+   "nodePath": [
+    "Handmade Produkte:Haustierbedarf:Katzen"
+   ],
+   "productCount": 9
+  },
+  {
+   "categoryId": "9699311031:10733078031:14209919031:14209934031",
+   "name": "Handmade Produkte:Haustierbedarf:Katzen:Halsbänder, Laufgeschirr & Leinen",
+   "nodePath": [
+    "Handmade Produkte:Haustierbedarf:Katzen:Halsbänder, Laufgeschirr & Leinen"
+   ],
+   "productCount": 8
+  },
+  {
+   "categoryId": "9699311031:10733078031:14209918031:14209926031",
+   "name": "Handmade Produkte:Haustierbedarf:Hunde:Fütterungs- & Tränkezubehör",
+   "nodePath": [
+    "Handmade Produkte:Haustierbedarf:Hunde:Fütterungs- & Tränkezubehör"
+   ],
+   "productCount": 4
+  },
+  {
+   "categoryId": "9699311031:10733078031:14209918031:14209929031",
+   "name": "Handmade Produkte:Haustierbedarf:Hunde:Spielzeug",
+   "nodePath": [
+    "Handmade Produkte:Haustierbedarf:Hunde:Spielzeug"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "9699311031:10733078031:14209921031",
+   "name": "Handmade Produkte:Haustierbedarf:Pferde",
+   "nodePath": [
+    "Handmade Produkte:Haustierbedarf:Pferde"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "9699311031:10733078031:14209918031:14209927031:14209950031",
+   "name": "Handmade Produkte:Haustierbedarf:Hunde:Halsbänder, Laufgeschirr & Leinen:Namensschilder & Halsband-Accessoires",
+   "nodePath": [
+    "Handmade Produkte:Haustierbedarf:Hunde:Halsbänder, Laufgeschirr & Leinen:Namensschilder & Halsband-Accessoires"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "9699311031:10733078031:14209918031:14209930031",
+   "name": "Handmade Produkte:Haustierbedarf:Hunde:Toilette & Stubenreine",
+   "nodePath": [
+    "Handmade Produkte:Haustierbedarf:Hunde:Toilette & Stubenreine"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "9699311031:10733078031:14209919031:14209951031",
+   "name": "Handmade Produkte:Haustierbedarf:Katzen:Betten & Möbel",
+   "nodePath": [
+    "Handmade Produkte:Haustierbedarf:Katzen:Betten & Möbel"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "9699311031:10733078031:14209920031",
+   "name": "Handmade Produkte:Haustierbedarf:Kleintiere",
+   "nodePath": [
+    "Handmade Produkte:Haustierbedarf:Kleintiere"
+   ],
+   "productCount": 1
+  }
+ ],
+ "picked_by": "manual-2026-12-09"
+}

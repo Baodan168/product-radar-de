@@ -1,0 +1,497 @@
+{
+ "site": "DE",
+ "category": "Crafts",
+ "query": "basteln",
+ "fetched_at": "2026-12-09T11:26:12",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "3167641:368114031",
+  "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten",
+  "nodePath": [
+   "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten"
+  ],
+  "productCount": 129093
+ },
+ "nodes": [
+  {
+   "categoryId": "3167641:368114031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten"
+   ],
+   "productCount": 129093
+  },
+  {
+   "categoryId": "3167641:368114031:2993231031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe"
+   ],
+   "productCount": 29254
+  },
+  {
+   "categoryId": "3167641:368114031:15346831031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration"
+   ],
+   "productCount": 23732
+  },
+  {
+   "categoryId": "3167641:368114031:2992927031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Perlenweben & Schmuckherstellung",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Perlenweben & Schmuckherstellung"
+   ],
+   "productCount": 15789
+  },
+  {
+   "categoryId": "3167641:368114031:2993231031:2993236031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Nähzubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Nähzubehör"
+   ],
+   "productCount": 11559
+  },
+  {
+   "categoryId": "3167641:368114031:2993231031:2993281031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Borten & Ornamente",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Borten & Ornamente"
+   ],
+   "productCount": 9739
+  },
+  {
+   "categoryId": "3167641:368114031:15346831031:15346832031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration:Dekorationen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration:Dekorationen"
+   ],
+   "productCount": 9370
+  },
+  {
+   "categoryId": "12950651:360374031",
+   "name": "Spielzeug:Basteln & Malen",
+   "nodePath": [
+    "Spielzeug:Basteln & Malen"
+   ],
+   "productCount": 8506
+  },
+  {
+   "categoryId": "3167641:368114031:2993205031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Scrapbooking",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Scrapbooking"
+   ],
+   "productCount": 7014
+  },
+  {
+   "categoryId": "3167641:368114031:2992822031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Bastel- & Malmaterialien",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Bastel- & Malmaterialien"
+   ],
+   "productCount": 6056
+  },
+  {
+   "categoryId": "3167641:368114031:2993043031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Häkeln & Stricken",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Häkeln & Stricken"
+   ],
+   "productCount": 6039
+  },
+  {
+   "categoryId": "3167641:368114031:2992927031:2992933031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Perlenweben & Schmuckherstellung:Schmuckperlen & Zubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Perlenweben & Schmuckherstellung:Schmuckperlen & Zubehör"
+   ],
+   "productCount": 5298
+  },
+  {
+   "categoryId": "3167641:368114031:2993120031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Papier & Papierkunst",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Papier & Papierkunst"
+   ],
+   "productCount": 4375
+  },
+  {
+   "categoryId": "3167641:368114031:2993100031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Malen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Malen"
+   ],
+   "productCount": 4202
+  },
+  {
+   "categoryId": "12950651:360374031:360376031",
+   "name": "Spielzeug:Basteln & Malen:Kinder-Bastelsets",
+   "nodePath": [
+    "Spielzeug:Basteln & Malen:Kinder-Bastelsets"
+   ],
+   "productCount": 4155
+  },
+  {
+   "categoryId": "3167641:368114031:2992951031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Kerzenherstellung",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Kerzenherstellung"
+   ],
+   "productCount": 4100
+  },
+  {
+   "categoryId": "3167641:368114031:2993073031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Mosaikherstellung",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Mosaikherstellung"
+   ],
+   "productCount": 3942
+  },
+  {
+   "categoryId": "3167641:368114031:15346831031:2992910031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration:Hochzeitsdekoration",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration:Hochzeitsdekoration"
+   ],
+   "productCount": 3587
+  },
+  {
+   "categoryId": "3167641:368114031:2993073031:26410524031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Mosaikherstellung:Bausätze & Zubehör für Diamantmalerei",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Mosaikherstellung:Bausätze & Zubehör für Diamantmalerei"
+   ],
+   "productCount": 3572
+  },
+  {
+   "categoryId": "3167641:368114031:2993205031:2993221031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Scrapbooking:Sticker",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Scrapbooking:Sticker"
+   ],
+   "productCount": 3407
+  },
+  {
+   "categoryId": "3167641:368114031:2993224031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Modellierung",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Modellierung"
+   ],
+   "productCount": 3057
+  },
+  {
+   "categoryId": "3167641:368114031:2993073031:26410524031:26410526031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Mosaikherstellung:Bausätze & Zubehör für Diamantmalerei:Bausätze für Diamantmalerei",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Mosaikherstellung:Bausätze & Zubehör für Diamantmalerei:Bausätze für Diamantmalerei"
+   ],
+   "productCount": 3020
+  },
+  {
+   "categoryId": "3167641:368114031:2992994031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Zeichnen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Zeichnen"
+   ],
+   "productCount": 2906
+  },
+  {
+   "categoryId": "3167641:368114031:2992951031:2992954031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Kerzenherstellung:Gießformen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Kerzenherstellung:Gießformen"
+   ],
+   "productCount": 2817
+  },
+  {
+   "categoryId": "3167641:368114031:2993120031:2993130031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Papier & Papierkunst:Papier",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Papier & Papierkunst:Papier"
+   ],
+   "productCount": 2807
+  },
+  {
+   "categoryId": "3167641:368114031:2993052031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Lederverarbeitung",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Lederverarbeitung"
+   ],
+   "productCount": 2724
+  },
+  {
+   "categoryId": "3167641:368114031:2993231031:2993281031:2993289031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Borten & Ornamente:Bänder",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Borten & Ornamente:Bänder"
+   ],
+   "productCount": 2689
+  },
+  {
+   "categoryId": "3167641:368114031:2993320031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Holzwerken",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Holzwerken"
+   ],
+   "productCount": 2624
+  },
+  {
+   "categoryId": "3167641:368114031:2993231031:2993259031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Nähmaschinersatzteile & Zubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Nähmaschinersatzteile & Zubehör"
+   ],
+   "productCount": 2584
+  },
+  {
+   "categoryId": "3167641:368114031:2992927031:2992939031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Perlenweben & Schmuckherstellung:Schmuckzubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Perlenweben & Schmuckherstellung:Schmuckzubehör"
+   ],
+   "productCount": 2507
+  },
+  {
+   "categoryId": "3167641:368114031:2993231031:2992884031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Textilien",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Textilien"
+   ],
+   "productCount": 2472
+  },
+  {
+   "categoryId": "3167641:368114031:15346831031:15346836031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration:Partyzubehörsets",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration:Partyzubehörsets"
+   ],
+   "productCount": 2432
+  },
+  {
+   "categoryId": "3167641:368114031:2993231031:2993236031:2993240031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Nähzubehör:Knöpfe",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Nähzubehör:Knöpfe"
+   ],
+   "productCount": 2427
+  },
+  {
+   "categoryId": "3167641:368114031:2993231031:2993281031:2993282031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Borten & Ornamente:Applikationen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Borten & Ornamente:Applikationen"
+   ],
+   "productCount": 2406
+  },
+  {
+   "categoryId": "3167641:368114031:2992822031:2992823031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Bastel- & Malmaterialien:Klebstoffe & Entferner",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Bastel- & Malmaterialien:Klebstoffe & Entferner"
+   ],
+   "productCount": 2212
+  },
+  {
+   "categoryId": "3167641:368114031:2993231031:2993281031:2993282031:27357870031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Borten & Ornamente:Applikationen:Gestickte Applikation",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Borten & Ornamente:Applikationen:Gestickte Applikation"
+   ],
+   "productCount": 2139
+  },
+  {
+   "categoryId": "3167641:368114031:15346831031:15346833031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration:Gastgeschenke",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration:Gastgeschenke"
+   ],
+   "productCount": 2139
+  },
+  {
+   "categoryId": "3167641:368114031:15346831031:15346832031:15346847031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration:Dekorationen:Tischdekoration",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration:Dekorationen:Tischdekoration"
+   ],
+   "productCount": 2114
+  },
+  {
+   "categoryId": "3167641:368114031:2993016031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Blumengestecke",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Blumengestecke"
+   ],
+   "productCount": 2107
+  },
+  {
+   "categoryId": "3167641:368114031:2993052031:2993055031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Lederverarbeitung:Zubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Lederverarbeitung:Zubehör"
+   ],
+   "productCount": 2100
+  },
+  {
+   "categoryId": "3167641:368114031:2993224031:2993227031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Modellierung:Modellieren & Gießen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Modellierung:Modellieren & Gießen"
+   ],
+   "productCount": 2094
+  },
+  {
+   "categoryId": "3167641:368114031:2993231031:2993236031:2993269031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Nähzubehör:Werkzeuge",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Nähzubehör:Werkzeuge"
+   ],
+   "productCount": 2026
+  },
+  {
+   "categoryId": "3167641:368114031:2992927031:2992936031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Perlenweben & Schmuckherstellung:Schmuckanhänger",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Perlenweben & Schmuckherstellung:Schmuckanhänger"
+   ],
+   "productCount": 1988
+  },
+  {
+   "categoryId": "3167641:368114031:15346831031:15346832031:15346845031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration:Dekorationen:Luftballons",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration:Dekorationen:Luftballons"
+   ],
+   "productCount": 1944
+  },
+  {
+   "categoryId": "3167641:368114031:15346831031:15346838031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration:Partygeschirr",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration:Partygeschirr"
+   ],
+   "productCount": 1911
+  },
+  {
+   "categoryId": "3167641:368114031:2993199031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Taschenherstellung",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Taschenherstellung"
+   ],
+   "productCount": 1888
+  },
+  {
+   "categoryId": "3167641:368114031:2993320031:2993326031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Holzwerken:Unbehandeltes Holz",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Holzwerken:Unbehandeltes Holz"
+   ],
+   "productCount": 1868
+  },
+  {
+   "categoryId": "3167641:368114031:2993033031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Aufbewahrung, Möbel & Transport",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Aufbewahrung, Möbel & Transport"
+   ],
+   "productCount": 1758
+  },
+  {
+   "categoryId": "3167641:368114031:15346831031:2992910031:2992912031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration:Hochzeitsdekoration:Zeremonie",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration:Hochzeitsdekoration:Zeremonie"
+   ],
+   "productCount": 1739
+  },
+  {
+   "categoryId": "3167641:368114031:2992958031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Töpferei",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Töpferei"
+   ],
+   "productCount": 1578
+  },
+  {
+   "categoryId": "3167641:368114031:15346831031:15346838031:15346853031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration:Partygeschirr:Servietten",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration:Partygeschirr:Servietten"
+   ],
+   "productCount": 1551
+  },
+  {
+   "categoryId": "3167641:368114031:2992927031:2992929031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Perlenweben & Schmuckherstellung:Schnüre & Fäden",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Perlenweben & Schmuckherstellung:Schnüre & Fäden"
+   ],
+   "productCount": 1546
+  },
+  {
+   "categoryId": "3167641:368114031:2993043031:2993048031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Häkeln & Stricken:Strick- & Häkelzubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Häkeln & Stricken:Strick- & Häkelzubehör"
+   ],
+   "productCount": 1440
+  },
+  {
+   "categoryId": "3167641:368114031:2993043031:2992916031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Häkeln & Stricken:Häkel- & Strickgarn",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Häkeln & Stricken:Häkel- & Strickgarn"
+   ],
+   "productCount": 1434
+  },
+  {
+   "categoryId": "12950651:360374031:360384031",
+   "name": "Spielzeug:Basteln & Malen:Papeterie & Sticker",
+   "nodePath": [
+    "Spielzeug:Basteln & Malen:Papeterie & Sticker"
+   ],
+   "productCount": 1388
+  },
+  {
+   "categoryId": "3167641:368114031:2993231031:2993281031:9708102031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Borten & Ornamente:Aufbügler",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Nähen & Stoffe:Borten & Ornamente:Aufbügler"
+   ],
+   "productCount": 1301
+  },
+  {
+   "categoryId": "3167641:368114031:2992994031:2992998031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Zeichnen:Zeichenwerkzeuge",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Zeichnen:Zeichenwerkzeuge"
+   ],
+   "productCount": 1282
+  },
+  {
+   "categoryId": "3167641:368114031:2992927031:2992939031:2992940031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Perlenweben & Schmuckherstellung:Schmuckzubehör:Verschlüsse",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Perlenweben & Schmuckherstellung:Schmuckzubehör:Verschlüsse"
+   ],
+   "productCount": 1279
+  },
+  {
+   "categoryId": "3167641:368114031:15346831031:15346832031:5211933031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration:Dekorationen:Konfetti",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Partyzubehör & Dekoration:Dekorationen:Konfetti"
+   ],
+   "productCount": 1269
+  },
+  {
+   "categoryId": "3167641:368114031:2992994031:2992997031",
+   "name": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Zeichnen:Zeichen- & Typografiezubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten:Zeichnen:Zeichen- & Typografiezubehör"
+   ],
+   "productCount": 1269
+  }
+ ]
+}

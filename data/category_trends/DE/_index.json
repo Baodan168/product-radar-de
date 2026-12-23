@@ -1,0 +1,1441 @@
+{
+ "site": "DE",
+ "updated_at": "2026-12-09T15:32:57",
+ "note": "近3月词池搜索量总和排序；mom=近3月环比(1.0=持平)",
+ "rows": [
+  {
+   "category": "DIY",
+   "node": "Baumarkt:Elektro- & Handwerkzeuge",
+   "top_keywords": [
+    {
+     "kw": "thermostat heizung",
+     "sv": 56390,
+     "mom": 3.26
+    },
+    {
+     "kw": "heizkörperthermostat",
+     "sv": 76308,
+     "mom": 5.22
+    },
+    {
+     "kw": "heizungsthermostat",
+     "sv": 55900,
+     "mom": 3.94
+    },
+    {
+     "kw": "wolfcraft",
+     "sv": 14699,
+     "mom": 0.48
+    },
+    {
+     "kw": "fliesen reparaturset",
+     "sv": 12567,
+     "mom": 0.13
+    },
+    {
+     "kw": "heimeier thermostatkopf",
+     "sv": 12302,
+     "mom": 2.36
+    },
+    {
+     "kw": "thermostatkopf",
+     "sv": 11102,
+     "mom": 3.33
+    },
+    {
+     "kw": "thermostat",
+     "sv": 19424,
+     "mom": 1.61
+    },
+    {
+     "kw": "nintendo switch 2",
+     "sv": 541478,
+     "mom": 0.89
+    },
+    {
+     "kw": "heizkörper thermostat",
+     "sv": 9338,
+     "mom": 8.54
+    }
+   ],
+   "searches_recent_3m": 2117752,
+   "top_asins": [
+    {
+     "asin": "B09314WFNZ",
+     "sales": 4604,
+     "title": "Wrangler Herren Texas"
+    },
+    {
+     "asin": "B0001P19PY",
+     "sales": 976,
+     "title": "Wolfcraft Meisterdübler - Universal-Dübelhilfe für 6, 8, 10 "
+    },
+    {
+     "asin": "B0017V5ABU",
+     "sales": 305,
+     "title": "TA Heimeier 6700-00.500 Thermostat-Kopf DX mit eingebautem F"
+    },
+    {
+     "asin": "B0F7HT2WHW",
+     "sales": 198,
+     "title": "Wera 05051278001 1014 Kraftform Micro Bits-Handhalter, 4 x 8"
+    },
+    {
+     "asin": "B005QU98WK",
+     "sales": 176,
+     "title": "Milescraft 1600 – Werkstückstützen für die Holzbearbeitung. "
+    }
+   ],
+   "return_ratio": 3.1389,
+   "avg_return_ratio": 3.9511,
+   "official_top_keywords": [
+    "fliesen reparaturset",
+    "werkzeugkoffer",
+    "heimeier thermostatkopf",
+    "mörtelrührer",
+    "rührwerk"
+   ],
+   "new_sales_ratio": 0.0232,
+   "top3_seller_crn": 0.4134
+  },
+  {
+   "category": "Sports",
+   "node": "Sport & Freizeit:Sport",
+   "top_keywords": [
+    {
+     "kw": "padel schläger",
+     "sv": 122392,
+     "mom": -0.23
+    },
+    {
+     "kw": "padel bälle",
+     "sv": 44822,
+     "mom": 0.07
+    },
+    {
+     "kw": "padel",
+     "sv": 18841,
+     "mom": -0.1
+    },
+    {
+     "kw": "geschenke für männer",
+     "sv": 286620,
+     "mom": 0.98
+    },
+    {
+     "kw": "tennisbälle",
+     "sv": 53572,
+     "mom": -0.41
+    },
+    {
+     "kw": "head padel schläger",
+     "sv": 9872,
+     "mom": -0.07
+    },
+    {
+     "kw": "padel schläger head",
+     "sv": 7757,
+     "mom": -0.2
+    },
+    {
+     "kw": "padelschläger",
+     "sv": 9082,
+     "mom": -0.12
+    },
+    {
+     "kw": "padel schläger adidas",
+     "sv": 6808,
+     "mom": -0.29
+    },
+    {
+     "kw": "bat",
+     "sv": 41845,
+     "mom": -0.1
+    }
+   ],
+   "searches_recent_3m": 1573623,
+   "top_asins": [
+    {
+     "asin": "B0DNTTDKKB",
+     "sales": 3264,
+     "title": "HEAD Evo Speed Padel Schläger"
+    },
+    {
+     "asin": "B0DQKMHGJT",
+     "sales": 1281,
+     "title": "HEAD Radical Evo Padelschläger, blue/red, Amazon Exclusive"
+    },
+    {
+     "asin": "B0B5ZRBNVL",
+     "sales": 1183,
+     "title": "HEAD Evo Speed Padel Schläger 2023"
+    },
+    {
+     "asin": "B0FNRMWJF8",
+     "sales": 953,
+     "title": "Head Evo Extreme 2025 Padelschläger, Green,Yellow"
+    },
+    {
+     "asin": "B0CCYPBSDB",
+     "sales": 785,
+     "title": "RYZE Transparenter Padel Schläger Schutz - Glatte Oberfläche"
+    }
+   ],
+   "return_ratio": 3.2796,
+   "avg_return_ratio": 4.2623,
+   "official_top_keywords": [
+    "padel schläger",
+    "padel bälle",
+    "head padel schläger",
+    "padel schläger head",
+    "nox at10 genius 18k"
+   ],
+   "new_sales_ratio": 0.0104,
+   "top3_seller_crn": 0.5434
+  },
+  {
+   "category": "Home",
+   "node": "Küche, Haushalt & Wohnen:Wohnaccessoires & Deko",
+   "top_keywords": [
+    {
+     "kw": "personalisierte geschenke",
+     "sv": 133457,
+     "mom": 0.8
+    },
+    {
+     "kw": "deko",
+     "sv": 116096,
+     "mom": 0.88
+    },
+    {
+     "kw": "rollos für fenster ohne bohren",
+     "sv": 60075,
+     "mom": -0.28
+    },
+    {
+     "kw": "räder lichthaus",
+     "sv": 33836,
+     "mom": 4.33
+    },
+    {
+     "kw": "glücksbringer",
+     "sv": 42427,
+     "mom": 0.1
+    },
+    {
+     "kw": "badewannenablage",
+     "sv": 36420,
+     "mom": 0.92
+    },
+    {
+     "kw": "partner geschenke",
+     "sv": 18238,
+     "mom": 0.11
+    },
+    {
+     "kw": "adventskranz deko",
+     "sv": 114839,
+     "mom": 173.33
+    },
+    {
+     "kw": "adventskranz holz",
+     "sv": 27582,
+     "mom": null
+    },
+    {
+     "kw": "tablett",
+     "sv": 25756,
+     "mom": 0.11
+    }
+   ],
+   "searches_recent_3m": 1507555,
+   "top_asins": [
+    {
+     "asin": "B0FPGDZXQ1",
+     "sales": 1980,
+     "title": "Jean & Len Holztablett rechteckig aus Akazienholz, 28x10x1,5"
+    },
+    {
+     "asin": "B00535Z7J6",
+     "sales": 1977,
+     "title": "Zippo Gaseinsatz für Sturmfeuerzeuge - Single Flame Insert -"
+    },
+    {
+     "asin": "B09YH2MSSK",
+     "sales": 861,
+     "title": "Räder Lichthaus Teelichthalter 'Kapelle' klein Design"
+    },
+    {
+     "asin": "B0FTW2X4WT",
+     "sales": 854,
+     "title": "Ich Liebe Dich Geschenk, Jahrestag Geschenke für Sie Ihn"
+    },
+    {
+     "asin": "B0FZ8JJWXM",
+     "sales": 667,
+     "title": "Jahrestag Geschenk für ihn, Partner Geschenke Weihnachten - "
+    }
+   ],
+   "return_ratio": 2.905,
+   "avg_return_ratio": 4.0235,
+   "official_top_keywords": [
+    "halloween deko",
+    "räder lichthaus",
+    "zippo gaseinsatz"
+   ],
+   "new_sales_ratio": 0.0956,
+   "top3_seller_crn": 0.2185
+  },
+  {
+   "category": "Cleaning",
+   "node": "Küche, Haushalt & Wohnen:Haushaltsreiniger & Staubsauger",
+   "top_keywords": [
+    {
+     "kw": "swiffer",
+     "sv": 91970,
+     "mom": 0.4
+    },
+    {
+     "kw": "swiffer staubmagnet nachfüllpack",
+     "sv": 52105,
+     "mom": 1.0
+    },
+    {
+     "kw": "swiffer staubmagnet",
+     "sv": 20856,
+     "mom": -0.2
+    },
+    {
+     "kw": "mob",
+     "sv": 64323,
+     "mom": 4.12
+    },
+    {
+     "kw": "swiffer bodenwischer",
+     "sv": 29244,
+     "mom": 0.03
+    },
+    {
+     "kw": "wischmopp",
+     "sv": 37699,
+     "mom": 0.09
+    },
+    {
+     "kw": "staubwedel",
+     "sv": 33316,
+     "mom": 0.21
+    },
+    {
+     "kw": "bodenwischer",
+     "sv": 31977,
+     "mom": 0.03
+    },
+    {
+     "kw": "wischmopp set mit eimer",
+     "sv": 37813,
+     "mom": -0.08
+    },
+    {
+     "kw": "swiffer feuchte bodentücher",
+     "sv": 17179,
+     "mom": -0.02
+    }
+   ],
+   "searches_recent_3m": 1465442,
+   "top_asins": [
+    {
+     "asin": "B0DTJ2KXLK",
+     "sales": 6685,
+     "title": "Swiffer Bodenwischer Nachfüller Dry, 120 Tücher und 3x Wet N"
+    },
+    {
+     "asin": "B0G52LPW7R",
+     "sales": 5107,
+     "title": "10 Stück Reinigungspad für Ecovacs Winbot W2 PRO / W2 PRO Om"
+    },
+    {
+     "asin": "B09BFFYQPR",
+     "sales": 2710,
+     "title": "ecooe Edelstahl (1200 Kugeln) Reinigungsperlen mit Silikon"
+    },
+    {
+     "asin": "B07Z6FFMQZ",
+     "sales": 2600,
+     "title": "Leifheit Wischmopp-Set CLEAN TWIST Disc Mop Ergo, mit Drill-"
+    },
+    {
+     "asin": "B0788XWKCG",
+     "sales": 842,
+     "title": "ZEISS Display-Reinigungstücher alkoholfrei 10 Stück zur sich"
+    }
+   ],
+   "return_ratio": 2.372,
+   "avg_return_ratio": 3.9528,
+   "official_top_keywords": [
+    "swiffer",
+    "wischmopp set mit eimer",
+    "swiffer staubmagnet nachfüllpack",
+    "ultraschallreinigungsgerät",
+    "leifheit bodenwischer"
+   ],
+   "new_sales_ratio": 0.0418,
+   "top3_seller_crn": 0.9056
+  },
+  {
+   "category": "Kitchen",
+   "node": "Küche, Haushalt & Wohnen:Küche, Kochen & Backen",
+   "top_keywords": [
+    {
+     "kw": "le creuset",
+     "sv": 88006,
+     "mom": 1.64
+    },
+    {
+     "kw": "wmf",
+     "sv": 90485,
+     "mom": 0.73
+    },
+    {
+     "kw": "messer",
+     "sv": 65583,
+     "mom": 0.31
+    },
+    {
+     "kw": "besteck set",
+     "sv": 78406,
+     "mom": 0.21
+    },
+    {
+     "kw": "messerset",
+     "sv": 43631,
+     "mom": 0.47
+    },
+    {
+     "kw": "wmf pfanne",
+     "sv": 42632,
+     "mom": 0.42
+    },
+    {
+     "kw": "küchenutensilien",
+     "sv": 25765,
+     "mom": 0.21
+    },
+    {
+     "kw": "küchenmesser",
+     "sv": 36123,
+     "mom": 0.35
+    },
+    {
+     "kw": "wmf topfset",
+     "sv": 40706,
+     "mom": 0.5
+    },
+    {
+     "kw": "pfannenwender",
+     "sv": 38362,
+     "mom": 0.25
+    }
+   ],
+   "searches_recent_3m": 1401404,
+   "top_asins": [
+    {
+     "asin": "B00BD1DKIE",
+     "sales": 10947,
+     "title": "WMF Touch Messerset 2-teilig – scharfes Küchenmesser-Set aus"
+    },
+    {
+     "asin": "B09G779HT9",
+     "sales": 1094,
+     "title": "Gluckigluck Karaffe Original Gluggle Jug – das glucksende Or"
+    },
+    {
+     "asin": "B06WGRBL7H",
+     "sales": 1002,
+     "title": "Sloow 1000 Stück Zigarettenfilter 6mm Slim Filter Zigaretten"
+    },
+    {
+     "asin": "B00008XF5Y",
+     "sales": 937,
+     "title": "Fackelmann Teigschaber – Hochwertiger Küchenhelfer aus Silik"
+    },
+    {
+     "asin": "B0DZD7X1RF",
+     "sales": 699,
+     "title": "Victorinox Brötchenmesser, 4er Set, 11 cm Wellenschliff, Rot"
+    }
+   ],
+   "return_ratio": 1.8712,
+   "avg_return_ratio": 4.3795,
+   "official_top_keywords": [],
+   "new_sales_ratio": 0.0,
+   "top3_seller_crn": 0.7976
+  },
+  {
+   "category": "Office",
+   "node": "Bürobedarf & Schreibwaren:Büromaterial",
+   "top_keywords": [
+    {
+     "kw": "whiteboard",
+     "sv": 71041,
+     "mom": 0.35
+    },
+    {
+     "kw": "locher",
+     "sv": 33440,
+     "mom": 0.18
+    },
+    {
+     "kw": "kleberoller",
+     "sv": 35279,
+     "mom": 0.53
+    },
+    {
+     "kw": "tesafilm",
+     "sv": 79009,
+     "mom": 0.43
+    },
+    {
+     "kw": "tesa",
+     "sv": 21772,
+     "mom": 0.1
+    },
+    {
+     "kw": "klebestift",
+     "sv": 35527,
+     "mom": -0.5
+    },
+    {
+     "kw": "tesa abroller",
+     "sv": 28991,
+     "mom": 0.29
+    },
+    {
+     "kw": "geschenk lehrer",
+     "sv": 16520,
+     "mom": 2.4
+    },
+    {
+     "kw": "lose tombola",
+     "sv": 14899,
+     "mom": 0.05
+    },
+    {
+     "kw": "bürobedarf",
+     "sv": 14698,
+     "mom": -0.06
+    }
+   ],
+   "searches_recent_3m": 1149326,
+   "top_asins": [
+    {
+     "asin": "B092J747G9",
+     "sales": 998,
+     "title": "600 Lustige Haftnotizen (12 x 50 Blatt) | Haftnotiz Set mit "
+    },
+    {
+     "asin": "B0CSFTFC2L",
+     "sales": 866,
+     "title": "JUNDUN Dokumenten Organizer mit 5200℉ Wärmeisoliert, Feuerfe"
+    },
+    {
+     "asin": "B0C3QTNHYL",
+     "sales": 267,
+     "title": "Uniclife Schlüsseletui mit Reißverschluss, wasserdicht und f"
+    },
+    {
+     "asin": "B09WDMNS1M",
+     "sales": 247,
+     "title": "Vaessen Creative 1618-104 Schreibtisch Set, Mintgrün, 5 Stüc"
+    },
+    {
+     "asin": "B08F5HKDRN",
+     "sales": 239,
+     "title": "Clever Fox Passwortbuch mit Registerkarten - Adress- und Pas"
+    }
+   ],
+   "return_ratio": 3.0309,
+   "avg_return_ratio": 2.6867,
+   "official_top_keywords": [
+    "notfall ausrüstung",
+    "feuerfeste dokumententasche",
+    "bewerbungsmappe",
+    "feuerfeste dokumentenbox",
+    "zeichenplatte a3"
+   ],
+   "new_sales_ratio": 0.0543,
+   "top3_seller_crn": 0.6318
+  },
+  {
+   "category": "Crafts",
+   "node": "Küche, Haushalt & Wohnen:Basteln, Malen & Handarbeiten",
+   "top_keywords": [
+    {
+     "kw": "adventskranz",
+     "sv": 362496,
+     "mom": 43.05
+    },
+    {
+     "kw": "adventskranz deko",
+     "sv": 114839,
+     "mom": 173.33
+    },
+    {
+     "kw": "deko adventskranz",
+     "sv": 33005,
+     "mom": null
+    },
+    {
+     "kw": "adventskranz kerzen",
+     "sv": 61698,
+     "mom": null
+    },
+    {
+     "kw": "pfeifenreiniger",
+     "sv": 57363,
+     "mom": 0.21
+    },
+    {
+     "kw": "deko für adventskranz",
+     "sv": 19467,
+     "mom": null
+    },
+    {
+     "kw": "filznadeln zum trockenfilzen",
+     "sv": 14871,
+     "mom": 1.17
+    },
+    {
+     "kw": "filzwolle",
+     "sv": 23473,
+     "mom": 0.84
+    },
+    {
+     "kw": "weihnachtskranz",
+     "sv": 21772,
+     "mom": 10.47
+    },
+    {
+     "kw": "adventkranz",
+     "sv": 17479,
+     "mom": null
+    }
+   ],
+   "searches_recent_3m": 1103519,
+   "top_asins": [
+    {
+     "asin": "B0B3SVYXH5",
+     "sales": 1976,
+     "title": "112 Stück Natur Dekoration Weihnachtsdeko Adventskranz, Potp"
+    },
+    {
+     "asin": "B0BPYCDZTB",
+     "sales": 1775,
+     "title": "112 Stück Weihnachtskranz Deko, Potpourri Weihnachten, Adven"
+    },
+    {
+     "asin": "B01AK0YHF8",
+     "sales": 903,
+     "title": "Pelikan 800310 Wasserbox Space+, blau"
+    },
+    {
+     "asin": "B08W5BWT2W",
+     "sales": 870,
+     "title": "MCE-Commerce Styroporkugeln in einer gemischten 20er-Packung"
+    },
+    {
+     "asin": "B06XBCGY2Q",
+     "sales": 796,
+     "title": "GERMANUS Pfeifenreiniger 100 Stück in Weiß Chenilledraht Bie"
+    }
+   ],
+   "return_ratio": 1.748,
+   "avg_return_ratio": 4.8034,
+   "official_top_keywords": [
+    "adventskranz deko",
+    "styroporkugeln",
+    "kastanienbohrer",
+    "buttonmaschine",
+    "blumenpresse"
+   ],
+   "new_sales_ratio": 0.0288,
+   "top3_seller_crn": 0.5779
+  },
+  {
+   "category": "Tech",
+   "node": "Computer & Zubehör:Computer-Zubehör",
+   "top_keywords": [
+    {
+     "kw": "stream deck",
+     "sv": 42748,
+     "mom": 0.45
+    },
+    {
+     "kw": "fritzbox 7690",
+     "sv": 50314,
+     "mom": 0.09
+    },
+    {
+     "kw": "fritzbox 5690 pro",
+     "sv": 45790,
+     "mom": 0.33
+    },
+    {
+     "kw": "sd karte",
+     "sv": 52254,
+     "mom": -0.07
+    },
+    {
+     "kw": "elgato stream deck",
+     "sv": 18210,
+     "mom": 0.15
+    },
+    {
+     "kw": "streamdeck",
+     "sv": 13260,
+     "mom": 0.29
+    },
+    {
+     "kw": "fritzbox 5690",
+     "sv": 17014,
+     "mom": 0.07
+    },
+    {
+     "kw": "elgato",
+     "sv": 20133,
+     "mom": 0.26
+    },
+    {
+     "kw": "steam deck",
+     "sv": 26294,
+     "mom": 0.15
+    },
+    {
+     "kw": "sd karte 64gb",
+     "sv": 17349,
+     "mom": -0.06
+    }
+   ],
+   "searches_recent_3m": 914001,
+   "top_asins": [
+    {
+     "asin": "B0FD9W792F",
+     "sales": 1176,
+     "title": "EasyClick passgenauer Wandhalter für AVM Fritz!Box 5690 Pro,"
+    },
+    {
+     "asin": "B07W6JKH17",
+     "sales": 1035,
+     "title": "Logitech USB-Unifying-Empfänger"
+    },
+    {
+     "asin": "B0F19H4VKC",
+     "sales": 466,
+     "title": "882 QR Chip-TAN-Generator für Online-Banking | Nur für Spark"
+    },
+    {
+     "asin": "B0GZ17D8M2",
+     "sales": 451,
+     "title": "OSAZEE Wandhalterung für AVM FritzBox 5690 Pro – 9 cm Wandab"
+    },
+    {
+     "asin": "B0G7Y65YT9",
+     "sales": 383,
+     "title": "Elgato Stream Deck + XL, Kontrollplattform mit Touch-Leiste"
+    }
+   ],
+   "return_ratio": 4.6378,
+   "avg_return_ratio": 3.5396,
+   "official_top_keywords": [
+    "stream deck",
+    "elgato stream deck"
+   ],
+   "new_sales_ratio": 0.0,
+   "top3_seller_crn": 0.5568
+  },
+  {
+   "category": "Party",
+   "node": "Spielzeug:Party & Dekoration",
+   "top_keywords": [
+    {
+     "kw": "helium gasflasche",
+     "sv": 43070,
+     "mom": -0.18
+    },
+    {
+     "kw": "helium balloon gas",
+     "sv": 23390,
+     "mom": -0.21
+    },
+    {
+     "kw": "weihnachtsmütze",
+     "sv": 59279,
+     "mom": 13.49
+    },
+    {
+     "kw": "helium",
+     "sv": 19502,
+     "mom": -0.08
+    },
+    {
+     "kw": "weihnachtsmützen",
+     "sv": 19028,
+     "mom": null
+    },
+    {
+     "kw": "harry potter deko",
+     "sv": 19116,
+     "mom": 0.54
+    },
+    {
+     "kw": "ballongas",
+     "sv": 9869,
+     "mom": -0.16
+    },
+    {
+     "kw": "luftballons",
+     "sv": 34090,
+     "mom": -0.1
+    },
+    {
+     "kw": "haarschmuck",
+     "sv": 18673,
+     "mom": -0.46
+    },
+    {
+     "kw": "helium ballons",
+     "sv": 9249,
+     "mom": -0.13
+    }
+   ],
+   "searches_recent_3m": 847347,
+   "top_asins": [
+    {
+     "asin": "B0F63PSQ3M",
+     "sales": 3117,
+     "title": "Ballongas [für bis zu 50 Luftballons] Helium Gasflasche 400 "
+    },
+    {
+     "asin": "B09V5PV44T",
+     "sales": 1323,
+     "title": "Bieco Geburtstagszug Holz - Berry Look 0-99 Jahre - Junge - "
+    },
+    {
+     "asin": "B0FR3GZ6DR",
+     "sales": 1311,
+     "title": "Helium Gasflasche + 100 Luftballons ÖKO-TEST \"SEHR GUT\" • fü"
+    },
+    {
+     "asin": "B07XMDRQSJ",
+     "sales": 891,
+     "title": "JOYIN 12 Packungen Weihnachts-Stirnbänder mit verschiedenen "
+    },
+    {
+     "asin": "B0DT8L529K",
+     "sales": 564,
+     "title": "50 Stück Ostern Transparent Kunststoffkugel: 38MM durchsicht"
+    }
+   ],
+   "return_ratio": 2.1496,
+   "avg_return_ratio": 3.0611,
+   "official_top_keywords": [
+    "helium gasflasche",
+    "helium balloon gas",
+    "helium",
+    "geburtstagszug",
+    "ballongas"
+   ],
+   "new_sales_ratio": 0.014,
+   "top3_seller_crn": 0.2355
+  },
+  {
+   "category": "Garden",
+   "node": "Garten:Garten- & Bewässerungsgeräte",
+   "top_keywords": [
+    {
+     "kw": "sprühflasche",
+     "sv": 51309,
+     "mom": -0.47
+    },
+    {
+     "kw": "laubsammler",
+     "sv": 64066,
+     "mom": 3.84
+    },
+    {
+     "kw": "gardena",
+     "sv": 21907,
+     "mom": -0.43
+    },
+    {
+     "kw": "gardena laubsammler",
+     "sv": 19133,
+     "mom": 3.2
+    },
+    {
+     "kw": "siku control",
+     "sv": 19480,
+     "mom": 0.63
+    },
+    {
+     "kw": "seramis granulat zimmerpflanzen",
+     "sv": 14132,
+     "mom": 0.05
+    },
+    {
+     "kw": "sprühflasche klein",
+     "sv": 14467,
+     "mom": -0.2
+    },
+    {
+     "kw": "siku 1 32",
+     "sv": 15468,
+     "mom": 1.0
+    },
+    {
+     "kw": "gießkanne zimmerpflanzen",
+     "sv": 13156,
+     "mom": 1.49
+    },
+    {
+     "kw": "seramis",
+     "sv": 9433,
+     "mom": -0.11
+    }
+   ],
+   "searches_recent_3m": 776542,
+   "top_asins": [
+    {
+     "asin": "B003JQKCZA",
+     "sales": 2862,
+     "title": "Seramis Gießanzeiger groß, 26 cm – 2er Set Pflanzen Gießmeld"
+    },
+    {
+     "asin": "B0G211SG28",
+     "sales": 1376,
+     "title": "Gardena Laub- und Rasensammler für Rasen und Terrassen"
+    },
+    {
+     "asin": "B09PRQ3L3T",
+     "sales": 322,
+     "title": "Küchengarn 250g | Lebensmittelechte Baumwollschnur 2 mm | Me"
+    },
+    {
+     "asin": "B0C368GZPD",
+     "sales": 149,
+     "title": "OFFIDIX Pflanzennebel, Handdruck-Sprühflasche mit feiner Neb"
+    },
+    {
+     "asin": "B0055Y94DA",
+     "sales": 136,
+     "title": "Kerbl 29485 Kohleschaufel schmal"
+    }
+   ],
+   "return_ratio": 1.9197,
+   "avg_return_ratio": 5.7318,
+   "official_top_keywords": [
+    "laubsammler",
+    "gardena laubsammler"
+   ],
+   "new_sales_ratio": 0.0275,
+   "top3_seller_crn": 0.4797
+  },
+  {
+   "category": "Bedding",
+   "node": "Küche, Haushalt & Wohnen:Bettwaren & Bettwäsche",
+   "top_keywords": [
+    {
+     "kw": "gewichtsdecke",
+     "sv": 61116,
+     "mom": 1.3
+    },
+    {
+     "kw": "katseye",
+     "sv": 46378,
+     "mom": 0.42
+    },
+    {
+     "kw": "tagesdecke",
+     "sv": 28228,
+     "mom": 0.21
+    },
+    {
+     "kw": "tagesdecke 220x240",
+     "sv": 23571,
+     "mom": 0.2
+    },
+    {
+     "kw": "tagesdecke 200x220",
+     "sv": 17207,
+     "mom": 0.27
+    },
+    {
+     "kw": "katseye lightstick",
+     "sv": 16277,
+     "mom": 0.2
+    },
+    {
+     "kw": "katseye merch",
+     "sv": 15731,
+     "mom": 0.28
+    },
+    {
+     "kw": "tagesdecke 240x260",
+     "sv": 12655,
+     "mom": 0.22
+    },
+    {
+     "kw": "gewichtsdecke erwachsene",
+     "sv": 13877,
+     "mom": 1.79
+    },
+    {
+     "kw": "wasserbett conditioner",
+     "sv": 9005,
+     "mom": 0.12
+    }
+   ],
+   "searches_recent_3m": 744659,
+   "top_asins": [
+    {
+     "asin": "B000O71C88",
+     "sales": 901,
+     "title": "AguaNova 4x 250ml Wasserbett Konditionierer Conditioner"
+    },
+    {
+     "asin": "B09KY12TCZ",
+     "sales": 706,
+     "title": "Wrappybag Schützende Matratzenhülle aus Kunststoff - matratz"
+    },
+    {
+     "asin": "B09KVG1TVM",
+     "sales": 324,
+     "title": "sinnlein® Wärmeunterbett 160x140cm mit Abschaltautomatik 2 T"
+    },
+    {
+     "asin": "B0H1N5X41K",
+     "sales": 285,
+     "title": "Katsseye Decke Bettwäsche 130x150 cm,Katsseye Merch Kuscheld"
+    },
+    {
+     "asin": "B0DW4MQHP6",
+     "sales": 194,
+     "title": "2-in-1 Gewichtsdecke 155x220 cm 5kg Zusammenknöpfen von Schw"
+    }
+   ],
+   "return_ratio": 5.8191,
+   "avg_return_ratio": 4.0235,
+   "official_top_keywords": [
+    "katseye",
+    "tagesdecke",
+    "gewichtsdecke",
+    "tagesdecke 220x240",
+    "wasserbett conditioner"
+   ],
+   "new_sales_ratio": 0.0036,
+   "top3_seller_crn": 0.4347
+  },
+  {
+   "category": "Pets",
+   "node": "Haustier:Hunde（最大子类作需求代理）",
+   "top_keywords": [
+    {
+     "kw": "enzymreiniger",
+     "sv": 26879,
+     "mom": 0.09
+    },
+    {
+     "kw": "gehörschutz hund",
+     "sv": 22705,
+     "mom": 1.85
+    },
+    {
+     "kw": "bactador enzymreiniger",
+     "sv": 14982,
+     "mom": 0.11
+    },
+    {
+     "kw": "enzymreiniger hundeurin",
+     "sv": 16349,
+     "mom": 0.0
+    },
+    {
+     "kw": "läusekamm",
+     "sv": 16822,
+     "mom": 0.2
+    },
+    {
+     "kw": "enzymreiniger katzenurin",
+     "sv": 21475,
+     "mom": -0.08
+    },
+    {
+     "kw": "leckerlitasche für hunde",
+     "sv": 15555,
+     "mom": -0.14
+    },
+    {
+     "kw": "intelligenzspielzeug für hunde",
+     "sv": 16852,
+     "mom": 0.14
+    },
+    {
+     "kw": "hunter hundegeschirr",
+     "sv": 11677,
+     "mom": -0.12
+    },
+    {
+     "kw": "sicherheitsgeschirr hund",
+     "sv": 13863,
+     "mom": 0.01
+    }
+   ],
+   "searches_recent_3m": 611692,
+   "top_asins": [
+    {
+     "asin": "B08TR23N4X",
+     "sales": 1530,
+     "title": "TRIXIE Hundeleckerli Denta Fun Chicken Heart, glutenfrei – 7"
+    },
+    {
+     "asin": "B0BSGT3THL",
+     "sales": 755,
+     "title": "Kolloidales Silber 40 PPM 250 ml | Premium Silberwasser Stär"
+    },
+    {
+     "asin": "B000V8GRN0",
+     "sales": 262,
+     "title": "HUNTER Divo Camouflage Hundegeschirr"
+    },
+    {
+     "asin": "B008I67VJG",
+     "sales": 160,
+     "title": "TRIXIE Mini Snack-Tasche, am Clipstrip, ø 7 × 9 cm, Diverse"
+    },
+    {
+     "asin": "B0DKP8V6FS",
+     "sales": 103,
+     "title": "Hundezaun 25m lang 120cm hoch SCHWARZ [TESTSIEGER] inkl. 21x"
+    }
+   ],
+   "return_ratio": 1.2251,
+   "avg_return_ratio": 3.6245,
+   "official_top_keywords": [
+    "kolloidales silber",
+    "hundezaun",
+    "pfotenreiniger für hunde",
+    "zaun für hunde",
+    "kolloidales silber hund"
+   ],
+   "new_sales_ratio": 0.0034,
+   "top3_seller_crn": 0.8278
+  },
+  {
+   "category": "Travel",
+   "node": "Fashion:Koffer, Rucksäcke & Taschen",
+   "top_keywords": [
+    {
+     "kw": "step by step schulranzen",
+     "sv": 19093,
+     "mom": -0.33
+    },
+    {
+     "kw": "regenschutz schulranzen",
+     "sv": 13387,
+     "mom": 0.38
+    },
+    {
+     "kw": "ergobag schulranzen",
+     "sv": 20458,
+     "mom": -0.41
+    },
+    {
+     "kw": "ergobag",
+     "sv": 9838,
+     "mom": -0.41
+    },
+    {
+     "kw": "patches klett",
+     "sv": 11498,
+     "mom": 0.14
+    },
+    {
+     "kw": "schulranzen regenschutz",
+     "sv": 7345,
+     "mom": 0.73
+    },
+    {
+     "kw": "step by step regenschutz",
+     "sv": 8299,
+     "mom": 0.47
+    },
+    {
+     "kw": "klett patch",
+     "sv": 6541,
+     "mom": 0.07
+    },
+    {
+     "kw": "step by step zubehör",
+     "sv": 5992,
+     "mom": -0.58
+    },
+    {
+     "kw": "ergobag zubehör",
+     "sv": 4762,
+     "mom": -0.59
+    }
+   ],
+   "searches_recent_3m": 392188,
+   "top_asins": [
+    {
+     "asin": "B082M1HRR3",
+     "sales": 980,
+     "title": "Step by Step Regen-/Sicherheitshülle, reflektierend, pink, p"
+    },
+    {
+     "asin": "B001Q3SEIU",
+     "sales": 85,
+     "title": "REISENTHEL MT7003 Allrounder L Bag Unisex Black"
+    },
+    {
+     "asin": "B0BZH85PJF",
+     "sales": 47,
+     "title": "Narzissen und Queen Anne's Lace Gepresste Wildblume Schlüsse"
+    },
+    {
+     "asin": "B0CNKJN5T7",
+     "sales": 37,
+     "title": "Verstellbarer Brustgurt-Set für Rucksäcke - 2 Stück; Schwarz"
+    },
+    {
+     "asin": "B0DPN2X9W3",
+     "sales": 13,
+     "title": "tee-uu EQUIBAG EVO Multifunktionstasche | Verschiedene Varia"
+    }
+   ],
+   "return_ratio": 1.6059,
+   "avg_return_ratio": 8.3634,
+   "official_top_keywords": [
+    "ergobag kletties",
+    "step by step regenschutz",
+    "kletties für ergobag",
+    "60 geburtstag frau",
+    "reisenthel allrounder l"
+   ],
+   "new_sales_ratio": 0.0037,
+   "top3_seller_crn": 0.3215
+  },
+  {
+   "category": "Bathroom",
+   "node": "Küche, Haushalt & Wohnen:Badausstattung",
+   "top_keywords": [
+    {
+     "kw": "papierhandtücher",
+     "sv": 22401,
+     "mom": -0.08
+    },
+    {
+     "kw": "yoga handtuch",
+     "sv": 4027,
+     "mom": 0.1
+    },
+    {
+     "kw": "handtuchpapier",
+     "sv": 3877,
+     "mom": -0.06
+    },
+    {
+     "kw": "papiertücher",
+     "sv": 3812,
+     "mom": 0.07
+    },
+    {
+     "kw": "papierhandtücher spender",
+     "sv": 3025,
+     "mom": -0.02
+    },
+    {
+     "kw": "tork h2",
+     "sv": 2630,
+     "mom": -0.08
+    },
+    {
+     "kw": "stone dish drying mat",
+     "sv": 2244,
+     "mom": -0.25
+    },
+    {
+     "kw": "tork papierhandtücher",
+     "sv": 4656,
+     "mom": 0.01
+    },
+    {
+     "kw": "falthandtücher",
+     "sv": 2275,
+     "mom": -0.07
+    },
+    {
+     "kw": "papiertücher für spender",
+     "sv": 2056,
+     "mom": -0.04
+    }
+   ],
+   "searches_recent_3m": 189756,
+   "top_asins": [
+    {
+     "asin": "B0GSBLJQ8C",
+     "sales": 159,
+     "title": "Papierhandtücher Natur 5000 Blatt – ZZ-Falz Falthandtücher R"
+    },
+    {
+     "asin": "B09PBTDXXR",
+     "sales": 57,
+     "title": "flexilife Höhenverstellbare Trittstufe für Badewanne & Dusch"
+    },
+    {
+     "asin": "B0FT874586",
+     "sales": 13,
+     "title": "THMINS Abtropfmatte aus Kieselgur für Geschirr, faltbar, 30 "
+    },
+    {
+     "asin": "B0755ZVD5G",
+     "sales": 10,
+     "title": "Yummomo indisches Yoga-Handtuch, 100% Baumwolle, Regenbogenf"
+    },
+    {
+     "asin": "B07HHZYN8C",
+     "sales": 6,
+     "title": "18pcs Rose Soap Blumen Seifenrosen In Geschenk Box, Faszinie"
+    }
+   ],
+   "return_ratio": 1.2511,
+   "avg_return_ratio": 4.0235,
+   "official_top_keywords": [
+    "papierhandtücher",
+    "handtuchpapier",
+    "falthandtücher",
+    "papierhandtücher 25x23"
+   ],
+   "new_sales_ratio": 0.0043,
+   "top3_seller_crn": 0.6235
+  },
+  {
+   "category": "Phone",
+   "node": "Elektronik & Foto:Handys & Zubehör",
+   "top_keywords": [
+    {
+     "kw": "seniorenhandy 4g",
+     "sv": 4036,
+     "mom": -0.06
+    },
+    {
+     "kw": "charl",
+     "sv": 5323,
+     "mom": 0.09
+    },
+    {
+     "kw": "charlie brown christmas vinyl",
+     "sv": 1379,
+     "mom": null
+    },
+    {
+     "kw": "a charlie brown christmas vinyl",
+     "sv": 457,
+     "mom": null
+    },
+    {
+     "kw": "a charlie brown christmas",
+     "sv": 346,
+     "mom": null
+    },
+    {
+     "kw": "charlie brown christmas",
+     "sv": 1,
+     "mom": null
+    }
+   ],
+   "searches_recent_3m": 33471,
+   "top_asins": [
+    {
+     "asin": "B0HBNJTF56",
+     "sales": 68,
+     "title": "Google Pixel 11 Pro Fold - Obsidian, 1TB + Case mit Pixelsna"
+    },
+    {
+     "asin": "B0DKPB16LC",
+     "sales": 25,
+     "title": "Energizer E13 Tastenhandy 2G ohne Vertrag, Dual-SIM, arabisc"
+    },
+    {
+     "asin": "B00G4RE7UW",
+     "sales": 7,
+     "title": "A Charlie Brown Christmas (Blu-Ray) [Region Free]"
+    },
+    {
+     "asin": "B0F639WL2F",
+     "sales": 7,
+     "title": "UNIVERSUM W60-C - Seniorenhandy mit großen Tasten & Ladestat"
+    },
+    {
+     "asin": "B0H8T6GNTZ",
+     "sales": 1,
+     "title": "Qubo P186 4G Seniorenhandy ohne Vertrag, Großtastenhandy， SO"
+    }
+   ],
+   "return_ratio": 10.5519,
+   "avg_return_ratio": 11.2807,
+   "official_top_keywords": [
+    "seniorenhandy",
+    "seniorenhandy ohne vertrag",
+    "google pixel 10 pro",
+    "pixel 10 pro",
+    "google pixel 11 pro"
+   ],
+   "new_sales_ratio": 0.0549,
+   "top3_seller_crn": 0.3879
+  },
+  {
+   "category": "Storage",
+   "node": "Küche, Haushalt & Wohnen:Aufbewahrung & Organisation",
+   "top_keywords": [],
+   "searches_recent_3m": 0,
+   "top_asins": [
+    {
+     "asin": "B0FGQN1H6S",
+     "sales": 11490,
+     "title": "Command Dekorations-clips mit Klebestreifen, Transparent, 20"
+    },
+    {
+     "asin": "B006WRPI5W",
+     "sales": 7609,
+     "title": "4x Fensterhaken Distanzhalter 10–27 mm für Fensterdeko ohne "
+    },
+    {
+     "asin": "B099NTGXMG",
+     "sales": 6325,
+     "title": "tesa Klebenagel für Tapete & Putz, 2 kg - 3 x 2 Nägel inkl. "
+    },
+    {
+     "asin": "B0DGGJC3LP",
+     "sales": 5440,
+     "title": "WISYOK 15 Stück Dokumententasche, A4 A5 A6, 5 Farben"
+    },
+    {
+     "asin": "B0DQ5HJ582",
+     "sales": 4674,
+     "title": "Nordstern Saugnäpfe mit Schlitz 50er Pack, 20 mm, Transparen"
+    }
+   ],
+   "return_ratio": 2.3548,
+   "avg_return_ratio": 3.829,
+   "official_top_keywords": [
+    "geschenkpapier aufbewahrung",
+    "schuhabtropfschale",
+    "tesa klebenagel",
+    "klebenagel",
+    "boveda 62"
+   ],
+   "new_sales_ratio": 0.0535,
+   "top3_seller_crn": 0.3236
+  }
+ ]
+}

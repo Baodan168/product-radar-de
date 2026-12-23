@@ -1,0 +1,494 @@
+{
+ "site": "DE",
+ "category": "Bathroom",
+ "query": "badaccessoires",
+ "fetched_at": "2026-12-09T11:25:28",
+ "total_nodes": 66,
+ "picked": {
+  "categoryId": "3167641:10739781",
+  "name": "Küche, Haushalt & Wohnen:Badausstattung"
+ },
+ "nodes": [
+  {
+   "categoryId": "3167641:10739781:389978011",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires"
+   ],
+   "productCount": 13846
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273884031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender"
+   ],
+   "productCount": 5133
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273874031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badewannenzubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badewannenzubehör"
+   ],
+   "productCount": 3046
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273895031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschzubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschzubehör"
+   ],
+   "productCount": 1444
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273884031:64333031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender:Seifenspender",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender:Seifenspender"
+   ],
+   "productCount": 1408
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273874031:3273879031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badewannenzubehör:Abflussstopfen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badewannenzubehör:Abflussstopfen"
+   ],
+   "productCount": 1269
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273900031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschvorhänge & Zubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschvorhänge & Zubehör"
+   ],
+   "productCount": 1211
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273907031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:WC Zubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:WC Zubehör"
+   ],
+   "productCount": 1178
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273874031:3273880031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badewannenzubehör:Abflusssieb",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badewannenzubehör:Abflusssieb"
+   ],
+   "productCount": 944
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:389972011",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badspiegel",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badspiegel"
+   ],
+   "productCount": 901
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273884031:64332031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender:Seifenschalen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender:Seifenschalen"
+   ],
+   "productCount": 891
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273907031:11052201",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:WC Zubehör:WC-Bürsten & Halter",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:WC Zubehör:WC-Bürsten & Halter"
+   ],
+   "productCount": 880
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273895031:15899151",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschzubehör:Duschkörbe & -ablagen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschzubehör:Duschkörbe & -ablagen"
+   ],
+   "productCount": 849
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273884031:3273892031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender:Zahnbürstenhalter",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender:Zahnbürstenhalter"
+   ],
+   "productCount": 792
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273884031:64331031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender:Kosmetiktücherboxen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender:Kosmetiktücherboxen"
+   ],
+   "productCount": 677
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273900031:3273906031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschvorhänge & Zubehör:Duschvorhänge",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschvorhänge & Zubehör:Duschvorhänge"
+   ],
+   "productCount": 569
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:389972011:13944741031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badspiegel:Wandspiegel",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badspiegel:Wandspiegel"
+   ],
+   "productCount": 449
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273884031:3273886031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender:Badutensilienbehälter",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender:Badutensilienbehälter"
+   ],
+   "productCount": 380
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273884031:3967361031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender:Haartrocknerhalter",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender:Haartrocknerhalter"
+   ],
+   "productCount": 373
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273900031:3273904031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschvorhänge & Zubehör:Duschvorhangwinkelstangen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschvorhänge & Zubehör:Duschvorhangwinkelstangen"
+   ],
+   "productCount": 361
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273884031:3273894031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender:Kosmetiktabletts",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender:Kosmetiktabletts"
+   ],
+   "productCount": 347
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:389972011:13944740031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badspiegel:Kosmetikspiegel",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badspiegel:Kosmetikspiegel"
+   ],
+   "productCount": 326
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273895031:3273899031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschzubehör:Duschabzieher",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschzubehör:Duschabzieher"
+   ],
+   "productCount": 287
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273895031:3273897031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschzubehör:Duschmatten",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschzubehör:Duschmatten"
+   ],
+   "productCount": 270
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273911031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Handtuchwärmer",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Handtuchwärmer"
+   ],
+   "productCount": 258
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:64326031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Abfallbehälter",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Abfallbehälter"
+   ],
+   "productCount": 243
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273873031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Sets",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Sets"
+   ],
+   "productCount": 221
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273907031:3273908031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:WC Zubehör:WC-Sitzbezüge",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:WC Zubehör:WC-Sitzbezüge"
+   ],
+   "productCount": 216
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273900031:28127384031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschvorhänge & Zubehör:Duschvorhanghalter",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschvorhänge & Zubehör:Duschvorhanghalter"
+   ],
+   "productCount": 215
+  },
+  {
+   "categoryId": "3167641:10739781:3273912031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires & -textilien für Kinder",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires & -textilien für Kinder"
+   ],
+   "productCount": 212
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273874031:3273875031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badewannenzubehör:Badewannenkissen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badewannenzubehör:Badewannenkissen"
+   ],
+   "productCount": 211
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273874031:3273876031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badewannenzubehör:Badewannenmatten",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badewannenzubehör:Badewannenmatten"
+   ],
+   "productCount": 181
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273874031:3273881031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badewannenzubehör:Badewannenspritzschutz",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badewannenzubehör:Badewannenspritzschutz"
+   ],
+   "productCount": 170
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273874031:3273878031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badewannenzubehör:Badewannenbretter",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badewannenzubehör:Badewannenbretter"
+   ],
+   "productCount": 136
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273900031:28127384031:3273903031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschvorhänge & Zubehör:Duschvorhanghalter:Duschvorhangringe",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschvorhänge & Zubehör:Duschvorhanghalter:Duschvorhangringe"
+   ],
+   "productCount": 134
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:389972011:4005095031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badspiegel:Rasierspiegel",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badspiegel:Rasierspiegel"
+   ],
+   "productCount": 121
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273884031:3273891031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender:Toilettenpapieraufbewahrung",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender:Toilettenpapieraufbewahrung"
+   ],
+   "productCount": 120
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273874031:3273877031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badewannenzubehör:Anti-Rutsch-Sticker",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badewannenzubehör:Anti-Rutsch-Sticker"
+   ],
+   "productCount": 113
+  },
+  {
+   "categoryId": "3167641:10739781:3273912031:3273914031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires & -textilien für Kinder:Handtücher",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires & -textilien für Kinder:Handtücher"
+   ],
+   "productCount": 109
+  },
+  {
+   "categoryId": "3167641:10739781:3273912031:3273915031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires & -textilien für Kinder:Badaccessoires",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires & -textilien für Kinder:Badaccessoires"
+   ],
+   "productCount": 95
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:52173415031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badhocker",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Badhocker"
+   ],
+   "productCount": 94
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273884031:3273893031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender:Zahnputzbecher",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender:Zahnputzbecher"
+   ],
+   "productCount": 85
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273900031:28127384031:3273901031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschvorhänge & Zubehör:Duschvorhanghalter:Duschvorhanghaken",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschvorhänge & Zubehör:Duschvorhanghalter:Duschvorhanghaken"
+   ],
+   "productCount": 77
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273907031:10591447031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:WC Zubehör:Aufkleber für Toilettendeckel",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:WC Zubehör:Aufkleber für Toilettendeckel"
+   ],
+   "productCount": 68
+  },
+  {
+   "categoryId": "3167641:10739781:3273912031:3273915031:3273919031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires & -textilien für Kinder:Badaccessoires:Halter & Spender",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires & -textilien für Kinder:Badaccessoires:Halter & Spender"
+   ],
+   "productCount": 65
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273900031:30029859031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschvorhänge & Zubehör:Duschvorhang-Sets",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschvorhänge & Zubehör:Duschvorhang-Sets"
+   ],
+   "productCount": 49
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:11052121",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Handtuchhalter",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Handtuchhalter"
+   ],
+   "productCount": 40
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273883031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Händetrockner",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Händetrockner"
+   ],
+   "productCount": 35
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:11052121:3273910031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Handtuchhalter:Handtuchregale & -ablagen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Handtuchhalter:Handtuchregale & -ablagen"
+   ],
+   "productCount": 33
+  },
+  {
+   "categoryId": "3167641:10739781:3273912031:3273915031:3273919031:3273924031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires & -textilien für Kinder:Badaccessoires:Halter & Spender:Tücherboxen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires & -textilien für Kinder:Badaccessoires:Halter & Spender:Tücherboxen"
+   ],
+   "productCount": 27
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273895031:3273890031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschzubehör:Duschlotionsspender",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschzubehör:Duschlotionsspender"
+   ],
+   "productCount": 23
+  },
+  {
+   "categoryId": "3167641:10739781:3273912031:3273915031:3273919031:3273925031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires & -textilien für Kinder:Badaccessoires:Halter & Spender:Zahnbürstenhalter",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires & -textilien für Kinder:Badaccessoires:Halter & Spender:Zahnbürstenhalter"
+   ],
+   "productCount": 17
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273884031:3273887031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender:Zahnputzbecherhalter",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Halter & Spender:Zahnputzbecherhalter"
+   ],
+   "productCount": 14
+  },
+  {
+   "categoryId": "3167641:10739781:3273912031:3273915031:3273919031:3273922031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires & -textilien für Kinder:Badaccessoires:Halter & Spender:Zahnputzbecher",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires & -textilien für Kinder:Badaccessoires:Halter & Spender:Zahnputzbecher"
+   ],
+   "productCount": 13
+  },
+  {
+   "categoryId": "3167641:10739781:389978011:3273900031:3273902031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschvorhänge & Zubehör:Duschvorhangstangen",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires:Duschvorhänge & Zubehör:Duschvorhangstangen"
+   ],
+   "productCount": 11
+  },
+  {
+   "categoryId": "3167641:10739781:3273912031:3273915031:3273926031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires & -textilien für Kinder:Badaccessoires:Badewannenzubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires & -textilien für Kinder:Badaccessoires:Badewannenzubehör"
+   ],
+   "productCount": 10
+  },
+  {
+   "categoryId": "3167641:10739781:3273912031:3273913031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires & -textilien für Kinder:Badematten & -teppiche",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires & -textilien für Kinder:Badematten & -teppiche"
+   ],
+   "productCount": 7
+  },
+  {
+   "categoryId": "16435051:4256280031:26174444031:26174494031:26174667031",
+   "name": "Sport & Freizeit:Fan-Shop:Heim & Küche:Bad:Badaccessoires",
+   "nodePath": [
+    "Sport & Freizeit:Fan-Shop:Heim & Küche:Bad:Badaccessoires"
+   ],
+   "productCount": 7
+  },
+  {
+   "categoryId": "3167641:10739781:3273912031:3273915031:3273926031:3273927031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires & -textilien für Kinder:Badaccessoires:Badewannenzubehör:Badewannenmatten",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires & -textilien für Kinder:Badaccessoires:Badewannenzubehör:Badewannenmatten"
+   ],
+   "productCount": 6
+  },
+  {
+   "categoryId": "3167641:10739781:3273912031:3273915031:3273929031",
+   "name": "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires & -textilien für Kinder:Badaccessoires:Duschzubehör",
+   "nodePath": [
+    "Küche, Haushalt & Wohnen:Badausstattung:Badaccessoires & -textilien für Kinder:Badaccessoires:Duschzubehör"
+   ],
+   "productCount": 5
+  }
+ ],
+ "picked_by": "manual-2026-12-09"
+}

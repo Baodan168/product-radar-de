@@ -1,0 +1,30 @@
+{
+ "site": "DE",
+ "category": "Phone",
+ "query": "handyzubehör",
+ "fetched_at": "2026-12-09T11:26:56",
+ "total_nodes": 2,
+ "picked": {
+  "categoryId": "562066:1384526031",
+  "name": "Elektronik & Foto:Handys & Zubehör"
+ },
+ "nodes": [
+  {
+   "categoryId": "16435051:4256280031:26174455031",
+   "name": "Sport & Freizeit:Fan-Shop:Handyzubehör",
+   "nodePath": [
+    "Sport & Freizeit:Fan-Shop:Handyzubehör"
+   ],
+   "productCount": 27
+  },
+  {
+   "categoryId": "9699311031:10733077031:10733113031",
+   "name": "Handmade Produkte:Elektronikzubehör:Handyzubehör",
+   "nodePath": [
+    "Handmade Produkte:Elektronikzubehör:Handyzubehör"
+   ],
+   "productCount": 2
+  }
+ ],
+ "picked_by": "manual-2026-12-09"
+}

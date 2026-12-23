@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T08:04:33",
+ "keywords": [
+  "Feuchtigkeitsmesser Pflanzen",
+  "Bodenmessgerät Pflanzen"
+ ],
+ "results": [
+  {
+   "keyword": "Feuchtigkeitsmesser Pflanzen",
+   "source": "aba",
+   "searches": 6770,
+   "impressions": 186787,
+   "clicks": 3353,
+   "purchases": 354,
+   "purchaseRate": 0.05220000073313713,
+   "avgPrice": 10.99,
+   "searchRank": 39809,
+   "searchRankGrowthRate": -0.496,
+   "top3Asins": [
+    "B088MLZPMS",
+    "B0GX6DNK66",
+    "B09JSGYHQG"
+   ],
+   "top3ClickShare": [
+    0.272,
+    0.1826,
+    0.0723
+   ],
+   "verdict": "PASS",
+   "note": "月搜索6770，均价€10.99，Top3点击集中度53%，购买率5.22%，排名环比-0.5%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "Feuchtigkeitsmesser Pflanzen",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [],
+     "abaSearchVolume": [],
+     "top3ClickShare": [],
+     "top3ConversionShare": []
+    }
+   }
+  },
+  {
+   "keyword": "Bodenmessgerät Pflanzen",
+   "source": "related",
+   "relatedTop": [
+    {
+     "kw": "bodenmessgerät pflanzen",
+     "searches": null,
+     "purchaseRate": null
+    },
+    {
+     "kw": "bodenmessgerät für pflanzen",
+     "searches": null,
+     "purchaseRate": null
+    }
+   ],
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  }
+ ]
+}

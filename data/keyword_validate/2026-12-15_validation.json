@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T08:01:13",
+ "keywords": [
+  "Hundenapf",
+  "Hundenappenschale faltbar",
+  "Hundenappen",
+  "Reisenapf"
+ ],
+ "results": [
+  {
+   "keyword": "Hundenapf",
+   "source": "aba",
+   "searches": 19830,
+   "impressions": 461605,
+   "clicks": 9514,
+   "purchases": 444,
+   "purchaseRate": 0.022199999541044235,
+   "avgPrice": 15.99,
+   "searchRank": 6837,
+   "searchRankGrowthRate": -0.2678,
+   "top3Asins": [
+    "B09XJYLSWR",
+    "B0CJTC42W4",
+    "B01DOP5S9K"
+   ],
+   "top3ClickShare": [
+    0.0767,
+    0.0673,
+    0.0521
+   ],
+   "verdict": "PASS",
+   "note": "月搜索19830，均价€15.99，Top3点击集中度20%，购买率2.22%，排名环比-0.3%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "Hundenapf",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [],
+     "abaSearchVolume": [],
+     "top3ClickShare": [],
+     "top3ConversionShare": []
+    }
+   }
+  },
+  {
+   "keyword": "Hundenappenschale faltbar",
+   "source": null,
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  },
+  {
+   "keyword": "Hundenappen",
+   "source": null,
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  },
+  {
+   "keyword": "Reisenapf",
+   "source": "aba",
+   "searches": 477,
+   "impressions": 12137,
+   "clicks": 222,
+   "purchases": 61,
+   "purchaseRate": 0.12800000607967377,
+   "avgPrice": 10.98,
+   "searchRank": 452782,
+   "searchRankGrowthRate": -1.512,
+   "top3Asins": [
+    "B0C26YJNKD",
+    "B0CXDT6DK6",
+    "B0B82CDTQW"
+   ],
+   "top3ClickShare": [
+    0.1538,
+    0.1026,
+    0.1026
+   ],
+   "verdict": "WEAK",
+   "note": "月搜索477，需求偏窄",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "Reisenapf",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [],
+     "abaSearchVolume": [],
+     "top3ClickShare": [],
+     "top3ConversionShare": []
+    }
+   }
+  }
+ ]
+}

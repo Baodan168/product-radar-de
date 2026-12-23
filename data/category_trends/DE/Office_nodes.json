@@ -1,0 +1,497 @@
+{
+ "site": "DE",
+ "category": "Office",
+ "query": "bürobedarf schreibwaren",
+ "fetched_at": "2026-12-09T11:25:51",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "192416031:197751031",
+  "name": "Bürobedarf & Schreibwaren:Büromaterial",
+  "nodePath": [
+   "Bürobedarf & Schreibwaren:Büromaterial"
+  ],
+  "productCount": 34828
+ },
+ "nodes": [
+  {
+   "categoryId": "192416031",
+   "name": "Bürobedarf & Schreibwaren",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren"
+   ],
+   "productCount": 75905
+  },
+  {
+   "categoryId": "192416031:197751031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial"
+   ],
+   "productCount": 34828
+  },
+  {
+   "categoryId": "192416031:197757031",
+   "name": "Bürobedarf & Schreibwaren:Umschläge & Versandzubehör",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Umschläge & Versandzubehör"
+   ],
+   "productCount": 13150
+  },
+  {
+   "categoryId": "192416031:197753031",
+   "name": "Bürobedarf & Schreibwaren:Papierprodukte",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Papierprodukte"
+   ],
+   "productCount": 12043
+  },
+  {
+   "categoryId": "192416031:197757031:202987031",
+   "name": "Bürobedarf & Schreibwaren:Umschläge & Versandzubehör:Packmaterialien",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Umschläge & Versandzubehör:Packmaterialien"
+   ],
+   "productCount": 11049
+  },
+  {
+   "categoryId": "192416031:197757031:202987031:9518061031",
+   "name": "Bürobedarf & Schreibwaren:Umschläge & Versandzubehör:Packmaterialien:Geschenkverpackungen",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Umschläge & Versandzubehör:Packmaterialien:Geschenkverpackungen"
+   ],
+   "productCount": 10505
+  },
+  {
+   "categoryId": "192416031:197756031",
+   "name": "Bürobedarf & Schreibwaren:Schreibwaren",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Schreibwaren"
+   ],
+   "productCount": 8466
+  },
+  {
+   "categoryId": "192416031:197751031:202740031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Schreibtischzubehör & Ablage",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Schreibtischzubehör & Ablage"
+   ],
+   "productCount": 8446
+  },
+  {
+   "categoryId": "192416031:197751031:202797031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Etiketten, Register & Stempel",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Etiketten, Register & Stempel"
+   ],
+   "productCount": 8220
+  },
+  {
+   "categoryId": "192416031:197753031:202900031",
+   "name": "Bürobedarf & Schreibwaren:Papierprodukte:Karten",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Papierprodukte:Karten"
+   ],
+   "productCount": 6467
+  },
+  {
+   "categoryId": "192416031:197757031:202987031:9518061031:9518062031",
+   "name": "Bürobedarf & Schreibwaren:Umschläge & Versandzubehör:Packmaterialien:Geschenkverpackungen:Geschenktaschen",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Umschläge & Versandzubehör:Packmaterialien:Geschenkverpackungen:Geschenktaschen"
+   ],
+   "productCount": 5333
+  },
+  {
+   "categoryId": "192416031:197753031:202900031:5248501031",
+   "name": "Bürobedarf & Schreibwaren:Papierprodukte:Karten:Grußkarten",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Papierprodukte:Karten:Grußkarten"
+   ],
+   "productCount": 5258
+  },
+  {
+   "categoryId": "192416031:197751031:202797031:202801031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Etiketten, Register & Stempel:Etiketten & Aufkleber",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Etiketten, Register & Stempel:Etiketten & Aufkleber"
+   ],
+   "productCount": 4842
+  },
+  {
+   "categoryId": "192416031:197756031:202971031",
+   "name": "Bürobedarf & Schreibwaren:Schreib- & Korrekturbedarf:Füllfederhalter & Kugelschreiber",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Schreib- & Korrekturbedarf:Füllfederhalter & Kugelschreiber"
+   ],
+   "productCount": 4735
+  },
+  {
+   "categoryId": "192416031:197751031:202740031:202746031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Schreibtischzubehör & Ablage:Kleinteileaufbewahrung",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Schreibtischzubehör & Ablage:Kleinteileaufbewahrung"
+   ],
+   "productCount": 4184
+  },
+  {
+   "categoryId": "192416031:197753031:202905031",
+   "name": "Bürobedarf & Schreibwaren:Papierprodukte:Blöcke, Hefte & Blankobücher",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Papierprodukte:Blöcke, Hefte & Blankobücher"
+   ],
+   "productCount": 3762
+  },
+  {
+   "categoryId": "192416031:197758031",
+   "name": "Bürobedarf & Schreibwaren:Kalender, Planer & Organizer",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Kalender, Planer & Organizer"
+   ],
+   "productCount": 3702
+  },
+  {
+   "categoryId": "192416031:197751031:202833031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Präsentationszubehör",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Präsentationszubehör"
+   ],
+   "productCount": 3439
+  },
+  {
+   "categoryId": "192416031:197751031:202848031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Klebebänder, Klebstoffe & Befestigungsmittel",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Klebebänder, Klebstoffe & Befestigungsmittel"
+   ],
+   "productCount": 3147
+  },
+  {
+   "categoryId": "192416031:197751031:202764031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Mappen, Ordner & Zubehör",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Mappen, Ordner & Zubehör"
+   ],
+   "productCount": 3093
+  },
+  {
+   "categoryId": "192416031:197757031:202987031:9518061031:9518063031",
+   "name": "Bürobedarf & Schreibwaren:Umschläge & Versandzubehör:Packmaterialien:Geschenkverpackungen:Geschenkkartons",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Umschläge & Versandzubehör:Packmaterialien:Geschenkverpackungen:Geschenkkartons"
+   ],
+   "productCount": 2476
+  },
+  {
+   "categoryId": "192416031:197751031:202793031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Werksausweise, Namensschildchen & Zubehör",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Werksausweise, Namensschildchen & Zubehör"
+   ],
+   "productCount": 2339
+  },
+  {
+   "categoryId": "192416031:197754031",
+   "name": "Bürobedarf & Schreibwaren:Büroelektronik",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büroelektronik"
+   ],
+   "productCount": 2166
+  },
+  {
+   "categoryId": "192416031:197751031:202740031:202746031:8556819031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Schreibtischzubehör & Ablage:Kleinteileaufbewahrung:Federmäppchen",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Schreibtischzubehör & Ablage:Kleinteileaufbewahrung:Federmäppchen"
+   ],
+   "productCount": 2158
+  },
+  {
+   "categoryId": "192416031:197751031:202764031:202772031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Mappen, Ordner & Zubehör:Mappen & Sammler",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Mappen, Ordner & Zubehör:Mappen & Sammler"
+   ],
+   "productCount": 1861
+  },
+  {
+   "categoryId": "192416031:197753031:202916031",
+   "name": "Bürobedarf & Schreibwaren:Papierprodukte:Papier",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Papierprodukte:Papier"
+   ],
+   "productCount": 1802
+  },
+  {
+   "categoryId": "192416031:197751031:202725031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Ringbücher & Zubehör",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Ringbücher & Zubehör"
+   ],
+   "productCount": 1721
+  },
+  {
+   "categoryId": "192416031:197751031:202793031:202794031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Werksausweise, Namensschildchen & Zubehör:Ausweishüllen",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Werksausweise, Namensschildchen & Zubehör:Ausweishüllen"
+   ],
+   "productCount": 1635
+  },
+  {
+   "categoryId": "192416031:197751031:202797031:202798031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Etiketten, Register & Stempel:Lesezeichen",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Etiketten, Register & Stempel:Lesezeichen"
+   ],
+   "productCount": 1632
+  },
+  {
+   "categoryId": "192416031:197751031:202848031:202852031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Klebebänder, Klebstoffe & Befestigungsmittel:Klammern & Ringe",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Klebebänder, Klebstoffe & Befestigungsmittel:Klammern & Ringe"
+   ],
+   "productCount": 1559
+  },
+  {
+   "categoryId": "192416031:197751031:202793031:202794031:52171412031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Werksausweise, Namensschildchen & Zubehör:Ausweishüllen:Ausweishüllen",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Werksausweise, Namensschildchen & Zubehör:Ausweishüllen:Ausweishüllen"
+   ],
+   "productCount": 1527
+  },
+  {
+   "categoryId": "192416031:197757031:202987031:9518061031:14189311",
+   "name": "Bürobedarf & Schreibwaren:Umschläge & Versandzubehör:Packmaterialien:Geschenkverpackungen:Geschenkpapier",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Umschläge & Versandzubehör:Packmaterialien:Geschenkverpackungen:Geschenkpapier"
+   ],
+   "productCount": 1373
+  },
+  {
+   "categoryId": "192416031:197751031:202740031:202746031:202750031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Schreibtischzubehör & Ablage:Kleinteileaufbewahrung:Stiftköcher",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Schreibtischzubehör & Ablage:Kleinteileaufbewahrung:Stiftköcher"
+   ],
+   "productCount": 1364
+  },
+  {
+   "categoryId": "192416031:197756031:202967031",
+   "name": "Bürobedarf & Schreibwaren:Schreibwaren:Stifte",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Schreibwaren:Stifte"
+   ],
+   "productCount": 1316
+  },
+  {
+   "categoryId": "192416031:197755031",
+   "name": "Bürobedarf & Schreibwaren:Schule & Universität",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Schule & Universität"
+   ],
+   "productCount": 1285
+  },
+  {
+   "categoryId": "192416031:197751031:202764031:202772031:202777031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Mappen, Ordner & Zubehör:Mappen & Sammler:Fächer- and Ordnungsmappen",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Mappen, Ordner & Zubehör:Mappen & Sammler:Fächer- and Ordnungsmappen"
+   ],
+   "productCount": 1252
+  },
+  {
+   "categoryId": "192416031:197756031:202971031:202978031",
+   "name": "Bürobedarf & Schreibwaren:Schreibwaren:Füllfederhalter & Kugelschreiber:Druckkugelschreiber",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Schreibwaren:Füllfederhalter & Kugelschreiber:Druckkugelschreiber"
+   ],
+   "productCount": 1196
+  },
+  {
+   "categoryId": "192416031:197758031:202992031",
+   "name": "Bürobedarf & Schreibwaren:Kalender, Planer & Organizer:Terminkalender",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Kalender, Planer & Organizer:Terminkalender"
+   ],
+   "productCount": 1190
+  },
+  {
+   "categoryId": "192416031:197751031:202797031:202801031:9518106031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Etiketten, Register & Stempel:Etiketten & Aufkleber:Sticker",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Etiketten, Register & Stempel:Etiketten & Aufkleber:Sticker"
+   ],
+   "productCount": 1156
+  },
+  {
+   "categoryId": "192416031:197751031:202797031:202801031:202803031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Etiketten, Register & Stempel:Etiketten & Aufkleber:Universal-Aufkleber",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Etiketten, Register & Stempel:Etiketten & Aufkleber:Universal-Aufkleber"
+   ],
+   "productCount": 1138
+  },
+  {
+   "categoryId": "192416031:197753031:202905031:202910031",
+   "name": "Bürobedarf & Schreibwaren:Papierprodukte:Blöcke, Hefte & Blankobücher:Notizblöcke",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Papierprodukte:Blöcke, Hefte & Blankobücher:Notizblöcke"
+   ],
+   "productCount": 1124
+  },
+  {
+   "categoryId": "192416031:197756031:202961031",
+   "name": "Bürobedarf & Schreibwaren:Schreibwaren:Marker & Filzstifte",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Schreibwaren:Marker & Filzstifte"
+   ],
+   "productCount": 1115
+  },
+  {
+   "categoryId": "192416031:197757031:202981031",
+   "name": "Bürobedarf & Schreibwaren:Umschläge & Versandzubehör:Umschläge",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Umschläge & Versandzubehör:Umschläge"
+   ],
+   "productCount": 1111
+  },
+  {
+   "categoryId": "192416031:197756031:202971031:202974031",
+   "name": "Bürobedarf & Schreibwaren:Schreibwaren:Füllfederhalter & Kugelschreiber:Gelschreiber",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Schreibwaren:Füllfederhalter & Kugelschreiber:Gelschreiber"
+   ],
+   "productCount": 1065
+  },
+  {
+   "categoryId": "192416031:197751031:202740031:202759031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Schreibtischzubehör & Ablage:Leselupen",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Schreibtischzubehör & Ablage:Leselupen"
+   ],
+   "productCount": 991
+  },
+  {
+   "categoryId": "192416031:197751031:202797031:202815031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Etiketten, Register & Stempel:Stempel & Zubehör",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Etiketten, Register & Stempel:Stempel & Zubehör"
+   ],
+   "productCount": 948
+  },
+  {
+   "categoryId": "192416031:197758031:202996031",
+   "name": "Bürobedarf & Schreibwaren:Kalender, Planer & Organizer:Wandkalender",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Kalender, Planer & Organizer:Wandkalender"
+   ],
+   "productCount": 924
+  },
+  {
+   "categoryId": "192416031:197751031:9518117031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Geometrie & Messen",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Geometrie & Messen"
+   ],
+   "productCount": 876
+  },
+  {
+   "categoryId": "192416031:197753031:202905031:202913031",
+   "name": "Bürobedarf & Schreibwaren:Papierprodukte:Blöcke, Hefte & Blankobücher:Selbstklebende Notizzettel",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Papierprodukte:Blöcke, Hefte & Blankobücher:Selbstklebende Notizzettel"
+   ],
+   "productCount": 851
+  },
+  {
+   "categoryId": "192416031:197756031:202956031",
+   "name": "Bürobedarf & Schreibwaren:Schreibwaren:Radiergummis & Korrekturtools",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Schreibwaren:Radiergummis & Korrekturtools"
+   ],
+   "productCount": 820
+  },
+  {
+   "categoryId": "192416031:197751031:202833031:9518128031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Präsentationszubehör:Magnete",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Präsentationszubehör:Magnete"
+   ],
+   "productCount": 815
+  },
+  {
+   "categoryId": "192416031:197751031:202725031:202728031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Ringbücher & Zubehör:Ringbücher",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Ringbücher & Zubehör:Ringbücher"
+   ],
+   "productCount": 814
+  },
+  {
+   "categoryId": "192416031:197757031:202981031:9518055031",
+   "name": "Bürobedarf & Schreibwaren:Umschläge & Versandzubehör:Umschläge:Grußkarten & Einladungsumschläge",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Umschläge & Versandzubehör:Umschläge:Grußkarten & Einladungsumschläge"
+   ],
+   "productCount": 805
+  },
+  {
+   "categoryId": "192416031:197751031:202821031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Geldaufbewahrung",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Geldaufbewahrung"
+   ],
+   "productCount": 784
+  },
+  {
+   "categoryId": "192416031:197751031:202842031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Hefter & Locher",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Hefter & Locher"
+   ],
+   "productCount": 765
+  },
+  {
+   "categoryId": "192416031:197753031:202916031:9518088031",
+   "name": "Bürobedarf & Schreibwaren:Papierprodukte:Papier:Drucker- & Kopierpapier",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Papierprodukte:Papier:Drucker- & Kopierpapier"
+   ],
+   "productCount": 737
+  },
+  {
+   "categoryId": "192416031:197755031:16241186031",
+   "name": "Bürobedarf & Schreibwaren:Schule & Universität:Lehrmaterialien",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Schule & Universität:Lehrmaterialien"
+   ],
+   "productCount": 720
+  },
+  {
+   "categoryId": "192416031:197751031:202797031:202815031:202817031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Etiketten, Register & Stempel:Stempel & Zubehör:Stempel",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Etiketten, Register & Stempel:Stempel & Zubehör:Stempel"
+   ],
+   "productCount": 716
+  },
+  {
+   "categoryId": "192416031:197751031:202848031:202854031",
+   "name": "Bürobedarf & Schreibwaren:Büromaterial:Klebebänder, Klebstoffe & Befestigungsmittel:Reißnägel & Pinnnadeln",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Büromaterial:Klebebänder, Klebstoffe & Befestigungsmittel:Reißnägel & Pinnnadeln"
+   ],
+   "productCount": 711
+  },
+  {
+   "categoryId": "192416031:197757031:202983031",
+   "name": "Bürobedarf & Schreibwaren:Umschläge & Versandzubehör:Versandtaschen & -kartons",
+   "nodePath": [
+    "Bürobedarf & Schreibwaren:Umschläge & Versandzubehör:Versandtaschen & -kartons"
+   ],
+   "productCount": 699
+  }
+ ]
+}

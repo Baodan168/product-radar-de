@@ -1,0 +1,4970 @@
+{
+ "B0GSBLJQ8C": {
+  "cat": "Bathroom",
+  "reviews": [],
+  "fetched_at": "2026-12-09T13:54:07"
+ },
+ "B09PBTDXXR": {
+  "cat": "Bathroom",
+  "reviews": [],
+  "fetched_at": "2026-12-09T13:54:34"
+ },
+ "B000O71C88": {
+  "cat": "Bedding",
+  "reviews": [],
+  "fetched_at": "2026-12-09T13:54:59"
+ },
+ "B09KY12TCZ": {
+  "cat": "Bedding",
+  "reviews": [],
+  "fetched_at": "2026-12-09T13:55:27"
+ },
+ "B0DTJ2KXLK": {
+  "cat": "Cleaning",
+  "reviews": [],
+  "fetched_at": "2026-12-09T13:55:55"
+ },
+ "B0G52LPW7R": {
+  "cat": "Cleaning",
+  "reviews": [],
+  "fetched_at": "2026-12-09T13:56:23"
+ },
+ "B0B3SVYXH5": {
+  "cat": "Crafts",
+  "reviews": [],
+  "fetched_at": "2026-12-09T13:56:52"
+ },
+ "B0BPYCDZTB": {
+  "cat": "Crafts",
+  "reviews": [],
+  "fetched_at": "2026-12-09T13:57:17"
+ },
+ "B09314WFNZ": {
+  "cat": "DIY",
+  "reviews": [],
+  "fetched_at": "2026-12-09T13:57:45"
+ },
+ "B0001P19PY": {
+  "cat": "DIY",
+  "reviews": [
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "MrNight",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Pues eso.La idea es buena, pero la práctica no, el aparato se mueve, no es preciso, etc... lo compré por probar y la verdad es que no va demasiado bien.",
+    "country": "Spanien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2014-12-23T00:00:00.000Z",
+    "dateOriginal": "23. Dezember 2014",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DEROAX0ES44H8G1",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "La idea es buena pero la práctica....",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Cliente Amazon",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "fuori asse. il foto non è centrale. bisogna intervenire con dei spessori",
+    "country": "Italien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2020-01-20T00:00:00.000Z",
+    "dateOriginal": "20. Januar 2020",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER25W4ZD1MC65S",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "bassa qualità",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Client d'Amazon",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Produit très basique nécessitant d'autres outils  pour une utilisation optimale (établi qui ne bouge pas, serres joints de qualité).Bof donc.",
+    "country": "Frankreich",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2017-09-26T00:00:00.000Z",
+    "dateOriginal": "26. September 2017",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER2EK0QIFV0IXVK",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Bof",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Bigmous",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Nous avons renvoyés ce produit.",
+    "country": "Frankreich",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2019-06-27T00:00:00.000Z",
+    "dateOriginal": "27. Juni 2019",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DERJ45SM1IHE5F",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Précision approximative !",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Raúl",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Poco util.venvel lidell lo benden de su marca por 9 eur",
+    "country": "Spanien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2019-01-03T00:00:00.000Z",
+    "dateOriginal": "3. Januar 2019",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER1O6KDOLFZARSU",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "los hay mejores y mucho más baratos",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Emmanuel ZEIGER",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Outillage totalement inutile !!!Aucune précisionAucune notice",
+    "country": "Frankreich",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2019-03-17T00:00:00.000Z",
+    "dateOriginal": "17. März 2019",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER2LBSOFJW2C835",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "A éviter",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "xerox",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Produit basique et peu efficace. Précision plus qu'aléatoire car ce produit est très peu stable. Il est surtout quasiment impossible del'utiliser tout seul.",
+    "country": "Frankreich",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2017-10-24T00:00:00.000Z",
+    "dateOriginal": "24. Oktober 2017",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER1FFRNE80OC1HL",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Sans intérêt!",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Francisco",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "No tiene utilidad. Ninguna precisión. Mejor hacerlo a ojo que utilizar este despropósito. Gasto innecesario. Valoración muy negativa para este producto.",
+    "country": "Spanien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2018-08-02T00:00:00.000Z",
+    "dateOriginal": "2. August 2018",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER3VRM1B8C6V2XW",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "No vale para nada",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Loic",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Horrible à utiliser, je n’arrive pas à l’itiliser, j’ai jamais plus m’en servir , je vous conseille d’attendre un peu et de prendre une tourilloneuse (pour environ 160€ )",
+    "country": "Frankreich",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2018-01-16T00:00:00.000Z",
+    "dateOriginal": "16. Januar 2018",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER1T7954OI5HL8A",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Nul",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "david",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Producto de mucha dificultad de manejo. Despues de mas de 100 taladros no fui capaz de hacer quedar las 2 maderas enrasadas. Al hacer el taladro siempre se descoloca, y por poco que sea nunca quedara perfectamente enrasado. No lo recomiendo si buscas encajes perfectos",
+    "country": "Spanien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2016-11-20T00:00:00.000Z",
+    "dateOriginal": "20. November 2016",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER10QRYQL3TEM93",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Javier",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "giuliano",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "E' UN ATTREZZO PRATICAMENTE INUTILIZZABILE. E' IMPOSSIBILE TENERLO FERMO MENTRE SI PRATICA IL FORO SU ASSI LUNGHE 2 MT DA 27MM PER SPINATURA DA 10MM, NONOSTANTE POSSEGGA UN OTTIMO BANCO DA LAVORO. L'IDEA E' BUONA MA OCCORREREBBE UN SISTEMA DI BLOCCAGGIO CHE NON SIA A MANO PER DARE UN MINIMO DI PRECISIONE. RESTITUIRO' IL PRODOTTO E ACQUISTERO' UN SISTEMA GIA' COLLAUDATO DA MIO FRATELLO E PERFETTAMENTE FUNZIONANTE (MORSETTO DA SPINATURA P&G 6/8/10 MM CON MORSETTO).",
+    "country": "Italien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2018-03-06T00:00:00.000Z",
+    "dateOriginal": "6. März 2018",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER1DBVCIYTRQYLV",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "SPINATURA WOLFCRAFT 4640000",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Nicola",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "È facile da usare ma quando vai per bucare il legno la boccola di ferro si surriscalda e scioglie la plastica di con cui è formato il pezzo",
+    "country": "Italien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2020-01-28T00:00:00.000Z",
+    "dateOriginal": "28. Januar 2020",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DERRG3RTOWLGDNG",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Non buono",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "pedro",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Herramienta simple poco precisa y demasiado engorrosa.procedi a su devolucion",
+    "country": "Spanien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2020-01-18T00:00:00.000Z",
+    "dateOriginal": "18. Januar 2020",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER1GOHGUWT52HXO",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Ni fu ni fa",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "houssin",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Il vaut mieux percé à l’œil c'est complètement inutile car pas de repère pour le centre du trou lorsque qu'on le place sur une planche.Encore un article qui va rester au fond du tiroir un moment avant d’atterrir à la Benne",
+    "country": "Frankreich",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2017-11-10T00:00:00.000Z",
+    "dateOriginal": "10. November 2017",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DERUDLVEU7T8560",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Inutile",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "eric c",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Acheté en meme temps que le guide KWB 758000 afin de les comparer... Ce Wolfcraft est totalement instable, n'offre pas de surface porteuse ni d'équerrage, donc autant percer à la main sans guide... le KWB est nettement mieux, même si pas parfait (j'ai quand même pu réaliser une armoire de 2m en MDF après avoir pris le coup avec ce dernier). Donc retour Amazon dont le service client est toujours à la hauteur!",
+    "country": "Frankreich",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2016-01-28T00:00:00.000Z",
+    "dateOriginal": "28. Januar 2016",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DEROPC5JV8IH5JA",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Totalement inutilisable",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Cliente Amazon",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Prodotto inutile, tra l'altro si sposta mentre si aziona il trapano",
+    "country": "Italien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2021-04-11T00:00:00.000Z",
+    "dateOriginal": "11. April 2021",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER2D6781E6E126J",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Possibile che sul mercato non esiste un distanziatore decente?",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Xavi",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "No sirve para espigas pequeñas",
+    "country": "Spanien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2021-03-13T00:00:00.000Z",
+    "dateOriginal": "13. März 2021",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER2G00GLJAFO7W9",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Un fiasco",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Elestebi",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "La plantilla cumple bien su cometido, pero el envoltorio vino grapado y al abrirlo la sensación fue de algo ya usado , con algo de óxido  y marcas de desgaste en las guías metálicas de la plantilla,  no lo devolví por que lo necesitaba urgentemente .",
+    "country": "Spanien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2019-02-24T00:00:00.000Z",
+    "dateOriginal": "24. Februar 2019",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": true,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER1F2SU1I9DYU9N",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Con signos de haber sido usado.",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Pino Man",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Purtroppo per certi lavori ci vuole la precisione e il giusto attrezzo, mi sono fatto abbagliare ... usato solo una volta non è quello che pensavo, se non sei attrezzato con un piano di lavoro e morsetti risultati insufficienti",
+    "country": "Italien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2021-03-07T00:00:00.000Z",
+    "dateOriginal": "7. März 2021",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DERCPLO5F1YKTFQ",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Acquisto sbagliato",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "DONATO",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Onestamente credevo che questo marchio producesse prodotti quanto meno di livello medio...ho dovuto ricredermi al primo utilizzo la manopola in plastica ha cominciato a girare a vuoto senza quindi stringere il fermo sotto..l' ho smontata e riparata alla buona ..prodotto studiato davvero male non acquisterò più una cinesata del genere e starò alla larga da questo marchio",
+    "country": "Italien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2020-09-05T00:00:00.000Z",
+    "dateOriginal": "5. September 2020",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER3HPGDAL20I4Z",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Prodotto davvero scarso...quasi imbarazzante",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "birola",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "...la descrizione recita: \"Tavole con uno spessore da 12 a 30 mm\", ma non specifica che per le spine da 6 mm e quelle da 8 mm, lo spessore massimo si aggira attorno ai 25 mm.......anzi; dopo aver letto le istruzioni allegate scopro che: per spina 8 mm spessore max 18 mm e 14 mm per quella da 6 mm..Averlo saputo prima, visto che ho acquistato sempre Wolfcraft spine da 8 che devo usare su tavole di spesso 22 mm.Non lo restituisco perchè con qualche trucco si riesce comunque ad usarlo, però......",
+    "country": "Italien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2019-09-04T00:00:00.000Z",
+    "dateOriginal": "4. September 2019",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": true,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER2TT5V8CBFP0EE",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Descrizione fuorviante..",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Mr D N Bourner",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "The guide moves too easily. It is poor quality.",
+    "country": "Großbritannien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2017-10-03T00:00:00.000Z",
+    "dateOriginal": "3. Oktober 2017",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER264L8CFAFDDUE",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Toot",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Rocchi G.",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Mi sarei aspettato che nella confezione, oltre alla guida per giunzioni, fossero presenti anche le punte per i fori. Troppa fatica per la Wolfcraft nell'aggiungere le punte per forare? Altrettanta fatica per me nel dare 5 stelle al prodotto! Una stella, non di più. Ed è già troppo!!!",
+    "country": "Italien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2021-06-01T00:00:00.000Z",
+    "dateOriginal": "1. Juni 2021",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER3MOQAPLJOGZJU",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Un gig. Anzi la metà.",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Client d'Amazon",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Après plusieurs mois d'utilisation, ce produit est absolument inutile. Il est imprécis, pas pratique. C'est vraiment jeter de l'argent par les fenêtres. Vous arriverez à un meilleur résultat sans ce guide.",
+    "country": "Frankreich",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2021-08-07T00:00:00.000Z",
+    "dateOriginal": "7. August 2021",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER2JGLBNHIQI095",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Inutile",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Antonio",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Attrezzo dalla qualità discutibile e impreciso.È problematico tenerlo fermo durante l'utilizzo e comunque, anche utilizzando dei morsetti, le parti non risultano mai perfettamente allineate. Soldi sprecati!",
+    "country": "Italien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2022-03-21T00:00:00.000Z",
+    "dateOriginal": "21. März 2022",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DERY4YYAMGI5XPW",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Impreciso e di scarsa qualità",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "G-Force",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Worked for the first few joints, albeit a little bit inaccurate. Then the thread on the screw wore through and it is now pretty much unusable. Waste of money. Bought the Clarke jig to replace it which has done the job.",
+    "country": "Großbritannien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2016-11-01T00:00:00.000Z",
+    "dateOriginal": "1. November 2016",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER2CSG0PZHN13KJ",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Waste of money",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Stéfs 973",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Je suis.deçu par cet article, car il est vraiment tres tres utile et pratique mais pas tres solide, des la 1 ere utilisation  il y avait un decalade  de l axe ..et encore pire lors de la 2 eme utilisation. Je n ai pas pu finir mon bricolage avec ce guide qui ne percaitplus droit..voir photos..avec foret diametre 10 avec butee wolfcraft egalement. Je pense que la base ne devrait pas etre en plastique mais en metal.... j espere qu Amazon ou wolfcraft va me renvoyer un.nouveau...Cordialement..",
+    "country": "Frankreich",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2017-09-04T00:00:00.000Z",
+    "dateOriginal": "4. September 2017",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": true,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER2M6JNZFCMNV4U",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Wolfcraft guide tourillons",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Bootybear",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "waste of money, awkward",
+    "country": "Großbritannien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2019-11-20T00:00:00.000Z",
+    "dateOriginal": "20. November 2019",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER260QMC0KXLK9Q",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "wouldn't recommend",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Francesco",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "26 euro sono tantissimi. È di plastica, dovrebbe costare 10 euro spedita",
+    "country": "Italien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2023-10-16T00:00:00.000Z",
+    "dateOriginal": "16. Oktober 2023",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DERXUOWOT3CM2LU",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Quasi 26 euro",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "LEPROVOST",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Je le déconseille fortement dans tous les cas si vous avez plus de 3 tourillons à mettre en place... Une horreur tant au niveau de la précision que du côté pratique pour être efficace... Même un bricoleur occasionnel n'y trouvera pas son compte. Cet outil ne devrait pas être vendu et l'ingénieur qui à conçu ça est vraiment nul... L'outil ne comporte aucun défaut sauf que faire les trous et les alignements à l'oeil est beaucoup précis qu'avec cet outil. Je vais  d'ailleurs demander à être remboursé c'est inadmissible que cette marque vende cela !",
+    "country": "Frankreich",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2018-12-15T00:00:00.000Z",
+    "dateOriginal": "15. Dezember 2018",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER6TZAP9UL861Q",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Une catastrophe",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Cliente Amazon",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Oggetto arrivato dentro una scatoletta di cartone senza la sua confezione originale convari segni di usura in poche parole già usato.ditta poco seria. Sicuramente farò il reso.",
+    "country": "Italien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2023-09-27T00:00:00.000Z",
+    "dateOriginal": "27. September 2023",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER2708YWN2Z7JDP",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Oggetto non nuovo",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "giovanni",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Il prodotto è instabile e si muove facilmente durante il lavoro,  difficile realizzare spinature precise. Non lo consiglio. Per realizzare spinature decenti consiglio di acquistare l’attrezzo più costoso sempre della stessa marca , io lo uso da qualche anno e devo dire che è molto stabile e preciso.",
+    "country": "Italien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2023-01-06T00:00:00.000Z",
+    "dateOriginal": "6. Januar 2023",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER135AZ82ROXJV9",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Pessimo",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Fra",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Non mi è piaciuto",
+    "country": "Italien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2024-12-21T00:00:00.000Z",
+    "dateOriginal": "21. Dezember 2024",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER2BWMLDXQOIDYO",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Pessimo",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Maris",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "No realiza el centrado perfecto, habiendo un descentramiento de un milímetro y algunas décimas, lo cual es inaceptable. Mala compra.",
+    "country": "Spanien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2024-10-29T00:00:00.000Z",
+    "dateOriginal": "29. Oktober 2024",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DERJ6F689EEWWHE",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Poco preciso",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Valerio",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Prodotto subito reso in quanto è impossibile (almeno per uno poco pratico come me) centrare bene sul pezzo, il prodotto è molto grosso e quando si agisce su tavole di dimensioni ridotte viene difficile tenrlo fermo e con l'altra mano effettuare il foro. Forse saro' io incapace ma un prodotto che viene descritto facile da usare dovrebbe andar bene per tutte le persone anche semplici hobbisty",
+    "country": "Italien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2022-12-27T00:00:00.000Z",
+    "dateOriginal": "27. Dezember 2022",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER225ODJF462XBO",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "complicato da usare",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Seba",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "La guia llega sin pieza para bloquear la parte inferior verde. En la foto se ve la pieza transparente que falta. Es la guia de un amigo. La que me ha llegado no la tenía.He tenido que devolverla.No recomiendo este producto.",
+    "country": "Spanien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2024-02-17T00:00:00.000Z",
+    "dateOriginal": "17. Februar 2024",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": true,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER1PFWRPFCA0S41",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "llega sin pieza para bloquear",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "mirco rorberi",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Al secondo foro che ho fatto sulla guida da 8 mm, la bronzina si è talmente riscaldata che ha fuso la plastica, cosi ura non è più utilizzabile",
+    "country": "Italien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2024-11-09T00:00:00.000Z",
+    "dateOriginal": "9. November 2024",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DERF8N079ZE34ZR",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Non lo riacquisterei",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Zoe",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "I finally got around to using it after the closing of the return window. The bolt that secures the adjuster, the most important part for accurate and consistent holes isn’t long enough and doesn’t secure in place! Ineffective and can’t be used.",
+    "country": "Großbritannien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2021-04-09T00:00:00.000Z",
+    "dateOriginal": "9. April 2021",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER1XDSGQIYMY6WH",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Ineffective",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Luca_P",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Sicuramente ottimo prodotto, se lo volevo di seconda mano lo avrei ordinato direttamente io arrivato senza confezione e sicuramente anche usato",
+    "country": "Italien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2025-04-09T00:00:00.000Z",
+    "dateOriginal": "9. April 2025",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DER1J3WEYN2HISEG",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Se lo volevo usato lo avrei ordinato direttamente io",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0001P19PY",
+    "attributesOriginal": [
+     {
+      "Stil": "Meisterdübler"
+     }
+    ],
+    "author": "Lisa Jepson",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "This product was sent out of original packaging with several scuff marks so it’s second hand not brand new.",
+    "country": "Großbritannien",
+    "createTime": "2026-11-10T11:16:01.871Z",
+    "date": "2023-09-13T00:00:00.000Z",
+    "dateOriginal": "13. September 2023",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": true,
+    "market": "DE",
+    "parent": "B0DTJ1C9LR",
+    "reviewId": "DERX3VHWYSXPSKD",
+    "skus": [
+     "Stil: Meisterdübler"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Product badly scuffed",
+    "verified": true,
+    "video": false,
+    "vine": false
+   }
+  ],
+  "fetched_at": "2026-12-09T13:58:13"
+ },
+ "B003JQKCZA": {
+  "cat": "Garden",
+  "reviews": [],
+  "fetched_at": "2026-12-09T13:58:38"
+ },
+ "B0G211SG28": {
+  "cat": "Garden",
+  "reviews": [
+   {
+    "asin": "B0G211SG28",
+    "attributesOriginal": [
+     {
+      "Stil": "Rasen und Terrassen"
+     }
+    ],
+    "author": "Klaus Meyer",
+    "authorId": "AGN66VNBKQ5WNABWFTSNB5YIL3DA",
+    "authorLink": "/gp/profile/amzn1.account.AGN66VNBKQ5WNABWFTSNB5YIL3DA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Das war einmal wieder ein Reinfall, ich habe das Gerät als Geschenk bekommen. Meine anfängliche Befürchtung hat sich bestätigt. Vor langer Zeit hatten wir ein Gerät eines Mitbewerbers (Markenhersteller aus Deutschland). Dieses Gerät hat nichts gebracht und ist nach einiger Zeit in den Sperrmüll gelandet. Gardena kann es ebenso nicht. Ca. 300m2 Rasen sind zu bewältigen. Wir haben Mitte Oktober und der Herbst fängt gerade erst an. Also wenig Laub auf dem Rasen. Ein Käufer schreibt das 50% liegen bleibt, mein empfinden sind mindestens 75%. Nicht das ich jedem Blatt hinterher rennen möchte, aber nachdem ich min. 3 Mal über die selbe Fläche gefahren bin und es nicht besonders anders aussieht, habe ich nach 2 Stunden Probelauf aufgegeben. Egal ob das Laub vom Ahorn, Wein, Rhododendron kommt, der Sammler schiebt das Laub vor sich her und nur ein Bruchteil landet im Korb. Beim Nussbaum lagen noch  ein paar Nüsse im Laub, die müssten wohl vorher aussortiert werden🥴. Mit Zusammenbau, Probefahren, säubern, einpacken und zu Hermes zurück bringen, 5 Stunden Freizeit vergeudet.",
+    "country": "Deutschland",
+    "createTime": "2026-10-29T05:29:36.767Z",
+    "date": "2026-10-18T00:00:00.000Z",
+    "dateOriginal": "18. Oktober 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "Eine Person fand diese Informationen hilfreich",
+    "image": false,
+    "market": "DE",
+    "parent": "B0GV561SCX",
+    "reviewId": "DER2RXDJBWMITLCN",
+    "skus": [
+     "Stil: Rasen und Terrassen"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Nutzloses Gartengerät",
+    "verified": false,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0G211SG28",
+    "attributesOriginal": [
+     {
+      "Stil": "Rasen und Terrassen"
+     }
+    ],
+    "author": "Beate",
+    "authorId": "AGBEHBDKS5533AVTTZDNELJNJPOA",
+    "authorLink": "/gp/profile/amzn1.account.AGBEHBDKS5533AVTTZDNELJNJPOA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Das Ergebnis ist leider nicht so wie ich mir das vorgestellt habe.",
+    "country": "Deutschland",
+    "createTime": "2026-10-29T05:29:36.767Z",
+    "date": "2026-07-19T00:00:00.000Z",
+    "dateOriginal": "19. Juli 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "Eine Person fand diese Informationen hilfreich",
+    "image": false,
+    "market": "DE",
+    "parent": "B0GV561SCX",
+    "reviewId": "DER2NYCJXZC6HOVG",
+    "skus": [
+     "Stil: Rasen und Terrassen"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Lindenlaub",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0G211SG28",
+    "attributesOriginal": [
+     {
+      "Stil": "Rasen und Terrassen"
+     }
+    ],
+    "author": "Amazon Kunde",
+    "authorId": "AHIG6WSLXWVEBZMEIPKXD4KPEGKQ",
+    "authorLink": "/gp/profile/amzn1.account.AHIG6WSLXWVEBZMEIPKXD4KPEGKQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Einmal benutzt der fangkorb ist sofort gerissen...nicht für die Terrasse bzw Pflaster geeignet  Ich brauch einen neuen fangkorb??",
+    "country": "Deutschland",
+    "createTime": "2026-10-29T05:29:36.767Z",
+    "date": "2026-10-22T00:00:00.000Z",
+    "dateOriginal": "22. Oktober 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": true,
+    "market": "DE",
+    "parent": "B0GV561SCX",
+    "reviewId": "DER83ZTXAGUZW4C",
+    "skus": [
+     "Stil: Rasen und Terrassen"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "GARDENA RASENSAMMLER",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0G211SG28",
+    "attributesOriginal": [
+     {
+      "Stil": "Rasen und Terrassen"
+     }
+    ],
+    "author": "alster.pictures",
+    "authorId": "AF45DM5IGXDFEXDK4RTEQJ5OYUMQ",
+    "authorLink": "/gp/profile/amzn1.account.AF45DM5IGXDFEXDK4RTEQJ5OYUMQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Schlechte Spielerei und auf dem Rasen bleibt mindst. 50% liegen. Dafür kann man em Ende die Richtung nicht ändern, ohne dass das billige Plastikgetriebe in den Rändern sich verklemmt.Ich gebe dem Ding keine 6 Monate, bis es als Garantiefall zurück geht.Der Untergrund muss absolut eben sein, sonst blockiert das „Kehrwerk“ am kleinste Hubel.Ich hatte mir mehr erhofft.",
+    "country": "Deutschland",
+    "createTime": "2026-10-29T05:29:36.767Z",
+    "date": "2026-09-27T00:00:00.000Z",
+    "dateOriginal": "27. September 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "3 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 3,
+    "market": "DE",
+    "parent": "B0GV561SCX",
+    "reviewId": "DERGQFQW9LVQQBR",
+    "skus": [
+     "Stil: Rasen und Terrassen"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Schlecht Kehrleistung",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0G211SG28",
+    "attributesOriginal": [
+     {
+      "Stil": "Rasen und Terrassen"
+     }
+    ],
+    "author": "Yannick",
+    "authorId": "AELGYFP3OQFNS27VNVKADKCDITPQ",
+    "authorLink": "/gp/profile/amzn1.account.AELGYFP3OQFNS27VNVKADKCDITPQ/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Ich bin damit nicht zufrieden und habe mir deutlich mehr erhofft. Da gibt es Konkurrenzprodukte die besser funktionieren. Schade, normalerweise bin ich mit Gardena immer sehr zufrieden.Was mich stört:Oftmals schiebt/bürstet er das Laub vor sich her, anstelle es auf zu sammeln. Am Übergang von Terrasse zum Beet schiebt/bürstet er das Laub direkt ins Beet, wo ich es dann manuell aufsammeln muss.Darüberhinaus muss man mehrmals über entsprechende Stellen fahren. Da kann man auch gleich den Besen nehmen.",
+    "country": "Deutschland",
+    "createTime": "2026-10-29T05:29:36.767Z",
+    "date": "2026-10-19T00:00:00.000Z",
+    "dateOriginal": "19. Oktober 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "5 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 5,
+    "market": "DE",
+    "parent": "B0GV561SCX",
+    "reviewId": "DER231TQCTSRLDRB",
+    "skus": [
+     "Stil: Rasen und Terrassen"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Das klappt nicht so gut…",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0G211SG28",
+    "attributesOriginal": [
+     {
+      "Stil": "Rasen und Terrassen"
+     }
+    ],
+    "author": "diana thomas",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "This is okay for grass but is unable to cope with fir cones or acorns, tried with sweet chestnut flowers which were falling off the trees thick and fast, not very good with these but it managed to pick up about 70%Easy to use",
+    "country": "Großbritannien",
+    "createTime": "2026-10-29T05:29:36.767Z",
+    "date": "2026-07-13T00:00:00.000Z",
+    "dateOriginal": "13. Juli 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0GV561SCX",
+    "reviewId": "DER27BO8UANAEA4E",
+    "skus": [
+     "Stil: Rasen und Terrassen"
+    ],
+    "source": "pangolinfo",
+    "star": 2,
+    "starOriginal": "2,0 von 5 Sternen",
+    "title": "Leaf and lawn collector review",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0G211SG28",
+    "attributesOriginal": [
+     {
+      "Stil": "Rasen und Terrassen"
+     }
+    ],
+    "author": "Kritikier",
+    "authorId": "AG4A2RDSJ5PJ6OS4QD2AEBL7MNIQ",
+    "authorLink": "/gp/profile/amzn1.account.AG4A2RDSJ5PJ6OS4QD2AEBL7MNIQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Leider eine Fehlkonstruktion. Die Idee ist gut, doch durch die Hohe der vorderen Lippe werden viele Sachen nur nach vorne über den Rasen und nicht in den Gangkorb geschleudert. Dies lässt sich auch durch die Höhenverstellung nicht korrigieren. Darüberhinaus ist der Gangkorb nach oben offen, was dazu führt, dass viele Partikel, die erfasst werden, wieder heraus auf den Rasen geschleudert werden. Habe ein Fliegengitter darüber gespannt, das hilft. Aber für den Preis noch Anpassungen vornehmen zu müssen....passt nicht zusammen.",
+    "country": "Deutschland",
+    "createTime": "2026-10-29T05:29:36.767Z",
+    "date": "2026-08-29T00:00:00.000Z",
+    "dateOriginal": "29. August 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0GV561SCX",
+    "reviewId": "DER3T8G645GQGO9V",
+    "skus": [
+     "Stil: Rasen und Terrassen"
+    ],
+    "source": "pangolinfo",
+    "star": 2,
+    "starOriginal": "2,0 von 5 Sternen",
+    "title": "Fehlkonstruktion",
+    "verified": false,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0G211SG28",
+    "attributesOriginal": [
+     {
+      "Stil": "Rasen und Terrassen"
+     }
+    ],
+    "author": "Jason Clearwater",
+    "authorId": "AE3XHKCZJOTCCNOUK5TRSZZJGN4Q",
+    "authorLink": "/gp/profile/amzn1.account.AE3XHKCZJOTCCNOUK5TRSZZJGN4Q/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Bei uns hat der Laubsammler leider nicht funktioniert (Piniennadeln und Magnolienblätter). Rückgabe war komplett unproblematisch.",
+    "country": "Deutschland",
+    "createTime": "2026-10-29T05:29:36.767Z",
+    "date": "2026-08-04T00:00:00.000Z",
+    "dateOriginal": "4. August 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "Eine Person fand diese Informationen hilfreich",
+    "image": false,
+    "market": "DE",
+    "parent": "B0GV561SCX",
+    "reviewId": "DER3MZAW8HL0E267",
+    "skus": [
+     "Stil: Rasen und Terrassen"
+    ],
+    "source": "pangolinfo",
+    "star": 2,
+    "starOriginal": "2,0 von 5 Sternen",
+    "title": "Für Piniennadeln ungeeignet 🤷‍♂️",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0G211SG28",
+    "attributesOriginal": [
+     {
+      "Stil": "Rasen und Terrassen"
+     }
+    ],
+    "author": "Reinhard Maier",
+    "authorId": "AHWY6LM7J74TOZHHX2RUXNXFO5HA",
+    "authorLink": "/gp/profile/amzn1.account.AHWY6LM7J74TOZHHX2RUXNXFO5HA/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Die Montage ist ja fast wie bei Ikea Möbeln 😂😂 1Unvollständig = Einbau der Gummi Lippen sie im Lieferumfang sind ist komplett nicht Dokumentiert. Bei der linken Bürste gibt es eine Schlitz-Zapfen Verbindung zur Welle, bis man die getroffen hat wird man fast Wahnsinnig (wenn man die Bürste aufsteckt sieht man nichts mehr, man kann nur fühlen) und in der Montageanleitung steht auch nichts dazu. Links auf dem Foto direkt neben der (19) ist die kleine Nut zu erkennen. Böses Faul!2. Beim wieder aufsetzen des Sicherheitsverschlusses (18) kommt man ohne Hilfsmittel nicht zurecht, weil die Spaltmaße nicht richtig passen ( zu große Toleranzen), man hat Angst Sie kaputt zu machen, so schwergängig.",
+    "country": "Deutschland",
+    "createTime": "2026-10-29T05:29:36.767Z",
+    "date": "2026-10-12T00:00:00.000Z",
+    "dateOriginal": "12. Oktober 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "5 Personen fanden diese Informationen hilfreich",
+    "image": true,
+    "likes": 5,
+    "market": "DE",
+    "parent": "B0GV561SCX",
+    "reviewId": "DERY5DFKJUD8534",
+    "skus": [
+     "Stil: Rasen und Terrassen"
+    ],
+    "source": "pangolinfo",
+    "star": 2,
+    "starOriginal": "2,0 von 5 Sternen",
+    "title": "Montageanleitung",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0G211SG28",
+    "attributesOriginal": [
+     {
+      "Stil": "Rasen und Terrassen"
+     }
+    ],
+    "author": "Franchi",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Matériel robuste, fidèle à la qualité habituelle de la marque Gardena.Le ramasse-feuilles se monte facilement en une vingtaine de minutes, sans difficulté particulière.Le réglage de la hauteur de travail demande en revanche quelques essais pour trouver le bon compromis, en fonction de la nature du sol (lisse ou irrégulier) et du type de déchets à ramasser (herbe, feuilles, aiguilles…).Pour ma part, je privilégie une position basse sur la terrasse, souvent recouverte d’aiguilles de pin, et une position plus haute dans le jardin, où le terrain est irrégulier. Cela me permet de ramasser les feuilles de châtaignier tout en évitant d’endommager les plantes précoces comme les primevères.L’utilisation est silencieuse, ce qui constitue un vrai avantage par rapport à un souffleur motorisé, avec en bonus un peu d’exercice physique. Le sac offre une bonne capacité et se vide facilement. Les balais retiennent parfois des débris entre leurs filins, mais cela peut aussi aider à arracher quelques petites plantes indésirables.Le principal défaut reste l’encombrement. Bien que Gardena ait prévu deux pieds pour maintenir le panier hors du sol en position horizontale, rien n’est prévu pour un rangement stable en position verticale. Une telle option aurait permis de gagner de la place et de faciliter le stockage.",
+    "country": "Frankreich",
+    "createTime": "2026-10-29T05:29:36.767Z",
+    "date": "2026-05-01T00:00:00.000Z",
+    "dateOriginal": "1. Mai 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": true,
+    "market": "DE",
+    "parent": "B0GV561SCX",
+    "reviewId": "DERZ3XFEB766HX1",
+    "skus": [
+     "Stil: Rasen und Terrassen"
+    ],
+    "source": "pangolinfo",
+    "star": 3,
+    "starOriginal": "3,0 von 5 Sternen",
+    "title": "Robuste, efficacité moyenne, silencieux mais encombrant",
+    "verified": false,
+    "video": false,
+    "vine": true
+   },
+   {
+    "asin": "B0G211SG28",
+    "attributesOriginal": [
+     {
+      "Stil": "Rasen und Terrassen"
+     }
+    ],
+    "author": "Poerschke Liliane, Liliane.",
+    "authorId": "AEEXEHEG2PCJ2GNGEJDERARSZIXQ",
+    "authorLink": "/gp/profile/amzn1.account.AEEXEHEG2PCJ2GNGEJDERARSZIXQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Laub- und Rasensammler Gardena.  Mußte sehr starke Formänderungen vornehmen.  Das vertikutierte Material vom Rasen mußte nach ein paar Meter mit der Hand  in den Auffangkorb befördert werden. Habe die PVC -  Leiste herausgeflext und durch eine Aluleiste die nicht nach oben,  sondern nach unten abgeneigt ist. War viel  Arbeit aber es hat sich gelohnt.",
+    "country": "Deutschland",
+    "createTime": "2026-10-29T05:29:36.767Z",
+    "date": "2026-05-03T00:00:00.000Z",
+    "dateOriginal": "3. Mai 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "3 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 3,
+    "market": "DE",
+    "parent": "B0GV561SCX",
+    "reviewId": "DER2WBEE1Z6TH5OI",
+    "skus": [
+     "Stil: Rasen und Terrassen"
+    ],
+    "source": "pangolinfo",
+    "star": 3,
+    "starOriginal": "3,0 von 5 Sternen",
+    "title": "Formänderung",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0G211SG28",
+    "attributesOriginal": [
+     {
+      "Stil": "Rasen und Terrassen"
+     }
+    ],
+    "author": "Helene Schmidt",
+    "authorId": "AHPVY7WWLHCXFVZH5QRD3NVYXEBA",
+    "authorLink": "/gp/profile/amzn1.account.AHPVY7WWLHCXFVZH5QRD3NVYXEBA/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Feuchtes Laub nimmt der Laubkehrer mangelhaft auf und es ist schon Kraft beim Schieben erforderlich.",
+    "country": "Deutschland",
+    "createTime": "2026-10-29T05:29:36.767Z",
+    "date": "2026-10-24T00:00:00.000Z",
+    "dateOriginal": "24. Oktober 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0GV561SCX",
+    "reviewId": "DER1LP47SFPPWC32",
+    "skus": [
+     "Stil: Rasen und Terrassen"
+    ],
+    "source": "pangolinfo",
+    "star": 3,
+    "starOriginal": "3,0 von 5 Sternen",
+    "title": "Geht so",
+    "verified": true,
+    "video": false,
+    "vine": false
+   }
+  ],
+  "fetched_at": "2026-12-09T13:59:08"
+ },
+ "B0FPGDZXQ1": {
+  "cat": "Home",
+  "reviews": [],
+  "fetched_at": "2026-12-09T13:59:35"
+ },
+ "B00535Z7J6": {
+  "cat": "Home",
+  "reviews": [],
+  "fetched_at": "2026-12-09T14:00:03"
+ },
+ "B00BD1DKIE": {
+  "cat": "Kitchen",
+  "reviews": [
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "m4tz33",
+    "authorId": "AGMJ7JDPGSVOM2HWIGOZ55QRABXQ",
+    "authorLink": "/gp/profile/amzn1.account.AGMJ7JDPGSVOM2HWIGOZ55QRABXQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Sehr schlechte Qualität. Die Messer sind super schnell stumpf geworden. Gefühlt nach 2 mal Äpfel schneiden. Geht halt garnicht. Nie wieder.",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2018-02-01T00:00:00.000Z",
+    "dateOriginal": "1. Februar 2018",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "Eine Person fand diese Informationen hilfreich",
+    "image": false,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DEREPNF7K1HIMH8",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Keine Kaufempfehlung",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Alex",
+    "authorId": "AHPWE2SVGTE6EGSDCUV5OK4RLHPA",
+    "authorLink": "/gp/profile/amzn1.account.AHPWE2SVGTE6EGSDCUV5OK4RLHPA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Ich würde sagen, dass ich sehr pfleglich mit meinem Eigentum umgehe und dementsprechend kann ich es mir nicht erklären, wie die Klinge bei dem größeren Messer bereits erste Macken an der Schneide aufweisen kann, obwohl ich überwiegend das kleinere Messer verwendet habe und das größere zum z.B. Kartoffeln schneiden.Die Schärfe der Klingen ist jedoch nicht abzustreiten, doch eine solche Entwicklung nach gerade einmal 15 Tagen ist nicht zumutbar!",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2014-02-27T00:00:00.000Z",
+    "dateOriginal": "27. Februar 2014",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "4 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 4,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER3941L0NKBZ5SF",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "2 Wochen und bereits Macken in der Klinge!",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Hanna Serin",
+    "authorId": "AHEV4H6AYZONREIWEEF7F4ZYRJLA",
+    "authorLink": "/gp/profile/amzn1.account.AHEV4H6AYZONREIWEEF7F4ZYRJLA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Nach einer Woche waren die Messer bereits stumpf.Schade. Hatte ich mir mehr erhofft!Würde nicht weiterempfehlen.",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2021-06-30T00:00:00.000Z",
+    "dateOriginal": "30. Juni 2021",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "2 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 2,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER1ENEQ6ODQ2BYW",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Nicht zufrieden",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Amazon Kunde",
+    "authorId": "AGYJSG54H4YELU673VUBABIA3AGA",
+    "authorLink": "/gp/profile/amzn1.account.AGYJSG54H4YELU673VUBABIA3AGA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Messer waren am Anfang super scharf, nach mittlerweile 4 Wochen aber in etwa so scharf wie ein stumpfer Teelöffel. Habe Sie immer per Hand direkt nach dem Benutzen gespült und in ihre Schutzhülle gelegt, trotzdem sind sie nun stumpf.",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2018-06-05T00:00:00.000Z",
+    "dateOriginal": "5. Juni 2018",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "9 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 9,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DERB757TCJABKLO",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Nach 4 Wochen gelegentlichem Zwiebelschneiden stumpf",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Mateo",
+    "authorId": "AGBG3NPWF5V6HJHETUZ2AZT6HDXQ",
+    "authorLink": "/gp/profile/amzn1.account.AGBG3NPWF5V6HJHETUZ2AZT6HDXQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Nach 2 Wochen nicht mehr scharf! Müll.",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2022-08-08T00:00:00.000Z",
+    "dateOriginal": "8. August 2022",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "4 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 4,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER1IDU4GU758DAQ",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Nach 2 Wochen nicht mehr scharf! Müll.",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Amazon Kunde",
+    "authorId": "AGHJ4WDTYHBUZZUAU6NVZ4E42M6Q",
+    "authorLink": "/gp/profile/amzn1.account.AGHJ4WDTYHBUZZUAU6NVZ4E42M6Q/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Bin mal gespannt wann es rostetBestimmt China Ware",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2022-07-16T00:00:00.000Z",
+    "dateOriginal": "16. Juli 2022",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "3 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 3,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER1XJJF2BQ6LS68",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Farbe schon ab nach einem Schnitt durch den Apfel",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Yasser Shalabi",
+    "authorId": "AHYSOXGK3MM2OBEMY77OG473AOSA",
+    "authorLink": "/gp/profile/amzn1.account.AHYSOXGK3MM2OBEMY77OG473AOSA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Nach einem Monat habe ich das Messer mit 3 Sternen bewertet  aber jetzt nicht mehr als 1 . Anfangs war sehr scharf, jedoch nach ein paar Monaten lässt die qualität schnell nach.Ich würde dieses Messer auf keinen Fall empfehlen.",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2019-04-03T00:00:00.000Z",
+    "dateOriginal": "3. April 2019",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "4 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 4,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER12EP2A4IPZ0K3",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "für die Preis sind die Messer gut",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Mario Kamleitner",
+    "authorId": "AFG2E4BU7XO6RDCO4A2KBAOLT5HA",
+    "authorLink": "/gp/profile/amzn1.account.AFG2E4BU7XO6RDCO4A2KBAOLT5HA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Das größere Messer hat nach gut drei Wochen normalen Gebrauch, Gemüse schneiden, Fleisch und Obst schneiden und gelegentliche Schneide Anpassungrn am Wetzstein nicht überstanden! Die Klinge hat drei markante Beschäftigungen in der Schneide, es fehlt Material! Etwas ähnliches sah ich mal, nachdem jemand mit einem Messer eine Weisblechdose öffnete.",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2017-09-17T00:00:00.000Z",
+    "dateOriginal": "17. September 2017",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "2 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 2,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER3UU7I00WH8GVB",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Für das Geld wohl nur als Buttermesser geeignet!",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Amazon Kunde",
+    "authorId": "AFSROWZVMC7WWEDT4KF4VH27QDHA",
+    "authorLink": "/gp/profile/amzn1.account.AFSROWZVMC7WWEDT4KF4VH27QDHA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Richtiger Abfall, nach nicht mal 2 Monaten rostet das eine Messer, bei dem anderen ist die Spitze beim schneiden abgebrochen. Also WMF Qualität ist das definitiv nicht",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2020-12-25T00:00:00.000Z",
+    "dateOriginal": "25. Dezember 2020",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "2 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 2,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER1BW5CE7FC8ABE",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Finger weg von dem Schrott",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Devo",
+    "authorId": "AGGST75FMX3LGCNDGB2MRFYU2PUA",
+    "authorLink": "/gp/profile/amzn1.account.AGGST75FMX3LGCNDGB2MRFYU2PUA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Preis-Leistung passt nicht",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2023-06-26T00:00:00.000Z",
+    "dateOriginal": "26. Juni 2023",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "Eine Person fand diese Informationen hilfreich",
+    "image": false,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER1MP7RALHJESCC",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Zu teuer",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "demir",
+    "authorId": "AGBA72GFRUWRBLJE4ALC3MEFZKYA",
+    "authorLink": "/gp/profile/amzn1.account.AGBA72GFRUWRBLJE4ALC3MEFZKYA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Das Set ist stumpfer als stumpf",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2023-04-19T00:00:00.000Z",
+    "dateOriginal": "19. April 2023",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "Eine Person fand diese Informationen hilfreich",
+    "image": false,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DERKRPHV3160WXJ",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Scharf?",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Nie mehr",
+    "authorId": "AG2AXIDWE4L4U7UYVBPRSQJR67QQ",
+    "authorLink": "/gp/profile/amzn1.account.AG2AXIDWE4L4U7UYVBPRSQJR67QQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Leider löst sich die Beschichtung der Messer ab!",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2023-04-03T00:00:00.000Z",
+    "dateOriginal": "3. April 2023",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "2 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 2,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER1GZ78ADG41TN7",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Leider löst sich die schwarze Beschichtung der Messer ab.",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Emine",
+    "authorId": "AH2YQDIK5JMHD6STPBZVWL46FPBA",
+    "authorLink": "/gp/profile/amzn1.account.AH2YQDIK5JMHD6STPBZVWL46FPBA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Markalı pıcak dıye aldım hic memnun kalmadım kesmıyor kımseye tavsiye etmiyorum",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2023-04-27T00:00:00.000Z",
+    "dateOriginal": "27. April 2023",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "Eine Person fand diese Informationen hilfreich",
+    "image": false,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER337OQ9PS0H7J",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Pıcak",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "C",
+    "authorId": "AHUTABQPCL6BAXT5AX63M4G5RVIA",
+    "authorLink": "/gp/profile/amzn1.account.AHUTABQPCL6BAXT5AX63M4G5RVIA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Die Messer sind schön scharf. Nach ein paar Monaten bemerkten wir schwarze Plastikteile im Essen, bis wir bemerkten, dass die schwarze Beschichtung des Messers sich auflöst. Absolut nicht zu empfehlen trotz des guten Preises. Am Ende von der Messerkante besteht Verletzungsgefahr.",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2020-07-14T00:00:00.000Z",
+    "dateOriginal": "14. Juli 2020",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "3 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 3,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER2YTSGCBA8QS8",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Beschichtung löst sich",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Sus W.",
+    "authorId": "AE5BYGBKCDWYFWGE6HFCFHSPQEVA",
+    "authorLink": "/gp/profile/amzn1.account.AE5BYGBKCDWYFWGE6HFCFHSPQEVA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Wir haben die Messer nun etwas über ein Jahr. Beim Backen, als ich Butter halbiert habe, habe ich festgestellt, dass die Beschichtung am Butter hängt. Wer gerne Beschichtung essen möchte, sollte diesen Artikel kaufen. Andernfalls: Finger weg",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2020-12-20T00:00:00.000Z",
+    "dateOriginal": "20. Dezember 2020",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "3 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 3,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER38M016EIYAMFB",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Beschichtung geht ab",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "sabrina",
+    "authorId": "AGYRDT7RZOQIYQ4YCF7L42W5DNNQ",
+    "authorLink": "/gp/profile/amzn1.account.AGYRDT7RZOQIYQ4YCF7L42W5DNNQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Man denkt da steckt Qualität hinter aber fehlgeschlagen... anfangs war ich begeistert von der Schärfe der Messer. Schon nach kurzer Benutzung ließ die aber gewaltig nach so das es mittlerweile nicht mehr möglich ist eine Tomate oder Paprika zu schneiden.  Schade aber die messen kommen nun in die Tonne.",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2019-10-13T00:00:00.000Z",
+    "dateOriginal": "13. Oktober 2019",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "3 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 3,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER1QMZJUT8RXAVH",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Nicht kaufen  !",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Sadaat",
+    "authorId": "AFBGOIIE4ORXNEV4IC6DGYAY6YEA",
+    "authorLink": "/gp/profile/amzn1.account.AFBGOIIE4ORXNEV4IC6DGYAY6YEA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Die war sehr teuer",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2024-05-10T00:00:00.000Z",
+    "dateOriginal": "10. Mai 2024",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER1XSEGSN0LZ7DH",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Nicht zu gut",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Oliver",
+    "authorId": "AGXW5LU4CO4KXO4DBGNUKR3CVNLQ",
+    "authorLink": "/gp/profile/amzn1.account.AGXW5LU4CO4KXO4DBGNUKR3CVNLQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Ich habe die Messer ca. 12 Wochen im Gebrauch und schon nach der kurzen Zeit, löst sich die schwarze Beschichtung der Messer! Absoluter quatsch, solche Messer an zu bieten, wenn man die Beschichtung dann im Gemüse hat... trauriges Abfallprodukt!",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2020-12-09T00:00:00.000Z",
+    "dateOriginal": "9. Dezember 2020",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "3 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 3,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DERIL3XFF3GLBMZ",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Beschichtung löst sich schnell ab",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Me",
+    "authorId": "AGP4NAQQ3AWMNHXHLUN7PYW6A7AQ",
+    "authorLink": "/gp/profile/amzn1.account.AGP4NAQQ3AWMNHXHLUN7PYW6A7AQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Nach kurzer Zeit stumpf. Kann ich nicht weiterempfehlen",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2024-01-01T00:00:00.000Z",
+    "dateOriginal": "1. Januar 2024",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "2 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 2,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER3U0CFAJRTOPXZ",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Stumpf",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Heiko L.",
+    "authorId": "AHUTLZYV4I3GDKDCWNRJQDEANJRA",
+    "authorLink": "/gp/profile/amzn1.account.AHUTLZYV4I3GDKDCWNRJQDEANJRA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Der Kunststoff fängt an sich zu verändern nach kurzer Zeit und wird so klebrig, dass man die Messer wegwerfen kann. Finger weg!",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2022-08-18T00:00:00.000Z",
+    "dateOriginal": "18. August 2022",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "6 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 6,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER3N7JHXY0NUM3D",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Hält nicht lange",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "ZeilenZauber",
+    "authorId": "AFFRA4JZMB6CZVQDGRV5JSPVVR4Q",
+    "authorLink": "/gp/profile/amzn1.account.AFFRA4JZMB6CZVQDGRV5JSPVVR4Q/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Ich dachte, ich kaufe hochwertige Messer von einer bekannten Marke und keine 1€ Teile. Aber meine 1€ Messer haben nicht bereits fehlende Stücke in der Schneide nach nichtmal ZWEI MONATEN Benutzung. Man könnte denken, ich hätte Steine schneiden wollen- es ist unglaublich dass diese Messer einfach schon kaputt sind und eigentlich nicht mehr benutzt werden dürften. Ich werde wohl wieder billig Messer kaufen.",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2019-10-18T00:00:00.000Z",
+    "dateOriginal": "18. Oktober 2019",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "2 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 2,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER19RGZE8AVMDMK",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Schom kaputt nach knapp 2 Monaten",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Filippo",
+    "authorId": "AGBUS6ZQBLSVKQUW37P7ILIT5JRA",
+    "authorLink": "/gp/profile/amzn1.account.AGBUS6ZQBLSVKQUW37P7ILIT5JRA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Am Anfang waren wir sehr zufrieden mit den Messern die Handhabung war gut und auch optisch sahen sie hochwertig aus. Nach ca. 6 Monaten löste sich der Lack der Messer und blieb am essen hängen. Somit waren sie unbrauchbar. Total schade da wir bisher nur gute Produkte von wmf hatten.",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2019-01-23T00:00:00.000Z",
+    "dateOriginal": "23. Januar 2019",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "124 Personen fanden diese Informationen hilfreich",
+    "image": true,
+    "likes": 124,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER3DXLJPST1FJFO",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Keine kaufempfehlung",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Moe",
+    "authorId": "AH6DUNGQKA3M4UST42EHS3MSXHIA",
+    "authorLink": "/gp/profile/amzn1.account.AH6DUNGQKA3M4UST42EHS3MSXHIA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Die Messer verlieren sehr schnell die Farbe.Knapp 3 Monate nach Benutzung sind die darüberhinaus auch noch stumpf gewordenIch würde sie nicht noch mal kaufen",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2022-06-04T00:00:00.000Z",
+    "dateOriginal": "4. Juni 2022",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "5 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 5,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER16HXDWMNTH6MA",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Sehr fragwürdig",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Anka",
+    "authorId": "AFHJY3JACJ73TNZVOHAH2NR6UETQ",
+    "authorLink": "/gp/profile/amzn1.account.AFHJY3JACJ73TNZVOHAH2NR6UETQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Nach nichtmal 2 Jahren hat sich die Beschichtung beim Schneiden gelöst und bleibt am Gemüse hängen. Alles Müll!!",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2023-03-13T00:00:00.000Z",
+    "dateOriginal": "13. März 2023",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "4 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 4,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER352MRR9JLK6B1",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Beschichtung ist Mist",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Alexey",
+    "authorId": "AH3NJ2LX7RHXUXZKADCNBMSL7Z5Q",
+    "authorLink": "/gp/profile/amzn1.account.AH3NJ2LX7RHXUXZKADCNBMSL7Z5Q/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Schwarze Beschichtung blättert ab, bei schneiden bleiben die Farbe Reste auf Speise kleben. EkligNicht zu empfehlen",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2023-05-03T00:00:00.000Z",
+    "dateOriginal": "3. Mai 2023",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "4 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 4,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER3UYEQMN5VYO6A",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Farbe blättert ab.",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Dominic",
+    "authorId": "AE3GQGEMMX2J5PFKOBYZHQZIPHVQ",
+    "authorLink": "/gp/profile/amzn1.account.AE3GQGEMMX2J5PFKOBYZHQZIPHVQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Nach nichtmal 1,5 Jahren fing an die Farbe abzublättern und sich ins Essen zu verteilen. Damit, direkt für die Tonne",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2023-04-02T00:00:00.000Z",
+    "dateOriginal": "2. April 2023",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "Eine Person fand diese Informationen hilfreich",
+    "image": false,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER18PZC7V34I47F",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Leider für die Tonne",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Martin",
+    "authorId": "AFCT3GRAGQ6AXAYXQ5BGNRFKOHYA",
+    "authorLink": "/gp/profile/amzn1.account.AFCT3GRAGQ6AXAYXQ5BGNRFKOHYA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Messer sind im Müll gelandet nachdem das ganze geschnittene voll mit Farbstücken war.Ein Stern ist da bereits zu viel.",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2023-03-09T00:00:00.000Z",
+    "dateOriginal": "9. März 2023",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "5 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 5,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER1BE289Z9DNR4S",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Nach 3 Jahren Farbe komplett abgepellt",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Nina",
+    "authorId": "AF34O4NJ6EHF5TOGJP3GL6TGCHMQ",
+    "authorLink": "/gp/profile/amzn1.account.AF34O4NJ6EHF5TOGJP3GL6TGCHMQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "WMF stand immer für Qualität. Hier vergleichbar mit billiger China-Ware.Beschichtung blättert nach kurzer Zeit ab und man hat es im Essen.🤢🤢🤢",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2022-11-11T00:00:00.000Z",
+    "dateOriginal": "11. November 2022",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "10 Personen fanden diese Informationen hilfreich",
+    "image": true,
+    "likes": 10,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER3IPXZEO4WNOYA",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Blättert nach einiger Zeit ab!",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Zoie",
+    "authorId": "AFGRC5LQABLTTLXXJRY7JO6OJJMA",
+    "authorLink": "/gp/profile/amzn1.account.AFGRC5LQABLTTLXXJRY7JO6OJJMA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Both knives were completely dulled in less than a year.",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2024-05-11T00:00:00.000Z",
+    "dateOriginal": "11. Mai 2024",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "Eine Person fand diese Informationen hilfreich",
+    "image": false,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER2JZK8H25HPN7C",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "dulled in less than a year",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "ph29292",
+    "authorId": "AEIZJLDUSESXJZY32OLS5R56IVHQ",
+    "authorLink": "/gp/profile/amzn1.account.AEIZJLDUSESXJZY32OLS5R56IVHQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Die schwarze Schicht blättert nach kurzer Zeit ab und bleibt bspw im Essen „kleben“.Das ist ganz schlechte Qualität, das würde man von WMF nicht erwarten.",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2022-08-11T00:00:00.000Z",
+    "dateOriginal": "11. August 2022",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "7 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 7,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER3SY1HNOI1TKO3",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Blättert ab",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "E_Vienna",
+    "authorId": "AG6FL6YHXDPC6RCMJJVMYCTLPQEA",
+    "authorLink": "/gp/profile/amzn1.account.AG6FL6YHXDPC6RCMJJVMYCTLPQEA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Eigentlich ein super Messer, aber nach 7 Monaten normalen Gebrauch sieht es so (s. Foto) aus. Für ein Markenmesser zu diesem Preis hätte ich mir eine längere Lebensdauer erwartet. Jetzt brauche ich wieder ein neues Messer. Daher keine Kaufempfehlung.",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2021-12-22T00:00:00.000Z",
+    "dateOriginal": "22. Dezember 2021",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "4 Personen fanden diese Informationen hilfreich",
+    "image": true,
+    "likes": 4,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER3ELPLYPK47R8X",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Nach kurzer Zeit zum Wegschmeißen",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Tarkan",
+    "authorId": "AGGGLJJRKNN2Z33SAOHYSJUKTKZQ",
+    "authorLink": "/gp/profile/amzn1.account.AGGGLJJRKNN2Z33SAOHYSJUKTKZQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Hallo habe die Messer vor 2 Jahren gekauft und die fangen an zu rosten und die schwarze Belag geht ab…!!!!!",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2023-08-08T00:00:00.000Z",
+    "dateOriginal": "8. August 2023",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "3 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 3,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DERNFWW34AQAT7Z",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Rosten ???",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Sebastian Pohlers",
+    "authorId": "AFV67EXIEXV4VEUO7VXI7772C6TQ",
+    "authorLink": "/gp/profile/amzn1.account.AFV67EXIEXV4VEUO7VXI7772C6TQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Die Messer kamen schnell geliefert und werden jeden Tag genutzt.Leider sind qualitativ mehrere Mängel dran:1.  Bei dem großen steht die Messerklinge und dem Griff hervor, dies geht gar nicht. Deshalb auch nur ein Punkt.2. Die schwarze Beschichtung auf dem Messer löst sich auf.3. Die Messer werden schnell StumpfPositives sind die gummierten Griffe, diese sind Rutschfest und die Messerscheiden erledigen auch ihre Arbeit.",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2020-05-31T00:00:00.000Z",
+    "dateOriginal": "31. Mai 2020",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "3 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 3,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER2PMGQLNUGU69P",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Für WMF ein guter Preis, leider auf Kosten der Qualität",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Joern Walter",
+    "authorId": "AHR7AKU5O7LIEXLWLDZMYW2VICAQ",
+    "authorLink": "/gp/profile/amzn1.account.AHR7AKU5O7LIEXLWLDZMYW2VICAQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "3 Sets von diesen Messers habe ich gekauft und bei allen blättert die schwarze Beschichtung ab. Also keine Ausnahme. Diese Farbe gelangt ins Essen und ist bestimmt nicht gesund für den Organismus. Ich lasse ab jetzt die Finger von Messern aus dem Hause WMF. Qualitättsprüfung scheint es ja nicht zu geben.",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2021-07-04T00:00:00.000Z",
+    "dateOriginal": "4. Juli 2021",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "6 Personen fanden diese Informationen hilfreich",
+    "image": true,
+    "likes": 6,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER38GJ90XBU5SOC",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Alle beschichteten Messer sind gefährlich",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Marina K.",
+    "authorId": "AEVJGM3AO2VVDFMFSGQPP4VOBLEQ",
+    "authorLink": "/gp/profile/amzn1.account.AEVJGM3AO2VVDFMFSGQPP4VOBLEQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Zunächst wurde nur das größere Messer benutzt und es schnitt richtig gut (Obst, Gemüse, Brot...). Aber leider - wurde es schon nach wenigen Wochen stumpf und das Gleiche wiederholte sich dann mit dem kleinen Messer. Schade - ich hätte von WMF mehr erwartet.",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2022-02-04T00:00:00.000Z",
+    "dateOriginal": "4. Februar 2022",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "4 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 4,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER2NKIQWCS0EPPT",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Schade - hätte bessere WMF-Qualität erwartet",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Rudi",
+    "authorId": "AEJRQAKRPFBMOSYHHE5BTPYB2XSA",
+    "authorLink": "/gp/profile/amzn1.account.AEJRQAKRPFBMOSYHHE5BTPYB2XSA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Superscharfe tolle handliche Messer, aber leider löst sich der Lack ab und landet im Essen. Sehr ungesund vermute ich mal !!!",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2023-12-04T00:00:00.000Z",
+    "dateOriginal": "4. Dezember 2023",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER2T394FUCV4D4U",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Leider löst sich der Lack ab und landet im Essen. Sehr ungesund vermute ich mal !!!",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "J. Frick",
+    "authorId": "AHEIXBK5KY32RQFYQKRGN2TX3IYQ",
+    "authorLink": "/gp/profile/amzn1.account.AHEIXBK5KY32RQFYQKRGN2TX3IYQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Leider löst sich die Beschichtung nach gerade mal einem Jahr Nutzung.",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2024-08-25T00:00:00.000Z",
+    "dateOriginal": "25. August 2024",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "5 Personen fanden diese Informationen hilfreich",
+    "image": true,
+    "likes": 5,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DERTO1JQJW7GLX9",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Beschichtung löst sich",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Amazon Kunde",
+    "authorId": "AGDHCLCUBLHTNHNKY4LCKSJIBZCQ",
+    "authorLink": "/gp/profile/amzn1.account.AGDHCLCUBLHTNHNKY4LCKSJIBZCQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "The knives are loosing their color (already after a year) and you’ll find color pieces of the knives on the food you cut. Had to throw them away sadly.",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2023-02-13T00:00:00.000Z",
+    "dateOriginal": "13. Februar 2023",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "5 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 5,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER315D151LGT54K",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Don’t buy it!",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "Sonnenschein",
+    "authorId": "AGVVQJTE26MAGQX765LCDE4UYZRQ",
+    "authorLink": "/gp/profile/amzn1.account.AGVVQJTE26MAGQX765LCDE4UYZRQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Nach nun weniger als 1 Jahr ist die Spitze eines Messers verbogen- wodurch kann ich nicht sagen, auch die Schneidekraft hat nachgelassen. Ich hätte von WMF eine längere Haltedauer erwartet.",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2023-04-06T00:00:00.000Z",
+    "dateOriginal": "6. April 2023",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "2 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 2,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER1DNQDOEIE5K8K",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Leider schlechte Qualität",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B00BD1DKIE",
+    "attributesOriginal": [
+     {
+      "Farbe": "Schwarz und Silber"
+     }
+    ],
+    "author": "G. Johannes",
+    "authorId": "AET6LSDMON2VX5XDVAG3XQFR25AA",
+    "authorLink": "/gp/profile/amzn1.account.AET6LSDMON2VX5XDVAG3XQFR25AA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Schwarzes Messer schaut zwar anfangs schön aus, aber schwarze Beschichtung ging nach kurzer Zeit runter und ist nicht appetitlich, wenn man beim Butter schmieren, schwarze Flankerl von der Beschichtung am Brot hat. Nie wieder!",
+    "country": "Deutschland",
+    "createTime": "2026-11-30T20:55:23.115Z",
+    "date": "2022-11-16T00:00:00.000Z",
+    "dateOriginal": "16. November 2022",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "8 Personen fanden diese Informationen hilfreich",
+    "image": true,
+    "likes": 8,
+    "market": "DE",
+    "parent": "B0F2GB7PWZ",
+    "reviewId": "DER7NAI2R6MBPDT",
+    "skus": [
+     "Farbe: Schwarz und Silber"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Beschichtung geht runter",
+    "verified": true,
+    "video": false,
+    "vine": false
+   }
+  ],
+  "fetched_at": "2026-12-09T14:00:28"
+ },
+ "B09G779HT9": {
+  "cat": "Kitchen",
+  "reviews": [],
+  "fetched_at": "2026-12-09T14:00:56"
+ },
+ "B092J747G9": {
+  "cat": "Office",
+  "reviews": [],
+  "fetched_at": "2026-12-09T14:01:24"
+ },
+ "B0CSFTFC2L": {
+  "cat": "Office",
+  "reviews": [
+   {
+    "asin": "B0CSFTFC2L",
+    "attributesOriginal": [
+     {
+      "Size Name": "L"
+     },
+     {
+      "Style Name": "Temperature resistance"
+     },
+     {
+      "Colour Name": "black"
+     }
+    ],
+    "author": "Guillaume Deconinck",
+    "authorId": "",
+    "authorLink": "",
+    "authorVerified": false,
+    "content": "Pas réaliste à la photo",
+    "country": "Belgium",
+    "createTime": "2026-11-30T15:42:33.425Z",
+    "dateOriginal": "13 November 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B08DLPYPMG",
+    "reviewId": "DER3LVEN898PPYS8",
+    "skus": [
+     "Size Name: L",
+     "Style Name: Temperature resistance",
+     "Colour Name: black"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1.0 out of 5 stars",
+    "title": "Plus ou moins",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0CSFTFC2L",
+    "attributesOriginal": [
+     {
+      "Size Name": "L"
+     },
+     {
+      "Style Name": "Temperature resistance"
+     },
+     {
+      "Colour Name": "black"
+     }
+    ],
+    "author": "Frospy",
+    "authorId": "AEWMX2AJNGXS2GRXKAUHAORP7NSA",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AEWMX2AJNGXS2GRXKAUHAORP7NSA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Die Tasche wirkt etwas „billig“… irgendwie aus Plastik oder Gummi auf jeden Fall wirkt nicht wie feuerfest.Wasserfest kann die Tasche auch nicht sein weil der Reissverschluss mit eine gummilippe bedeckt ist, also Wasserabweisend vielleicht.Ich werde die Tasche zurückschicken.",
+    "country": "Germany",
+    "createTime": "2026-11-30T15:42:33.425Z",
+    "dateOriginal": "23 June 2024",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "17 people found this helpful",
+    "image": true,
+    "likes": 17,
+    "market": "DE",
+    "parent": "B08DLPYPMG",
+    "reviewId": "DER1H5KE9P9XMJ7C",
+    "skus": [
+     "Size Name: L",
+     "Style Name: Temperature resistance",
+     "Colour Name: black"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1.0 out of 5 stars",
+    "title": "Für den ersten Eindruck gibt es keine zweite Chance",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0CSFTFC2L",
+    "attributesOriginal": [
+     {
+      "Size Name": "L"
+     },
+     {
+      "Style Name": "Temperature resistance"
+     },
+     {
+      "Colour Name": "black"
+     }
+    ],
+    "author": "Barbara Sturm",
+    "authorId": "AGGLQ7YA6O7ZPV5APXYYZ52AILNQ",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AGGLQ7YA6O7ZPV5APXYYZ52AILNQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Tasche ist richtig billig.",
+    "country": "Germany",
+    "createTime": "2026-11-30T15:42:33.425Z",
+    "dateOriginal": "7 August 2025",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "3 people found this helpful",
+    "image": false,
+    "likes": 3,
+    "market": "DE",
+    "parent": "B08DLPYPMG",
+    "reviewId": "DER3K8CBAHTQWFCG",
+    "skus": [
+     "Size Name: L",
+     "Style Name: Temperature resistance",
+     "Colour Name: black"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1.0 out of 5 stars",
+    "title": "Enttäuschung pur",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0CSFTFC2L",
+    "attributesOriginal": [
+     {
+      "Size Name": "L"
+     },
+     {
+      "Style Name": "Temperature resistance"
+     },
+     {
+      "Colour Name": "black"
+     }
+    ],
+    "author": "JR",
+    "authorId": "AFGP2EV2JWXXCZC34GJH2AIEOJCA",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AFGP2EV2JWXXCZC34GJH2AIEOJCA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Bin mit dem Produkt nicht zufrieden, die Rückgabe ist kürzer als sonst, dass ist nicht klar gewesen. Bitte um Rücksendung",
+    "country": "Germany",
+    "createTime": "2026-11-30T15:42:33.425Z",
+    "dateOriginal": "13 February 2025",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "3 people found this helpful",
+    "image": false,
+    "likes": 3,
+    "market": "DE",
+    "parent": "B08DLPYPMG",
+    "reviewId": "DER3OMP2PD30Y5VD",
+    "skus": [
+     "Size Name: L",
+     "Style Name: Temperature resistance",
+     "Colour Name: black"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1.0 out of 5 stars",
+    "title": "Verkürzte Rückgabefrist",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0CSFTFC2L",
+    "attributesOriginal": [
+     {
+      "Size Name": "L"
+     },
+     {
+      "Style Name": "Temperature resistance"
+     },
+     {
+      "Colour Name": "black"
+     }
+    ],
+    "author": "R&N",
+    "authorId": "AF2G3I2WI56OFBFVLD35UO3ZZQXQ",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AF2G3I2WI56OFBFVLD35UO3ZZQXQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Nicht zu gebrauchen und esRiecht sehr stark",
+    "country": "Germany",
+    "createTime": "2026-11-30T15:42:33.425Z",
+    "dateOriginal": "11 January 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "4 people found this helpful",
+    "image": false,
+    "likes": 4,
+    "market": "DE",
+    "parent": "B08DLPYPMG",
+    "reviewId": "DER3NWNU2B1TIGUC",
+    "skus": [
+     "Size Name: L",
+     "Style Name: Temperature resistance",
+     "Colour Name: black"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1.0 out of 5 stars",
+    "title": "Nie wieder",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0CSFTFC2L",
+    "attributesOriginal": [
+     {
+      "Size Name": "L"
+     },
+     {
+      "Style Name": "Temperature resistance"
+     },
+     {
+      "Colour Name": "black"
+     }
+    ],
+    "author": "Ich hasse FAKE Produktfotos!!!",
+    "authorId": "AH37MSXG5J5X55BQVQG4FS6HG6FA",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AH37MSXG5J5X55BQVQG4FS6HG6FA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Schon zum DRITTEN MAL wurde ein falscher Artikel geliefert! Trotz Reklamation beim Amazon Support!Wenn ein HARTSCHALENKOFFER angeboten wird, warum ist er dann weich??? Bilder FAKE, Beschreibung FAKE!!!",
+    "country": "Germany",
+    "createTime": "2026-11-30T15:42:33.425Z",
+    "dateOriginal": "3 April 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "10 people found this helpful",
+    "image": true,
+    "likes": 10,
+    "market": "DE",
+    "parent": "B08DLPYPMG",
+    "reviewId": "DER32GJNWQETFXEK",
+    "skus": [
+     "Size Name: L",
+     "Style Name: Temperature resistance",
+     "Colour Name: black"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1.0 out of 5 stars",
+    "title": "Sieht HART aus, ist aber butterweich!!!",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0CSFTFC2L",
+    "attributesOriginal": [
+     {
+      "Size Name": "L"
+     },
+     {
+      "Style Name": "Temperature resistance"
+     },
+     {
+      "Colour Name": "black"
+     }
+    ],
+    "author": "kugelfisch",
+    "authorId": "AEBCY6ZNZ7VK4UZUJZV3W2NIJQGA",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AEBCY6ZNZ7VK4UZUJZV3W2NIJQGA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Es hat ne Weile gedauert bis ich es getestet habe, aber das Resultat ist eindeutig.Hab die Tasche mit Papier gefüllt, ins Feuer geschmissen, plante es nach 5 Minuten rauszuholen und zu löschen.Nach nicht mal 3 Minuten zerfiel die Tasche und alles brannte lichterloh.",
+    "country": "Germany",
+    "createTime": "2026-11-30T15:42:33.425Z",
+    "dateOriginal": "27 September 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "21 people found this helpful",
+    "image": true,
+    "likes": 21,
+    "market": "DE",
+    "parent": "B08DLPYPMG",
+    "reviewId": "DER2GNKAQWWK2XJR",
+    "skus": [
+     "Size Name: L",
+     "Style Name: Temperature resistance",
+     "Colour Name: black"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1.0 out of 5 stars",
+    "title": "Schrott",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0CSFTFC2L",
+    "attributesOriginal": [
+     {
+      "Size Name": "L"
+     },
+     {
+      "Style Name": "Temperature resistance"
+     },
+     {
+      "Colour Name": "black"
+     }
+    ],
+    "author": "Julia L.",
+    "authorId": "AFNQSCZSEJS63SJRV4XALROWYPRQ",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AFNQSCZSEJS63SJRV4XALROWYPRQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Völlig instabil. Zusätzlich ist der Artikel so in Folie verpackt, dass er komplett gequetscht und somit eingedellt ist.",
+    "country": "Germany",
+    "createTime": "2026-11-30T15:42:33.425Z",
+    "dateOriginal": "26 November 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B08DLPYPMG",
+    "reviewId": "DER1PJ1CHNH9W4SH",
+    "skus": [
+     "Size Name: L",
+     "Style Name: Temperature resistance",
+     "Colour Name: black"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1.0 out of 5 stars",
+    "title": "Ungenügend",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0CSFTFC2L",
+    "attributesOriginal": [
+     {
+      "Size Name": "L"
+     },
+     {
+      "Style Name": "Temperature resistance"
+     },
+     {
+      "Colour Name": "black"
+     }
+    ],
+    "author": "MaGuFu",
+    "authorId": "AFA6TBLMAKARXGH7LKQ3QA6O2LOA",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AFA6TBLMAKARXGH7LKQ3QA6O2LOA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "die Ware ist anders als auf der Anzeige. Dort ist eine stabile Ausenhülle erkennbar, die Lieferung besteht aus einem instabilen Kunststoffteil. Die Einteilung ist aber weitestgehend identisch mit der Beschreibung.",
+    "country": "Germany",
+    "createTime": "2026-11-30T15:42:33.425Z",
+    "dateOriginal": "7 November 2024",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "One person found this helpful",
+    "image": false,
+    "likes": 1,
+    "market": "DE",
+    "parent": "B08DLPYPMG",
+    "reviewId": "DER3PWGC63TKVIM0",
+    "skus": [
+     "Size Name: L",
+     "Style Name: Temperature resistance",
+     "Colour Name: black"
+    ],
+    "source": "pangolinfo",
+    "star": 2,
+    "starOriginal": "2.0 out of 5 stars",
+    "title": "die Ware hat nichts mit der Abbildung zu tun",
+    "verified": false,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0CSFTFC2L",
+    "attributesOriginal": [
+     {
+      "Size Name": "L"
+     },
+     {
+      "Style Name": "Temperature resistance"
+     },
+     {
+      "Colour Name": "black"
+     }
+    ],
+    "author": "H. F.",
+    "authorId": "AHXU6L7LREXGZG2WLEC2UXN2ZTGA",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AHXU6L7LREXGZG2WLEC2UXN2ZTGA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "der Reißverschluss geht nach unten auf, sollte er einmal aufgehen, würde der Inhalt auf den  Boden fallenReißverschluss oben wäre sicherer, da würde in genanntem Fall vermutlich nur ein Teil auf die Seite klappen",
+    "country": "Germany",
+    "createTime": "2026-11-30T15:42:33.425Z",
+    "dateOriginal": "22 December 2025",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B08DLPYPMG",
+    "reviewId": "DER25PR5SBCIHG0V",
+    "skus": [
+     "Size Name: L",
+     "Style Name: Temperature resistance",
+     "Colour Name: black"
+    ],
+    "source": "pangolinfo",
+    "star": 2,
+    "starOriginal": "2.0 out of 5 stars",
+    "title": "Reißverschluss",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0CSFTFC2L",
+    "attributesOriginal": [
+     {
+      "Size Name": "L"
+     },
+     {
+      "Style Name": "Temperature resistance"
+     },
+     {
+      "Colour Name": "black"
+     }
+    ],
+    "author": "N.A.",
+    "authorId": "AFHFGV4R4MCDXYK77EPN36TBFWMA",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AFHFGV4R4MCDXYK77EPN36TBFWMA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Die Tasche kam sauber und ordentlich bei uns an. Gibt es nichts auszusetzen. Die Fächer für Dokumente sind gut geeignet um Zeug unter zu bekommen. Wofür es aber richtig Punktabzug gibt ist das weiche Material. Es ist nicht fest so wie man auf dem Bildern vermuten könnte sondern weich. Sie bleibt auch nicht hochkant stehen sondern wirklich nur wie auf den Bildern zu sehen.",
+    "country": "Germany",
+    "createTime": "2026-11-30T15:42:33.425Z",
+    "dateOriginal": "27 February 2025",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "One person found this helpful",
+    "image": false,
+    "likes": 1,
+    "market": "DE",
+    "parent": "B08DLPYPMG",
+    "reviewId": "DER3T3AVFNG7OS3L",
+    "skus": [
+     "Size Name: L",
+     "Style Name: Temperature resistance",
+     "Colour Name: black"
+    ],
+    "source": "pangolinfo",
+    "star": 3,
+    "starOriginal": "3.0 out of 5 stars",
+    "title": "Eher so naja",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0CSFTFC2L",
+    "attributesOriginal": [
+     {
+      "Size Name": "L"
+     },
+     {
+      "Style Name": "Temperature resistance"
+     },
+     {
+      "Colour Name": "black"
+     }
+    ],
+    "author": "Amazon Kunde",
+    "authorId": "AED55HS3P6SHNHZJN6ZAEBN6ML4A",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AED55HS3P6SHNHZJN6ZAEBN6ML4A/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Könnte etwas stabiler/fester verarbeitet sein,weshalb er erst voll wirklich hingestellt werden kann,es  passt aber wirklich viel rein. Auch der Griff wäre auf der anderen Seite meiner Meinung nach sinniger. Aber gut, liegt am Ende doch nur im Schrank und ist leichter, handlicher als eine Kassette in der Größe und besser einzuteilen durch die vielen verschiedenen Fächer.",
+    "country": "Germany",
+    "createTime": "2026-11-30T15:42:33.425Z",
+    "dateOriginal": "9 July 2025",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "5 people found this helpful",
+    "image": false,
+    "likes": 5,
+    "market": "DE",
+    "parent": "B08DLPYPMG",
+    "reviewId": "DER97UDI7QF08SR",
+    "skus": [
+     "Size Name: L",
+     "Style Name: Temperature resistance",
+     "Colour Name: black"
+    ],
+    "source": "pangolinfo",
+    "star": 3,
+    "starOriginal": "3.0 out of 5 stars",
+    "title": "OK!",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0CSFTFC2L",
+    "attributesOriginal": [
+     {
+      "Size Name": "L"
+     },
+     {
+      "Style Name": "Temperature resistance"
+     },
+     {
+      "Colour Name": "black"
+     }
+    ],
+    "author": "Lutz K.",
+    "authorId": "AFJAETXK2LMKLVI2WNRRWIAHLLMA",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AFJAETXK2LMKLVI2WNRRWIAHLLMA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Tasche ist gut .. nur leider viel Größer als in der Beschreibung. Daher passt sie nicht an den vorgesehenen Ort.Größe ist 30x40cm",
+    "country": "Germany",
+    "createTime": "2026-11-30T15:42:33.425Z",
+    "dateOriginal": "7 October 2025",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "One person found this helpful",
+    "image": false,
+    "likes": 1,
+    "market": "DE",
+    "parent": "B08DLPYPMG",
+    "reviewId": "DER1RV5G2BUGW9RE",
+    "skus": [
+     "Size Name: L",
+     "Style Name: Temperature resistance",
+     "Colour Name: black"
+    ],
+    "source": "pangolinfo",
+    "star": 3,
+    "starOriginal": "3.0 out of 5 stars",
+    "title": "Tasche Größer als in der Beschreibung. 30x40cm",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0CSFTFC2L",
+    "attributesOriginal": [
+     {
+      "Size Name": "L"
+     },
+     {
+      "Style Name": "Temperature resistance"
+     },
+     {
+      "Colour Name": "black"
+     }
+    ],
+    "author": "Pho",
+    "authorId": "AGTCTM3KSCJCWIHRNOLKB7PFDRXQ",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AGTCTM3KSCJCWIHRNOLKB7PFDRXQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Ich kann kaum glauben, dass diese eher billig wirkende Mappe feuerfest sein soll.",
+    "country": "Germany",
+    "createTime": "2026-11-30T15:42:33.425Z",
+    "dateOriginal": "14 January 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "One person found this helpful",
+    "image": false,
+    "likes": 1,
+    "market": "DE",
+    "parent": "B08DLPYPMG",
+    "reviewId": "DER2RMOM6JWF917B",
+    "skus": [
+     "Size Name: L",
+     "Style Name: Temperature resistance",
+     "Colour Name: black"
+    ],
+    "source": "pangolinfo",
+    "star": 3,
+    "starOriginal": "3.0 out of 5 stars",
+    "title": "Billige Ausführung",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0CSFTFC2L",
+    "attributesOriginal": [
+     {
+      "Size Name": "L"
+     },
+     {
+      "Style Name": "Temperature resistance"
+     },
+     {
+      "Colour Name": "black"
+     }
+    ],
+    "author": "VY",
+    "authorId": "AH3UOJMYUQACNCZNRGZN4Y5ENQKQ",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AH3UOJMYUQACNCZNRGZN4Y5ENQKQ/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "The product looks different from the description and photos on the website, but it is useful.",
+    "country": "Germany",
+    "createTime": "2026-11-30T15:42:33.425Z",
+    "dateOriginal": "12 October 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B08DLPYPMG",
+    "reviewId": "DER9VAVDTGO3X4S",
+    "skus": [
+     "Size Name: L",
+     "Style Name: Temperature resistance",
+     "Colour Name: black"
+    ],
+    "source": "pangolinfo",
+    "star": 3,
+    "starOriginal": "3.0 out of 5 stars",
+    "title": "Not a box, but a case.",
+    "verified": true,
+    "video": false,
+    "vine": false
+   }
+  ],
+  "fetched_at": "2026-12-09T14:01:53"
+ },
+ "B0F63PSQ3M": {
+  "cat": "Party",
+  "reviews": [],
+  "fetched_at": "2026-12-09T14:02:18"
+ },
+ "B09V5PV44T": {
+  "cat": "Party",
+  "reviews": [],
+  "fetched_at": "2026-12-09T14:02:46"
+ },
+ "B08TR23N4X": {
+  "cat": "Pets",
+  "reviews": [],
+  "fetched_at": "2026-12-09T14:03:14"
+ },
+ "B0BSGT3THL": {
+  "cat": "Pets",
+  "reviews": [],
+  "fetched_at": "2026-12-09T14:03:42"
+ },
+ "B0HBNJTF56": {
+  "cat": "Phone",
+  "reviews": [],
+  "fetched_at": "2026-12-09T14:04:10"
+ },
+ "B0DKPB16LC": {
+  "cat": "Phone",
+  "reviews": [],
+  "fetched_at": "2026-12-09T14:04:35"
+ },
+ "B0DNTTDKKB": {
+  "cat": "Sports",
+  "reviews": [],
+  "fetched_at": "2026-12-09T14:05:04"
+ },
+ "B0DQKMHGJT": {
+  "cat": "Sports",
+  "reviews": [],
+  "fetched_at": "2026-12-09T14:05:32"
+ },
+ "B0FGQN1H6S": {
+  "cat": "Storage",
+  "reviews": [
+   {
+    "asin": "B0FGQN1H6S",
+    "attributesOriginal": [
+     {
+      "Style Name": "Interior - 20 clips (current)"
+     }
+    ],
+    "author": "Jessica",
+    "authorId": "AFGTUDELM4OSYV5PNARTLQJ6SCQQ",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AFGTUDELM4OSYV5PNARTLQJ6SCQQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Leider klebt die Hälfte von vorneherein nicht. Waren vielleicht schon zu alt oder falsch gelagert..",
+    "country": "Germany",
+    "createTime": "2026-12-08T10:59:16.895Z",
+    "date": "2025-12-10T00:00:00.000Z",
+    "dateOriginal": "10 December 2025",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0FR59ZLYY",
+    "reviewId": "DERAEL0FI5PI4JY",
+    "skus": [
+     "Style Name: Interior - 20 clips (current)"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1.0 out of 5 stars",
+    "title": "Nur die Hälfte zu gebrauchen",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0FGQN1H6S",
+    "attributesOriginal": [
+     {
+      "Style Name": "Interior - 20 clips (current)"
+     }
+    ],
+    "author": "Chris",
+    "authorId": "AEPSRXOYCJDDJFFQIWWU4KLOECVQ",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AEPSRXOYCJDDJFFQIWWU4KLOECVQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Kleber hält nicht!!!! Nicht an den Haken und vorallem eine keine Oberfläche! Habe die Oberflächen auch vorher staubfrwi und fettfrei abgewischt.Nicht zu empfehlen",
+    "country": "Germany",
+    "createTime": "2026-12-08T10:59:16.895Z",
+    "date": "2025-11-21T00:00:00.000Z",
+    "dateOriginal": "21 November 2025",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0FR59ZLYY",
+    "reviewId": "DER247OFC47QHOAI",
+    "skus": [
+     "Style Name: Interior - 20 clips (current)"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1.0 out of 5 stars",
+    "title": "Klebt nicht!!!",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0FGQN1H6S",
+    "attributesOriginal": [
+     {
+      "Style Name": "Interior - 20 clips (current)"
+     }
+    ],
+    "author": "AGBOSSOU Aba afefa",
+    "authorId": "AEREQEHT4TWALPPGQN5NWJJLOZTQ",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AEREQEHT4TWALPPGQN5NWJJLOZTQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Die kleben nicht lange",
+    "country": "Germany",
+    "createTime": "2026-12-08T10:59:16.895Z",
+    "date": "2026-06-27T00:00:00.000Z",
+    "dateOriginal": "27 June 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0FR59ZLYY",
+    "reviewId": "DER33GHKYICYAZ5N",
+    "skus": [
+     "Style Name: Interior - 20 clips (current)"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1.0 out of 5 stars",
+    "title": "Schlecht",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0FGQN1H6S",
+    "attributesOriginal": [
+     {
+      "Style Name": "Interior - 20 clips (current)"
+     }
+    ],
+    "author": "Dilara",
+    "authorId": "AEQ26MTBHPUQ6JOXD7VZAU7JMT2A",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AEQ26MTBHPUQ6JOXD7VZAU7JMT2A/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Leider hält es nicht wie versprochen. Ich habe die Haken an die wand gebracht und sie einen Tag kleben lassen bevor ich was angehängt habe. Die Lichterkette von 2 Metern hat auf 4 Haken nicht gehalten. 15 Haken haben den leichten Adventskalender auch nicht gehalten. Leider ein fehlkauf. Ich habe sogar versucht die neuen Haken etwas anzuföhnen bevor ich sie am nächsten Tag behänge, aber das hat auch nichts gebracht.!",
+    "country": "Germany",
+    "createTime": "2026-12-08T10:59:16.895Z",
+    "date": "2025-11-30T00:00:00.000Z",
+    "dateOriginal": "30 November 2025",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "One person found this helpful",
+    "image": false,
+    "likes": 1,
+    "market": "DE",
+    "parent": "B0FR59ZLYY",
+    "reviewId": "DER1A9K32YVDY062",
+    "skus": [
+     "Style Name: Interior - 20 clips (current)"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1.0 out of 5 stars",
+    "title": "Leider nicht so gut wie ich’s erhofft habe",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0FGQN1H6S",
+    "attributesOriginal": [
+     {
+      "Style Name": "Interior - 20 clips (current)"
+     }
+    ],
+    "author": "Joy  Müller",
+    "authorId": "AFNUEZKQ55W2NHCFDBI6YTISASYA",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AFNUEZKQ55W2NHCFDBI6YTISASYA/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Die Klebestreifen halten nicht an der Wand. Hab versucht meine Lichterkette damit zu befestigen, aber der Kleber will einfach nicht halten egal wie lange ich warte nach dem ankleben.",
+    "country": "Germany",
+    "createTime": "2026-12-08T10:59:16.895Z",
+    "date": "2026-08-02T00:00:00.000Z",
+    "dateOriginal": "2 August 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "2 people found this helpful",
+    "image": false,
+    "likes": 2,
+    "market": "DE",
+    "parent": "B0FR59ZLYY",
+    "reviewId": "DER3VM3G2E2HUYDU",
+    "skus": [
+     "Style Name: Interior - 20 clips (current)"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1.0 out of 5 stars",
+    "title": "Enttäuschend",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0FGQN1H6S",
+    "attributesOriginal": [
+     {
+      "Style Name": "Interior - 20 clips (current)"
+     }
+    ],
+    "author": "Lena B.",
+    "authorId": "AEQGH4CUYCGGZBIYKCLJELPJOBBQ",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AEQGH4CUYCGGZBIYKCLJELPJOBBQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Halten nicht an der Wand. Stück für Stück lässt hier und da ein klebepad nach. Sehr argerlich. Hab die abgegangenen jetzt durch Nägel ersetzt 🤷🏼‍♀️Mir wurde daher drei mal eine Rückerstattung angeboten die ich auch annahm. Witzigerweise kam sie nie an ...",
+    "country": "Germany",
+    "createTime": "2026-12-08T10:59:16.895Z",
+    "date": "2026-08-14T00:00:00.000Z",
+    "dateOriginal": "14 August 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0FR59ZLYY",
+    "reviewId": "DER1A6CME9512W0O",
+    "skus": [
+     "Style Name: Interior - 20 clips (current)"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1.0 out of 5 stars",
+    "title": "Schlechte Klebekraft",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0FGQN1H6S",
+    "attributesOriginal": [
+     {
+      "Style Name": "Interior - 20 clips (current)"
+     }
+    ],
+    "author": "Mone",
+    "authorId": "AHYGG7DGULPOX7N43CR363QPG4YQ",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AHYGG7DGULPOX7N43CR363QPG4YQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Sehr minderwertige Qualität!Kelbeleistung null Porzent!",
+    "country": "Germany",
+    "createTime": "2026-12-08T10:59:16.895Z",
+    "date": "2026-11-15T00:00:00.000Z",
+    "dateOriginal": "15 November 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0FR59ZLYY",
+    "reviewId": "DER1AZYTH2NN18IM",
+    "skus": [
+     "Style Name: Interior - 20 clips (current)"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1.0 out of 5 stars",
+    "title": "Nicht zu empfehelen!",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0FGQN1H6S",
+    "attributesOriginal": [
+     {
+      "Style Name": "Interior - 20 clips (current)"
+     }
+    ],
+    "author": "F Klein",
+    "authorId": "AGT4HHT7MQAIXZMBJUJZRN2HA4IQ",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AGT4HHT7MQAIXZMBJUJZRN2HA4IQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Klebt nicht. Sehr ärgerlich!",
+    "country": "Germany",
+    "createTime": "2026-12-08T10:59:16.895Z",
+    "date": "2026-11-26T00:00:00.000Z",
+    "dateOriginal": "26 November 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0FR59ZLYY",
+    "reviewId": "DER10SKBFSK162PW",
+    "skus": [
+     "Style Name: Interior - 20 clips (current)"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1.0 out of 5 stars",
+    "title": "Ein Stern ist noch zu viel",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0FGQN1H6S",
+    "attributesOriginal": [
+     {
+      "Style Name": "Interior - 20 clips (current)"
+     }
+    ],
+    "author": "DjStiopa",
+    "authorId": "AH6N4C32RZLY3FZ7PBWGI6TI5JNA",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AH6N4C32RZLY3FZ7PBWGI6TI5JNA/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Mehr klips als Klebestreifen, macht kein sinn. Dann fuchtelt man stunden rum mit denen damit sie wieder abfallen oder garnicht erst kleben wollen, obwohl alles nach anleitung gereinigt wurde. Kann ich nicht empfehlen.",
+    "country": "Germany",
+    "createTime": "2026-12-08T10:59:16.895Z",
+    "date": "2026-10-17T00:00:00.000Z",
+    "dateOriginal": "17 October 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "2 people found this helpful",
+    "image": false,
+    "likes": 2,
+    "market": "DE",
+    "parent": "B0FR59ZLYY",
+    "reviewId": "DER3OEIHCEN88XRT",
+    "skus": [
+     "Style Name: Interior - 20 clips (current)"
+    ],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1.0 out of 5 stars",
+    "title": "Zeitverschwendung",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0FGQN1H6S",
+    "attributesOriginal": [
+     {
+      "Style Name": "Interior - 20 clips (current)"
+     }
+    ],
+    "author": "Handrischick",
+    "authorId": "AEEIHDJCUTHBYXK3SHJZNTDJ4ECQ",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AEEIHDJCUTHBYXK3SHJZNTDJ4ECQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Naja, die Haken sind okay, aber die Klebestreifen kleben leider gar nicht.",
+    "country": "Germany",
+    "createTime": "2026-12-08T10:59:16.895Z",
+    "date": "2025-11-27T00:00:00.000Z",
+    "dateOriginal": "27 November 2025",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0FR59ZLYY",
+    "reviewId": "DERS3TTYK1QFOMO",
+    "skus": [
+     "Style Name: Interior - 20 clips (current)"
+    ],
+    "source": "pangolinfo",
+    "star": 2,
+    "starOriginal": "2.0 out of 5 stars",
+    "title": "Nicht zu empfehlen",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0FGQN1H6S",
+    "attributesOriginal": [
+     {
+      "Style Name": "Interior - 20 clips (current)"
+     }
+    ],
+    "author": "David Päckert",
+    "authorId": "AFUGXRJENZUGSOAR5PA6HUWISLAQ",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AFUGXRJENZUGSOAR5PA6HUWISLAQ/ref=cm_cr_getr_d_gw_btm",
+    "authorVerified": false,
+    "content": "Zwei Sterne Abzug da ich sie auch schon für 2€ günstiger im Handel gekauft habe. Ansonsten aber sind die Klebehaken top, habe damit Lichterketten an den Fenstern angebracht.",
+    "country": "Germany",
+    "createTime": "2026-12-08T10:59:16.895Z",
+    "date": "2026-01-07T00:00:00.000Z",
+    "dateOriginal": "7 January 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "One person found this helpful",
+    "image": false,
+    "likes": 1,
+    "market": "DE",
+    "parent": "B0FR59ZLYY",
+    "reviewId": "DER2DBGCAKS3EUH2",
+    "skus": [
+     "Style Name: Interior - 20 clips (current)"
+    ],
+    "source": "pangolinfo",
+    "star": 3,
+    "starOriginal": "3.0 out of 5 stars",
+    "title": "👍",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0FGQN1H6S",
+    "attributesOriginal": [
+     {
+      "Style Name": "Interior - 20 clips (current)"
+     }
+    ],
+    "author": "Melina Jünnemann",
+    "authorId": "AFLSR5CHCRANKDX5VUMQBVB7DIWQ",
+    "authorLink": "/-/en/gp/profile/amzn1.account.AFLSR5CHCRANKDX5VUMQBVB7DIWQ/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Die Haken sind sehr klein und halten leider nicht auf Raufasertapete.",
+    "country": "Germany",
+    "createTime": "2026-12-08T10:59:16.895Z",
+    "date": "2026-11-10T00:00:00.000Z",
+    "dateOriginal": "10 November 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "One person found this helpful",
+    "image": false,
+    "likes": 1,
+    "market": "DE",
+    "parent": "B0FR59ZLYY",
+    "reviewId": "DER3QOEL6ONIA47X",
+    "skus": [
+     "Style Name: Interior - 20 clips (current)"
+    ],
+    "source": "pangolinfo",
+    "star": 3,
+    "starOriginal": "3.0 out of 5 stars",
+    "title": "Leider nicht für Raufasertapete",
+    "verified": true,
+    "video": false,
+    "vine": false
+   }
+  ],
+  "fetched_at": "2026-12-09T14:06:00"
+ },
+ "B006WRPI5W": {
+  "cat": "Storage",
+  "reviews": [
+   {
+    "asin": "B006WRPI5W",
+    "author": "Stephan S.",
+    "authorId": "AFVQ3MMFEOPAIWC3EGNEAPZUUCMQ",
+    "authorLink": "/gp/profile/amzn1.account.AFVQ3MMFEOPAIWC3EGNEAPZUUCMQ/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Die Haken lassen sich justieren. Je nachdem wie breit der Rahmen ist. Allerdings ist hält der Haken nicht in fest genug in der dafür vorgesehenen Halterung.Hätte ich diesen Makel früher bemerkt, hätte ich die Haken sofort zurückgeschickt.Dieses Problem haben alle vier Haken.Ich kann sie nicht belasten.",
+    "country": "Deutschland",
+    "createTime": "2026-11-17T03:52:24.415Z",
+    "date": "2021-04-25T00:00:00.000Z",
+    "dateOriginal": "25. April 2021",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "3 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 3,
+    "market": "DE",
+    "parent": "B006WRPI5W",
+    "reviewId": "DER1XKP3CV2IQVMS",
+    "skus": [],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "nicht stabil genug",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B006WRPI5W",
+    "author": "B.Sa.",
+    "authorId": "AEQCQFYTEZ2IKZN3IV6TRGDJKWYQ",
+    "authorLink": "/gp/profile/amzn1.account.AEQCQFYTEZ2IKZN3IV6TRGDJKWYQ/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Sieht aus wie ein Türstopper am Fenster ,und das man heute noch Dinge aus Kunststoff herstellt , Plastiktüten nein aber Haken ja ?Auch am Fenster sollten Haken schön aussehen !",
+    "country": "Deutschland",
+    "createTime": "2026-11-17T03:52:24.415Z",
+    "date": "2018-11-08T00:00:00.000Z",
+    "dateOriginal": "8. November 2018",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B006WRPI5W",
+    "reviewId": "DER1EVN5UQOCZ1AY",
+    "skus": [],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Nicht wirklich schön",
+    "verified": false,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B006WRPI5W",
+    "author": "Netti",
+    "authorId": "AEERHGNC7EDXMVSKXCUC6S3IVVGA",
+    "authorLink": "/gp/profile/amzn1.account.AEERHGNC7EDXMVSKXCUC6S3IVVGA/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Haben bei meinen Pflanzen unterschiedlichster Schwere leider nicht gehalten,sind alle auf die fensterbank gerumst schade",
+    "country": "Deutschland",
+    "createTime": "2026-11-17T03:52:24.415Z",
+    "date": "2021-04-19T00:00:00.000Z",
+    "dateOriginal": "19. April 2021",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "Eine Person fand diese Informationen hilfreich",
+    "image": false,
+    "market": "DE",
+    "parent": "B006WRPI5W",
+    "reviewId": "DER1QXONF1WLNYML",
+    "skus": [],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Leider nicht gehalten",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B006WRPI5W",
+    "author": "Susanne",
+    "authorId": "AEXO5Y7HHWRCJY65XRDMLJI6NTGQ",
+    "authorLink": "/gp/profile/amzn1.account.AEXO5Y7HHWRCJY65XRDMLJI6NTGQ/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Finger weg. Größer Mist. Der Metallne Reiter rutscht trotz Klemme weiter durch oder raus. Das haben bestimmt Chinesen gebaut.",
+    "country": "Deutschland",
+    "createTime": "2026-11-17T03:52:24.415Z",
+    "date": "2021-03-05T00:00:00.000Z",
+    "dateOriginal": "5. März 2021",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "4 Personen fanden diese Informationen hilfreich",
+    "image": true,
+    "likes": 4,
+    "market": "DE",
+    "parent": "B006WRPI5W",
+    "reviewId": "DERN44XSQ68BAVX",
+    "skus": [],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Ne",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B006WRPI5W",
+    "author": "Wolke",
+    "authorId": "AFY4Y64ASAKX6HK2E7EIK3YFPWRQ",
+    "authorLink": "/gp/profile/amzn1.account.AFY4Y64ASAKX6HK2E7EIK3YFPWRQ/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Passt nicht für meine Fenster, da 3-Fach-Verglasung, dementsprechend breitere Rahmen",
+    "country": "Deutschland",
+    "createTime": "2026-11-17T03:52:24.415Z",
+    "date": "2022-10-09T00:00:00.000Z",
+    "dateOriginal": "9. Oktober 2022",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "Eine Person fand diese Informationen hilfreich",
+    "image": false,
+    "market": "DE",
+    "parent": "B006WRPI5W",
+    "reviewId": "DER18106Z66V15S8",
+    "skus": [],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Leider nicht einzusetzen, da zu enge Aufhängung",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B006WRPI5W",
+    "author": "Christin Schulte",
+    "authorId": "AH3JVYTAAKIU4WYV6L3QN7MXO6FA",
+    "authorLink": "/gp/profile/amzn1.account.AH3JVYTAAKIU4WYV6L3QN7MXO6FA/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Die Haken halten nicht... Sobald man etwas mit ein wenig mehr Gewicht dran hängt, weiten die haken sich und hängen dann nur noch schräg am Fenster! Dann ist es eine Frage der Zeit wann er sich ganz verabschiedet 😔 absoluter fehlkauf... Außer man möchte federn dran hängen 🤷‍♀️",
+    "country": "Deutschland",
+    "createTime": "2026-11-17T03:52:24.415Z",
+    "date": "2020-03-09T00:00:00.000Z",
+    "dateOriginal": "9. März 2020",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "12 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 12,
+    "market": "DE",
+    "parent": "B006WRPI5W",
+    "reviewId": "DERYZOHXEJSM7C4",
+    "skus": [],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Hält nicht!",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B006WRPI5W",
+    "author": "Ulrich Bause",
+    "authorId": "AHQE57G2V5OFAJELFCSYUKJ5B45Q",
+    "authorLink": "/gp/profile/amzn1.account.AHQE57G2V5OFAJELFCSYUKJ5B45Q/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Meine schöne Glasdeko lag plötzlich zerbrochen am Boden weil das Gewinde defekt war.",
+    "country": "Deutschland",
+    "createTime": "2026-11-17T03:52:24.415Z",
+    "date": "2024-12-29T00:00:00.000Z",
+    "dateOriginal": "29. Dezember 2024",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B006WRPI5W",
+    "reviewId": "DERTYGZNKJS0B8B",
+    "skus": [],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Schlecht verarbeitet",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B006WRPI5W",
+    "author": "Berlin, den 20. Oktober 23 bei welchem Nachbarn wurde meine bezahlte Ware abgegeben? Ich war doch zu Hause!",
+    "authorId": "AGGHIFCQ2AFEYQC6X3I7YGDD75EA",
+    "authorLink": "/gp/profile/amzn1.account.AGGHIFCQ2AFEYQC6X3I7YGDD75EA/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Ist bestimmt toll,hat man aber Jalousien zum klemmen am Fenster funktioniert es nicht,für mich daher ein Fehlkauf.",
+    "country": "Deutschland",
+    "createTime": "2026-11-17T03:52:24.415Z",
+    "date": "2025-11-19T00:00:00.000Z",
+    "dateOriginal": "19. November 2025",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B006WRPI5W",
+    "reviewId": "DER1NYQETFR6KOOL",
+    "skus": [],
+    "source": "pangolinfo",
+    "star": 1,
+    "starOriginal": "1,0 von 5 Sternen",
+    "title": "Fensterhaken/Dekohaken",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B006WRPI5W",
+    "author": "Sabine Stötzel",
+    "authorId": "AEYN737N3SB77CHYX6NKVH2NDWZQ",
+    "authorLink": "/gp/profile/amzn1.account.AEYN737N3SB77CHYX6NKVH2NDWZQ/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Bin nicht zufrieden, würde sie nicht noch einmal kaufen, weil sie zu eng sind und nicht in der Fensterrahmen passen.",
+    "country": "Deutschland",
+    "createTime": "2026-11-17T03:52:24.431Z",
+    "date": "2020-03-20T00:00:00.000Z",
+    "dateOriginal": "20. März 2020",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "Eine Person fand diese Informationen hilfreich",
+    "image": false,
+    "market": "DE",
+    "parent": "B006WRPI5W",
+    "reviewId": "DERHSA60BGTAE7L",
+    "skus": [],
+    "source": "pangolinfo",
+    "star": 2,
+    "starOriginal": "2,0 von 5 Sternen",
+    "title": "Fensterhacken",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B006WRPI5W",
+    "author": "Sabine G.",
+    "authorId": "AG6IPEU53TBBALS46F6OCT7UU7SA",
+    "authorLink": "/gp/profile/amzn1.account.AG6IPEU53TBBALS46F6OCT7UU7SA/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "An den Fenstern schwer anzubringen. Wenn Sie hängen ist das Metall verbogen und sie fallen schnell ab.Schlechte Konstruktion",
+    "country": "Deutschland",
+    "createTime": "2026-11-17T03:52:24.431Z",
+    "date": "2022-03-14T00:00:00.000Z",
+    "dateOriginal": "14. März 2022",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B006WRPI5W",
+    "reviewId": "DERGO1J9APYRRNH",
+    "skus": [],
+    "source": "pangolinfo",
+    "star": 2,
+    "starOriginal": "2,0 von 5 Sternen",
+    "title": "Unflexibel",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B006WRPI5W",
+    "author": "Robin",
+    "authorId": "AENGRYMM7U4GHHTZIJ5ROCQD7XZA",
+    "authorLink": "/gp/profile/amzn1.account.AENGRYMM7U4GHHTZIJ5ROCQD7XZA/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Kann sie nicht empfehlen.Haken sind nicht fest genug am Fenster und könnten, wenn Pflanzen dran hängen die etwas mehr Gewicht haben, beim kippen des Fensters ausreißen. Der Klemmmechanismus beruht auf kleinen Plastiknoppen in welche sich das Metallstück einrastet und somit halten soll. Besser wäre, wenn man die Haken an den Fensterrahmen anschrauben könnte. Dann würde auch das Preis Leistungsverhältnis stimmen. So ist es aber mir billiges Plastik für 16€- ein Haken kostet 4€. Geht meiner Meinung nach gar nicht klar.",
+    "country": "Deutschland",
+    "createTime": "2026-11-17T03:52:24.431Z",
+    "date": "2021-04-26T00:00:00.000Z",
+    "dateOriginal": "26. April 2021",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "Eine Person fand diese Informationen hilfreich",
+    "image": false,
+    "market": "DE",
+    "parent": "B006WRPI5W",
+    "reviewId": "DER94KORP3QRXGX",
+    "skus": [],
+    "source": "pangolinfo",
+    "star": 2,
+    "starOriginal": "2,0 von 5 Sternen",
+    "title": "Keine Empfehlung",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B006WRPI5W",
+    "author": "Michael V.",
+    "authorId": "AHW5I2J5NSUPVXY47KN2QWMNCZSA",
+    "authorLink": "/gp/profile/amzn1.account.AHW5I2J5NSUPVXY47KN2QWMNCZSA/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Um leichte Deko am Fensterrahmen zu befestigen, reicht das Gerät aus. Ein nasses Shirt auf Bügel zum Trocknen aufhängen schafft es nicht. Der Klemmmechanismus taugt nicht wirklich ...",
+    "country": "Deutschland",
+    "createTime": "2026-11-17T03:52:24.431Z",
+    "date": "2025-10-01T00:00:00.000Z",
+    "dateOriginal": "1. Oktober 2025",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B006WRPI5W",
+    "reviewId": "DER2A24YA4B47AGO",
+    "skus": [],
+    "source": "pangolinfo",
+    "star": 2,
+    "starOriginal": "2,0 von 5 Sternen",
+    "title": "Ramsch",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B006WRPI5W",
+    "author": "Jack",
+    "authorId": "AE3ZDDSJ7TJ4WCE7RUKXWBHBBMPQ",
+    "authorLink": "/gp/profile/amzn1.account.AE3ZDDSJ7TJ4WCE7RUKXWBHBBMPQ/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Musste ich zurückschicken. Unsere Fenster haben auf der Innenseite am Rahmen keine Kante im rechten Winkel sondern leicht gerundet. Das Innenteil vom Haken ist an der Stelle zu kurz und sitzt damit sehr locker. Damit ist das Aufhängen eines Herrnhuter Sterns eine ziemliche Frickelei, was ich eigentlich mit so einer Halterung vermeiden wollte.",
+    "country": "Deutschland",
+    "createTime": "2026-11-17T03:52:24.431Z",
+    "date": "2026-11-07T00:00:00.000Z",
+    "dateOriginal": "7. November 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "Eine Person fand diese Informationen hilfreich",
+    "image": false,
+    "market": "DE",
+    "parent": "B006WRPI5W",
+    "reviewId": "DER3AJXX459QPUQ9",
+    "skus": [],
+    "source": "pangolinfo",
+    "star": 2,
+    "starOriginal": "2,0 von 5 Sternen",
+    "title": "Viel zu instabil",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B006WRPI5W",
+    "author": "kasimir",
+    "authorId": "AFPRVKEFYI6CDLIUF4J5HMJRO3IA",
+    "authorLink": "/gp/profile/amzn1.account.AFPRVKEFYI6CDLIUF4J5HMJRO3IA/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Der Fensterhaken erfüllt seinen Zweck, doch die jetzt \"verbesserte\" Halterung scheint mir deutlich weniger schonend für die Fensterdichtungen. Der Haken selbst ist durch das \"Dach\" auch klobiger und fällt so mehr ins Auge. Ich ziehe die Vorgängerversion vor.",
+    "country": "Deutschland",
+    "createTime": "2026-11-17T03:52:21.313Z",
+    "date": "2017-12-18T00:00:00.000Z",
+    "dateOriginal": "18. Dezember 2017",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B006WRPI5W",
+    "reviewId": "DER3J9TLNSVUMT8Q",
+    "skus": [],
+    "source": "pangolinfo",
+    "star": 3,
+    "starOriginal": "3,0 von 5 Sternen",
+    "title": "Vorgänger besser",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B006WRPI5W",
+    "author": "Riki",
+    "authorId": "AFST3JOIGOJTNDLBIEK3UE3ROUKA",
+    "authorLink": "/gp/profile/amzn1.account.AFST3JOIGOJTNDLBIEK3UE3ROUKA/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Es kam nur die Hälfte heile an.",
+    "country": "Deutschland",
+    "createTime": "2026-11-17T03:52:21.313Z",
+    "date": "2021-06-19T00:00:00.000Z",
+    "dateOriginal": "19. Juni 2021",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B006WRPI5W",
+    "reviewId": "DER2HXZAHEFBCL04",
+    "skus": [],
+    "source": "pangolinfo",
+    "star": 3,
+    "starOriginal": "3,0 von 5 Sternen",
+    "title": "Gut, wenn sie denn heile sind",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B006WRPI5W",
+    "author": "Jasmin",
+    "authorId": "AHWPXOTLNTXUX7PVHMDJSXCIIFQQ",
+    "authorLink": "/gp/profile/amzn1.account.AHWPXOTLNTXUX7PVHMDJSXCIIFQQ/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Die Haken sind bisher okay. Wird man dann in der Verwendung sehen.Leider waren nur drei Haken in der Packung, keine vier. Daher abzug.",
+    "country": "Deutschland",
+    "createTime": "2026-11-17T03:52:21.313Z",
+    "date": "2020-12-15T00:00:00.000Z",
+    "dateOriginal": "15. Dezember 2020",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B006WRPI5W",
+    "reviewId": "DER33VJVBEDTAY97",
+    "skus": [],
+    "source": "pangolinfo",
+    "star": 3,
+    "starOriginal": "3,0 von 5 Sternen",
+    "title": "Drei statt vier",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B006WRPI5W",
+    "author": "I. Makovsky",
+    "authorId": "AF27ZFL7O6RRQVRFXUK5ZRO6K6HA",
+    "authorLink": "/gp/profile/amzn1.account.AF27ZFL7O6RRQVRFXUK5ZRO6K6HA/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Der Haken erfüllt seinen Zweck, aber wirkt etwas wuchtig. Aus durchsichtigem Material würde er besser aussehen.",
+    "country": "Deutschland",
+    "createTime": "2026-11-17T03:52:21.313Z",
+    "date": "2022-01-09T00:00:00.000Z",
+    "dateOriginal": "9. Januar 2022",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B006WRPI5W",
+    "reviewId": "DERU8THD3EWEMHD",
+    "skus": [],
+    "source": "pangolinfo",
+    "star": 3,
+    "starOriginal": "3,0 von 5 Sternen",
+    "title": "Erfüllt seinen Zweck",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B006WRPI5W",
+    "author": "JuA",
+    "authorId": "AGRPKB7MZORWG3VEZRFEAYJMOHVA",
+    "authorLink": "/gp/profile/amzn1.account.AGRPKB7MZORWG3VEZRFEAYJMOHVA/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "3 von den 4 gelieferten Haken halten bisher ganz gut. Lässt sich einfach montieren und hält auch ein paar Kilogramm aus.Einer der vier Haken rutscht aber ständig ab und hält nicht mal das Gewicht der leeren Blumenampel, sodass ich ihn nicht verwenden kann. Schade...",
+    "country": "Deutschland",
+    "createTime": "2026-11-17T03:52:21.313Z",
+    "date": "2020-05-31T00:00:00.000Z",
+    "dateOriginal": "31. Mai 2020",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "Eine Person fand diese Informationen hilfreich",
+    "image": false,
+    "market": "DE",
+    "parent": "B006WRPI5W",
+    "reviewId": "DERLRJKBZYCR3JU",
+    "skus": [],
+    "source": "pangolinfo",
+    "star": 3,
+    "starOriginal": "3,0 von 5 Sternen",
+    "title": "Ganz in Ordnung",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B006WRPI5W",
+    "author": "helmut-walter",
+    "authorId": "AHMW644HAYOLLBZV2U47VPHXVLNA",
+    "authorLink": "/gp/profile/amzn1.account.AHMW644HAYOLLBZV2U47VPHXVLNA/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Die Haken sind bei Kunststofffenstern empfehlenswert. Nicht unbedingt die schönste Lösung, aber sehr praktisch.",
+    "country": "Deutschland",
+    "createTime": "2026-11-17T03:52:21.313Z",
+    "date": "2026-09-24T00:00:00.000Z",
+    "dateOriginal": "24. September 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "2 Personen fanden diese Informationen hilfreich",
+    "image": false,
+    "likes": 2,
+    "market": "DE",
+    "parent": "B006WRPI5W",
+    "reviewId": "DER16RBR4083T1KF",
+    "skus": [],
+    "source": "pangolinfo",
+    "star": 3,
+    "starOriginal": "3,0 von 5 Sternen",
+    "title": "Praktischer Fensterdekohaken",
+    "verified": true,
+    "video": false,
+    "vine": false
+   }
+  ],
+  "fetched_at": "2026-12-09T14:06:25"
+ },
+ "B0FD9W792F": {
+  "cat": "Tech",
+  "reviews": [
+   {
+    "asin": "B0FD9W792F",
+    "author": "Jackson",
+    "authorId": "AGBBQPQ5MZU6JTANMQCG3OCHDXNQ",
+    "authorLink": "/gp/profile/amzn1.account.AGBBQPQ5MZU6JTANMQCG3OCHDXNQ/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Bitte Anzeige genau lesen , es handelt sich um einen 3D Druck , dementsprechend ist auch die Qualität. Der Preis errechnet sich sicherlich am zu verarbeiten Material des Druckers , dass Produkt is dermaßen Minderwertig das ich Angst habe es falsch anzufassen . Bin gespannt wann der Router von der Wand kracht",
+    "country": "Deutschland",
+    "createTime": "2026-12-02T07:12:31.172Z",
+    "date": "2026-08-22T00:00:00.000Z",
+    "dateOriginal": "22. August 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "Eine Person fand diese Informationen hilfreich",
+    "image": false,
+    "market": "DE",
+    "parent": "B0FD9W792F",
+    "reviewId": "DER2CT1I5WKJC5Y",
+    "skus": [],
+    "source": "pangolinfo",
+    "star": 2,
+    "starOriginal": "2,0 von 5 Sternen",
+    "title": "Anzeige genau lesen",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0FD9W792F",
+    "author": "Jörg Biel",
+    "authorId": "AHFA5VFCLVENKXCVFPIAZLJJ54RQ",
+    "authorLink": "/gp/profile/amzn1.account.AHFA5VFCLVENKXCVFPIAZLJJ54RQ/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Erfüllt seinen Zweck wo für es gebaut wird, leider sehr wackelich wenn man es zusammen baut bis es montiert wird.Man muss schon auf passen das man die Schrauben nicht zu sehr anzieht, dann knackt es schon wahrscheinlich nicht sehr stabil",
+    "country": "Deutschland",
+    "createTime": "2026-12-02T07:12:31.172Z",
+    "date": "2026-11-21T00:00:00.000Z",
+    "dateOriginal": "21. November 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0FD9W792F",
+    "reviewId": "DER2T9CIJLHRIR2X",
+    "skus": [],
+    "source": "pangolinfo",
+    "star": 2,
+    "starOriginal": "2,0 von 5 Sternen",
+    "title": "Geht",
+    "verified": true,
+    "video": false,
+    "vine": false
+   },
+   {
+    "asin": "B0FD9W792F",
+    "author": "U. Weser",
+    "authorId": "AECRHW2Q6RL55LLNSHENQEZM7T7Q",
+    "authorLink": "/gp/profile/amzn1.account.AECRHW2Q6RL55LLNSHENQEZM7T7Q/ref=cm_cr_arp_d_gw_btm",
+    "authorVerified": false,
+    "content": "Funktioniert als Halterung, aber Befestigungsschrauben sind viel zu kurz !!Dübel sollten auch angepasst werden.",
+    "country": "Deutschland",
+    "createTime": "2026-12-02T07:12:32.960Z",
+    "date": "2026-11-03T00:00:00.000Z",
+    "dateOriginal": "3. November 2026",
+    "experience": false,
+    "free": false,
+    "helpfulOriginal": "",
+    "image": false,
+    "market": "DE",
+    "parent": "B0FD9W792F",
+    "reviewId": "DER3SVKKSKKG3IZ8",
+    "skus": [],
+    "source": "pangolinfo",
+    "star": 3,
+    "starOriginal": "3,0 von 5 Sternen",
+    "title": "Schrauben zu kurz",
+    "verified": true,
+    "video": false,
+    "vine": false
+   }
+  ],
+  "fetched_at": "2026-12-09T14:06:55"
+ },
+ "B07W6JKH17": {
+  "cat": "Tech",
+  "reviews": [],
+  "fetched_at": "2026-12-09T14:07:23"
+ },
+ "B082M1HRR3": {
+  "cat": "Travel",
+  "reviews": [],
+  "fetched_at": "2026-12-09T14:07:48"
+ },
+ "B001Q3SEIU": {
+  "cat": "Travel",
+  "reviews": [],
+  "fetched_at": "2026-12-09T14:08:16"
+ }
+}

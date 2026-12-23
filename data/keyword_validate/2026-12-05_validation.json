@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T10:46:03",
+ "keywords": [
+  "Dosenöffner manuell",
+  "A5 Journal Punkte gebunden",
+  "Kugelschreiber"
+ ],
+ "results": [
+  {
+   "keyword": "Dosenöffner manuell",
+   "source": "aba",
+   "searches": 5928,
+   "impressions": 145882,
+   "clicks": 2465,
+   "purchases": 397,
+   "purchaseRate": 0.06700000166893005,
+   "avgPrice": 10.99,
+   "searchRank": 46890,
+   "searchRankGrowthRate": 0.7414,
+   "top3Asins": [
+    "B0D6B9QMX3",
+    "B0053XB6KW",
+    "B087MSWH65"
+   ],
+   "top3ClickShare": [
+    0.1234,
+    0.1178,
+    0.0798
+   ],
+   "verdict": "PASS",
+   "note": "月搜索5928，均价€10.99，Top3点击集中度32%，购买率6.70%，排名环比+0.7%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-10-01",
+     "endDate": "2026-10-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "Dosenöffner manuell",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [],
+     "abaSearchVolume": [],
+     "top3ClickShare": [],
+     "top3ConversionShare": []
+    }
+   }
+  },
+  {
+   "keyword": "A5 Journal Punkte gebunden",
+   "source": null,
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  },
+  {
+   "keyword": "Kugelschreiber",
+   "source": "aba",
+   "searches": 138629,
+   "impressions": 3809744,
+   "clicks": 68790,
+   "purchases": 4754,
+   "purchaseRate": 0.03420000150799751,
+   "avgPrice": 12.09,
+   "searchRank": 377,
+   "searchRankGrowthRate": -1.0601,
+   "top3Asins": [
+    "B09KWKW4BL",
+    "B07BDWD8B7",
+    "B07BDV7QXS"
+   ],
+   "top3ClickShare": [
+    0.0695,
+    0.0471,
+    0.046
+   ],
+   "verdict": "PASS",
+   "note": "月搜索138629，均价€12.09，Top3点击集中度16%，购买率3.42%，排名环比-1.1%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-10-01",
+     "endDate": "2026-10-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "Kugelschreiber",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [],
+     "abaSearchVolume": [],
+     "top3ClickShare": [],
+     "top3ConversionShare": []
+    }
+   }
+  }
+ ]
+}

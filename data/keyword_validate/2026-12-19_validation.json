@@ -1,0 +1,196 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T07:56:52",
+ "keywords": [
+  "Sturmhaube",
+  "Katzenspielzeug",
+  "Saugnäpfe",
+  "Katzenangel",
+  "Teigschaber Silikon"
+ ],
+ "results": [
+  {
+   "keyword": "Sturmhaube",
+   "source": "aba",
+   "searches": 65557,
+   "impressions": 1941472,
+   "clicks": 30764,
+   "purchases": 2635,
+   "purchaseRate": 0.04010000079870224,
+   "avgPrice": 12.6,
+   "searchRank": 1189,
+   "searchRankGrowthRate": -0.1843,
+   "top3Asins": [
+    "B07ZPTZ2GH",
+    "B09NPKCBV1",
+    "B086Z2WR6Y"
+   ],
+   "top3ClickShare": [
+    0.1235,
+    0.0753,
+    0.0745
+   ],
+   "verdict": "PASS",
+   "note": "月搜索65557，均价€12.60，Top3点击集中度27%，购买率4.01%，排名环比-0.2%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "Sturmhaube",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [],
+     "abaSearchVolume": [],
+     "top3ClickShare": [],
+     "top3ConversionShare": []
+    }
+   }
+  },
+  {
+   "keyword": "Katzenspielzeug",
+   "source": "aba",
+   "searches": 183101,
+   "impressions": 4627561,
+   "clicks": 76216,
+   "purchases": 5419,
+   "purchaseRate": 0.029600000008940697,
+   "avgPrice": 18.88,
+   "searchRank": 236,
+   "searchRankGrowthRate": 0.0745,
+   "top3Asins": [
+    "B0F6LCMN44",
+    "B0F47RKRFX",
+    "B0HP9R533K"
+   ],
+   "top3ClickShare": [
+    0.0683,
+    0.0479,
+    0.0435
+   ],
+   "verdict": "PASS",
+   "note": "月搜索183101，均价€18.88，Top3点击集中度16%，购买率2.96%，排名环比+0.1%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "Katzenspielzeug",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [],
+     "abaSearchVolume": [],
+     "top3ClickShare": [],
+     "top3ConversionShare": []
+    }
+   }
+  },
+  {
+   "keyword": "Saugnäpfe",
+   "source": "aba",
+   "searches": 14862,
+   "impressions": 369672,
+   "clicks": 6450,
+   "purchases": 554,
+   "purchaseRate": 0.037300001829862595,
+   "avgPrice": 7.99,
+   "searchRank": 14664,
+   "searchRankGrowthRate": 0.5879,
+   "top3Asins": [
+    "B00QZ8H3R4",
+    "B00QHC3TXA",
+    "B0B7JQ29D9"
+   ],
+   "top3ClickShare": [
+    0.1877,
+    0.1301,
+    0.0747
+   ],
+   "verdict": "PASS",
+   "note": "月搜索14862，均价€7.99，Top3点击集中度39%，购买率3.73%，排名环比+0.6%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "Saugnäpfe",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [],
+     "abaSearchVolume": [],
+     "top3ClickShare": [],
+     "top3ConversionShare": []
+    }
+   }
+  },
+  {
+   "keyword": "Katzenangel",
+   "source": "aba",
+   "searches": 13514,
+   "impressions": 312889,
+   "clicks": 5961,
+   "purchases": 756,
+   "purchaseRate": 0.0560000017285347,
+   "avgPrice": 9.99,
+   "searchRank": 16952,
+   "searchRankGrowthRate": -0.1495,
+   "top3Asins": [
+    "B0D2Q3J57S",
+    "B01M5HLD9N",
+    "B0BPMQV25T"
+   ],
+   "top3ClickShare": [
+    0.179,
+    0.0772,
+    0.0675
+   ],
+   "verdict": "PASS",
+   "note": "月搜索13514，均价€9.99，Top3点击集中度32%，购买率5.60%，排名环比-0.1%"
+  },
+  {
+   "keyword": "Teigschaber Silikon",
+   "source": "aba",
+   "searches": 13415,
+   "impressions": 389003,
+   "clicks": 6513,
+   "purchases": 791,
+   "purchaseRate": 0.05900000035762787,
+   "avgPrice": 9.95,
+   "searchRank": 16126,
+   "searchRankGrowthRate": 0.0144,
+   "top3Asins": [
+    "B07WDTY1YW",
+    "B00008XF5Y",
+    "B0BVWKKT77"
+   ],
+   "top3ClickShare": [
+    0.107,
+    0.0807,
+    0.0801
+   ],
+   "verdict": "PASS",
+   "note": "月搜索13415，均价€9.95，Top3点击集中度27%，购买率5.90%，排名环比+0.0%"
+  }
+ ]
+}

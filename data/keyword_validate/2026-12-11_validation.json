@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T08:02:03",
+ "keywords": [
+  "Reise Waschtasche",
+  "Valentinstag Geschenk",
+  "Glücksbringer"
+ ],
+ "results": [
+  {
+   "keyword": "Reise Waschtasche",
+   "source": "related",
+   "relatedTop": [
+    {
+     "kw": "reise waschtasche",
+     "searches": null,
+     "purchaseRate": null
+    }
+   ],
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  },
+  {
+   "keyword": "Valentinstag Geschenk",
+   "source": "aba",
+   "searches": 878,
+   "impressions": 25081,
+   "clicks": 399,
+   "purchases": 14,
+   "purchaseRate": 0.017000000923871994,
+   "avgPrice": 11.99,
+   "searchRank": 347859,
+   "searchRankGrowthRate": 0.044,
+   "top3Asins": [
+    "B088FZRTCG",
+    "B08SLPH6KB",
+    "B0FZ8JJWXM"
+   ],
+   "top3ClickShare": [
+    0.0784,
+    0.0588,
+    0.0392
+   ],
+   "verdict": "WEAK",
+   "note": "月搜索878，需求偏窄",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "Valentinstag Geschenk",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [],
+     "abaSearchVolume": [],
+     "top3ClickShare": [],
+     "top3ConversionShare": []
+    }
+   }
+  },
+  {
+   "keyword": "Glücksbringer",
+   "source": "aba",
+   "searches": 42427,
+   "impressions": 1099180,
+   "clicks": 16146,
+   "purchases": 1302,
+   "purchaseRate": 0.030700000002980232,
+   "avgPrice": 9.87,
+   "searchRank": 2204,
+   "searchRankGrowthRate": 0.2408,
+   "top3Asins": [
+    "B0FHW976G5",
+    "B0HHH17DSH",
+    "B0F2MVQ957"
+   ],
+   "top3ClickShare": [
+    0.0709,
+    0.0438,
+    0.0243
+   ],
+   "verdict": "PASS",
+   "note": "月搜索42427，均价€9.87，Top3点击集中度14%，购买率3.07%，排名环比+0.2%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "Glücksbringer",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [],
+     "abaSearchVolume": [],
+     "top3ClickShare": [],
+     "top3ConversionShare": []
+    }
+   }
+  }
+ ]
+}

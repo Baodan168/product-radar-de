@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T08:17:36",
+ "keywords": [
+  "Lifting Straps",
+  "Zughilfen Fitness"
+ ],
+ "results": [
+  {
+   "keyword": "Lifting Straps",
+   "source": "aba",
+   "searches": 11520,
+   "impressions": 330922,
+   "clicks": 4504,
+   "purchases": 316,
+   "purchaseRate": 0.027400000020861626,
+   "avgPrice": 13.56,
+   "searchRank": 22077,
+   "searchRankGrowthRate": 0.0332,
+   "top3Asins": [
+    "B01F2OGJQM",
+    "B0CT23SSB8",
+    "B09Y8ZJTDN"
+   ],
+   "top3ClickShare": [
+    0.3208,
+    0.0905,
+    0.0548
+   ],
+   "verdict": "PASS",
+   "note": "月搜索11520，均价€13.56，Top3点击集中度47%，购买率2.74%，排名环比+0.0%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "Lifting Straps",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [],
+     "abaSearchVolume": [],
+     "top3ClickShare": [],
+     "top3ConversionShare": []
+    }
+   }
+  },
+  {
+   "keyword": "Zughilfen Fitness",
+   "source": "aba",
+   "searches": 1,
+   "impressions": 24,
+   "clicks": 0,
+   "purchases": 0,
+   "purchaseRate": 0.03460000082850456,
+   "avgPrice": null,
+   "searchRank": 560526,
+   "searchRankGrowthRate": -0.2691,
+   "top3Asins": [
+    "B0CT23SSB8",
+    "B0CK2MTXXK",
+    "B08Y853X7Y"
+   ],
+   "top3ClickShare": [
+    0.3548,
+    0.0968,
+    0.0645
+   ],
+   "verdict": "WEAK",
+   "note": "月搜索1，需求偏窄",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "Zughilfen Fitness",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [],
+     "abaSearchVolume": [],
+     "top3ClickShare": [],
+     "top3ConversionShare": []
+    }
+   }
+  }
+ ]
+}

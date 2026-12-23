@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T08:08:16",
+ "keywords": [
+  "Wollknäuelhalter",
+  "Gießkanne Zimmerpflanzen"
+ ],
+ "results": [
+  {
+   "keyword": "Wollknäuelhalter",
+   "source": "aba",
+   "searches": 4615,
+   "impressions": 110862,
+   "clicks": 2114,
+   "purchases": 890,
+   "purchaseRate": 0.19300000369548798,
+   "avgPrice": 19.99,
+   "searchRank": 59683,
+   "searchRankGrowthRate": 0.6415,
+   "top3Asins": [
+    "B0HT3K3KVL",
+    "B0HT5Q1XY1",
+    "B093Q58GY1"
+   ],
+   "top3ClickShare": [
+    0.1166,
+    0.1129,
+    0.0689
+   ],
+   "verdict": "PASS",
+   "note": "月搜索4615，均价€19.99，Top3点击集中度30%，购买率19.30%，排名环比+0.6%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "Wollknäuelhalter",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [],
+     "abaSearchVolume": [],
+     "top3ClickShare": [],
+     "top3ConversionShare": []
+    }
+   }
+  },
+  {
+   "keyword": "Gießkanne Zimmerpflanzen",
+   "source": "aba",
+   "searches": 13156,
+   "impressions": 330948,
+   "clicks": 5278,
+   "purchases": 386,
+   "purchaseRate": 0.029400000348687172,
+   "avgPrice": 12.49,
+   "searchRank": 17298,
+   "searchRankGrowthRate": -0.0849,
+   "top3Asins": [
+    "B0BVVTD6QC",
+    "B0F4D53XJC",
+    "B078YGSMH3"
+   ],
+   "top3ClickShare": [
+    0.1355,
+    0.0722,
+    0.0572
+   ],
+   "verdict": "PASS",
+   "note": "月搜索13156，均价€12.49，Top3点击集中度26%，购买率2.94%，排名环比-0.1%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "Gießkanne Zimmerpflanzen",
+    "marketplace": "DE",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [],
+     "abaSearchVolume": [],
+     "top3ClickShare": [],
+     "top3ConversionShare": []
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,497 @@
+{
+ "site": "DE",
+ "category": "Sports",
+ "query": "sport freizeit",
+ "fetched_at": "2026-12-09T11:25:18",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "16435051:18175158031",
+  "name": "Sport & Freizeit:Sport",
+  "nodePath": [
+   "Sport & Freizeit:Sport"
+  ],
+  "productCount": 60292
+ },
+ "nodes": [
+  {
+   "categoryId": "16435051",
+   "name": "Sport & Freizeit",
+   "nodePath": [
+    "Sport & Freizeit"
+   ],
+   "productCount": 112649
+  },
+  {
+   "categoryId": "16435051:18175158031",
+   "name": "Sport & Freizeit:Sport",
+   "nodePath": [
+    "Sport & Freizeit:Sport"
+   ],
+   "productCount": 60292
+  },
+  {
+   "categoryId": "16435051:18175158031:16435211",
+   "name": "Sport & Freizeit:Sport:Radsport",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Radsport"
+   ],
+   "productCount": 28057
+  },
+  {
+   "categoryId": "16435051:18199636031",
+   "name": "Sport & Freizeit:Sport & Outdoor Aktivitäten",
+   "nodePath": [
+    "Sport & Freizeit:Sport & Outdoor Aktivitäten"
+   ],
+   "productCount": 20564
+  },
+  {
+   "categoryId": "16435051:18199636031:16435151",
+   "name": "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor",
+   "nodePath": [
+    "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor"
+   ],
+   "productCount": 18325
+  },
+  {
+   "categoryId": "16435051:26047886031",
+   "name": "Sport & Freizeit:Jagen & Angeln",
+   "nodePath": [
+    "Sport & Freizeit:Jagen & Angeln"
+   ],
+   "productCount": 13503
+  },
+  {
+   "categoryId": "16435051:18175158031:16435211:345241011",
+   "name": "Sport & Freizeit:Sport:Radsport:Fahrradteile",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Radsport:Fahrradteile"
+   ],
+   "productCount": 11747
+  },
+  {
+   "categoryId": "16435051:16435171",
+   "name": "Sport & Freizeit:Fitness",
+   "nodePath": [
+    "Sport & Freizeit:Fitness"
+   ],
+   "productCount": 11084
+  },
+  {
+   "categoryId": "16435051:26047886031:16435131",
+   "name": "Sport & Freizeit:Jagen & Angeln:Angeln",
+   "nodePath": [
+    "Sport & Freizeit:Jagen & Angeln:Angeln"
+   ],
+   "productCount": 10945
+  },
+  {
+   "categoryId": "16435051:18175158031:3959757031",
+   "name": "Sport & Freizeit:Sport:Wassersport",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Wassersport"
+   ],
+   "productCount": 9256
+  },
+  {
+   "categoryId": "16435051:18175158031:16435211:345230011",
+   "name": "Sport & Freizeit:Sport:Radsport:Fahrradzubehör",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Radsport:Fahrradzubehör"
+   ],
+   "productCount": 8718
+  },
+  {
+   "categoryId": "16435051:16435171:456912031",
+   "name": "Sport & Freizeit:Fitness:Krafttraining",
+   "nodePath": [
+    "Sport & Freizeit:Fitness:Krafttraining"
+   ],
+   "productCount": 4970
+  },
+  {
+   "categoryId": "16435051:18175158031:14647308031",
+   "name": "Sport & Freizeit:Sport:Inline-Skates, Rollschuhe, Skateboarding & Scooter",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Inline-Skates, Rollschuhe, Skateboarding & Scooter"
+   ],
+   "productCount": 4476
+  },
+  {
+   "categoryId": "16435051:18175158031:3959757031:235139011",
+   "name": "Sport & Freizeit:Sport:Wassersport:Bootsport",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Wassersport:Bootsport"
+   ],
+   "productCount": 4156
+  },
+  {
+   "categoryId": "16435051:18175169031",
+   "name": "Sport & Freizeit:Sport & Outdoor Freizeitzubehör",
+   "nodePath": [
+    "Sport & Freizeit:Sport & Outdoor Freizeitzubehör"
+   ],
+   "productCount": 3313
+  },
+  {
+   "categoryId": "16435051:18175158031:14647308031:452171031",
+   "name": "Sport & Freizeit:Sport:Inline-Skates, Rollschuhe, Skateboarding & Scooter:Scooter & Zubehör",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Inline-Skates, Rollschuhe, Skateboarding & Scooter:Scooter & Zubehör"
+   ],
+   "productCount": 3284
+  },
+  {
+   "categoryId": "16435051:18175158031:16435211:190549011",
+   "name": "Sport & Freizeit:Sport:Radsport:Werkzeug & Flickzeug",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Radsport:Werkzeug & Flickzeug"
+   ],
+   "productCount": 3202
+  },
+  {
+   "categoryId": "16435051:26047886031:16435131:29842242031",
+   "name": "Sport & Freizeit:Jagen & Angeln:Angeln:Takelendstück & Zubehör",
+   "nodePath": [
+    "Sport & Freizeit:Jagen & Angeln:Angeln:Takelendstück & Zubehör"
+   ],
+   "productCount": 2928
+  },
+  {
+   "categoryId": "16435051:18199636031:16435151:3024037031",
+   "name": "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Campingküche",
+   "nodePath": [
+    "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Campingküche"
+   ],
+   "productCount": 2886
+  },
+  {
+   "categoryId": "16435051:18199636031:16435151:3024178031",
+   "name": "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Flaschen, Trinkbehälter & Filter",
+   "nodePath": [
+    "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Flaschen, Trinkbehälter & Filter"
+   ],
+   "productCount": 2630
+  },
+  {
+   "categoryId": "16435051:26047886031:248474011",
+   "name": "Sport & Freizeit:Jagen & Angeln:Jagd",
+   "nodePath": [
+    "Sport & Freizeit:Jagen & Angeln:Jagd"
+   ],
+   "productCount": 2552
+  },
+  {
+   "categoryId": "16435051:18175158031:16435191",
+   "name": "Sport & Freizeit:Sport:Golf",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Golf"
+   ],
+   "productCount": 2511
+  },
+  {
+   "categoryId": "16435051:18175158031:16435211:345241011:244991011",
+   "name": "Sport & Freizeit:Sport:Radsport:Fahrradteile:Bremsen & Zubehör",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Radsport:Fahrradteile:Bremsen & Zubehör"
+   ],
+   "productCount": 2506
+  },
+  {
+   "categoryId": "16435051:16435171:243930011",
+   "name": "Sport & Freizeit:Fitness:Zubehör",
+   "nodePath": [
+    "Sport & Freizeit:Fitness:Zubehör"
+   ],
+   "productCount": 2468
+  },
+  {
+   "categoryId": "16435051:18175158031:3024257031",
+   "name": "Sport & Freizeit:Sport:Wintersport",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Wintersport"
+   ],
+   "productCount": 2455
+  },
+  {
+   "categoryId": "16435051:18199636031:16435151:3024032031",
+   "name": "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Rucksäcke, Taschen & Zubehör",
+   "nodePath": [
+    "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Rucksäcke, Taschen & Zubehör"
+   ],
+   "productCount": 2148
+  },
+  {
+   "categoryId": "16435051:190534011",
+   "name": "Sport & Freizeit:Sportelektronik",
+   "nodePath": [
+    "Sport & Freizeit:Sportelektronik"
+   ],
+   "productCount": 2135
+  },
+  {
+   "categoryId": "16435051:18175158031:16435211:345230011:190540011",
+   "name": "Sport & Freizeit:Sport:Radsport:Fahrradzubehör:Rucksäcke, Taschen & Körbe",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Radsport:Fahrradzubehör:Rucksäcke, Taschen & Körbe"
+   ],
+   "productCount": 1961
+  },
+  {
+   "categoryId": "16435051:18175158031:3959757031:16435241",
+   "name": "Sport & Freizeit:Sport:Wassersport:Schwimmen & Baden",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Wassersport:Schwimmen & Baden"
+   ],
+   "productCount": 1633
+  },
+  {
+   "categoryId": "16435051:18199636031:16435151:3024224031",
+   "name": "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Schlafsäcke, Matratzen & Kissen",
+   "nodePath": [
+    "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Schlafsäcke, Matratzen & Kissen"
+   ],
+   "productCount": 1630
+  },
+  {
+   "categoryId": "16435051:18175158031:16435211:190549011:190953011",
+   "name": "Sport & Freizeit:Sport:Radsport:Werkzeug & Flickzeug:Werkzeuge",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Radsport:Werkzeug & Flickzeug:Werkzeuge"
+   ],
+   "productCount": 1604
+  },
+  {
+   "categoryId": "16435051:18199636031:16435151:18251902031",
+   "name": "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Zelte, Wetterschutz & Zubehör",
+   "nodePath": [
+    "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Zelte, Wetterschutz & Zubehör"
+   ],
+   "productCount": 1601
+  },
+  {
+   "categoryId": "16435051:26047886031:16435131:248219011",
+   "name": "Sport & Freizeit:Jagen & Angeln:Angeln:Zubehör",
+   "nodePath": [
+    "Sport & Freizeit:Jagen & Angeln:Angeln:Zubehör"
+   ],
+   "productCount": 1581
+  },
+  {
+   "categoryId": "16435051:18175158031:3959757031:16435251",
+   "name": "Sport & Freizeit:Sport:Wassersport:Tauchen & Schnorcheln",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Wassersport:Tauchen & Schnorcheln"
+   ],
+   "productCount": 1569
+  },
+  {
+   "categoryId": "16435051:18175158031:190424011",
+   "name": "Sport & Freizeit:Sport:Billard",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Billard"
+   ],
+   "productCount": 1491
+  },
+  {
+   "categoryId": "16435051:18175169031:2707060031",
+   "name": "Sport & Freizeit:Sport & Outdoor Freizeitzubehör:Sporttaschen",
+   "nodePath": [
+    "Sport & Freizeit:Sport & Outdoor Freizeitzubehör:Sporttaschen"
+   ],
+   "productCount": 1463
+  },
+  {
+   "categoryId": "16435051:18175158031:14647308031:452171031:30029917031",
+   "name": "Sport & Freizeit:Sport:Inline-Skates, Rollschuhe, Skateboarding & Scooter:Scooter & Zubehör:Zubehör",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Inline-Skates, Rollschuhe, Skateboarding & Scooter:Scooter & Zubehör:Zubehör"
+   ],
+   "productCount": 1460
+  },
+  {
+   "categoryId": "16435051:18199636031:16435151:3024185031",
+   "name": "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Messer & Werkzeuge",
+   "nodePath": [
+    "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Messer & Werkzeuge"
+   ],
+   "productCount": 1454
+  },
+  {
+   "categoryId": "16435051:18199636031:16435151:3024197031",
+   "name": "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Lampen & Laternen",
+   "nodePath": [
+    "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Lampen & Laternen"
+   ],
+   "productCount": 1409
+  },
+  {
+   "categoryId": "16435051:18175158031:190426011",
+   "name": "Sport & Freizeit:Sport:Darts",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Darts"
+   ],
+   "productCount": 1392
+  },
+  {
+   "categoryId": "16435051:18175158031:16435181",
+   "name": "Sport & Freizeit:Sport:Fußball",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Fußball"
+   ],
+   "productCount": 1375
+  },
+  {
+   "categoryId": "16435051:18175158031:16435211:235162011",
+   "name": "Sport & Freizeit:Sport:Radsport:Beleuchtung",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Radsport:Beleuchtung"
+   ],
+   "productCount": 1295
+  },
+  {
+   "categoryId": "16435051:26047886031:248474011:170484031",
+   "name": "Sport & Freizeit:Jagen & Angeln:Jagd:Waffenzubehör",
+   "nodePath": [
+    "Sport & Freizeit:Jagen & Angeln:Jagd:Waffenzubehör"
+   ],
+   "productCount": 1279
+  },
+  {
+   "categoryId": "16435051:18175158031:16435271",
+   "name": "Sport & Freizeit:Sport:Tennis",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Tennis"
+   ],
+   "productCount": 1278
+  },
+  {
+   "categoryId": "16435051:16435171:120962031",
+   "name": "Sport & Freizeit:Fitness:Trainingsgeräte",
+   "nodePath": [
+    "Sport & Freizeit:Fitness:Trainingsgeräte"
+   ],
+   "productCount": 1258
+  },
+  {
+   "categoryId": "16435051:26047886031:16435131:18199595031",
+   "name": "Sport & Freizeit:Jagen & Angeln:Angeln:Köder & -zubehör",
+   "nodePath": [
+    "Sport & Freizeit:Jagen & Angeln:Angeln:Köder & -zubehör"
+   ],
+   "productCount": 1211
+  },
+  {
+   "categoryId": "16435051:16435171:456912031:26391272031",
+   "name": "Sport & Freizeit:Fitness:Krafttraining:Gewichte & Zubehör",
+   "nodePath": [
+    "Sport & Freizeit:Fitness:Krafttraining:Gewichte & Zubehör"
+   ],
+   "productCount": 1165
+  },
+  {
+   "categoryId": "16435051:4256280031",
+   "name": "Sport & Freizeit:Fan-Shop",
+   "nodePath": [
+    "Sport & Freizeit:Fan-Shop"
+   ],
+   "productCount": 1163
+  },
+  {
+   "categoryId": "16435051:18199636031:16435151:3024037031:3024047031",
+   "name": "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Campingküche:Geschirr",
+   "nodePath": [
+    "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Campingküche:Geschirr"
+   ],
+   "productCount": 1154
+  },
+  {
+   "categoryId": "16435051:18175158031:16435231",
+   "name": "Sport & Freizeit:Sport:Running",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Running"
+   ],
+   "productCount": 1127
+  },
+  {
+   "categoryId": "16435051:18199636031:16435151:3024178031:3024181031",
+   "name": "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Flaschen, Trinkbehälter & Filter:Trinkflaschen",
+   "nodePath": [
+    "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Flaschen, Trinkbehälter & Filter:Trinkflaschen"
+   ],
+   "productCount": 1125
+  },
+  {
+   "categoryId": "16435051:26047886031:16435131:29842241031",
+   "name": "Sport & Freizeit:Jagen & Angeln:Angeln:Ruten & Zubehör",
+   "nodePath": [
+    "Sport & Freizeit:Jagen & Angeln:Angeln:Ruten & Zubehör"
+   ],
+   "productCount": 1120
+  },
+  {
+   "categoryId": "16435051:18175158031:3024257031:3024314031",
+   "name": "Sport & Freizeit:Sport:Wintersport:Skifahren",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Wintersport:Skifahren"
+   ],
+   "productCount": 1105
+  },
+  {
+   "categoryId": "16435051:18199636031:16435151:3024175031",
+   "name": "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Hand- & Fußwärmer",
+   "nodePath": [
+    "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Hand- & Fußwärmer"
+   ],
+   "productCount": 1074
+  },
+  {
+   "categoryId": "16435051:18199636031:451560031",
+   "name": "Sport & Freizeit:Sport & Outdoor Aktivitäten:Klettern",
+   "nodePath": [
+    "Sport & Freizeit:Sport & Outdoor Aktivitäten:Klettern"
+   ],
+   "productCount": 1063
+  },
+  {
+   "categoryId": "16435051:18175158031:14647308031:452171031:452172031",
+   "name": "Sport & Freizeit:Sport:Inline-Skates, Rollschuhe, Skateboarding & Scooter:Scooter & Zubehör:Einzelteile",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Inline-Skates, Rollschuhe, Skateboarding & Scooter:Scooter & Zubehör:Einzelteile"
+   ],
+   "productCount": 995
+  },
+  {
+   "categoryId": "16435051:18199636031:16435151:3024204031",
+   "name": "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Körperpflege & Hygiene",
+   "nodePath": [
+    "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Körperpflege & Hygiene"
+   ],
+   "productCount": 978
+  },
+  {
+   "categoryId": "16435051:18199636031:16435151:3024058031",
+   "name": "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Campingmöbel",
+   "nodePath": [
+    "Sport & Freizeit:Sport & Outdoor Aktivitäten:Camping & Outdoor:Campingmöbel"
+   ],
+   "productCount": 958
+  },
+  {
+   "categoryId": "16435051:18175158031:16435211:121118031",
+   "name": "Sport & Freizeit:Sport:Radsport:Fahrräder",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Radsport:Fahrräder"
+   ],
+   "productCount": 949
+  },
+  {
+   "categoryId": "16435051:18175158031:16435211:345230011:235175011",
+   "name": "Sport & Freizeit:Sport:Radsport:Fahrradzubehör:Schlösser",
+   "nodePath": [
+    "Sport & Freizeit:Sport:Radsport:Fahrradzubehör:Schlösser"
+   ],
+   "productCount": 918
+  }
+ ]
+}
