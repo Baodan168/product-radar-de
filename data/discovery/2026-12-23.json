@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23 08:12 CST",
+  "updated_at": "2026-12-23 08:20 CST",
   "scan_date": "2026-12-23",
   "scan_time": "2026-12-23 07:50 CST",
   "summary": "周三花园+汽配方向扫描。本地榜单趋势显示：冬季汽车养护件连续3天streak（Handyhalterung Auto、Parkscheibe等）、Office类挂历2027集中新上榜（Yohmoe等多款）、Garden类浇水/湿度监测稳居头部、Pets类猫玩具新上榜2款。14天去重检查通过：已推品类（eiskratzer、Gießkanne Zimmerpflanzen、Taschenkalender 2027等）头部名词均不冲突，本日4个候选主品类分别为Garden/Automotive/Office/Pets，覆盖≥3个主品类。关键词量化验证（ABA口径）：Wandkalender 2027 PASS（月搜索62575、Top3集中度15%、购买率0.62%、环比+0.3%）；Handyhalterung Auto Lüftung PASS（16439/月、购买率5.73%、环比-0.4%）；Katzenspielzeug Katzenminze PASS（1694/月、购买率6.26%、环比+0.1%，购买率为4个候选最高）；原候选Gießanzeiger Zimmerpflanzen WEAK（月搜索1），换词重验后以Feuchtigkeitsmesser Pflanzen PASS（6770/月、购买率5.22%、均价€10.99）入选，Gießanzeiger方向弃用。TikTok德区检索：#TikTokMadeMeBuyIt猫玩具（Matatabi Stick）视频4.8万赞但评论两极（耐久性差），作为差异化警示纳入；PlantTok室内植物养护潮2026持续放大，支撑湿度计方向。1688供应链验证：土壤湿度计¥1.1-7.7有货、猫薄荷玩具¥0.4-5.6多款已售1w+件、定制挂历¥1.14-7.71。4个推荐：1 strong_buy（猫玩具）、2 buy（挂历、湿度计）、1 watch（车载支架红海）。新品4个、复扫0个。",
@@ -25,14 +25,15 @@
         "trend": 68,
         "gap": 75,
         "profit": 90,
-        "final": 80
+        "final": 80,
+        "recommendation": "strong_buy"
       },
       "recommendation": "strong_buy"
     },
     {
       "keyword": "Wandkalender 2027",
       "keyword_cn": "2027挂历/年计划表",
-      "amazon_keyword": "Wandkalender 2027 XXL Jahresplaner",
+      "amazon_keyword": "XXL Wandkalender 2027 für Jahresplaner",
       "search_1688": "定制挂历 2027 批发",
       "demand_signals": [
         "ABA验证PASS：月搜索62575（本轮最高）、Top3点击集中度15%（竞争最分散）、购买率0.62%、均价€7.99、排名环比+0.3%上升（来源：keyword_validate ABA口径，已落盘）",
@@ -49,7 +50,8 @@
         "trend": 88,
         "gap": 70,
         "profit": 58,
-        "final": 74
+        "final": 74,
+        "recommendation": "buy"
       },
       "recommendation": "buy"
     },
@@ -73,7 +75,8 @@
         "trend": 72,
         "gap": 60,
         "profit": 78,
-        "final": 70
+        "final": 70,
+        "recommendation": "buy"
       },
       "recommendation": "buy"
     },
@@ -97,7 +100,8 @@
         "trend": 78,
         "gap": 25,
         "profit": 72,
-        "final": 45
+        "final": 45,
+        "recommendation": "watch"
       },
       "recommendation": "watch"
     }
