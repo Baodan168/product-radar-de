@@ -1,0 +1,1005 @@
+{
+  "scan_date": "2026-12-23",
+  "scan_time": "15:30",
+  "scan_ts": "2026-12-23_1530",
+  "stats": {
+    "total_scanned": 52,
+    "passed": 0,
+    "sources": [
+      "amazon",
+      "amazon_de",
+      "keyword",
+      "tiktok"
+    ]
+  },
+  "products": [
+    {
+      "asin": "B0DP1VG1DZ",
+      "name": "Oral-B iO Aufsteckbürsten Ultimative Reinigung, Schwarz, 10 Stück | Original Zahnbürstenaufsatz für Elektrische Zahnbürs",
+      "price": 33.61,
+      "reviews": 19139,
+      "rating": 4.5,
+      "rank": 1,
+      "category": "Bathroom",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "19139 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0DP1VG1DZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81S8kj3Ws8L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0DXLBZF4Q",
+      "name": "PHILIPS OneBlade 360 Face & Body - elektrischer Rasierer, Trimmer & Bodygroomer, 3x 360 Klingen, 3x Trimmaufsätze (1/3/5",
+      "price": 48.51,
+      "reviews": 15358,
+      "rating": 3.0,
+      "rank": 2,
+      "category": "Bathroom",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "15358 Bewertungen, 3.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0DXLBZF4Q",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81Zl0YtQt0L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FNLX5HL2",
+      "name": "Oral-B iO Aufsteckbürsten Sanfte Reinigung, Schwarz, 10 Stück | Original Zahnbürstenaufsatz für Elektrische Zahnbürste, ",
+      "price": 33.61,
+      "reviews": 3291,
+      "rating": 4.6,
+      "rank": 3,
+      "category": "Bathroom",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3291 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0FNLX5HL2",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81G-2xxpXYL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0DP1HDP4W",
+      "name": "Oral-B iO Series 2 Elektrische Zahnbürste, Doppelpack, Schwarz/Pink | Inkl. 2 Aufsteckbürsten, Reise-Etui, GUT GETESTET ",
+      "price": 75.62,
+      "reviews": 812,
+      "rating": 4.4,
+      "rank": 4,
+      "category": "Bathroom",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "812 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0DP1HDP4W",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81gyloUHZXL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0B59Z1X62",
+      "name": "Oral-B iO Series 6 Elektrische Zahnbürste, Schwarz | Inkl. 3 Aufsteckbürsten, Reise-Etui, Electric Toothbrush mit 5 Putz",
+      "price": 92.43,
+      "reviews": 3936,
+      "rating": 4.3,
+      "rank": 5,
+      "category": "Bathroom",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3936 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0B59Z1X62",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81yiRUsXlJL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HVN3SQTL",
+      "name": "2-In-1 Transformierbarer Bouncing Ball für Hunde, Springball für Hunde | Umschaltbar, Magischer Hüpfball & Schwebender S",
+      "price": 1399.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 1,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HVN3SQTL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71tnfHqRy1L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HQJ3W3N3",
+      "name": "2er Pack Tierhaarentferner Handschuh, Fell Magnet für Hunde und Katzen | Waschbares Elektrostatisches Netzgewebe, Enthaa",
+      "price": 13.44,
+      "reviews": 216,
+      "rating": 4.5,
+      "rank": 2,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "216 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HQJ3W3N3",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81nz8jxFrgL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FQC2RMBL",
+      "name": "Ableckbarer Pfoten- & Nasenbalsam für Hunde mit Kokosöl, 100 % Natürliche | Spendet Feuchtigkeit für trockene, rissige P",
+      "price": 14.28,
+      "reviews": 1822,
+      "rating": 4.6,
+      "rank": 3,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1822 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0FQC2RMBL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61W+yeJIddL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HT15BNNH",
+      "name": "Interaktives Hundespielzeug Ball, Selbstrollender und Springender Hundeball mit LED-Licht, Smart-Sensor, USB-C Aufladbar",
+      "price": 998.0,
+      "reviews": 12,
+      "rating": 2.4,
+      "rank": 4,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "12 Bewertungen, 2.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0HT15BNNH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71Z7i4wsbFL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HV3HHY69",
+      "name": "Katzenohrförmiges Projektorspielzeug, USB-betriebener Maus-Bodenprojektor | Interaktives Bodenprojektions-Lichtspielzeug",
+      "price": 2190.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 5,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HV3HHY69",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71ysJyWeMiL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTBC2YZL",
+      "name": "Interaktives Hundespielzeug, Automatisch hüpfender und beweglicher Plüsch-Eichhörnchen mit Quietschenden Geräuschen, für",
+      "price": 1846.0,
+      "reviews": 2,
+      "rating": 2.0,
+      "rank": 6,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "2 Bewertungen, 2.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HTBC2YZL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71cBJi2OCIL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HT8X368L",
+      "name": "Springball füR Hunde, Flugball füR Hunde, Magic Bouncing Ball, 2-In-1, Dual-Form Frei Umschaltbar, FüR Innen & AußEn Spi",
+      "price": 999.0,
+      "reviews": 2,
+      "rating": 2.0,
+      "rank": 7,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "2 Bewertungen, 2.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HT8X368L",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61xlBs9iLJL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FYNL3ZKS",
+      "name": "Dreamzie - wasserdichte Decke - Hundedecke Sofa, Bett, Auto, Outdoor 152x203cm - Reversible und Maschinenwaschbar Liebes",
+      "price": 23.52,
+      "reviews": 411,
+      "rating": 4.5,
+      "rank": 8,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "411 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0FYNL3ZKS",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/91s6UHAPHxL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTFWBY7S",
+      "name": "Interaktives Hundespielzeug Hüpfball Springball für Hunde bewegliches Spiel | Plüschtier Eichhörnchen Hundespielzeug mit",
+      "price": 9.99,
+      "reviews": 2,
+      "rating": 4.5,
+      "rank": 9,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "2 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HTFWBY7S",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61w9yNwkGBL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GQST31VH",
+      "name": "ZOMISIA 2 in 1 Katzentunnel Rund für Wohnungskatzen mit Bett, Beige | Katzenbett Tunnel, Donut Form, Plüsch Waschbares K",
+      "price": 27.72,
+      "reviews": 468,
+      "rating": 4.7,
+      "rank": 10,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "468 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0GQST31VH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/91u5vCrAcdL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GKQ5SCQ8",
+      "name": "Katzennapf Erhöht – 2 Edelstahl Katzennäpfe mit Spritzschutz, Erhöhter Futternapf Katze, geeignet für Wohnungskatzen & k",
+      "price": 1199.0,
+      "reviews": 239,
+      "rating": 4.5,
+      "rank": 11,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "239 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0GKQ5SCQ8",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/716+fk+kjCL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H4HBTMZZ",
+      "name": "Heepoohoma Interaktives Katzenspielzeug-Set, USB-C wiederaufladbarer Propeller-Werfer mit 8 Flugscheiben (5 Standard, 3 ",
+      "price": 10.78,
+      "reviews": 46,
+      "rating": 4.3,
+      "rank": 12,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "46 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0H4HBTMZZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/715aQNvxk0L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HWCXXP9R",
+      "name": "Generisch Hundespielzeug „Ente“ – hüpfende, quakende Stockente für Hunde (Grün, Braun, Gelb (stockenten-farbgebung))",
+      "price": 2988.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 13,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HWCXXP9R",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61hYi3xWUzL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GZ8GPLV1",
+      "name": "by Amazon Katzenmilch, laktosearm (<0,1 %), für Katzen und Kätzchen ab 6 Wochen, 3 x 200 ml",
+      "price": 152.0,
+      "reviews": 43,
+      "rating": 4.7,
+      "rank": 14,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "43 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0GZ8GPLV1",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71TY6Nh-OiL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTCDSQ3V",
+      "name": "Interaktives Hundespielzeug Hüpfball springendes Eichhörnchen für Hunde | Beweglicher Plüschball, Abnehmbarer und waschb",
+      "price": 14.99,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 15,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HTCDSQ3V",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/712jLJ1RyZL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H8RQYRWQ",
+      "name": "EXSLUNG Katzenbett Flauschig 57x37x28 cm Maschinenwaschbar Katzenhöhle | weiches Plüsch mit Kapuze für den Winter, Warm,",
+      "price": 25.2,
+      "reviews": 23,
+      "rating": 4.4,
+      "rank": 16,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "23 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0H8RQYRWQ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71JxojzMuVL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HV84KFJQ",
+      "name": "Generisch Haustiere Frisbee Ball, Magischer Hüpfball, Schwebender Spielball | Transformierbarer Fliegende Untertasse Bal",
+      "price": 1788.0,
+      "reviews": 2,
+      "rating": 5.0,
+      "rank": 17,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "2 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HV84KFJQ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71uN2E1y+uL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSYFDHLK",
+      "name": "Generisch Interaktive Hundespielzeug, Tumble Turtle Springende Schildkröte Plüsch (Grün1)",
+      "price": 1899.0,
+      "reviews": 5,
+      "rating": 2.7,
+      "rank": 18,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "5 Bewertungen, 2.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0HSYFDHLK",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/715LP6ltLvL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTHQG2TD",
+      "name": "Interaktiver Pounce Beam Whack A Mouse Boden Projektor Katzen Spielzeug | Lustiges Whack A Mouse Katzen Projektor Spielz",
+      "price": 1999.0,
+      "reviews": 1,
+      "rating": 5.0,
+      "rank": 19,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HTHQG2TD",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/710ZQlAwzKL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTPQ2XT1",
+      "name": "Xiangqianzou Magischer Hundeball & Frisbee 2-in-1, Interaktiver flugball für Hunde, Flying Saucer Spielzeug, formwandelb",
+      "price": 23.52,
+      "reviews": 1,
+      "rating": 5.0,
+      "rank": 20,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HTPQ2XT1",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71iYjlf77cL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPRBMC8B",
+      "name": "Katzen Tracker Ohne ABO (iOS & Android), GPS Katze Hund Tracker Halsband | GPS Tracker Katze Halsband mit Sicherheitsver",
+      "price": 23.52,
+      "reviews": 11,
+      "rating": 5.0,
+      "rank": 21,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "11 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPRBMC8B",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71m90GNmhUL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSTKT6G5",
+      "name": "Beruhigungshalsband für Hunde 2 Stück, Pheromon-Halsband bis 60 Tage, verstellbar & kürzbar, wasserfest, natürliche Form",
+      "price": 15.12,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 22,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HSTKT6G5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71R4ENv001L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HV7TWH5L",
+      "name": "Generisch Interaktives Hundespielzeug, Automatisch hüpfender und beweglicher Plüsch-Eichhörnchen mit Quietschenden Geräu",
+      "price": 1698.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 23,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HV7TWH5L",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/715O0+F1zdL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTDNF2TF",
+      "name": "Interaktiver Katzen-Projektor mit Mäusemotiven, USB | Für Innenbereich, Teppich & Parkett, Stecker-Betrieb, Für Hunde & ",
+      "price": 2489.0,
+      "reviews": 1,
+      "rating": 1.0,
+      "rank": 24,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1 Bewertungen, 1.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HTDNF2TF",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71D+lnEWa9L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPPR5NCN",
+      "name": "RITUALS Homme Collection Autoduft Set, Arabischer Amber, 2 x 3 g | Luxus-Autoduft, nachfüllbares Design, langanhaltender",
+      "price": 2090.0,
+      "reviews": 36,
+      "rating": 4.4,
+      "rank": 1,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "36 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPPR5NCN",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/41jUNfKl4-L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPPMHS6G",
+      "name": "RITUALS The Ritual of Karma Autoduft Set, Lotusblüte, 2 x 3 g | Luxus-Autoduft, nachfüllbares Design, langanhaltender Pr",
+      "price": 2090.0,
+      "reviews": 17,
+      "rating": 4.6,
+      "rank": 2,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "17 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPPMHS6G",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51CNfX06V7L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HGY26858",
+      "name": "DiliDala Handstaubsauger Akku, 32000PA Handstaubsauger Auto, EIN-Touch-Staubbehälter Handstaubsauger Akku Testsieger Kab",
+      "price": 3739.0,
+      "reviews": 336,
+      "rating": 4.6,
+      "rank": 3,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "336 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HGY26858",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61L-7K+rHFL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPD3XJTQ",
+      "name": "IVALITY® Auto Trockentuch XXL 2200 GSM, KFZ Mikrofasertuch 80x50 cm, Grau | Saugstärkstes Twisted-Mikrofasertuch für die",
+      "price": 23.49,
+      "reviews": 24,
+      "rating": 5.0,
+      "rank": 4,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "24 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPD3XJTQ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/91xTaIRpVuL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HNNN4RS1",
+      "name": "BURI Autositzauflage Winter mit Rückenlehne rutschfest gepolstert universal | BURI, 2-Stufen-Komfort, 20 mm Polsterstärk",
+      "price": 3376.0,
+      "reviews": 17,
+      "rating": 4.5,
+      "rank": 5,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "17 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HNNN4RS1",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81xZkWNIZSL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPFJ2WG3",
+      "name": "ACEZUK 9000A Starthilfe Powerbank 12V für Benziner & 10,0L Diesel | Auto Starthilfe mit LED-Taschenlampe, großen Bildsch",
+      "price": 31.13,
+      "reviews": 234,
+      "rating": 4.5,
+      "rank": 6,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "234 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPFJ2WG3",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61F3AFt4g7L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPPZGRRD",
+      "name": "RITUALS The Ritual of Hammam Autoduft Set, Eukalyptus, 2 x 3 g | Luxus-Autoduft, nachfüllbares Design, langanhaltender P",
+      "price": 2090.0,
+      "reviews": 12,
+      "rating": 5.0,
+      "rank": 7,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "12 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPPZGRRD",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51izKxvAf5L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSWZZM2N",
+      "name": "Schneebläser mit Beleuchtung,Kabellose Schneegebläse Auto, Starker Turbinenluftstrom, Schneebläser fürs Auto mit Einstel",
+      "price": 42.0,
+      "reviews": 16,
+      "rating": 2.4,
+      "rank": 8,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "16 Bewertungen, 2.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0HSWZZM2N",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61XdFX--u1L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HV83XC8S",
+      "name": "Generisch Winter Autositzauflage mit Rückenlehne Verstellbar Warm Bequem Autositzschoner rutschfest gepolstert Auto Sitz",
+      "price": 2499.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 9,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HV83XC8S",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71C5lEt32KL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HQ3C36G4",
+      "name": "Morole Marderschreck Auto 80㎡ mit Ultraschall Blitzlicht 3IN1 Stromquellen | AA-Batteriebetrieben & Autobatterie & USB |",
+      "price": 2199.0,
+      "reviews": 51,
+      "rating": 4.4,
+      "rank": 10,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "51 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0HQ3C36G4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71vFqxz5nWL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HGM8188K",
+      "name": "dé Mobile Wallbox 11kW mit APP 7,5m 6–16A | 3-phasig | Ladekabel e Auto CEE-16A 400V auf Typ 2 mit Einstellbarer Ladelei",
+      "price": 17495.0,
+      "reviews": 161,
+      "rating": 4.6,
+      "rank": 11,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "161 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HGM8188K",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61X-jzgJ-rL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HKFMHKQS",
+      "name": "Depth Auto Schlüsselring für,Leather Schlüsselanhänger Halter Auto Schlüssel Schlüsselband Ersatz",
+      "price": 18.48,
+      "reviews": 13,
+      "rating": 4.5,
+      "rank": 12,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "13 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HKFMHKQS",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61ui6g77uTL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HMXDXBMV",
+      "name": "Gooofly Parksolar Pro Elektronische Parkscheibe mit 10 Jahren Lebensdauer | Solar- & USB-C-Dual-Ladung, Automatische Dig",
+      "price": 2998.0,
+      "reviews": 21,
+      "rating": 4.6,
+      "rank": 13,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "21 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HMXDXBMV",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71SxivH-8+L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HGRT3JDZ",
+      "name": "HELDENWERK® 2027 Warnleuchte V16 Notlicht für Auto & Motorrad | Bis zu 1 km sichtbar, 360° LED Rundumlicht, IP54 geschüt",
+      "price": 21.0,
+      "reviews": 65,
+      "rating": 4.6,
+      "rank": 14,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "65 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HGRT3JDZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81mbgCiTUhL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HMX56JSL",
+      "name": "BERGSTEIN® Scheibenenteiser Spray [6x500 ml] Enteiserspray Auto -30 °C | Scheibenenteiser Spray | Enteiserspray Auto | E",
+      "price": 2397.0,
+      "reviews": 111,
+      "rating": 4.6,
+      "rank": 15,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "111 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HMX56JSL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81TheZJ2+uL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GX8FN9DS",
+      "name": "LEYAOYAO Schneeketten Legierung Stahl, 2 Stück x 12mm, Schneekette mit Spanner, Notfall-Traktions-Schneeketten für Auto ",
+      "price": 7699.0,
+      "reviews": 85,
+      "rating": 4.6,
+      "rank": 16,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "85 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0GX8FN9DS",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71oZkWLuuuL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HJ89F7G4",
+      "name": "Maxee Frontscheibenabdeckung Winter, Windschutzscheibenabdeckung Auto 10 Magnet, Türgriffe abdecken, Scheibenabdeckung A",
+      "price": 16.8,
+      "reviews": 89,
+      "rating": 4.1,
+      "rank": 17,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "89 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0HJ89F7G4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81ZEOE6IfnL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HHN15KS6",
+      "name": "Frontscheibenabdeckung Magnetisch Windschutzscheibenabdeckung mit Seitenspiegel Frostschutz Auto Frontscheibe Abdeckung ",
+      "price": 15.95,
+      "reviews": 94,
+      "rating": 4.6,
+      "rank": 18,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "94 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HHN15KS6",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71QgZoR5bdL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GGXXQT1T",
+      "name": "Svoko Handstaubsauger Akku, 32.000 Pa mini autostaubsauger, LED-Display | 3 Saugstufen einstellbar, 110K RPM 6-in-1 Saug",
+      "price": 35.91,
+      "reviews": 6549,
+      "rating": 4.4,
+      "rank": 19,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "6549 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0GGXXQT1T",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/717fUOWikvL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HN1M63L1",
+      "name": "Eiskratzer Auto mit Sprüher, 3-in-1 Scheibenkratzer Auto, schnell & effezient, Schneekratzer mit Sprüher für Scheiben-En",
+      "price": 500.0,
+      "reviews": 3,
+      "rating": 5.0,
+      "rank": 20,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "3 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HN1M63L1",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/618A1uVCwtL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HS82MQ4B",
+      "name": "HOUSE OF THÊOM Auto Diffuser Lufterfrischer, Heaven’s Reserve Auto Duft | Luxury Autoduft & Auto Parfum – Duft Diffuser ",
+      "price": 8.36,
+      "reviews": 5,
+      "rating": 3.8,
+      "rank": 21,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "5 Bewertungen, 3.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HS82MQ4B",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71te5n2TaRL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HQGQ22XR",
+      "name": "Universelle Automobilteile Innenraum,14.57 in,Autoteile für die meisten Fahrzeuge Geeignet",
+      "price": 1898.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 22,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HQGQ22XR",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71fjn2OwrgL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HK3R2S93",
+      "name": "Sauberkugel® Saubergeist Innenraumreiniger Auto für Zwischenräume | Handgefertigt für Lüftungsschlitze, Getränkehalter, ",
+      "price": 1495.0,
+      "reviews": 41,
+      "rating": 4.5,
+      "rank": 23,
+      "category": "Automotive",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "41 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HK3R2S93",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/716F+9pS-zL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    }
+  ]
+}
