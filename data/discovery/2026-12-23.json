@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23 08:12 CST",
+  "scan_date": "2026-12-23",
+  "scan_time": "2026-12-23 07:50 CST",
+  "summary": "周三花园+汽配方向扫描。本地榜单趋势显示：冬季汽车养护件连续3天streak（Handyhalterung Auto、Parkscheibe等）、Office类挂历2027集中新上榜（Yohmoe等多款）、Garden类浇水/湿度监测稳居头部、Pets类猫玩具新上榜2款。14天去重检查通过：已推品类（eiskratzer、Gießkanne Zimmerpflanzen、Taschenkalender 2027等）头部名词均不冲突，本日4个候选主品类分别为Garden/Automotive/Office/Pets，覆盖≥3个主品类。关键词量化验证（ABA口径）：Wandkalender 2027 PASS（月搜索62575、Top3集中度15%、购买率0.62%、环比+0.3%）；Handyhalterung Auto Lüftung PASS（16439/月、购买率5.73%、环比-0.4%）；Katzenspielzeug Katzenminze PASS（1694/月、购买率6.26%、环比+0.1%，购买率为4个候选最高）；原候选Gießanzeiger Zimmerpflanzen WEAK（月搜索1），换词重验后以Feuchtigkeitsmesser Pflanzen PASS（6770/月、购买率5.22%、均价€10.99）入选，Gießanzeiger方向弃用。TikTok德区检索：#TikTokMadeMeBuyIt猫玩具（Matatabi Stick）视频4.8万赞但评论两极（耐久性差），作为差异化警示纳入；PlantTok室内植物养护潮2026持续放大，支撑湿度计方向。1688供应链验证：土壤湿度计¥1.1-7.7有货、猫薄荷玩具¥0.4-5.6多款已售1w+件、定制挂历¥1.14-7.71。4个推荐：1 strong_buy（猫玩具）、2 buy（挂历、湿度计）、1 watch（车载支架红海）。新品4个、复扫0个。",
+  "insights": [
+    {
+      "keyword": "Katzenspielzeug Katzenminze",
+      "keyword_cn": "猫薄荷玩具",
+      "amazon_keyword": "Katzenspielzeug mit Katzenminze für Katzen",
+      "search_1688": "猫薄荷玩具 批发",
+      "demand_signals": [
+        "ABA验证PASS：月搜索1694、购买率6.26%（本轮4个候选最高）、Top3点击集中度28%、均价€8.29、排名环比+0.1%（来源：keyword_validate ABA口径，已落盘data/keyword_validate/2026-12-23_validation.json）",
+        "榜单新上榜2款猫玩具（Speedy Panther Katzenminze Spielzeug、Oktopus Weiches Katzenspielzeug，均登DE今日新上榜Pets类，来源：bestseller_snapshots/trend_digest.json）",
+        "TikTok德区#TikTokMadeMeBuyIt猫玩具（Matatabi Stick）视频获4.8万赞、数百评论，购买意图明确（来源：tikwm.com TikTok德区检索，2026-12-23），但评论两极——多条反馈耐久性差/猫很快失去兴趣，差异化必须做耐咬与可替换猫薄荷设计",
+        "1688货源充足：猫薄荷球/磨牙棒¥0.4-5.6，多款已售1w+件、48小时发货（来源：1688.com 猫薄荷玩具批发页，2026-12-23）"
+      ],
+      "trend_score": 68,
+      "trend_direction": "平稳微升（购买率高位+冬季室内猫陪伴需求稳定）",
+      "reason": "宠物大类佣金仅8%（config.json），采购价极低（¥0.4-3），利润结构优秀；竞争分散（Top3 28%）无品牌垄断，适合铺货切入；TikTok信号证实自然流量转化存在，但必须用耐咬材质+猫薄荷可替换装解决差评集中的耐久性问题，这是差异化核心。€6.99定价测算：佣金8%€0.56 + FBA€2.2 + 采购头程€0.3 + 广告10%€0.7 = 成本€3.76，净利€3.23，利润率46.2%，达成20%+目标。",
+      "action": "建议落店110（成熟店先测，宠物类目铺货门槛低），定价€6.99-7.99，1688采购关键词「猫薄荷玩具 批发」（优先选义乌/东莞已售1000+的耐咬球+可塞换猫薄荷款），首批30件空运试单，2027-01-10前完成下单（避开1月初物流拥堵，赶1月室内猫陪伴需求）。",
+      "competition": "分散，Top3点击集中度28%，无强势品牌垄断；头部为通用白牌卖家，评论量多在几百至千级，新品有切入空间；TikTok同类爆款评论暴露的耐久性缺陷是可攻击的差异化点。",
+      "signal_scores": {
+        "trend": 68,
+        "gap": 75,
+        "profit": 90,
+        "final": 80
+      },
+      "recommendation": "strong_buy"
+    },
+    {
+      "keyword": "Wandkalender 2027",
+      "keyword_cn": "2027挂历/年计划表",
+      "amazon_keyword": "Wandkalender 2027 XXL Jahresplaner",
+      "search_1688": "定制挂历 2027 批发",
+      "demand_signals": [
+        "ABA验证PASS：月搜索62575（本轮最高）、Top3点击集中度15%（竞争最分散）、购买率0.62%、均价€7.99、排名环比+0.3%上升（来源：keyword_validate ABA口径，已落盘）",
+        "DE Wall Planners榜单#1：Yohmoe XXL Wandkalender 2027（98x68cm）4.7分4764评、近周900+件购买、€7.99（来源：Amazon.de Best Sellers Wall Planners页，2026-12-23）",
+        "趋势榜单Office类多款挂历2027集中新上榜（Yohmoe、MaFab、Häfft等，来源：bestseller_snapshots/trend_digest.json，2026-12-23），连续多日上榜证明是真趋势而非单日流量",
+        "1688定制挂历供应链成熟：¥1.14-7.71，苍南/温州工厂24小时出样、3-5天交货，支持来图定制（来源：1688.com 定制挂历批发页，2026-12-23）"
+      ],
+      "trend_score": 88,
+      "trend_direction": "上升（新年规划刚需，环比+0.3%，榜单持续集中上榜）",
+      "reason": "1月是德国家庭/办公年度规划的固定采购窗口，搜索量6.2万/月且Top3集中度仅15%——竞争最分散的一个，新卖家有明显卡位空间；挂历轻（折叠后约100g）、无电子无液体、纯纸品合规。€7.99定价测算：佣金15%€1.20 + FBA大标准件€3.6（折叠后超小标准尺寸上限，按大标准保守计）+ 采购定制€0.4 + 广告10%€0.8 = 成本€6.0，净利€1.99，利润率24.9%；若走亚马逊纸质邮件渠道（Brief/Großbrief €2.2左右）利润率可达40%+。风险：纸品大件FBA费用偏高，利润薄于其他品类，用差异化设计（德语假期+假期日历+大格子）支撑€7.99而非低价内卷。",
+      "action": "建议落店110（Office类目稳定店），定价€7.99，1688采购关键词「定制挂历 2027 批发」（优先苍南13年老厂¥1.14起款或来图定制德语版假期日历），首批30件空运，2027-01-05前完成下单（1月需求高峰在1月中旬前，空运10-15天需1月初到仓）。",
+      "competition": "分散，Top3点击集中度15%，为4个候选最低；头部Yohmoe 4.7k评、MaFab 351评、TOBJA 467评，多为中小卖家，无大品牌垄断，新品通过设计差异化可切入。",
+      "signal_scores": {
+        "trend": 88,
+        "gap": 70,
+        "profit": 58,
+        "final": 74
+      },
+      "recommendation": "buy"
+    },
+    {
+      "keyword": "Feuchtigkeitsmesser Pflanzen",
+      "keyword_cn": "土壤湿度计/植物浇水指示器",
+      "amazon_keyword": "Feuchtigkeitsmesser für Zimmerpflanzen im Topf",
+      "search_1688": "土壤湿度计 植物 批发",
+      "demand_signals": [
+        "ABA验证PASS：月搜索6770、购买率5.22%、均价€10.99、Top3点击集中度53%、排名环比-0.5%（需求稳定）（来源：keyword_validate ABA口径，已落盘）",
+        "类目库Garden：Seramis Gießanzeiger为Garden头部ASIN，月销2862件（来源：category_trends/DE/_index.json Garden类目）",
+        "Amazon.de园艺浇水设备Best Seller榜：WENDOWERK 40cm湿度计11335评、Soil Meters类目#1、月购300+件；Seramis系列8650-8810评（来源：Amazon.de Best Sellers Garden Watering页，2026-12-23）",
+        "媒体趋势：Zimmerpflanzen Trends 2026报道室内植物养护潮持续，PlantTok等标签传播量三年翻三倍，德国年轻人室内植物收藏热（来源：pflanzen-praxis.de，2026-10-03），浇水管理工具需求随之走高"
+      ],
+      "trend_score": 72,
+      "trend_direction": "平稳（冬季室内植物养护刚需，需求全年稳定）",
+      "reason": "室内植物养护是德国长期稳定需求，冬季室内供暖导致浇水管理更被重视，湿度计是低决策成本的园艺小工具；无电子无电池无液体，纯机械探针式合规，重量轻（探针款40-70g）符合200g限制。原词Gießanzeiger Zimmerpflanzen在ABA仅1搜索属WEAK，已按规则换为Feuchtigkeitsmesser Pflanzen（6770/月）并PASS。€9.99定价测算：佣金15%€1.50 + FBA€2.2 + 采购头程€0.8 + 广告10%€1.0 = 成本€5.5，净利€4.49，利润率44.9%。Top3集中度53%偏高，用长探针（40cm款差异化）+3件套套装避开Seramis短杆正面竞争。",
+      "action": "建议落店130（花园/园艺类目经验店），定价€8.99-9.99，1688采购关键词「土壤湿度计 植物 批发」（优先40cm长款探针、2件套起批，¥4-8区间），首批20件空运试单，2027-01-12前完成下单（冬季室内植物养护需求1-2月持续，空运10-15天到仓即可）。",
+      "competition": "中等偏集中：Top3点击集中度53%，头部Seramis（8810评）、WENDOWERK（11335评）为强势品牌，但以短杆配色款为主；长探针+套装差异化可避开正面竞争，白牌新品仍有搜索流量空间。",
+      "signal_scores": {
+        "trend": 72,
+        "gap": 60,
+        "profit": 78,
+        "final": 70
+      },
+      "recommendation": "buy"
+    },
+    {
+      "keyword": "Handyhalterung Auto Lüftung",
+      "keyword_cn": "车载手机支架（出风口款）",
+      "amazon_keyword": "Handyhalterung Auto Lüftung 360 Grad",
+      "search_1688": "车载手机支架 出风口 批发",
+      "demand_signals": [
+        "ABA验证PASS：月搜索16439、购买率5.73%、均价€11.99、Top3点击集中度43%、排名环比-0.4%（需求巨大且稳定）（来源：keyword_validate ABA口径，已落盘）",
+        "趋势榜单streak连续3天：Miracase Handyhalterung Auto等车载支架持续登榜（来源：bestseller_snapshots/trend_digest.json streak_top，2026-12-23）",
+        "Amazon.de手机车载支架Best Seller榜：Lamicall 50616评、VANMASS 43283评、UGREEN 43701评，出风口款为主流形态、多款月购500-1000+件（来源：Amazon.de Best Sellers Mobile Phone Automobile Cradles页，2026-12-23）",
+        "1688供应链充足：车载出风口支架批发货源多、单价低（¥2-6区间），机械款无电池无电子合规（来源：1688.com品类供应链检索，2026-12-23）"
+      ],
+      "trend_score": 78,
+      "trend_direction": "稳定（冬季导航刚需，需求全年高位）",
+      "reason": "需求端无可挑剔——月搜索1.6万、榜单连续3天streak、头部月销数百至千件；但竞争端是典型红海：Lamicall/VANMASS/UGREEN等头部各坐数万评，Top3集中度43%，新品纯靠铺货难以获得自然位。机械出风口款合规（无电池无电子无液体），利润结构本身不差（€9.99测算：佣金15%€1.50 + FBA€2.2 + 采购€0.8 + 广告15%€1.5 = 成本€6.0，净利€3.99，利润率40%），但该品类CPC竞争激烈，实际广告占比更高、新品冷启动成本高，故不推荐作为主推，仅watch：若要做，必须做重力夹紧+多色+3件套差异化，否则不建议入场。",
+      "action": "暂不落店，观察优先；若后续要做，建议落店3002，定价€9.99，1688采购关键词「车载手机支架 出风口 批发」，须先做差异化开模/组合（重力夹紧款+3件套），下单截止期2027-01-10前（冬季导航需求持续，但非紧急）。",
+      "competition": "红海：头部Lamicall（50616评）、VANMASS（43283评）、UGREEN（43701评），Top3点击集中度43%，品牌效应强，新品自然位获取难度高。",
+      "signal_scores": {
+        "trend": 78,
+        "gap": 25,
+        "profit": 72,
+        "final": 45
+      },
+      "recommendation": "watch"
+    }
+  ],
+  "trend_forecast": "①新年日历与规划季（2026-12-24至2027-01-31）：驱动事件为圣诞赠礼收尾、德国家庭与企业2027年度规划启动，挂历、台历、计划本进入全年最强采购窗口，1月上中旬为销售峰值。品类方向：Wandkalender 2027 XXL挂历、家庭多栏计划日历、Taschenkalender口袋年历。最晚空运下单死线：窗口已开启，须立即行动，最晚2027-01-05前下单，空运10-15天确保1月中旬前到仓，错过1月中峰值则窗口实质关闭。②冬季室内植物养护季（2027-01-05至2027-02-15）：驱动事件为德国冬季室内供暖导致植物蒸腾与浇水管理矛盾突出、PlantTok类室内植物养护内容持续走红、新年赠绿植的习俗。品类方向：Feuchtigkeitsmesser土壤湿度计、Gießhilfe浇水辅助工具、植物支撑与养护小件。最晚空运下单死线：窗口开始日01-05倒推3周为2026-12-15（已过），实际立即下单，最晚2027-01-12前完成，到仓后覆盖整个1-2月冬季养护期。③情人节赠礼窗口（2027-01-25至2027-02-14）：驱动事件为Valentinstag（2月14日）情侣赠礼，提前2-3周开始采购，宠物主题与家居小物是热门礼赠方向。品类方向：宠物主题礼物（Katzenspielzeug猫玩具作为猫主礼赠）、家居氛围小件、情侣纪念小物。最晚空运下单死线：窗口开始日01-25倒推3周，最晚2027-01-04前下单，确保2月上旬前到仓，卡住情人节前一周的送礼峰值。④Karneval预热期（2027-02-01起）：驱动事件为德国狂欢节（2-3月，科隆/杜塞尔多夫/美因茨为盛）装扮与派对需求启动，1月底即有早期采购。品类方向：派对装扮配件、桌面派对小物、主题装饰。最晚空运下单死线：窗口开始日02-01倒推3周，最晚2027-01-11前下单，赶2月上旬首批销售。⑤冬季汽车使用高峰余波（2027-01-05至2027-01-31）：驱动事件为德国冬季结冰、雪后通勤导航需求旺盛，车载手机支架、除冰与冬季车用小件维持高位。品类方向：Handyhalterung Auto车载支架、冬季车用收纳与安全小件。最晚空运下单死线：与①同步，最晚2027-01-05前下单。以上窗口按当前日期（2026-12-23）筛选，仅保留仍可执行的4-8周窗口；已过线窗口（如圣诞当周急单）不列入，避免误导采购。空运时效统一按10-15天计。"
+}
