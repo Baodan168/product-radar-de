@@ -1,0 +1,235 @@
+{
+  "category_scores": {
+    "kitchen": 67,
+    "seasonal": 45,
+    "car": 41,
+    "office": 41,
+    "storage": 32,
+    "crafts": 100,
+    "beauty": 26,
+    "cleaning": 28,
+    "travel": 9,
+    "phone": 37,
+    "pets": 72,
+    "garden": 28,
+    "sports": 32,
+    "home decor": 28,
+    "eco": 50,
+    "lighting": 37,
+    "bedding": 4,
+    "baby": 4
+  },
+  "category_evidence": {
+    "kitchen": [
+      "cup",
+      "kitchen",
+      "gadget"
+    ],
+    "seasonal": [
+      "christmas",
+      "gift"
+    ],
+    "car": [
+      "car"
+    ],
+    "office": [
+      "pen"
+    ],
+    "storage": [
+      "box",
+      "basket"
+    ],
+    "crafts": [
+      "stickers",
+      "art",
+      "brush",
+      "craft",
+      "tape"
+    ],
+    "beauty": [
+      "hair",
+      "skincare",
+      "brush",
+      "nail"
+    ],
+    "cleaning": [
+      "cleaning",
+      "brush"
+    ],
+    "travel": [
+      "travel"
+    ],
+    "phone": [
+      "phone",
+      "stand"
+    ],
+    "pets": [
+      "cat",
+      "toy",
+      "pet",
+      "dog"
+    ],
+    "garden": [
+      "plant",
+      "garden",
+      "outdoor"
+    ],
+    "sports": [
+      "sport"
+    ],
+    "home decor": [
+      "decor",
+      "clock"
+    ],
+    "eco": [
+      "eco"
+    ],
+    "lighting": [
+      "led",
+      "strip"
+    ],
+    "bedding": [
+      "cushion"
+    ],
+    "baby": [
+      "baby"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "kitchen": 4,
+      "seasonal": 1,
+      "car": 2,
+      "office": 1,
+      "storage": 2,
+      "crafts": 4,
+      "beauty": 5,
+      "cleaning": 1,
+      "travel": 1,
+      "phone": 1
+    },
+    "dealabs": {
+      "pets": 2,
+      "crafts": 3,
+      "kitchen": 1,
+      "garden": 1,
+      "sports": 1,
+      "phone": 1,
+      "home decor": 1,
+      "eco": 1
+    },
+    "temu": {
+      "car": 1,
+      "office": 2,
+      "sports": 2,
+      "crafts": 3,
+      "kitchen": 2,
+      "lighting": 1,
+      "pets": 3,
+      "bedding": 1,
+      "home decor": 1,
+      "eco": 2
+    },
+    "etsy": {
+      "crafts": 4,
+      "seasonal": 2,
+      "pets": 1,
+      "home decor": 1,
+      "eco": 1,
+      "lighting": 1,
+      "sports": 1,
+      "phone": 1
+    },
+    "youtube": {
+      "pets": 2,
+      "kitchen": 2,
+      "cleaning": 1,
+      "office": 1,
+      "storage": 1,
+      "beauty": 1,
+      "crafts": 1,
+      "eco": 1
+    },
+    "google_trends": {
+      "car": 1,
+      "pets": 2,
+      "crafts": 3,
+      "seasonal": 2,
+      "kitchen": 1,
+      "baby": 1,
+      "garden": 1,
+      "eco": 1
+    },
+    "reddit": {
+      "car": 2,
+      "crafts": 3,
+      "kitchen": 2,
+      "pets": 3,
+      "cleaning": 1,
+      "office": 1,
+      "lighting": 1,
+      "travel": 1,
+      "seasonal": 1
+    },
+    "market_intel": {
+      "crafts": 2,
+      "phone": 2,
+      "garden": 1,
+      "eco": 2,
+      "office": 1,
+      "storage": 1,
+      "lighting": 1
+    }
+  },
+  "cross_validated": {
+    "kitchen": 6,
+    "seasonal": 4,
+    "car": 4,
+    "office": 5,
+    "storage": 3,
+    "crafts": 8,
+    "cleaning": 3,
+    "phone": 4,
+    "pets": 6,
+    "garden": 3,
+    "sports": 3,
+    "home decor": 3,
+    "eco": 6,
+    "lighting": 4
+  },
+  "demand_keywords": [
+    "accessoire tendance indispensable",
+    "accessoires chaussures",
+    "accessoires et d",
+    "acheter toutes les cat",
+    "add to",
+    "amazon mise sur des produits",
+    "are these",
+    "articles en bois les plus",
+    "basket fell",
+    "bon plan",
+    "bon plans",
+    "bons plans en",
+    "browse electronics",
+    "code promo",
+    "explorez les innovations technologiques",
+    "french e",
+    "gift ideas to bring to",
+    "good deals on amazon",
+    "habitat et jardin",
+    "handmade decor items",
+    "handmade products for home decor",
+    "how is",
+    "la consommation des m",
+    "la perc",
+    "le retouuuuur",
+    "le top des produits",
+    "les articles les plus populaires",
+    "les meilleures ventes",
+    "mes indispensables pour la maison",
+    "new to"
+  ],
+  "season": "winter",
+  "total_queries": 24,
+  "total_results_chars": 64284
+}

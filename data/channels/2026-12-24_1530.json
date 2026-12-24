@@ -1,0 +1,1031 @@
+{
+  "scan_date": "2026-12-24",
+  "scan_time": "15:30",
+  "scan_ts": "2026-12-24_1530",
+  "stats": {
+    "total_scanned": 69,
+    "passed_filter": 7,
+    "rejected": 57,
+    "channels": {
+      "keyword_search": 7,
+      "multi_source": 7
+    },
+    "detail_reject": {},
+    "theme_trimmed": [
+      {
+        "asin": "B09C63M5GZ",
+        "name": "Zasvec Schmuckdose 2 Stück Klein Schmuckkästchen Schmuckschatulle Schmuckaufbewahrung Schmuckbox Schmuckkästen Ringschac"
+      },
+      {
+        "asin": "B09DVJ1N4S",
+        "name": "IGNPION Herzförmige Metall Schmuckschatulle Hochzeit Souvenir Geschenk Schmuckkästchen Herzförmige Vintage Geschnitzt Sc"
+      },
+      {
+        "asin": "B071JHM9GH",
+        "name": "Belons Herz Schmuckkästchen Schmuckschatulle Zinklegierung Schmuckdose Schmuckbox Ring Kette Ohrringe Herzdose für Damen"
+      },
+      {
+        "asin": "B0C4SRNRFH",
+        "name": "Bakiauli Schmuckkästchen Spieluhr mit Spiegel, Geschenke mit Muscheln Ballett mit Melodie Geburtstag Geschenke"
+      },
+      {
+        "asin": "B08LVXH66Z",
+        "name": "com-four® 2x Holz Schatulle in Herzform, Holzbox Schmuckkästchen | kleine Holzkiste mit Deckel - dekorative Schmuckschac"
+      }
+    ],
+    "trend_categories": {
+      "crafts": 100,
+      "pets": 72,
+      "kitchen": 67,
+      "eco": 50,
+      "seasonal": 45,
+      "car": 41
+    },
+    "supply_demand": {
+      "kitchen": {
+        "ratio": 0,
+        "demand": 67,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "seasonal": {
+        "ratio": 0,
+        "demand": 45,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "car": {
+        "ratio": 0,
+        "demand": 41,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "office": {
+        "ratio": 0,
+        "demand": 41,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "storage": {
+        "ratio": 0,
+        "demand": 32,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "crafts": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "beauty": {
+        "ratio": 0,
+        "demand": 26,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "cleaning": {
+        "ratio": 0,
+        "demand": 28,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      }
+    },
+    "divergences": {
+      "kitchen": {
+        "current_heat": 62,
+        "previous_heat": 30,
+        "heat_change_pct": 106.7,
+        "direction": "rising",
+        "dates": [
+          "2026-12-23_1530",
+          "2026-12-24_0900"
+        ]
+      },
+      "lighting": {
+        "current_heat": 50,
+        "previous_heat": 30,
+        "heat_change_pct": 66.7,
+        "direction": "rising",
+        "dates": [
+          "2026-12-23_1530",
+          "2026-12-24_0900"
+        ]
+      },
+      "phone": {
+        "current_heat": 50,
+        "previous_heat": 40,
+        "heat_change_pct": 25.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-23_1530",
+          "2026-12-24_0900"
+        ]
+      },
+      "seasonal": {
+        "current_heat": 44,
+        "previous_heat": 45,
+        "heat_change_pct": -2.2,
+        "direction": "stable",
+        "dates": [
+          "2026-12-23_1530",
+          "2026-12-24_0900"
+        ]
+      },
+      "eco": {
+        "current_heat": 91,
+        "previous_heat": 70,
+        "heat_change_pct": 30.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-23_1530",
+          "2026-12-24_0900"
+        ]
+      },
+      "car": {
+        "current_heat": 44,
+        "previous_heat": 55,
+        "heat_change_pct": -20.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-23_1530",
+          "2026-12-24_0900"
+        ]
+      },
+      "office": {
+        "current_heat": 56,
+        "previous_heat": 45,
+        "heat_change_pct": 24.4,
+        "direction": "stable",
+        "dates": [
+          "2026-12-23_1530",
+          "2026-12-24_0900"
+        ]
+      },
+      "pets": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-23_1530",
+          "2026-12-24_0900"
+        ]
+      },
+      "crafts": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-23_1530",
+          "2026-12-24_0900"
+        ]
+      },
+      "beauty": {
+        "current_heat": 12,
+        "previous_heat": 35,
+        "heat_change_pct": -65.7,
+        "direction": "falling",
+        "dates": [
+          "2026-12-23_1530",
+          "2026-12-24_0900"
+        ]
+      },
+      "sports": {
+        "current_heat": 44,
+        "previous_heat": 30,
+        "heat_change_pct": 46.7,
+        "direction": "rising",
+        "dates": [
+          "2026-12-23_1530",
+          "2026-12-24_0900"
+        ]
+      },
+      "home decor": {
+        "current_heat": 12,
+        "previous_heat": 5,
+        "heat_change_pct": 140.0,
+        "direction": "rising",
+        "dates": [
+          "2026-12-23_1530",
+          "2026-12-24_0900"
+        ]
+      },
+      "garden": {
+        "current_heat": 33,
+        "previous_heat": 15,
+        "heat_change_pct": 120.0,
+        "direction": "rising",
+        "dates": [
+          "2026-12-23_1530",
+          "2026-12-24_0900"
+        ]
+      },
+      "cleaning": {
+        "current_heat": 12,
+        "previous_heat": 5,
+        "heat_change_pct": 140.0,
+        "direction": "rising",
+        "dates": [
+          "2026-12-23_1530",
+          "2026-12-24_0900"
+        ]
+      },
+      "baby": {
+        "current_heat": 6,
+        "previous_heat": 10,
+        "heat_change_pct": -40.0,
+        "direction": "falling",
+        "dates": [
+          "2026-12-23_1530",
+          "2026-12-24_0900"
+        ]
+      }
+    },
+    "gap_opportunities": 7
+  },
+  "products": [
+    {
+      "asin": "B0BLNRQJ7Q",
+      "name": "Iegefirm Flip Liebes Geformt Geometrische Glas Schmuck Schatulle Glas Ring Box Exquisite Einzigartige Hochzeit Schmuck S",
+      "price": 13.1,
+      "reviews": 9,
+      "rating": 4.8,
+      "rank": 27,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "9 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0BLNRQJ7Q",
+      "image_url": "https://m.media-amazon.com/images/I/617cit4+dYL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "schmuckkästchen herz",
+      "festival_event": "情人节（Valentinstag）",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节（Valentinstag）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.301,
+      "net_profit": 3.94,
+      "cost_breakdown": {
+        "vat": 2.62,
+        "commission": 1.96,
+        "fba": 2.2,
+        "ads": 1.31,
+        "returns": 0.26,
+        "sourcing": 0.8,
+        "total_cost": 9.16
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 15,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-24",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0G7ZPSN51",
+      "name": "Herz Lichterkette, 6M 20LED Lichterketten Innen - Valentinstag Gold Herz LED Lichterkette Strom für Party Hochzeit Tisch",
+      "price": 9.15,
+      "reviews": 197,
+      "rating": 3.9,
+      "rank": 43,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "197 Bewertungen, 3.9★",
+      "amazon_url": "https://www.amazon.de/dp/B0G7ZPSN51",
+      "image_url": "https://m.media-amazon.com/images/I/61N+1D1wpnL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "herz lichterkette",
+      "festival_event": "情人节（Valentinstag）",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节（Valentinstag）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.202,
+      "net_profit": 1.85,
+      "cost_breakdown": {
+        "vat": 1.83,
+        "commission": 1.37,
+        "fba": 2.2,
+        "ads": 0.92,
+        "returns": 0.18,
+        "sourcing": 0.8,
+        "total_cost": 7.3
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 10,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(crafts)": 23,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-24",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0CPJ8X2BK",
+      "name": "SUMTree Vintage Schmuckkästen mit Deckel aus Metall Blau mit Goldenblumeform Schmuckbox Schmuckkiste Schmuckkoffer für R",
+      "price": 13.44,
+      "reviews": 30,
+      "rating": 4.7,
+      "rank": 17,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "30 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0CPJ8X2BK",
+      "image_url": "https://m.media-amazon.com/images/I/71UpW51WytL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "schmuckkästchen herz",
+      "festival_event": "情人节（Valentinstag）",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节（Valentinstag）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.307,
+      "net_profit": 4.12,
+      "cost_breakdown": {
+        "vat": 2.69,
+        "commission": 2.02,
+        "fba": 2.2,
+        "ads": 1.34,
+        "returns": 0.27,
+        "sourcing": 0.8,
+        "total_cost": 9.32
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 10,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🟢 低竞争": 10,
+        "⭐ 高评分": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-24",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0DCG2KN5T",
+      "name": "SUMTree Vintage Schmuckkasten mit Deckel Retro Schmuckschatulle aus Aluminium Runde Ringbox Beige Schmuckkästchen Schmuc",
+      "price": 13.44,
+      "reviews": 26,
+      "rating": 4.5,
+      "rank": 37,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "26 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0DCG2KN5T",
+      "image_url": "https://m.media-amazon.com/images/I/71SENFvXVwL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "schmuckkästchen herz",
+      "festival_event": "情人节（Valentinstag）",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节（Valentinstag）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.307,
+      "net_profit": 4.12,
+      "cost_breakdown": {
+        "vat": 2.69,
+        "commission": 2.02,
+        "fba": 2.2,
+        "ads": 1.34,
+        "returns": 0.27,
+        "sourcing": 0.8,
+        "total_cost": 9.32
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 10,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🟢 低竞争": 10,
+        "⭐ 高评分": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-24",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0CPJ8L3T4",
+      "name": "SUMTree Vintage Schmuckkästen mit Deckel aus Metall Rot mit Goldenblumeform Schmuckbox Schmuckkiste Schmuckkoffer für Ri",
+      "price": 10.75,
+      "reviews": 30,
+      "rating": 4.7,
+      "rank": 6,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "30 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0CPJ8L3T4",
+      "image_url": "https://m.media-amazon.com/images/I/713bzYU4lKL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "schmuckkästchen herz",
+      "festival_event": "情人节（Valentinstag）",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节（Valentinstag）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.251,
+      "net_profit": 2.7,
+      "cost_breakdown": {
+        "vat": 2.15,
+        "commission": 1.61,
+        "fba": 2.2,
+        "ads": 1.07,
+        "returns": 0.21,
+        "sourcing": 0.8,
+        "total_cost": 8.05
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 6,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🟢 低竞争": 10,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-24",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0CL4W4KXQ",
+      "name": "JABNOW Holz Ringbox für Hochzeit, Walnuss Herz Ringschatulle mit Softem Samt, Vintage Holz Ringkästchen für Verlobung Ho",
+      "price": 9.99,
+      "reviews": 94,
+      "rating": 4.5,
+      "rank": 23,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "94 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0CL4W4KXQ",
+      "image_url": "https://m.media-amazon.com/images/I/71W28crHTAL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "schmuckkästchen herz",
+      "festival_event": "情人节（Valentinstag）",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节（Valentinstag）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.23,
+      "net_profit": 2.29,
+      "cost_breakdown": {
+        "vat": 2.0,
+        "commission": 1.5,
+        "fba": 2.2,
+        "ads": 1.0,
+        "returns": 0.2,
+        "sourcing": 0.8,
+        "total_cost": 7.7
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": -3,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🟡 中等竞争": 5,
+        "⭐ 高评分": 5,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-24",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    },
+    {
+      "asin": "B0FLJKPSSD",
+      "name": "Herz Lichterkette mit 6 Beleuchteten Rattan Herzen,Ramadan Deko Lichterkette,LED Deko Hänger Batteriebetrieben in Weiß,W",
+      "price": 10.92,
+      "reviews": 133,
+      "rating": 4.1,
+      "rank": 22,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "133 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0FLJKPSSD",
+      "image_url": "https://m.media-amazon.com/images/I/81S2RaOAISL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "herz lichterkette",
+      "festival_event": "情人节（Valentinstag）",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节（Valentinstag）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.255,
+      "net_profit": 2.79,
+      "cost_breakdown": {
+        "vat": 2.18,
+        "commission": 1.64,
+        "fba": 2.2,
+        "ads": 1.09,
+        "returns": 0.22,
+        "sourcing": 0.8,
+        "total_cost": 8.13
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": -4,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🟡 中等竞争": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-24",
+      "is_multi": true,
+      "channel_tags": [
+        "keyword_search",
+        "multi_source"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "keyword": "crafts",
+      "category": "crafts",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "stickers",
+        "art",
+        "brush",
+        "craft",
+        "tape"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "stickers",
+        "art supplies",
+        "paint set",
+        "drawing kit",
+        "brush",
+        "craft knife",
+        "craft supplies",
+        "DIY craft kit"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=stickers",
+      "url_google": "https://trends.google.com/trends/explore?q=stickers&geo=GB"
+    },
+    {
+      "keyword": "pets",
+      "category": "pets",
+      "heat": 72,
+      "score": 69,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "cat",
+        "toy",
+        "pet",
+        "dog"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "cat toy",
+        "cat bed",
+        "cat collar",
+        "cat scratcher",
+        "dog chew toy",
+        "cat interactive toy",
+        "pet ball",
+        "pet grooming"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 72,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=cat+toy",
+      "url_google": "https://trends.google.com/trends/explore?q=cat+toy&geo=GB"
+    },
+    {
+      "keyword": "kitchen",
+      "category": "kitchen",
+      "heat": 67,
+      "score": 67,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "cup",
+        "kitchen",
+        "gadget"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "kitchen",
+        "gadget"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 67,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=kitchen",
+      "url_google": "https://trends.google.com/trends/explore?q=kitchen&geo=GB"
+    },
+    {
+      "keyword": "eco",
+      "category": "eco",
+      "heat": 50,
+      "score": 61,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "eco"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "eco products",
+        "reusable bag",
+        "bamboo products"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 50,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=eco+products",
+      "url_google": "https://trends.google.com/trends/explore?q=eco+products&geo=GB"
+    },
+    {
+      "keyword": "seasonal",
+      "category": "seasonal",
+      "heat": 45,
+      "score": 60,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "christmas",
+        "gift"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "christmas decoration",
+        "christmas gift",
+        "christmas stocking",
+        "gift ideas",
+        "gift set",
+        "gift box"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 45,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=christmas+decoration",
+      "url_google": "https://trends.google.com/trends/explore?q=christmas+decoration&geo=GB"
+    },
+    {
+      "keyword": "car",
+      "category": "car",
+      "heat": 41,
+      "score": 58,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "car"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "car accessories",
+        "car organizer",
+        "car phone holder"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 41,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=car+accessories",
+      "url_google": "https://trends.google.com/trends/explore?q=car+accessories&geo=GB"
+    },
+    {
+      "keyword": "office",
+      "category": "office",
+      "heat": 41,
+      "score": 58,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "pen"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "pen holder",
+        "pen set",
+        "fountain pen"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 41,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=pen+holder",
+      "url_google": "https://trends.google.com/trends/explore?q=pen+holder&geo=GB"
+    }
+  ],
+  "trend_summary": {
+    "top_categories": [
+      [
+        "crafts",
+        100
+      ],
+      [
+        "pets",
+        72
+      ],
+      [
+        "kitchen",
+        67
+      ],
+      [
+        "eco",
+        50
+      ],
+      [
+        "seasonal",
+        45
+      ],
+      [
+        "car",
+        41
+      ]
+    ],
+    "cross_validated": [
+      "kitchen",
+      "seasonal",
+      "car",
+      "office",
+      "storage",
+      "crafts",
+      "cleaning",
+      "phone",
+      "pets",
+      "garden",
+      "sports",
+      "home decor",
+      "eco",
+      "lighting"
+    ],
+    "demand_keywords": [
+      "accessoire tendance indispensable",
+      "accessoires chaussures",
+      "accessoires et d",
+      "acheter toutes les cat",
+      "add to",
+      "amazon mise sur des produits",
+      "are these",
+      "articles en bois les plus",
+      "basket fell",
+      "bon plan"
+    ],
+    "season": "winter",
+    "sources_scanned": [
+      "tiktok",
+      "dealabs",
+      "temu",
+      "etsy",
+      "youtube",
+      "google_trends",
+      "reddit",
+      "market_intel"
+    ]
+  }
+}
