@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25T07:58:00+08:00",
+  "scan_date": "2026-12-25",
+  "scan_time": "07:51",
+  "summary": "周五方向=节日前瞻+旅游，结合类目库高动量词（gehörschutz hund mom1.85）与TikTok手臂训练热潮补齐Sports/Pets。共4条推荐：3 buy + 1 watch，覆盖Sports/Pets/Home/Travel 4个主品类，14天去重校验0重复（全部新品方向，无复扫）。过线窗口警示：Silvester(12/31)与Karneval(死线12/24)空运采购窗口已关闭，本次不写采购建议。关键词量化验证4/5 PASS，valentinstag geschenk(月搜878)判WEAK后已改用PASS词herz deko(月搜3530,购买率6.71%)承载情人节方向。",
+  "trend_forecast": "① Valentinstag 2027-02-14：需求窗口约01/25-02/14，德国情人礼物搜索01月下旬起爬坡（类目库Home personalisierte geschenke sv13.3万为周边大词背书）。驱动事件=情人节送礼刚需+圣诞后礼品空档。品类方向=Herz-Deko摆件、Paar-Geschenk礼盒装现货款（带Grußkarte/Geschenkbox），注意避开Namofactur等个性化定制形态（FBA不可复制）与LED电子款（电池禁令）。最晚空运下单死线01/04（按窗口开始日01/25倒推3周），01/15-20到仓恰好赶窗口前段。② Ostern复活节 2027-03-28：窗口约02/20-03/28，德国 Easter 礼品与春季桌面装饰02月中旬启动，Osterdeko大词近3月已见抬头。品类方向=春季Tischdeko、Osterei-Aufsteller摆件、Bastelset手工套件（非染色化学类，规避液体膏体红线）。最晚空运下单死线01/30，02月中到仓吃窗口前段。③ Frühjahrsgarten春播（02/15-03/31）：德国园艺用户02月中开始Aussaat育苗，类目库Garden gießkanne zimmerpflanzen sv1.3万 mom1.49已验证室内种植热度。品类方向=Aussaatschalen育苗盘、Saatband种子带、Balkon种植配件（注意14天内已推Zimmergewächshaus，换头部名词避免重复）。最晚空运下单死线01/25。④ Muttertag母亲节 2027-05-09：窗口约04/15-05/09，远期备忘：Herz-Geschenkbox、Flower-Deko现货款可在03月上旬锁仓，最晚空运下单死线03/25。⑤ 过线警示：Silvester(2026-12-31)与Karneval(Rosenmontag 02/08，空运死线12/24)采购窗口均已关闭，建议不再为这两档下新采购单，避免高价空运+到仓即过季；库存已到仓的Karneval货可在01月清仓节奏处理。空运时效口径统一10-15天，所有死线=窗口开始日倒推3周。",
+  "insights": [
+    {
+      "keyword": "handtrainer",
+      "keyword_cn": "握力器（可调节弹簧钢训练器）",
+      "amazon_keyword": "Handtrainer verstellbar 5 bis 60 kg Unterarmtrainer Fingertrainer",
+      "search_1688": "可调节握力器 跨境 5-60kg 弹簧钢",
+      "demand_signals": [
+        "ABA验证：月搜索17664，购买率15.86%（5词中最高），均价€15.96（keyword_validate 2026-12-25）",
+        "TikTok趋势：Twister-Armtrainer登Amazon.de Krafttraining Bestseller #1，n-tv.de 2026-01报道手臂训练热潮，握力/前臂为同族品类",
+        "季节性：1月Neujahrsvorsätze健身季+全年康复训练常青需求（防鼠标手），类目库Sports近3月搜索157万",
+        "1688供应链：可调节5-60kg握力器¥5.30-5.99/个（2000件起¥5.30），158g现货，义乌/金华多卖家可对比"
+      ],
+      "trend_score": 82,
+      "trend_direction": "rising",
+      "reason": "购买率15.86%为本次验证最高，说明搜索意图直指购买；均价€15.96给€9.99错位定价留出空间；TikTok手臂训练热潮外溢+1月健身季双驱动。机械弹簧无电池，158g符合轻小件空运。",
+      "action": "落店130（130店Sports属性匹配）。定价€9.99。1688采购词'可调节握力器 跨境 5-60kg'，选¥5.5档带中性英文彩盒（含条码贴标服务）。节奏：12/28前下单100-120件试单（约€0.7采购+空运），01/10-15到仓上架，主吃1月健身季尾段与全年常青；若2周内出单≥15件，03月前补柜200件承接康复训练稳定流量。",
+      "competition": "Top3点击集中度31%（中等）；Amazon.de可调式头部多为亚洲卖家，品牌集中度低但listing密度已高；均价€15.96，€9.99段位竞品多为无包装散件——差异化点=彩盒+5-60kg刻度盘+康复场景文案。",
+      "signal_scores": {
+        "trend": 82,
+        "gap": 60,
+        "profit": 85,
+        "final": 78
+      },
+      "recommendation": "buy"
+    },
+    {
+      "keyword": "gehörschutz hund",
+      "keyword_cn": "狗狗降噪耳罩（布艺包裹式）",
+      "amazon_keyword": "Gehörschutz Hund Silvester Feuerwerk Gewitter Ohrenschutz Atmungsaktiv Verstellbar",
+      "search_1688": "宠物降噪耳罩 狗狗洗耳罩 跨境 布艺",
+      "demand_signals": [
+        "ABA验证：月搜索22705，均价€16.99，Top3点击集中度仅18%，排名环比+0.5%（keyword_validate 2026-12-25）",
+        "类目库Pets：gehörschutz hund sv22705、mom1.85（近3月环比上升，DE类目库）",
+        "竞品差评挖掘：头部竞品评分仅3.1-3.7星（derYEP 1758评论3.7星、Safe Dogs Ears 3.4星），高频抱怨=滑落/颈部太紧/隔音不足/狗狗不配合——布艺贴耳+双扣带+可洗内衬即差异化",
+        "跨平台交叉验证：Kaufland.de与Otto(Marktplatz)均在售同品类，idealo比价页收录，真实需求非Amazon内部流量；zoomie/SilentWuff等新listing 2026-12上架（2条评论）说明卖家正抢滩"
+      ],
+      "trend_score": 74,
+      "trend_direction": "rising",
+      "reason": "类目库mom1.85+ABA环比+0.5%双升；竞品全线低分但需求真实（三平台在售），是典型'需求热/供给差'结构。Silvester高峰虽过，但Gewitter雷雨季（4-8月）与2027年Silvester回补构成全年两峰，1-2月是小批量试单+积累review的最低竞争窗口。",
+      "action": "落店110（110店测款节奏快）。定价€12.99（对位idealo€13.99同款布艺款）。1688采购词'宠物降噪耳罩 布艺 跨境'，选Stillohr全包耳+可调双扣带+可拆洗内衬版（预估¥6-10/个，下单前压样价）。节奏：01/15前下单小批量60件（S/M/L各20件）空运试单，02月初到仓积累review，04月雷雨季前完成补货决策；旺季按雷雨季+Sylvester2027双峰排产。",
+      "competition": "Top3点击集中度18%（分散，无垄断品牌）；头部derYEP 1758评论但3.7星，其余多<250评论且3.1-3.4星；品牌集中度低=蓝海属性，但买家教育成本存在（需强调'非完全隔音+需适应期'预期管理降低差评率）。",
+      "signal_scores": {
+        "trend": 74,
+        "gap": 82,
+        "profit": 80,
+        "final": 78
+      },
+      "recommendation": "buy"
+    },
+    {
+      "keyword": "herz deko",
+      "keyword_cn": "心形摆件（情人节现货礼盒款）",
+      "amazon_keyword": "Herz Deko Tisch Valentinstag Geschenk Paare Liebesgeschenk Mit Grußkarte Geschenkbox",
+      "search_1688": "心形摆件 木质爱心装饰 情人节礼盒套装",
+      "demand_signals": [
+        "ABA验证：月搜索3530，购买率6.71%（高购买意图），均价€9.93，Top3点击集中度15%（keyword_validate 2026-12-25；valentinstag geschenk月搜878判WEAK，故以herz deko承载）",
+        "节日窗口：Valentinstag 2027-02-14，窗口01/25-02/14；类目库Home personalisierte geschenke sv13.3万（周边大词热度背书，DE类目库）",
+        "竞品结构：非定制现货款普遍<100评论（wokdsbl €8.99仅9评论5星、Sentidos €29.99 737评论但为LED电池款=禁区），现货+礼盒+贺卡形态存在空位",
+        "1688供应链：爱心化妆包/摆件¥0.88-6.00（义乌多货源，现货库存10万+），木质/亚克力心形摆件礼盒装约¥3-6"
+      ],
+      "trend_score": 76,
+      "trend_direction": "rising",
+      "reason": "herz deko购买率6.71%远高于均值，€9.93均价与€6.99-13.99价格带天然重合；情人节窗口死线01/04尚有约10天缓冲，是本次唯二能赶上的节日窗口之一。现货礼盒款（摆件+贺卡+窗口盒）避开个性化定制不可FBA的结构性限制。",
+      "action": "落店3002（3002礼品deko属性稳定）。定价€8.99-9.99。1688采购词'心形摆件 礼盒套装 情人节'，选木质/亚克力摆件+贺卡+PVC窗口盒三件套（单套≤¥6，约120g）。节奏：死线01/04空运下单，最晚01/05必须发出，01/15-20到仓，02周前完成上架领 supplements 型促销；02/14后按留存数据决定04月Muttertag同款改造复用。",
+      "competition": "Top3点击集中度15%（低）；个性化定制头部Namofactur 5508评论不可复制，非定制现货段位竞品评论普遍<100；品牌集中度低，窗口期竞争=上架速度与礼盒完整度。",
+      "signal_scores": {
+        "trend": 76,
+        "gap": 70,
+        "profit": 82,
+        "final": 77
+      },
+      "recommendation": "buy"
+    },
+    {
+      "keyword": "kulturbeutel",
+      "keyword_cn": "旅行悬挂洗漱包（kompakt小容量段）",
+      "amazon_keyword": "Kulturbeutel Kompakt zum Aufhängen Reise Handgepäck Wasserdicht Leicht Klein",
+      "search_1688": "旅行洗漱包 悬挂收纳包 跨境 小容量",
+      "demand_signals": [
+        "ABA验证：月搜索21754，均价€17.99，Top3点击集中度18%，购买率1.53%（keyword_validate 2026-12-25）",
+        "价格断层：头部竞品€16.9-29.88（travelaner 9793评论/D&D 13488/Maliton 10479均为7L大容量），€13以下4L-kompakt段位（对位GOT BAG 4L €44仅9评论）近乎空缺",
+        "周五旅游方向：圣诞后Q1出行+Handgepäck场景（欧盟液体限100ml放大包需求），类目库Travel近3月词池活跃",
+        "1688供应链：洗漱收纳包¥1.0-6.0（义乌600件起¥5.5-6.0爱心款，普通款¥1-3），180g内可做到"
+      ],
+      "trend_score": 68,
+      "trend_direction": "flat",
+      "reason": "大词常青2.2万搜索、需求无季节断崖；头部全在7L大容量段，小容量kompakt是明显价格与规格断层。但头部万级评论品牌护城河重、购买率仅1.53%，收益确定性低于前三条，先小单验证价格敏感度。",
+      "action": "落店110（110店复用Packwürfel旅行品类流量）。定价€10.99。1688采购词'旅行洗漱包 悬挂 小容量'，选180D涤纶+360°金属钩+4L折叠款（≤180g，≤¥6）。节奏：01/10前下单50件小批量测试，01月底到仓；若出单/转化达标再谈150件补柜，未达标即停——此条为watch级，不为凑数硬推。",
+      "competition": "头部品牌护城河强：travelaner 9793评论€16.9、D&D 13488评论、Maliton 10479评论；Top3点击集中度18%说明长尾仍在分配流量；竞争评级=重，切入只能靠kompakt规格+€10.99价格，不与大容量正面竞争。",
+      "signal_scores": {
+        "trend": 68,
+        "gap": 55,
+        "profit": 75,
+        "final": 68
+      },
+      "recommendation": "watch"
+    }
+  ]
+}
