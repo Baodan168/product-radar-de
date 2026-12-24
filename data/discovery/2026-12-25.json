@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-25T07:58:00+08:00",
+  "updated_at": "2026-12-25T08:03:00+08:00",
   "scan_date": "2026-12-25",
   "scan_time": "07:51",
   "summary": "周五方向=节日前瞻+旅游，结合类目库高动量词（gehörschutz hund mom1.85）与TikTok手臂训练热潮补齐Sports/Pets。共4条推荐：3 buy + 1 watch，覆盖Sports/Pets/Home/Travel 4个主品类，14天去重校验0重复（全部新品方向，无复扫）。过线窗口警示：Silvester(12/31)与Karneval(死线12/24)空运采购窗口已关闭，本次不写采购建议。关键词量化验证4/5 PASS，valentinstag geschenk(月搜878)判WEAK后已改用PASS词herz deko(月搜3530,购买率6.71%)承载情人节方向。",
@@ -26,7 +26,8 @@
         "trend": 82,
         "gap": 60,
         "profit": 85,
-        "final": 78
+        "final": 78,
+        "recommendation": "buy"
       },
       "recommendation": "buy"
     },
@@ -50,14 +51,15 @@
         "trend": 74,
         "gap": 82,
         "profit": 80,
-        "final": 78
+        "final": 78,
+        "recommendation": "buy"
       },
       "recommendation": "buy"
     },
     {
       "keyword": "herz deko",
       "keyword_cn": "心形摆件（情人节现货礼盒款）",
-      "amazon_keyword": "Herz Deko Tisch Valentinstag Geschenk Paare Liebesgeschenk Mit Grußkarte Geschenkbox",
+      "amazon_keyword": "Herz Deko Tisch Valentinstag Geschenk Paare Liebesgeschenk Grußkarte Geschenkbox",
       "search_1688": "心形摆件 木质爱心装饰 情人节礼盒套装",
       "demand_signals": [
         "ABA验证：月搜索3530，购买率6.71%（高购买意图），均价€9.93，Top3点击集中度15%（keyword_validate 2026-12-25；valentinstag geschenk月搜878判WEAK，故以herz deko承载）",
@@ -68,13 +70,14 @@
       "trend_score": 76,
       "trend_direction": "rising",
       "reason": "herz deko购买率6.71%远高于均值，€9.93均价与€6.99-13.99价格带天然重合；情人节窗口死线01/04尚有约10天缓冲，是本次唯二能赶上的节日窗口之一。现货礼盒款（摆件+贺卡+窗口盒）避开个性化定制不可FBA的结构性限制。",
-      "action": "落店3002（3002礼品deko属性稳定）。定价€8.99-9.99。1688采购词'心形摆件 礼盒套装 情人节'，选木质/亚克力摆件+贺卡+PVC窗口盒三件套（单套≤¥6，约120g）。节奏：死线01/04空运下单，最晚01/05必须发出，01/15-20到仓，02周前完成上架领 supplements 型促销；02/14后按留存数据决定04月Muttertag同款改造复用。",
+      "action": "落店3002（3002礼品deko属性稳定）。定价€8.99-9.99。1688采购词'心形摆件 礼盒套装 情人节'，选木质/亚克力摆件+贺卡+PVC窗口盒三件套（单套≤¥6，约120g）。节奏：死线01/04空运下单，最晚01/05必须发出，01/15-20到仓，02周前完成上架并做礼品位推广；02/14后按留存数据决定04月Muttertag同款改造复用。",
       "competition": "Top3点击集中度15%（低）；个性化定制头部Namofactur 5508评论不可复制，非定制现货段位竞品评论普遍<100；品牌集中度低，窗口期竞争=上架速度与礼盒完整度。",
       "signal_scores": {
         "trend": 76,
         "gap": 70,
         "profit": 82,
-        "final": 77
+        "final": 77,
+        "recommendation": "buy"
       },
       "recommendation": "buy"
     },
@@ -98,7 +101,8 @@
         "trend": 68,
         "gap": 55,
         "profit": 75,
-        "final": 68
+        "final": 68,
+        "recommendation": "watch"
       },
       "recommendation": "watch"
     }
