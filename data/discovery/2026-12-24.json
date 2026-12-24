@@ -26,9 +26,9 @@
         "trend": 88,
         "gap": 78,
         "profit": 90,
-        "final": 86
-      },
-      "recommendation": "strong_buy"
+        "final": 86,
+        "recommendation": "strong_buy"
+      }
     },
     {
       "keyword": "Häkelgarn",
@@ -50,9 +50,9 @@
         "trend": 82,
         "gap": 72,
         "profit": 85,
-        "final": 80
-      },
-      "recommendation": "buy"
+        "final": 80,
+        "recommendation": "buy"
+      }
     },
     {
       "keyword": "Fensterhaken",
@@ -73,9 +73,9 @@
         "trend": 78,
         "gap": 75,
         "profit": 92,
-        "final": 78
-      },
-      "recommendation": "buy"
+        "final": 78,
+        "recommendation": "buy"
+      }
     },
     {
       "keyword": "Massageball",
@@ -97,9 +97,9 @@
         "trend": 74,
         "gap": 68,
         "profit": 88,
-        "final": 73
-      },
-      "recommendation": "watch"
+        "final": 73,
+        "recommendation": "watch"
+      }
     }
   ]
 }
