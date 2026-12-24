@@ -1,0 +1,226 @@
+{
+  "category_scores": {
+    "kitchen": 62,
+    "lighting": 50,
+    "phone": 50,
+    "seasonal": 44,
+    "eco": 91,
+    "car": 44,
+    "office": 56,
+    "pets": 100,
+    "crafts": 100,
+    "beauty": 12,
+    "sports": 44,
+    "home decor": 12,
+    "garden": 33,
+    "bathroom": 12,
+    "bedding": 12,
+    "cleaning": 12,
+    "travel": 6,
+    "baby": 6
+  },
+  "category_evidence": {
+    "kitchen": [
+      "gadget",
+      "cup"
+    ],
+    "lighting": [
+      "led",
+      "light",
+      "strip"
+    ],
+    "phone": [
+      "earbuds",
+      "phone"
+    ],
+    "seasonal": [
+      "christmas",
+      "gift",
+      "valentine"
+    ],
+    "eco": [
+      "eco"
+    ],
+    "car": [
+      "car"
+    ],
+    "office": [
+      "pen"
+    ],
+    "pets": [
+      "cat",
+      "bed",
+      "pet"
+    ],
+    "crafts": [
+      "art",
+      "stickers"
+    ],
+    "beauty": [
+      "skincare",
+      "hair"
+    ],
+    "sports": [
+      "sport"
+    ],
+    "home decor": [
+      "decor"
+    ],
+    "garden": [
+      "outdoor",
+      "garden",
+      "plant"
+    ],
+    "bathroom": [
+      "bath",
+      "shower"
+    ],
+    "bedding": [
+      "cushion",
+      "blanket"
+    ],
+    "cleaning": [
+      "cleaning",
+      "mop"
+    ],
+    "travel": [
+      "travel"
+    ],
+    "baby": [
+      "baby"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "kitchen": 1,
+      "lighting": 3,
+      "phone": 1,
+      "seasonal": 1,
+      "eco": 1,
+      "car": 1,
+      "office": 1,
+      "pets": 1,
+      "crafts": 1,
+      "beauty": 1
+    },
+    "dealabs": {
+      "crafts": 3,
+      "pets": 1,
+      "kitchen": 1,
+      "sports": 1,
+      "phone": 1,
+      "eco": 1
+    },
+    "temu": {
+      "crafts": 3,
+      "eco": 3,
+      "seasonal": 1,
+      "kitchen": 2,
+      "office": 1,
+      "lighting": 1,
+      "pets": 3,
+      "sports": 1,
+      "phone": 1,
+      "home decor": 1
+    },
+    "etsy": {
+      "crafts": 3,
+      "pets": 2,
+      "home decor": 1,
+      "eco": 1,
+      "car": 1,
+      "seasonal": 1
+    },
+    "youtube": {
+      "kitchen": 3,
+      "pets": 2,
+      "office": 2,
+      "crafts": 1,
+      "garden": 1,
+      "bathroom": 2,
+      "car": 1,
+      "bedding": 2,
+      "eco": 1
+    },
+    "google_trends": {
+      "car": 1,
+      "office": 3,
+      "crafts": 1,
+      "phone": 2,
+      "eco": 2,
+      "sports": 1,
+      "garden": 1,
+      "pets": 1
+    },
+    "reddit": {
+      "crafts": 2,
+      "pets": 3,
+      "sports": 1,
+      "cleaning": 2,
+      "lighting": 1,
+      "travel": 1,
+      "eco": 1,
+      "seasonal": 1
+    },
+    "market_intel": {
+      "car": 1,
+      "pets": 2,
+      "crafts": 3,
+      "phone": 1,
+      "baby": 1,
+      "eco": 3,
+      "garden": 1,
+      "kitchen": 1,
+      "sports": 1,
+      "beauty": 1
+    }
+  },
+  "cross_validated": {
+    "kitchen": 5,
+    "lighting": 3,
+    "phone": 5,
+    "seasonal": 4,
+    "eco": 8,
+    "car": 5,
+    "office": 4,
+    "pets": 8,
+    "crafts": 8,
+    "sports": 5,
+    "garden": 3
+  },
+  "demand_keywords": [
+    "accessoire tendance indispensable",
+    "acheter toutes les cat",
+    "amazon d",
+    "amazon mise sur des produits",
+    "analyse des tendances",
+    "are these",
+    "bon plans",
+    "bons plans",
+    "bouillotte rechargeable",
+    "code promo",
+    "couverture chauffante",
+    "dans le top ventes",
+    "explore portable mini projectors",
+    "explorez les innovations technologiques",
+    "faire ses courses en",
+    "fait main d",
+    "fast fashion",
+    "france says",
+    "france services s",
+    "gift ideas to bring to",
+    "gift ideas trending now",
+    "good deals on amazon",
+    "habitat et jardin",
+    "home made wooden decor",
+    "how is",
+    "insolite",
+    "jardinage en",
+    "la gouvernance du commerce num",
+    "la mode dans les m",
+    "la perc"
+  ],
+  "season": "winter",
+  "total_queries": 24,
+  "total_results_chars": 65038
+}
