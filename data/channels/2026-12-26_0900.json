@@ -1,0 +1,1934 @@
+{
+  "scan_date": "2026-12-26",
+  "scan_time": "09:00",
+  "scan_ts": "2026-12-26_0900",
+  "stats": {
+    "total_scanned": 282,
+    "passed_filter": 19,
+    "rejected": 247,
+    "channels": {
+      "multi_source": 19,
+      "etsy_trending": 2,
+      "tiktok_verified": 2,
+      "keyword_search": 19
+    },
+    "detail_reject": {
+      "重量超标": 6
+    },
+    "theme_trimmed": [
+      {
+        "asin": "B0HQJ6NYQ4",
+        "name": "HOAMZ Mausefalle, Profi-6er-Set, Mäusefalle Schlagfalle Rattenfalle, wiederverwendbar mit Köderbecher, ohne Berühren hyg"
+      },
+      {
+        "asin": "B0CPJ8X2BK",
+        "name": "SUMTree Vintage Schmuckkästen mit Deckel aus Metall Blau mit Goldenblumeform Schmuckbox Schmuckkiste Schmuckkoffer für R"
+      },
+      {
+        "asin": "B0DCG2KN5T",
+        "name": "SUMTree Vintage Schmuckkasten mit Deckel Retro Schmuckschatulle aus Aluminium Runde Ringbox Beige Schmuckkästchen Schmuc"
+      },
+      {
+        "asin": "B0CPJ8L3T4",
+        "name": "SUMTree Vintage Schmuckkästen mit Deckel aus Metall Rot mit Goldenblumeform Schmuckbox Schmuckkiste Schmuckkoffer für Ri"
+      },
+      {
+        "asin": "B0FLJKPSSD",
+        "name": "Herz Lichterkette mit 6 Beleuchteten Rattan Herzen,Ramadan Deko Lichterkette,LED Deko Hänger Batteriebetrieben in Weiß,W"
+      },
+      {
+        "asin": "B0FKTM34YV",
+        "name": "Geiserailie Geschenke für Freundin Weihnachten, Holztablett mit Gravur | Herzförmige, Beste Freundin Geschenk, Personali"
+      },
+      {
+        "asin": "B0GZVTS86F",
+        "name": "Turandoss Weihnachtsgeschenke für Frauen Mädchen- Infinity Armband Damen Mädchen Herz Armbänder mit CZ Geschenke für Fra"
+      },
+      {
+        "asin": "B08LVXH66Z",
+        "name": "Gesponserte Anzeige – com-four® 2x Holz Schatulle in Herzform, Holzbox Schmuckkästchen | kleine Holzkiste mit Deckel - d"
+      },
+      {
+        "asin": "B0CL4W4KXQ",
+        "name": "JABNOW Holz Ringbox für Hochzeit, Walnuss Herz Ringschatulle mit Softem Samt, Vintage Holz Ringkästchen für Verlobung Ho"
+      },
+      {
+        "asin": "B0C4SRNRFH",
+        "name": "Bakiauli Schmuckkästchen Spieluhr mit Spiegel, Geschenke mit Muscheln Ballett mit Melodie Geburtstag Geschenke"
+      },
+      {
+        "asin": "B071JHM9GH",
+        "name": "Belons Herz Schmuckkästchen Schmuckschatulle Zinklegierung Schmuckdose Schmuckbox Ring Kette Ohrringe Herzdose für Damen"
+      },
+      {
+        "asin": "B0GCHP8Y8S",
+        "name": "Gesponserte Anzeige – Schmuckkästchen Reise, Schmuckschatulle Klein Reise für Damen Mädchen, Personalisierte Perle Initi"
+      },
+      {
+        "asin": "B0H7C6W44N",
+        "name": "ESPVO Geschenk Armband Damen Freundschaftsarmband Geburtstag Geschenk für Mama beste Freundin Lehrerin Herzliches Dankes"
+      },
+      {
+        "asin": "B0H2XVLBT9",
+        "name": "CheersLife Armband Damen, Naturstein Armband Geburtstagsgeschenk für Frauen | Original Geschenk Mädchen Geschenke Frau E"
+      },
+      {
+        "asin": "B0GXVZZPN4",
+        "name": "ESPVO Edelstein Perlen Armband für Frauen Damen Handmade Edelstahl Naturstein Perlen Heilsteine Schmuck Armbänder Chakra"
+      },
+      {
+        "asin": "B0DXHQ9M2L",
+        "name": "Lueaurra Geschenke für Frauen Halskette Glühwürmchen Mondstein Frau Idee Original Geschenk Teenager Mädchen Geschenke We"
+      }
+    ],
+    "trend_categories": {
+      "crafts": 100,
+      "pets": 80,
+      "lighting": 60,
+      "car": 55,
+      "eco": 55,
+      "kitchen": 50
+    },
+    "supply_demand": {
+      "pets": {
+        "ratio": 6.0,
+        "demand": 80,
+        "supply": 597938,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "sports": {
+        "ratio": 3.6,
+        "demand": 45,
+        "supply": 295308,
+        "label": "💧 浅蓝海",
+        "level": "light_blue"
+      },
+      "car": {
+        "ratio": 0,
+        "demand": 55,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "lighting": {
+        "ratio": 0,
+        "demand": 60,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "seasonal": {
+        "ratio": 0,
+        "demand": 45,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "kitchen": {
+        "ratio": 0,
+        "demand": 50,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "crafts": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "beauty": {
+        "ratio": 0,
+        "demand": 30,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      }
+    },
+    "divergences": {
+      "lighting": {
+        "current_heat": 37,
+        "previous_heat": 58,
+        "heat_change_pct": -36.2,
+        "direction": "falling",
+        "dates": [
+          "2026-12-25_0900",
+          "2026-12-25_1531"
+        ]
+      },
+      "crafts": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-25_0900",
+          "2026-12-25_1531"
+        ]
+      },
+      "seasonal": {
+        "current_heat": 41,
+        "previous_heat": 39,
+        "heat_change_pct": 5.1,
+        "direction": "stable",
+        "dates": [
+          "2026-12-25_0900",
+          "2026-12-25_1531"
+        ]
+      },
+      "car": {
+        "current_heat": 41,
+        "previous_heat": 53,
+        "heat_change_pct": -22.6,
+        "direction": "falling",
+        "dates": [
+          "2026-12-25_0900",
+          "2026-12-25_1531"
+        ]
+      },
+      "office": {
+        "current_heat": 37,
+        "previous_heat": 48,
+        "heat_change_pct": -22.9,
+        "direction": "falling",
+        "dates": [
+          "2026-12-25_0900",
+          "2026-12-25_1531"
+        ]
+      },
+      "storage": {
+        "current_heat": 28,
+        "previous_heat": 39,
+        "heat_change_pct": -28.2,
+        "direction": "falling",
+        "dates": [
+          "2026-12-25_0900",
+          "2026-12-25_1531"
+        ]
+      },
+      "beauty": {
+        "current_heat": 22,
+        "previous_heat": 33,
+        "heat_change_pct": -33.3,
+        "direction": "falling",
+        "dates": [
+          "2026-12-25_0900",
+          "2026-12-25_1531"
+        ]
+      },
+      "kitchen": {
+        "current_heat": 54,
+        "previous_heat": 58,
+        "heat_change_pct": -6.9,
+        "direction": "stable",
+        "dates": [
+          "2026-12-25_0900",
+          "2026-12-25_1531"
+        ]
+      },
+      "travel": {
+        "current_heat": 28,
+        "previous_heat": 10,
+        "heat_change_pct": 180.0,
+        "direction": "rising",
+        "dates": [
+          "2026-12-25_0900",
+          "2026-12-25_1531"
+        ]
+      },
+      "phone": {
+        "current_heat": 32,
+        "previous_heat": 10,
+        "heat_change_pct": 220.0,
+        "direction": "rising",
+        "dates": [
+          "2026-12-25_0900",
+          "2026-12-25_1531"
+        ]
+      },
+      "pets": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-25_0900",
+          "2026-12-25_1531"
+        ]
+      },
+      "sports": {
+        "current_heat": 41,
+        "previous_heat": 39,
+        "heat_change_pct": 5.1,
+        "direction": "stable",
+        "dates": [
+          "2026-12-25_0900",
+          "2026-12-25_1531"
+        ]
+      },
+      "home decor": {
+        "current_heat": 37,
+        "previous_heat": 14,
+        "heat_change_pct": 164.3,
+        "direction": "rising",
+        "dates": [
+          "2026-12-25_0900",
+          "2026-12-25_1531"
+        ]
+      },
+      "eco": {
+        "current_heat": 67,
+        "previous_heat": 53,
+        "heat_change_pct": 26.4,
+        "direction": "stable",
+        "dates": [
+          "2026-12-25_0900",
+          "2026-12-25_1531"
+        ]
+      },
+      "baby": {
+        "current_heat": 17,
+        "previous_heat": 10,
+        "heat_change_pct": 70.0,
+        "direction": "rising",
+        "dates": [
+          "2026-12-25_0900",
+          "2026-12-25_1531"
+        ]
+      },
+      "garden": {
+        "current_heat": 32,
+        "previous_heat": 29,
+        "heat_change_pct": 10.3,
+        "direction": "stable",
+        "dates": [
+          "2026-12-25_0900",
+          "2026-12-25_1531"
+        ]
+      },
+      "cleaning": {
+        "current_heat": 9,
+        "previous_heat": 29,
+        "heat_change_pct": -69.0,
+        "direction": "falling",
+        "dates": [
+          "2026-12-25_0900",
+          "2026-12-25_1531"
+        ]
+      },
+      "bedding": {
+        "current_heat": 4,
+        "previous_heat": 14,
+        "heat_change_pct": -71.4,
+        "direction": "falling",
+        "dates": [
+          "2026-12-25_0900",
+          "2026-12-25_1531"
+        ]
+      },
+      "bathroom": {
+        "current_heat": 4,
+        "previous_heat": 5,
+        "heat_change_pct": -20.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-25_0900",
+          "2026-12-25_1531"
+        ]
+      }
+    },
+    "gap_opportunities": 7
+  },
+  "products": [
+    {
+      "asin": "B0HHFF47PT",
+      "name": "6 Stück Mausefalle Schlagfalle, Mäusefalle zur effektiven Mäusebekämpfung | Wiederverwendbar & Leichte Bedienung & Giftf",
+      "price": 10.08,
+      "reviews": 6,
+      "rating": 5.0,
+      "rank": 38,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "6 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HHFF47PT",
+      "image_url": "https://m.media-amazon.com/images/I/71IjtcBSIBL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Mausefalle Holz Schlagfalle Wiederverwendbar Set",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品",
+        "TikTok趋势",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.232,
+      "net_profit": 2.34,
+      "cost_breakdown": {
+        "vat": 2.02,
+        "commission": 1.51,
+        "fba": 2.2,
+        "ads": 1.01,
+        "returns": 0.2,
+        "sourcing": 0.8,
+        "total_cost": 7.74
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "medium",
+      "signal_label": "🟠 中信号",
+      "external_sources": [
+        "TikTok",
+        "Etsy"
+      ],
+      "internal_sources": [],
+      "score": 81,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🎨 Etsy": 6,
+        "🟠 中信号": 10,
+        "📈 趋势(seasonal)": 8,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "❓ 品类存疑": -5,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 4,
+      "is_new": true,
+      "first_seen": "2026-12-26",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "multi_source",
+        "etsy_trending",
+        "tiktok_verified",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B09QT7BNFD",
+      "name": "Lights4fun 20er Weißes Micro LED Pompon-Lichter-Herz mit Timer batteriebetrieben für den Innenbereich Muttertags Valenti",
+      "price": 12.6,
+      "reviews": 42,
+      "rating": 4.3,
+      "rank": 18,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "42 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B09QT7BNFD",
+      "image_url": "https://m.media-amazon.com/images/I/71A1PPjkh9L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "valentinstag deko led",
+      "festival_event": "情人节（Valentinstag）",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节（Valentinstag）",
+        "AmazonDE新品",
+        "TikTok趋势",
+        "Etsy趋势",
+        "mydeals热帖"
+      ],
+      "profit_margin": 0.292,
+      "net_profit": 3.68,
+      "cost_breakdown": {
+        "vat": 2.52,
+        "commission": 1.89,
+        "fba": 2.2,
+        "ads": 1.26,
+        "returns": 0.25,
+        "sourcing": 0.8,
+        "total_cost": 8.92
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "medium",
+      "signal_label": "🟠 中信号",
+      "external_sources": [
+        "TikTok",
+        "Etsy"
+      ],
+      "internal_sources": [],
+      "score": 73,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🎨 Etsy": 6,
+        "🟠 中信号": 10,
+        "📈 趋势(lighting)": 8,
+        "🟢 低竞争": 10,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 3,
+      "is_new": false,
+      "first_seen": "2026-12-25",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "etsy_trending",
+        "tiktok_verified",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0HJPMJZ25",
+      "name": "POWWA Naturstein Armband Geschenk mit Herz Anhänger & Karte | Mama/ Freundin/ Schwester Geschenk – zum Geburtstag, Valen",
+      "price": 11.76,
+      "reviews": 6,
+      "rating": 4.8,
+      "rank": 30,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "6 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HJPMJZ25",
+      "image_url": "https://m.media-amazon.com/images/I/811Y5nwU1ML._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "geschenk freundin schmuck",
+      "festival_event": "情人节（Valentinstag）",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节（Valentinstag）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.275,
+      "net_profit": 3.23,
+      "cost_breakdown": {
+        "vat": 2.35,
+        "commission": 1.76,
+        "fba": 2.2,
+        "ads": 1.18,
+        "returns": 0.24,
+        "sourcing": 0.8,
+        "total_cost": 8.53
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 32,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(crafts)": 23,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-12-25",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0HC386BRW",
+      "name": "Armband Damen, Freundschaftsarmband mit Anhänger, Boho Schmuck, Naturstein | Botschaftskarte „Eine kleine Umarmung“; bun",
+      "price": 10.08,
+      "reviews": 75,
+      "rating": 4.4,
+      "rank": 19,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "75 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0HC386BRW",
+      "image_url": "https://m.media-amazon.com/images/I/815B0OotiUL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "geschenk freundin schmuck",
+      "festival_event": "情人节（Valentinstag）",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节（Valentinstag）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.232,
+      "net_profit": 2.34,
+      "cost_breakdown": {
+        "vat": 2.02,
+        "commission": 1.51,
+        "fba": 2.2,
+        "ads": 1.01,
+        "returns": 0.2,
+        "sourcing": 0.8,
+        "total_cost": 7.74
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 13,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(crafts)": 23,
+        "🟡 中等竞争": 5,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-12-25",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0BLNRQJ7Q",
+      "name": "Iegefirm Flip Liebes Geformt Geometrische Glas Schmuck Schatulle Glas Ring Box Exquisite Einzigartige Hochzeit Schmuck S",
+      "price": 13.1,
+      "reviews": 9,
+      "rating": 4.8,
+      "rank": 37,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "9 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0BLNRQJ7Q",
+      "image_url": "https://m.media-amazon.com/images/I/617cit4+dYL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "schmuckkästchen herz",
+      "festival_event": "情人节（Valentinstag）",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节（Valentinstag）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.301,
+      "net_profit": 3.94,
+      "cost_breakdown": {
+        "vat": 2.62,
+        "commission": 1.96,
+        "fba": 2.2,
+        "ads": 1.31,
+        "returns": 0.26,
+        "sourcing": 0.8,
+        "total_cost": 9.16
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 28,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(crafts)": 23,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 高利润": 8,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-12-24",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0GYM3YCBW",
+      "name": "UZYXC 2 Stück Schmuck Geschenkbox – Samt Schmuckschachtel Rosa, Klein Für Halskette, Ringe & Ohrringe, Ideal Für Heirats",
+      "price": 9.99,
+      "reviews": 5,
+      "rating": 4.8,
+      "rank": 46,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "5 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0GYM3YCBW",
+      "image_url": "https://m.media-amazon.com/images/I/61fle9mXS2L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "schmuckkästchen herz",
+      "festival_event": "情人节（Valentinstag）",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节（Valentinstag）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.23,
+      "net_profit": 2.29,
+      "cost_breakdown": {
+        "vat": 2.0,
+        "commission": 1.5,
+        "fba": 2.2,
+        "ads": 1.0,
+        "returns": 0.2,
+        "sourcing": 0.8,
+        "total_cost": 7.7
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 15,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "📈 趋势(storage)": 8,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-26",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B09C63M5GZ",
+      "name": "Zasvec Schmuckdose 2 Stück Klein Schmuckkästchen Schmuckschatulle Schmuckaufbewahrung Schmuckbox Schmuckkästen Ringschac",
+      "price": 11.99,
+      "reviews": 16,
+      "rating": 4.1,
+      "rank": 51,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "16 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B09C63M5GZ",
+      "image_url": "https://m.media-amazon.com/images/I/715d6giDLcL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "schmuckkästchen herz",
+      "festival_event": "情人节（Valentinstag）",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节（Valentinstag）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.28,
+      "net_profit": 3.35,
+      "cost_breakdown": {
+        "vat": 2.4,
+        "commission": 1.8,
+        "fba": 2.2,
+        "ads": 1.2,
+        "returns": 0.24,
+        "sourcing": 0.8,
+        "total_cost": 8.64
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 14,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "📈 趋势(storage)": 8,
+        "🌊 蓝海": 15,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-26",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0H7BW3RWK",
+      "name": "ESPVO Geschenk Armband Damen Freundschaftsarmband Geburtstag Geschenk für Mama beste Freundin Lehrerin Herzliches Dankes",
+      "price": 10.92,
+      "reviews": 32,
+      "rating": 4.5,
+      "rank": 13,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "32 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0H7BW3RWK",
+      "image_url": "https://m.media-amazon.com/images/I/81M7uXmCuDL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "geschenk freundin schmuck",
+      "festival_event": "情人节（Valentinstag）",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节（Valentinstag）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.255,
+      "net_profit": 2.79,
+      "cost_breakdown": {
+        "vat": 2.18,
+        "commission": 1.64,
+        "fba": 2.2,
+        "ads": 1.09,
+        "returns": 0.22,
+        "sourcing": 0.8,
+        "total_cost": 8.13
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 14,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🟢 低竞争": 10,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-26",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0HHX3HC9J",
+      "name": "Aidenn Geburtsstein Armband Damen 925 Silber Doppelreihiges Armband Personalisiert Geburtsmonat Schmuck Geschenk für Fra",
+      "price": 11.76,
+      "reviews": 19,
+      "rating": 4.6,
+      "rank": 14,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "19 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HHX3HC9J",
+      "image_url": "https://m.media-amazon.com/images/I/61xwRYbLfgL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "geschenk freundin schmuck",
+      "festival_event": "情人节（Valentinstag）",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节（Valentinstag）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.275,
+      "net_profit": 3.23,
+      "cost_breakdown": {
+        "vat": 2.35,
+        "commission": 1.76,
+        "fba": 2.2,
+        "ads": 1.18,
+        "returns": 0.24,
+        "sourcing": 0.8,
+        "total_cost": 8.53
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 11,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-26",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0HG8RRGW5",
+      "name": "Wärmesohlen Einlegesohlen Herren Damen – 8h warme Füße 42°C, luftaktiviert | Wohltuende Wärme für Schuhe, wärmende Schuh",
+      "price": 9.98,
+      "reviews": 98,
+      "rating": 4.6,
+      "rank": 6,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "98 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HG8RRGW5",
+      "image_url": "https://m.media-amazon.com/images/I/71INpTxyKtL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Sohlenwärmer Winter Schuhe Luftaktiviert Warm Holder",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.229,
+      "net_profit": 2.29,
+      "cost_breakdown": {
+        "vat": 2.0,
+        "commission": 1.5,
+        "fba": 2.2,
+        "ads": 1.0,
+        "returns": 0.2,
+        "sourcing": 0.8,
+        "total_cost": 7.69
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 7,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🟡 中等竞争": 5,
+        "⭐ 高评分": 5,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-26",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0HR5XMSG2",
+      "name": "PureTherm® 5 Paar Sohlenwärmer - bis zu 8 h Wärme | Luftaktivierte Wärmesohlen für warme Füße bis ca. 55 °C - dünne Fußw",
+      "price": 11.76,
+      "reviews": 76,
+      "rating": 4.5,
+      "rank": 30,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "76 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HR5XMSG2",
+      "image_url": "https://m.media-amazon.com/images/I/716bF4KKVmL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Sohlenwärmer Winter Schuhe Luftaktiviert Warm Holder",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.275,
+      "net_profit": 3.23,
+      "cost_breakdown": {
+        "vat": 2.35,
+        "commission": 1.76,
+        "fba": 2.2,
+        "ads": 1.18,
+        "returns": 0.24,
+        "sourcing": 0.8,
+        "total_cost": 8.53
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 11,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🟡 中等竞争": 5,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-26",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0H7VP5JK9",
+      "name": "SENTAII Fußwärmer - EXTRA WARM - 8 Stunden warme Füße - klebend | 100% natürlich, sofort einsatzbereit, Zehenwärmer, luf",
+      "price": 11.63,
+      "reviews": 20,
+      "rating": 4.0,
+      "rank": 24,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(discovery)",
+      "review_info": "20 Bewertungen, 4.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0H7VP5JK9",
+      "image_url": "https://m.media-amazon.com/images/I/81Uh14Q4wJL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "discovery",
+      "matched_keyword": "Sohlenwärmer Winter Schuhe Luftaktiviert Warm Holder",
+      "sources": [
+        "趋势发现",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.272,
+      "net_profit": 3.16,
+      "cost_breakdown": {
+        "vat": 2.33,
+        "commission": 1.74,
+        "fba": 2.2,
+        "ads": 1.16,
+        "returns": 0.23,
+        "sourcing": 0.8,
+        "total_cost": 8.47
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 11,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🟢 低竞争": 10,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "🌴 当季(winter)": 10,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-26",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0HL8YMFKY",
+      "name": "Geschenk für Beste Freundin Mutter Tochter Partner , 2er Herz Armbandset | Freundschaftsarmbände Geschenk für Mädchen Sc",
+      "price": 10.92,
+      "reviews": 3,
+      "rating": 5.0,
+      "rank": 31,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "3 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HL8YMFKY",
+      "image_url": "https://m.media-amazon.com/images/I/71DhEHImtdL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "geschenk freundin schmuck",
+      "festival_event": "情人节（Valentinstag）",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节（Valentinstag）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.255,
+      "net_profit": 2.79,
+      "cost_breakdown": {
+        "vat": 2.18,
+        "commission": 1.64,
+        "fba": 2.2,
+        "ads": 1.09,
+        "returns": 0.22,
+        "sourcing": 0.8,
+        "total_cost": 8.13
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 11,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🔥 多源热门(crafts)": 23,
+        "⏳ 评论偏少": -8,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-26",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0G43RL4LB",
+      "name": "TUZELIYA Geschenke für Frauen, Positive Natursteinarmband Geschenk für Frauen, Geburtstagsgeschenk Weihnachtsgeschenke M",
+      "price": 10.92,
+      "reviews": 123,
+      "rating": 4.3,
+      "rank": 36,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "123 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0G43RL4LB",
+      "image_url": "https://m.media-amazon.com/images/I/812NuuLb8GL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "geschenk freundin schmuck",
+      "festival_event": "情人节（Valentinstag）",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节（Valentinstag）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.255,
+      "net_profit": 2.79,
+      "cost_breakdown": {
+        "vat": 2.18,
+        "commission": 1.64,
+        "fba": 2.2,
+        "ads": 1.09,
+        "returns": 0.22,
+        "sourcing": 0.8,
+        "total_cost": 8.13
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 4,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🟡 中等竞争": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-26",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B09DVJ1N4S",
+      "name": "IGNPION Herzförmige Metall Schmuckschatulle Hochzeit Souvenir Geschenk Schmuckkästchen Herzförmige Vintage Geschnitzt Sc",
+      "price": 11.76,
+      "reviews": 70,
+      "rating": 4.6,
+      "rank": 5,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "70 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B09DVJ1N4S",
+      "image_url": "https://m.media-amazon.com/images/I/718Duw64nZL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "schmuckkästchen herz",
+      "festival_event": "情人节（Valentinstag）",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节（Valentinstag）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.275,
+      "net_profit": 3.23,
+      "cost_breakdown": {
+        "vat": 2.35,
+        "commission": 1.76,
+        "fba": 2.2,
+        "ads": 1.18,
+        "returns": 0.24,
+        "sourcing": 0.8,
+        "total_cost": 8.53
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 1,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🟡 中等竞争": 5,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-26",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B078PH9X9K",
+      "name": "Gesponserte Anzeige – Oirlv Rosa Samt Ohrringbox,Ohrstecker Etui | Geschenkbox für Ohrringe,Schmuckschatulle für Valen",
+      "price": 11.76,
+      "reviews": 126,
+      "rating": 4.5,
+      "rank": 8,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "126 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B078PH9X9K",
+      "image_url": "https://m.media-amazon.com/images/I/6141dbbOmsL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "schmuckkästchen herz",
+      "festival_event": "情人节（Valentinstag）",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节（Valentinstag）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.275,
+      "net_profit": 3.23,
+      "cost_breakdown": {
+        "vat": 2.35,
+        "commission": 1.76,
+        "fba": 2.2,
+        "ads": 1.18,
+        "returns": 0.24,
+        "sourcing": 0.8,
+        "total_cost": 8.53
+      },
+      "off_season": false,
+      "verify_status": "unverified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 9,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "📈 趋势(storage)": 8,
+        "🟡 中等竞争": 5,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 未验证": -8,
+        "⚠️ 品类过密": -10,
+        "✨ 新发现": 10
+      },
+      "stars": 1,
+      "is_new": true,
+      "first_seen": "2026-12-26",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0HFFZB9DL",
+      "name": "Naturstein-Armband – originelles Geschenke für Frauen | Geburtstagsgeschenke für Frauen, Weihnachtsgeschenke für Mädchen",
+      "price": 10.92,
+      "reviews": 5,
+      "rating": 4.7,
+      "rank": 28,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "5 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0HFFZB9DL",
+      "image_url": "https://m.media-amazon.com/images/I/61pKV4EUe-L._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "geschenk freundin schmuck",
+      "festival_event": "情人节（Valentinstag）",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节（Valentinstag）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.255,
+      "net_profit": 2.79,
+      "cost_breakdown": {
+        "vat": 2.18,
+        "commission": 1.64,
+        "fba": 2.2,
+        "ads": 1.09,
+        "returns": 0.22,
+        "sourcing": 0.8,
+        "total_cost": 8.13
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 9,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "🌊 蓝海": 15,
+        "⭐ 高评分": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-12-25",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0H7WPP9DH",
+      "name": "Golden Perlen Lichterkette, 5m 50 LED, Warmweiß, batteriebetrieben | Perlengirlanden, für Hochzeit, Valentinstag, Party ",
+      "price": 9.99,
+      "reviews": 165,
+      "rating": 4.4,
+      "rank": 29,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "165 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0H7WPP9DH",
+      "image_url": "https://m.media-amazon.com/images/I/711g458TaoL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "valentinstag deko led",
+      "festival_event": "情人节（Valentinstag）",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节（Valentinstag）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.23,
+      "net_profit": 2.29,
+      "cost_breakdown": {
+        "vat": 2.0,
+        "commission": 1.5,
+        "fba": 2.2,
+        "ads": 1.0,
+        "returns": 0.2,
+        "sourcing": 0.8,
+        "total_cost": 7.7
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 3,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "📈 趋势(lighting)": 8,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "🌴 当季(winter)": 10,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-12-25",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    },
+    {
+      "asin": "B0CNKJ2PPX",
+      "name": "Mineup 24 Stück Herz Form LED Teelichter, 1000 Stücke Künstliche Gefälschte Rosenblätter und 24 Herzförmige Flammenlose ",
+      "price": 11.76,
+      "reviews": 66,
+      "rating": 4.1,
+      "rank": 4,
+      "category": "Search",
+      "channel": "keyword_search",
+      "channel_name": "关键词搜索(festival)",
+      "review_info": "66 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0CNKJ2PPX",
+      "image_url": "https://m.media-amazon.com/images/I/71FOTi6PrAL._AC_UL320_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "keyword_source": "festival",
+      "matched_keyword": "valentinstag deko led",
+      "festival_event": "情人节（Valentinstag）",
+      "festival_icon": "💝",
+      "festival_deadline": "2026-12-29",
+      "is_event": false,
+      "sources": [
+        "📅 情人节（Valentinstag）",
+        "AmazonDE新品"
+      ],
+      "profit_margin": 0.275,
+      "net_profit": 3.23,
+      "cost_breakdown": {
+        "vat": 2.35,
+        "commission": 1.76,
+        "fba": 2.2,
+        "ads": 1.18,
+        "returns": 0.24,
+        "sourcing": 0.8,
+        "total_cost": 8.53
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 0,
+      "sd_label": "",
+      "sd_info": {},
+      "div_score": 0,
+      "div_label": "",
+      "div_info": {},
+      "signal_level": "none",
+      "signal_label": "⚪ 无信号",
+      "external_sources": [],
+      "internal_sources": [],
+      "score": 2,
+      "score_breakdown": {
+        "⚪ 无信号": -15,
+        "📈 趋势(lighting)": 8,
+        "🟡 中等竞争": 5,
+        "💰 较好利润": 4,
+        "❓ 品类存疑": -5,
+        "📉 无需求信号": -15,
+        "⚠️ 品类过密": -10
+      },
+      "stars": 1,
+      "is_new": false,
+      "first_seen": "2026-12-25",
+      "is_multi": true,
+      "channel_tags": [
+        "multi_source",
+        "keyword_search"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "keyword": "crafts",
+      "category": "crafts",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "stickers",
+        "tape",
+        "brush",
+        "art"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "stickers",
+        "washi tape",
+        "decorative tape",
+        "masking tape",
+        "brush",
+        "art supplies",
+        "paint set",
+        "drawing kit"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=stickers",
+      "url_google": "https://trends.google.com/trends/explore?q=stickers&geo=GB"
+    },
+    {
+      "keyword": "lighting",
+      "category": "lighting",
+      "heat": 60,
+      "score": 65,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "light",
+        "led"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "LED light",
+        "fairy lights",
+        "string lights",
+        "LED bulb",
+        "LED panel"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 60,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=LED+light",
+      "url_google": "https://trends.google.com/trends/explore?q=LED+light&geo=GB"
+    },
+    {
+      "keyword": "car",
+      "category": "car",
+      "heat": 55,
+      "score": 63,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "car"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "car accessories",
+        "car organizer",
+        "car phone holder"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 55,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=car+accessories",
+      "url_google": "https://trends.google.com/trends/explore?q=car+accessories&geo=GB"
+    },
+    {
+      "keyword": "eco",
+      "category": "eco",
+      "heat": 55,
+      "score": 63,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "eco"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 6,
+      "suggestions": [
+        "eco products",
+        "reusable bag",
+        "bamboo products"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 55,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=eco+products",
+      "url_google": "https://trends.google.com/trends/explore?q=eco+products&geo=GB"
+    },
+    {
+      "keyword": "kitchen",
+      "category": "kitchen",
+      "heat": 50,
+      "score": 61,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "kitchen",
+        "gadget"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 3,
+      "suggestions": [
+        "kitchen",
+        "gadget"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 50,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=kitchen",
+      "url_google": "https://trends.google.com/trends/explore?q=kitchen&geo=GB"
+    },
+    {
+      "keyword": "seasonal",
+      "category": "seasonal",
+      "heat": 45,
+      "score": 60,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "christmas",
+        "gift"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 4,
+      "suggestions": [
+        "christmas decoration",
+        "christmas gift",
+        "christmas stocking",
+        "gift ideas",
+        "gift set",
+        "gift box"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 45,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=christmas+decoration",
+      "url_google": "https://trends.google.com/trends/explore?q=christmas+decoration&geo=GB"
+    },
+    {
+      "keyword": "storage",
+      "category": "storage",
+      "heat": 45,
+      "score": 60,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "box",
+        "basket"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 5,
+      "suggestions": [
+        "basket"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 45,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.co.uk/s?k=basket",
+      "url_google": "https://trends.google.com/trends/explore?q=basket&geo=GB"
+    }
+  ],
+  "trend_summary": {
+    "top_categories": [
+      [
+        "crafts",
+        100
+      ],
+      [
+        "pets",
+        80
+      ],
+      [
+        "lighting",
+        60
+      ],
+      [
+        "car",
+        55
+      ],
+      [
+        "eco",
+        55
+      ],
+      [
+        "kitchen",
+        50
+      ]
+    ],
+    "cross_validated": [
+      "car",
+      "lighting",
+      "pets",
+      "seasonal",
+      "kitchen",
+      "sports",
+      "crafts",
+      "cleaning",
+      "storage",
+      "travel",
+      "phone",
+      "office",
+      "eco"
+    ],
+    "demand_keywords": [
+      "accessoire tendance indispensable",
+      "accessoires chaussures",
+      "accessoires et d",
+      "accessoires pour la maison",
+      "acheter toutes les cat",
+      "add to",
+      "alternatives to",
+      "amazon contre",
+      "amazon presence in",
+      "amazon se lance dans la"
+    ],
+    "season": "winter",
+    "sources_scanned": [
+      "tiktok",
+      "dealabs",
+      "temu",
+      "etsy",
+      "youtube",
+      "google_trends",
+      "reddit",
+      "market_intel"
+    ]
+  }
+}

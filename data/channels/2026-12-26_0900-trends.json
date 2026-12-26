@@ -1,0 +1,224 @@
+{
+  "category_scores": {
+    "car": 55,
+    "lighting": 60,
+    "pets": 80,
+    "seasonal": 45,
+    "kitchen": 50,
+    "sports": 45,
+    "crafts": 100,
+    "beauty": 30,
+    "cleaning": 30,
+    "storage": 45,
+    "travel": 30,
+    "phone": 30,
+    "office": 35,
+    "eco": 55,
+    "home decor": 15,
+    "garden": 10
+  },
+  "category_evidence": {
+    "car": [
+      "car"
+    ],
+    "lighting": [
+      "light",
+      "led"
+    ],
+    "pets": [
+      "pet",
+      "cat"
+    ],
+    "seasonal": [
+      "christmas",
+      "gift"
+    ],
+    "kitchen": [
+      "kitchen",
+      "gadget"
+    ],
+    "sports": [
+      "water bottle",
+      "fitness",
+      "sport"
+    ],
+    "crafts": [
+      "stickers",
+      "tape",
+      "brush",
+      "art"
+    ],
+    "beauty": [
+      "brush",
+      "skincare",
+      "hair",
+      "makeup",
+      "nail"
+    ],
+    "cleaning": [
+      "brush",
+      "cleaning"
+    ],
+    "storage": [
+      "box",
+      "basket"
+    ],
+    "travel": [
+      "packing",
+      "travel"
+    ],
+    "phone": [
+      "phone"
+    ],
+    "office": [
+      "pen",
+      "office"
+    ],
+    "eco": [
+      "eco"
+    ],
+    "home decor": [
+      "decor",
+      "candle"
+    ],
+    "garden": [
+      "garden",
+      "plant"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "car": 2,
+      "lighting": 3,
+      "pets": 1,
+      "seasonal": 1,
+      "kitchen": 3,
+      "sports": 1,
+      "crafts": 4,
+      "beauty": 5,
+      "cleaning": 1,
+      "storage": 1,
+      "travel": 1,
+      "phone": 1
+    },
+    "dealabs": {
+      "lighting": 2,
+      "crafts": 3,
+      "pets": 1,
+      "kitchen": 1,
+      "storage": 1,
+      "sports": 1,
+      "phone": 1
+    },
+    "temu": {
+      "pets": 3,
+      "travel": 1,
+      "office": 1,
+      "sports": 1,
+      "crafts": 2,
+      "car": 1,
+      "eco": 1
+    },
+    "etsy": {
+      "pets": 2,
+      "crafts": 4,
+      "home decor": 2,
+      "eco": 1,
+      "car": 1,
+      "lighting": 1,
+      "seasonal": 1
+    },
+    "youtube": {
+      "kitchen": 3,
+      "cleaning": 1,
+      "car": 2,
+      "office": 1,
+      "storage": 2,
+      "pets": 1,
+      "sports": 1,
+      "crafts": 2,
+      "beauty": 1,
+      "home decor": 1,
+      "eco": 1
+    },
+    "google_trends": {
+      "car": 2,
+      "pets": 3,
+      "crafts": 1,
+      "seasonal": 2,
+      "storage": 1,
+      "eco": 2,
+      "garden": 1
+    },
+    "reddit": {
+      "office": 1,
+      "crafts": 1,
+      "travel": 1,
+      "eco": 1,
+      "cleaning": 1,
+      "pets": 1,
+      "seasonal": 1
+    },
+    "market_intel": {
+      "office": 1,
+      "pets": 1,
+      "sports": 2,
+      "crafts": 3,
+      "phone": 1,
+      "garden": 1,
+      "eco": 2,
+      "storage": 1,
+      "lighting": 1
+    }
+  },
+  "cross_validated": {
+    "car": 5,
+    "lighting": 4,
+    "pets": 8,
+    "seasonal": 4,
+    "kitchen": 3,
+    "sports": 5,
+    "crafts": 8,
+    "cleaning": 3,
+    "storage": 5,
+    "travel": 3,
+    "phone": 3,
+    "office": 4,
+    "eco": 6
+  },
+  "demand_keywords": [
+    "accessoire tendance indispensable",
+    "accessoires chaussures",
+    "accessoires et d",
+    "accessoires pour la maison",
+    "acheter toutes les cat",
+    "add to",
+    "alternatives to",
+    "amazon contre",
+    "amazon presence in",
+    "amazon se lance dans la",
+    "amazon vs",
+    "analyse des tendances",
+    "are these",
+    "bon plan",
+    "bons plans",
+    "budget de",
+    "clothes to wear in winter",
+    "code promo",
+    "comment vendre sur",
+    "consumer trends in e",
+    "demoulage ensemble",
+    "ecommerce in",
+    "explore the",
+    "france says",
+    "french book",
+    "french e",
+    "french product recommendations",
+    "gift ideas to bring to",
+    "gift ideas trending now",
+    "good deals on amazon"
+  ],
+  "season": "winter",
+  "total_queries": 24,
+  "total_results_chars": 64050
+}
