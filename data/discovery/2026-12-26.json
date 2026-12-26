@@ -8,7 +8,7 @@
     {
       "keyword": "Sohlenwärmer",
       "keyword_cn": "一次性空气激活暖足贴（自发热鞋垫）",
-      "amazon_keyword": "Sohlenwärmer Winter Schuhe Luftaktiviert",
+      "amazon_keyword": "Sohlenwärmer Winter Schuhe Luftaktiviert Warm Holder",
       "search_1688": "暖足贴 一次性 自发热 批发",
       "demand_signals": [
         "ABA关键词验证：月搜索22078，排名环比+0.9%，Top3点击集中度28%，购买率3.33%（关键词验证工具，2026-12-26落盘）",
@@ -25,14 +25,15 @@
         "trend": 90,
         "gap": 70,
         "profit": 85,
-        "final": 83
+        "final": 83,
+        "recommendation": "strong_buy"
       },
       "recommendation": "strong_buy"
     },
     {
       "keyword": "Mausefalle Holz",
       "keyword_cn": "木制捕鼠夹（无毒击打式，6件装）",
-      "amazon_keyword": "Mausefalle Holz Schlagfalle Wiederverwendbar",
+      "amazon_keyword": "Mausefalle Holz Schlagfalle Wiederverwendbar Set",
       "search_1688": "木制老鼠夹 捕鼠器 批发",
       "demand_signals": [
         "ABA关键词验证：月搜索3292，购买率18.58%，均价€9.90，Top3点击集中度51%，排名环比+0.1%（关键词验证工具，2026-12-26落盘）",
@@ -49,14 +50,15 @@
         "trend": 75,
         "gap": 72,
         "profit": 85,
-        "final": 77
+        "final": 77,
+        "recommendation": "buy"
       },
       "recommendation": "buy"
     },
     {
       "keyword": "Regenhülle Schulranzen",
       "keyword_cn": "学生书包防雨罩（反光款，2件装）",
-      "amazon_keyword": "Regenhülle Schulranzen reflektierend wasserdicht",
+      "amazon_keyword": "Regenhülle für Schulranzen reflektierend wasserdicht",
       "search_1688": "书包防雨罩 防水 批发",
       "demand_signals": [
         "ABA关键词验证：月搜索2965，购买率22.55%（本次验证最高），均价€6.99，Top3点击集中度38%，排名环比持平（关键词验证工具，2026-12-26落盘）",
@@ -73,14 +75,15 @@
         "trend": 78,
         "gap": 80,
         "profit": 82,
-        "final": 80
+        "final": 80,
+        "recommendation": "buy"
       },
       "recommendation": "buy"
     },
     {
       "keyword": "Bienenwachs Brotbeutel",
       "keyword_cn": "蜂蜡保鲜面包袋（可重复使用）",
-      "amazon_keyword": "Bienenwachs Brotbeutel wiederverwendbar Brotaufbewahrung",
+      "amazon_keyword": "Bienenwachs Brotbeutel wiederverwendbar Brotaufbewahrung Natur",
       "search_1688": "蜂蜡面包袋 保鲜 批发",
       "demand_signals": [
         "ABA关键词验证：月搜索27932（四候选中搜索量最高），但排名环比-0.3%、购买率8.47%，均价€19.99（关键词验证工具，2026-12-26落盘）",
@@ -96,7 +99,8 @@
         "trend": 62,
         "gap": 65,
         "profit": 70,
-        "final": 65
+        "final": 65,
+        "recommendation": "watch"
       },
       "recommendation": "watch"
     }
