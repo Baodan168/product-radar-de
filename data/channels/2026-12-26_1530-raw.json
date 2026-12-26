@@ -1,0 +1,1632 @@
+{
+  "scan_date": "2026-12-26",
+  "scan_time": "15:30",
+  "scan_ts": "2026-12-26_1530",
+  "stats": {
+    "total_scanned": 85,
+    "passed": 0,
+    "sources": [
+      "amazon",
+      "amazon_de",
+      "keyword",
+      "tiktok"
+    ]
+  },
+  "products": [
+    {
+      "asin": "B01FSGVN4M",
+      "name": "Amazon Basics Druckerpapier A4,80g/m², 2500 Blatt, 5er-Pack, Weiß",
+      "price": 132.55,
+      "reviews": 46909,
+      "rating": 4.6,
+      "rank": 1,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "46909 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B01FSGVN4M",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71xmc2j184L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GV69Q3QZ",
+      "name": "Superplaner Farbenfroh - 4 Spalten 2027: bunter Familienkalender 22x45 cm mit 4 Spalten, Schulferien, Feiertagen & Notiz",
+      "price": 9411.0,
+      "reviews": 146,
+      "rating": 4.8,
+      "rank": 2,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "146 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0GV69Q3QZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71Dq5O16HnL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B09GS6RMTL",
+      "name": "100x Albyco Laminiertaschen - Format A4, 216x303mm - St. 2x80 (160) μm | Albyco Glänzende Laminierfolien - Für Papierfor",
+      "price": 43.18,
+      "reviews": 11356,
+      "rating": 4.8,
+      "rank": 3,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "11356 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B09GS6RMTL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71QD3Z7UAnL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HHN1GJ86",
+      "name": "Demotivierender Tischkalender 2027 | 52 Wochen mit 52 unmotivierendenden Sprüchen als Witzige Geschenkidee für Büro Deko",
+      "price": 108.45,
+      "reviews": 103,
+      "rating": 4.8,
+      "rank": 4,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "103 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HHN1GJ86",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71OH+834WvL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00HQE9NM4",
+      "name": "Canon SELPHY RP-108 Original Tinte + Papier Set, 108 Fotos 100 x 148mm | Alles für 108 Fotodrucke im Postkartenformat; f",
+      "price": 168.13,
+      "reviews": 21161,
+      "rating": 4.8,
+      "rank": 5,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "21161 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B00HQE9NM4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61Brh8+q0BL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CB18K7B4",
+      "name": "YSAGi Schreibtischunterlage, Premium PU Leder Mauspad, Beige, 80x40cm | Rutschfeste Schreibtisch Unterlage, Tischunterla",
+      "price": 90.38,
+      "reviews": 27662,
+      "rating": 4.6,
+      "rank": 6,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "27662 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0CB18K7B4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61Ywx2jYLKL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GGHH4VC5",
+      "name": "Häfft Familienplaner 2027 mit 5 Spalten - Wandkalender \"Blattgold\" | Mit Stickern, Feiertagen, Ferienterminen & Zusatzin",
+      "price": 84.28,
+      "reviews": 429,
+      "rating": 4.6,
+      "rank": 7,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "429 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0GGHH4VC5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/710LMGPXwAL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GV64TW98",
+      "name": "Familienplaner Tierzauber 2027: Familienkalender 22x45 cm mit 5 Spalten, liebevollen Tierillustrationen, Schulferien & S",
+      "price": 4268.0,
+      "reviews": 177,
+      "rating": 4.7,
+      "rank": 8,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "177 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0GV64TW98",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71s-vktBSXL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B016KYO2BM",
+      "name": "HP Home und Office, A4, Weiß, 5 Pakete mit 500 Blatt | HP Kopierpapier DIN A4, 500 Blatt, 80 g/m², weiß, Büro und Home O",
+      "price": 144.03,
+      "reviews": 19839,
+      "rating": 4.7,
+      "rank": 9,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "19839 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B016KYO2BM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61xD1VwX8kL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H4MGLLGQ",
+      "name": "LEUCHTTURM1917 Wochenkalender 2027 Medium (A5) mit Notizbuch - Terminplaner Deutsch, Schwarz, Januar-Dezember 2027, Woch",
+      "price": 165.76,
+      "reviews": 197,
+      "rating": 4.6,
+      "rank": 10,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "197 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0H4MGLLGQ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61dDADKi1SL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B000MQHDKM",
+      "name": "STABILO - Buntstift, Wasserfarbe & Wachsmalkreide - woody 3 in 1 | 10er Pack",
+      "price": 77.75,
+      "reviews": 6928,
+      "rating": 4.8,
+      "rank": 11,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "6928 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B000MQHDKM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81Gd613ZDRL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GHY83355",
+      "name": "Häfft Wochen-Tischkalender 2027 quer zum Aufstellen - für DE & AT | 1 Woche 2 Seiten, Wochenplaner Schreibtisch-Kalender",
+      "price": 60.18,
+      "reviews": 295,
+      "rating": 4.9,
+      "rank": 12,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "295 Bewertungen, 4.9★",
+      "amazon_url": "https://www.amazon.de/dp/B0GHY83355",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71wZNiEBQhL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H1D3G5PL",
+      "name": "FABER-CASTELL - Kugelschreiber Poly Ball Leo Sugarspots, 2 Stück | Geschenkset mit 2 Kugelschreibern im Metalletui, doku",
+      "price": 22228.0,
+      "reviews": 831,
+      "rating": 4.8,
+      "rank": 13,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "831 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0H1D3G5PL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81qyXbdoD3L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0F22DXW55",
+      "name": "Schneider Slider Rave XB Kugelschreiber, 4 Stück, Naturgrün + 3 Farben | Tinte: Blau, Viscoglide-Technologie für lange T",
+      "price": 57.17,
+      "reviews": 10060,
+      "rating": 4.8,
+      "rank": 14,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "10060 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0F22DXW55",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71yLeVixohL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CJYFR9TQ",
+      "name": "FairToner Kopierpapier 2500 Blatt DIN-A4 80g, Weiß | 5 x 500 Blatt / 5er Pack, Universal Druckerpapier, Für Laserdrucker",
+      "price": 14274.0,
+      "reviews": 2608,
+      "rating": 4.8,
+      "rank": 15,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2608 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0CJYFR9TQ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71lBRz9y1iL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FKTHXW4T",
+      "name": "PROMATTOO XXL Schreibtischunterlage aus veganem Leder – Rutschfest, geruchsfrei & wasserabweisend – Edle Laptop-Matte mi",
+      "price": 96.4,
+      "reviews": 1072,
+      "rating": 4.6,
+      "rank": 16,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1072 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0FKTHXW4T",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61wDRaLdxxL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0009WFOGO",
+      "name": "STABILO - Dreikant-Buntstift - Trio dick | 12er Pack",
+      "price": 30.7,
+      "reviews": 2712,
+      "rating": 4.8,
+      "rank": 17,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2712 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0009WFOGO",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/810QBjk3xUL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GTWTQQYS",
+      "name": "ZETTLER Tischquerkalender 1W/2S blau 2027: Wochenkalender 30x10 cm mit 1 Woche auf 2 Seiten, 3-sprachigem Kalendarium, S",
+      "price": 33.71,
+      "reviews": 67,
+      "rating": 4.8,
+      "rank": 18,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "67 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0GTWTQQYS",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61E7Y+XPZzL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GXHS5T6R",
+      "name": "Abreißkalender 2027 täglich von Lebenskompass® – Achtsamkeitskalender | 384 Seiten beidseitig gestaltet – Atemtechniken,",
+      "price": 14338.0,
+      "reviews": 798,
+      "rating": 4.6,
+      "rank": 19,
+      "category": "Office",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "798 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0GXHS5T6R",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61q52KvMOQL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0C813PVBZ",
+      "name": "Castrol Edge 5W-30 LL Motoröl, 5 Liter",
+      "price": 50173.0,
+      "reviews": 19279,
+      "rating": 4.8,
+      "rank": 1,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "19279 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0C813PVBZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81HwaxSMtaL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0F98R4MY5",
+      "name": "Miracase Handyhalterung Auto [Stabilere Doppelhaken] für Lüftung Universale | Halterung für Navigationsgeräte，360 Grad V",
+      "price": 82.49,
+      "reviews": 23816,
+      "rating": 4.6,
+      "rank": 2,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "23816 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0F98R4MY5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81qH3MI2q6L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00FZWPO5Y",
+      "name": "Bosch Aerotwin A 863 S Front-Scheibenwischer - 2 Wischblätter | Set mit 2 Ersatz-Scheibenwischern und vormontiertem Adap",
+      "price": 12000.0,
+      "reviews": 26538,
+      "rating": 4.7,
+      "rank": 3,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "26538 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B00FZWPO5Y",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51rGGbKbejL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B01N7RVVEE",
+      "name": "Pingi Luftentfeuchter Auto - Auto Entfeuchter Beutel, Wiederverwendbar | Nimmt Feuchtigkeit & Kondenswasser auf, gegen b",
+      "price": 120.5,
+      "reviews": 34880,
+      "rating": 4.3,
+      "rank": 4,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "34880 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B01N7RVVEE",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/816XDRTNEsL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CR3P1SVL",
+      "name": "Coolpow Handyhalterung Auto für Magsafe Autohalterung Lüftung Starke Magnet | [Ultra Stabil,360°Drehbar] Handy Halterung",
+      "price": 66.28,
+      "reviews": 8408,
+      "rating": 4.5,
+      "rank": 5,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "8408 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0CR3P1SVL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81Q62aaTOpL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0BCQNN2LG",
+      "name": "LYVANAS Eiskratzer Auto TESTSIEGER 2026* - Ergonomisch, schnell & stark | Profi Scheibenkratzer - Effizienter & sicherer",
+      "price": 9317.0,
+      "reviews": 7161,
+      "rating": 4.4,
+      "rank": 6,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "7161 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0BCQNN2LG",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71Aa5tTlg4L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B09GVNLD83",
+      "name": "OOONO P-DISC NO1 - Elektronische Parkscheibe mit Zulassung fürs Auto - Automatische Digitale Parkscheibe Elektrisch mit ",
+      "price": 13083.0,
+      "reviews": 29472,
+      "rating": 4.5,
+      "rank": 7,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "29472 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B09GVNLD83",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81EZlfOjqHL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CS3B7MD8",
+      "name": "AstroAI Kabellose Elektrische Luftpumpe, Tragbare Akku Fahrradpumpe | mit alle ventile LED-Licht, Wiederaufladbare Reife",
+      "price": 22228.0,
+      "reviews": 21854,
+      "rating": 4.5,
+      "rank": 8,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "21854 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0CS3B7MD8",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/716H7mjw+1L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GSRZT2TY",
+      "name": "OOONO P-DISC NO4 – Elektronische Parkscheibe im kompakten Design mit automatischer Zeiteinstellung, Hochkontrast-Display",
+      "price": 250.69,
+      "reviews": 1516,
+      "rating": 4.6,
+      "rank": 9,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1516 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0GSRZT2TY",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61vZTP09qhL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08144X7H6",
+      "name": "SONAX FelgenBeast (1 Liter) Felgenreiniger | Felgenreiniger für alle polierten, verchromten und matten Stahl- & Leichtme",
+      "price": 6420.0,
+      "reviews": 13431,
+      "rating": 4.7,
+      "rank": 10,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "13431 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B08144X7H6",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61dCEohScAL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B00DEID79G",
+      "name": "CTEK MXS 5.0 Batterieladegerät 12V, 5A, Auto & Motorrad mit AGM-Modus | Temperaturkompensation, Rekonditionierungs- & AG",
+      "price": 460.42,
+      "reviews": 39587,
+      "rating": 4.8,
+      "rank": 11,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "39587 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B00DEID79G",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81aqUf5Ns3L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0F9W71RQQ",
+      "name": "Lyiazsoy Handstaubsauger Akku,Mini Kabellos Auto staubsauger stark 27000Pa | Aufladbar Tragbar Leicht Auto Staubsaug Sta",
+      "price": 31266.0,
+      "reviews": 2579,
+      "rating": 4.3,
+      "rank": 12,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2579 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0F9W71RQQ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71f9ErI1--L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08JKHDR2Y",
+      "name": "NIGRIN Scheiben Frostschutz Fertigmix ENERGIZER | 5 Liter | wirksam bis -18°C | Reinigungszusatz für Autoscheiben und Sc",
+      "price": 7166.0,
+      "reviews": 2884,
+      "rating": 4.6,
+      "rank": 13,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2884 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B08JKHDR2Y",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71RlQSOZz0L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CD7PRLM6",
+      "name": "LYVANAS Eiskratzer Auto mit Besen TESTSIEGER 2026* - schnell & stark | Ergonomischer Profi Schneebesen Auto - Langlebige",
+      "price": 11469.0,
+      "reviews": 2494,
+      "rating": 4.4,
+      "rank": 14,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2494 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0CD7PRLM6",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71JcBqF4b6L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0766JX13M",
+      "name": "Goodyear Satz von 2 x 9mm Metall Auto Schneeketten Größe 100 mit automatischem Spanner",
+      "price": 23641.0,
+      "reviews": 4149,
+      "rating": 4.5,
+      "rank": 15,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4149 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0766JX13M",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81d5Vl0u4ML._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0BK9Q996G",
+      "name": "HELDENWERK® Kofferraumtasche Auto faltbar mit Anti-Rutsch-Klett stabil | Autotasche Kofferraum-Organizer, Lebensmittelec",
+      "price": 65.7,
+      "reviews": 3003,
+      "rating": 4.6,
+      "rank": 16,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3003 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0BK9Q996G",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81BRliRm-kL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FMSX1QNV",
+      "name": "SafePro X Notfallhammer Auto mit Gurtschneider - Lebensrettender Kompakt Federkörner Glasbrecher - Sicherheit Rescue Too",
+      "price": 286.84,
+      "reviews": 1720,
+      "rating": 4.7,
+      "rank": 17,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1720 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0FMSX1QNV",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/810tNsUe1iL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0DCBNY7S2",
+      "name": "LISEN 84W Zigarettenanzünder USB C Einziehbares Auto Ladegerät Adapter | 2026 Personalisierte Geschenke für Männer Fraue",
+      "price": 92.38,
+      "reviews": 4663,
+      "rating": 4.6,
+      "rank": 18,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "4663 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0DCBNY7S2",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71IY-YhfOXL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08HQHW4LS",
+      "name": "Bosch elektrische Fahrradpumpe/Luftpumpe/Mini Kompressor EasyPump (3,0 Ah Akku, 3,6 Volt, Autostop-Funktion, 150 PSI, 10",
+      "price": 324.42,
+      "reviews": 26161,
+      "rating": 4.5,
+      "rank": 19,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "26161 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B08HQHW4LS",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/718A06u30NL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0CT3S695D",
+      "name": "OSRAM NIGHT BREAKER LED W5W, universelles Standlicht/Positionslicht/Innenraumlicht mit Straßenzulassung, für alle Fahrze",
+      "price": 10573.0,
+      "reviews": 3088,
+      "rating": 4.5,
+      "rank": 20,
+      "category": "Automotive",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3088 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0CT3S695D",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71gGQHO1jZL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HRQRDB2W",
+      "name": "CraftWerk Familienkalender 2027 - Wandkalender mit 3 Spalten Kalender mit Feiertagen und Schulferien für 2 bis 3 Persone",
+      "price": 30.05,
+      "reviews": 25,
+      "rating": 4.2,
+      "rank": 2,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "25 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0HRQRDB2W",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81L6imz6PYL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "3440184404",
+      "name": "Kosmos Himmelsjahr 2027: Sonne, Mond und Sterne im Jahreslauf – Astronomie-Jahrbuch mit digitalem Astrokalender, Planete",
+      "price": 12624.0,
+      "reviews": 48,
+      "rating": 4.9,
+      "rank": 3,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "48 Bewertungen, 4.9★",
+      "amazon_url": "https://www.amazon.de/dp/3440184404",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71iMNU7Hz2L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B07PHJHFJ4",
+      "name": "Pelikan Combino Buntstifte, 12 Farben, dicke Dreikantstifte, Tiermotive | Kombinierbare Tiermotive und praktisches Namen",
+      "price": 38.8,
+      "reviews": 5948,
+      "rating": 4.7,
+      "rank": 4,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "5948 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B07PHJHFJ4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61v5n-noXcL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HRMN3YZQ",
+      "name": "The Life Barn Weihnachtskarte mit Umschlag rot Frohe Weihnachten gold | Hochwertige Karte aus 400g Papier, inkl Kraftpap",
+      "price": 2862.0,
+      "reviews": 33,
+      "rating": 4.6,
+      "rank": 5,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "33 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HRMN3YZQ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51ypVeSuS8L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPCZ3RF5",
+      "name": "LEGAMI Löschbarer Gelstift Koala „Sleeping la Vida Loca“ - Erasable Pen",
+      "price": 2001.0,
+      "reviews": 53,
+      "rating": 4.7,
+      "rank": 6,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "53 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPCZ3RF5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/41cACuEkj0L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HRQY5XLL",
+      "name": "CraftWerk Wandkalender 2027 XXL, Gefalzt - Großer Jahresplaner als Urlaubsplaner - Ideal als Wandplaner für Büro oder Zu",
+      "price": 30.05,
+      "reviews": 4,
+      "rating": 4.2,
+      "rank": 7,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "4 Bewertungen, 4.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0HRQY5XLL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81vgdQ7au2L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HRQPWN9V",
+      "name": "CraftWerk Familienkalender 2027 - Wandkalender mit 4 Spalten Kalender mit Feiertagen und Schulferien für 3 bis 4 Persone",
+      "price": 36.08,
+      "reviews": 3,
+      "rating": 4.6,
+      "rank": 8,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "3 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HRQPWN9V",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71Z-m9MlEsL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0F214TWMD",
+      "name": "Smarpau Notizbuch A5, Hardcover Spiral Notizbuch, 240 Seiten 100gsm Papier | Journal mit Stift, Notebook für Notizen, Sc",
+      "price": 66.28,
+      "reviews": 607,
+      "rating": 4.7,
+      "rank": 9,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "607 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0F214TWMD",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/716N6LTJsLL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H98HGCSH",
+      "name": "HwxBen Familienkalender 2027 mit 4 Spalten – Familienplaner Wandkalender Januar bis Dezember 2027, Monatsübersicht, Deut",
+      "price": 66.28,
+      "reviews": 8,
+      "rating": 4.3,
+      "rank": 10,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "8 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0H98HGCSH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81h1wbJb-fL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HR9PC8H4",
+      "name": "Set mit fünf löschbaren Mini-Weihnachtsstiften – Dream Peaks Limited Edition",
+      "price": 17903.0,
+      "reviews": 25,
+      "rating": 4.7,
+      "rank": 11,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "25 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0HR9PC8H4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61Kwp675mDL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HQJ59PR2",
+      "name": "LEGAMI Löschbares Gelstifte-Set – 2026 Christmas Dream Peaks + Friends | Thermoempfindliche Löschtinte, Tiermotive, glat",
+      "price": 198.83,
+      "reviews": 24,
+      "rating": 4.5,
+      "rank": 12,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "24 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HQJ59PR2",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/714PKgrFOEL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HPT3GW6B",
+      "name": "Legami NEU Set mit 3 löschbaren Gelstiften Löschstifte Koala, Henne und Gorilla - Blaue, rote und schwarze Tinte",
+      "price": 7854.0,
+      "reviews": 6,
+      "rating": 3.6,
+      "rank": 13,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "6 Bewertungen, 3.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HPT3GW6B",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61-8s8eQRhL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HRYZHNW4",
+      "name": "PLAYBOY Kalender 2027 + Girls Kalender 2027 im Set – Erotikkalender",
+      "price": 120.21,
+      "reviews": 2,
+      "rating": 4.5,
+      "rank": 14,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "2 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HRYZHNW4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81alTh88AaL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0D7ZSM7LM",
+      "name": "EBERHARD FABER - Tintenroller radierbar Animal Erase It | Panda, Fuchs und Faultier, Gelschreiber blau 0,7 mm",
+      "price": 5537.0,
+      "reviews": 348,
+      "rating": 4.6,
+      "rank": 15,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "348 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0D7ZSM7LM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61Xytx5BlKL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H822VJP3",
+      "name": "Wandkalender 2027 groß DIN A1, abwischbarer Jahresplaner, Eukalyptus | 84,1 × 59,4 cm, Jahreskalender 2027, abwischbar, ",
+      "price": 40.17,
+      "reviews": 9,
+      "rating": 5.0,
+      "rank": 16,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "9 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0H822VJP3",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/613Sf3RX3GL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H827D7F1",
+      "name": "Wandkalender 2027 groß DIN A1, abwischbarer Jahresplaner, Blau | 84,1 × 59,4 cm, Jahreskalender 2027, abwischbar, einsei",
+      "price": 36.8,
+      "reviews": 8,
+      "rating": 5.0,
+      "rank": 17,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "8 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0H827D7F1",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71jJvuOCIjL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GX13ZBGM",
+      "name": "paper&you 2er-Set To-do Listen Block zum Abhaken A6 \"Rainbow\" | 2 x 50 Blatt zum Abreißen, 100g/m²-Papier, kompakte List",
+      "price": 36.08,
+      "reviews": 991,
+      "rating": 4.8,
+      "rank": 18,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "991 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0GX13ZBGM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/610c6Yw1-FL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GKMPQ2D9",
+      "name": "Smarpau A5 Notizbuch Gepunktetes,180 Seiten Journal für Ideen & Kreativität | Punktiert für flexible Strukturen, Bullet ",
+      "price": 48.13,
+      "reviews": 33,
+      "rating": 4.8,
+      "rank": 19,
+      "category": "Office",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "33 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0GKMPQ2D9",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61ley-GvKiL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B008YETL18",
+      "name": "De'Longhi Decalk - Entkalker für Kaffeemaschinen 5 Entkalkungsdosen | Echt De'Longhi Entkalker, Pflegezubehör für Kaffee",
+      "price": 12029.0,
+      "reviews": 129959,
+      "rating": 4.8,
+      "rank": 1,
+      "category": "Kitchen",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "129959 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B008YETL18",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71DuIPbpAaL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0BZSRJWXZ",
+      "name": "BRITA Wasserfilter-Kartuschen MAXTRA PRO Pure Performance - 4er-Pack | Original Ersatz-Wasserfilter kompatibel mit BRITA",
+      "price": 80.12,
+      "reviews": 10704,
+      "rating": 4.8,
+      "rank": 2,
+      "category": "Kitchen",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "10704 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0BZSRJWXZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71S1B82k2AL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B09F98MMVC",
+      "name": "JURA original Reinigungstabletten Kaffeevollautomat 6 Stk. (24225) | 3-Phasen: Reinigung + Pflege + Schutz · TÜV-zertifi",
+      "price": 60.18,
+      "reviews": 8840,
+      "rating": 4.8,
+      "rank": 3,
+      "category": "Kitchen",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "8840 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B09F98MMVC",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61ctoJVjMLL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B004FVCEWM",
+      "name": "EMSA Clip & Close Frischhaltedose, rechteckig, 2,2 L, Aufbewahrungsbox, 100 Prozent dicht, spülmaschinen-, gefrier-, mik",
+      "price": 36.08,
+      "reviews": 1683,
+      "rating": 4.7,
+      "rank": 4,
+      "category": "Kitchen",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "1683 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B004FVCEWM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51hkOAdBumL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B074KQFRNV",
+      "name": "Philips Original Universal-Entkalker Doppelpack für Kaffeevollautomaten | Flüssigentkalker 0,5 l für 2 Anwendungen, entf",
+      "price": 7883.0,
+      "reviews": 17015,
+      "rating": 4.7,
+      "rank": 5,
+      "category": "Kitchen",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "17015 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B074KQFRNV",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/51ZFtJFx2HL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0F2DJV6SZ",
+      "name": "SWEET VIEW Olivenölspender und Ölsprüher 470 ml | Glas lichtdichter Ölausgießer für Küche, Luftfritteuse, Kochen, Salat ",
+      "price": 56.31,
+      "reviews": 18597,
+      "rating": 4.4,
+      "rank": 6,
+      "category": "Kitchen",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "18597 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0F2DJV6SZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71DIsOFG4XL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B08W9V3V8M",
+      "name": "Siemens Original BRITA INTENZA Wasserfilter mit Aromaring, TZ70033A, 3er Pack, verbessert den Kaffeegeschmack, schützt d",
+      "price": 143.38,
+      "reviews": 19742,
+      "rating": 4.7,
+      "rank": 7,
+      "category": "Kitchen",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "19742 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B08W9V3V8M",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61vLpBau9WL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HVN3SQTL",
+      "name": "2-In-1 Transformierbarer Bouncing Ball für Hunde, Springball für Hunde | Umschaltbar, Magischer Hüpfball & Schwebender S",
+      "price": 10035.0,
+      "reviews": 2,
+      "rating": 1.0,
+      "rank": 1,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "2 Bewertungen, 1.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HVN3SQTL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71tnfHqRy1L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HQJ3W3N3",
+      "name": "2er Pack Tierhaarentferner Handschuh, Fell Magnet für Hunde und Katzen | Waschbares Elektrostatisches Netzgewebe, Enthaa",
+      "price": 96.4,
+      "reviews": 55,
+      "rating": 4.5,
+      "rank": 2,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "55 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HQJ3W3N3",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81nz8jxFrgL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FQC2RMBL",
+      "name": "Ableckbarer Pfoten- & Nasenbalsam für Hunde mit Kokosöl, 100 % Natürliche | Spendet Feuchtigkeit für trockene, rissige P",
+      "price": 102.43,
+      "reviews": 1841,
+      "rating": 4.6,
+      "rank": 3,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1841 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0FQC2RMBL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61W+yeJIddL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HWCXXP9R",
+      "name": "Generisch Hundespielzeug „Ente“ – hüpfende, quakende Stockente für Hunde (Grün, Braun, Gelb (stockenten-farbgebung))",
+      "price": 21432.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 4,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HWCXXP9R",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61hYi3xWUzL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HT15BNNH",
+      "name": "Interaktives Hundespielzeug Ball, Selbstrollender und Springender Hundeball mit LED-Licht, Smart-Sensor, USB-C Aufladbar",
+      "price": 7158.0,
+      "reviews": 16,
+      "rating": 2.0,
+      "rank": 5,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "16 Bewertungen, 2.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HT15BNNH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71Z7i4wsbFL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HT8X368L",
+      "name": "Springball füR Hunde, Flugball füR Hunde, Magic Bouncing Ball, 2-In-1, Dual-Form Frei Umschaltbar, FüR Innen & AußEn Spi",
+      "price": 7166.0,
+      "reviews": 4,
+      "rating": 1.5,
+      "rank": 6,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "4 Bewertungen, 1.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HT8X368L",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61xlBs9iLJL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GKQ5SCQ8",
+      "name": "Katzennapf Erhöht – 2 Edelstahl Katzennäpfe mit Spritzschutz, Erhöhter Futternapf Katze, geeignet für Wohnungskatzen & k",
+      "price": 8600.0,
+      "reviews": 242,
+      "rating": 4.6,
+      "rank": 7,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "242 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0GKQ5SCQ8",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/716+fk+kjCL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FYNL3ZKS",
+      "name": "Dreamzie - wasserdichte Decke - Hundedecke Sofa, Bett, Auto, Outdoor 152x203cm - Reversible und Maschinenwaschbar Liebes",
+      "price": 168.7,
+      "reviews": 414,
+      "rating": 4.5,
+      "rank": 8,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "414 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0FYNL3ZKS",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/91s6UHAPHxL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H4HBTMZZ",
+      "name": "Heepoohoma Interaktives Katzenspielzeug-Set, USB-C wiederaufladbarer Propeller-Werfer mit 8 Flugscheiben (5 Standard, 3 ",
+      "price": 77.32,
+      "reviews": 51,
+      "rating": 4.4,
+      "rank": 9,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "51 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0H4HBTMZZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/715aQNvxk0L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTBC2YZL",
+      "name": "Interaktives Hundespielzeug, Automatisch hüpfender und beweglicher Plüsch-Eichhörnchen mit Quietschenden Geräuschen, für",
+      "price": 13528.0,
+      "reviews": 7,
+      "rating": 2.3,
+      "rank": 10,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "7 Bewertungen, 2.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0HTBC2YZL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71cBJi2OCIL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GZ8GPLV1",
+      "name": "by Amazon Katzenmilch, laktosearm (<0,1 %), für Katzen und Kätzchen ab 6 Wochen, 3 x 200 ml",
+      "price": 1090.0,
+      "reviews": 48,
+      "rating": 4.7,
+      "rank": 11,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "48 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0GZ8GPLV1",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71TY6Nh-OiL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GQST31VH",
+      "name": "ZOMISIA 2 in 1 Katzentunnel Rund für Wohnungskatzen mit Bett, Beige | Katzenbett Tunnel, Donut Form, Plüsch Waschbares K",
+      "price": 198.83,
+      "reviews": 475,
+      "rating": 4.7,
+      "rank": 12,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "475 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0GQST31VH",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/91u5vCrAcdL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTHQG2TD",
+      "name": "Interaktiver Pounce Beam Whack A Mouse Boden Projektor Katzen Spielzeug | Lustiges Whack A Mouse Katzen Projektor Spielz",
+      "price": 14338.0,
+      "reviews": 1,
+      "rating": 5.0,
+      "rank": 13,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HTHQG2TD",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/710ZQlAwzKL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HV7P4L2M",
+      "name": "katze projektor,Katzen-Maus-Projektionsspielzeug für Wohnungskatzen | Katzenspielzeug Projektor,Katzenspielzeug,Interakt",
+      "price": 26532.0,
+      "reviews": 2,
+      "rating": 5.0,
+      "rank": 14,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "2 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HV7P4L2M",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81xtV+X6-VL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HRJB4H5Y",
+      "name": "Ohrenschützer Für Kleine Hunde, Silvester Hundegehörschutz Hundehaube Ohren | Weich, Dämpft Den Lärm Von Feuerwerkskörpe",
+      "price": 102.43,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 15,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HRJB4H5Y",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81Tt+K+dbVL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HK3FT9K9",
+      "name": "Katzenbrunnen Edelstahl: 2.6L Trinkbrunnen für Katze | Katzen Trinkbrunnen Leise - Automatic Katzentrinkbrunnen mit Wass",
+      "price": 120.5,
+      "reviews": 3,
+      "rating": 5.0,
+      "rank": 16,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "3 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HK3FT9K9",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71jH5FzkXtL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTFWBY7S",
+      "name": "Interaktives Hundespielzeug Hüpfball Springball für Hunde bewegliches Spiel | Plüschtier Eichhörnchen Hundespielzeug mit",
+      "price": 71.66,
+      "reviews": 2,
+      "rating": 4.5,
+      "rank": 17,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "2 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HTFWBY7S",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61w9yNwkGBL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSYFDHLK",
+      "name": "Generisch Interaktive Hundespielzeug, Tumble Turtle Springende Schildkröte Plüsch (Grün1)",
+      "price": 13621.0,
+      "reviews": 8,
+      "rating": 2.1,
+      "rank": 18,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "8 Bewertungen, 2.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0HSYFDHLK",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/715LP6ltLvL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HW288JT4",
+      "name": "Interaktives Hundespielzeug Springendes Eichhörnchen Hundespielzeug Automatisch Hüpfender und Beweglicher Plüsch-Eichhör",
+      "price": 12186.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 19,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HW288JT4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/7158cZhyf0L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0D452FHGG",
+      "name": "OLALAO meezis Nachfüllfolie 4-Pack - kompatibel mit Nachfüllkassetten für Katzenstreu-Entsorgungseimer; geruchsdichte un",
+      "price": 12875.0,
+      "reviews": 331,
+      "rating": 4.8,
+      "rank": 20,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "331 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0D452FHGG",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81ZEYlMyvXL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HVK3KQ26",
+      "name": "ZZRSYJ Gehörschutz Hund, Ohrenschutz für Hunde Gewitter & Feuerwerk, Rot M | Verstellbarer Ohrenschützer Hund mit Klettv",
+      "price": 96.4,
+      "reviews": 5,
+      "rating": 5.0,
+      "rank": 21,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "5 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HVK3KQ26",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81TlTnJbzmL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    }
+  ]
+}
