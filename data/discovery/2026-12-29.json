@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T07:50:00+08:00",
+  "scan_date": "2026-12-29",
+  "scan_time": "07:50",
+  "summary": "周二轮换方向（宠物+收纳）执行。前置核验：trend_digest.date=2026-12-29与今日一致，同日快照2026-12-29.json在盘；digest无coverage字段，按实采页引用。14天去重扫描完成：已推47个词无一撞车。信号缺口说明：①类目库_index.json更新于2026-12-09（约3周旧），仅作方向参考不作背书；②榜单streak_top连续2天条目全部集中在Automotive（OSRAM灯泡/Castrol机油等品牌重货）与Bathroom保健品，均踩红线或超重，未采信；③Pets新上榜条目全部为猫粮/猫砂/湿粮，禁售词品类，跳过。候选量化验证：keyword_validate 5词初验3 PASS；pfotenreiniger换词重验PASS（4040/月）但杯体Ø8×12.2cm超包装高度上限6cm，按硬约束剔除；mikrofaser handtuch与hundefellhandschuhe为WEAK/NO_DATA未入列。最终4个机会，覆盖宠物美容/抽屉收纳/厨房耗材/首饰收纳4个主品类，全部ABA数据背书+1688供应链价格核验。",
+  "insights": [
+    {
+      "keyword": "hundebürste unterwolle",
+      "keyword_cn": "狗毛底层绒毛梳（自洁针梳）",
+      "amazon_keyword": "hundebürste unterwolle selbstreinigung bürste für hunde langhaar",
+      "search_1688": "宠物自洁针梳 一键除毛 狗梳子",
+      "demand_signals": [
+        "ABA月搜索5582，购买率4.38%，头部类目转化健康（keyword_validate 2026-12-29）",
+        "冬季掉毛高峰+新年居家清洁心智，德国1-2月为底层绒毛梳理旺季（ABA排名环比-0.6%仅属高位震荡，词池总量大）",
+        "1688宠物自洁针梳批发价¥2.5-5.5/把，扬州/镇江针梳产业带货源充足，48小时发货（1688搜索2026-12-29）"
+      ],
+      "trend_score": 78,
+      "trend_direction": "up",
+      "reason": "冬季德国家庭换毛季刚需，均价€11.99留出€9.99-11.99定价空间；竞品以大品牌针梳为主，自洁+软胶护齿组合在中小型犬细分仍有300-2000评论段空位；8%宠物佣金让利润结构全组最优。",
+      "action": "落店3002。定价€10.99（自洁款带护齿软胶）。1688搜索『宠物自洁针梳 一键除毛 狗梳子』，采购价≤¥5.5，重量≤150g、包装≤25×10×4cm合规。空运试单20件，本周内下单（1/08前），1月中上架赶上换毛季高峰。",
+      "competition": "竞争偏高但非铁板：Pecute 24,346条、DakPets 23,140条€32.7高价段、Vinabo 8,524条€6.99低价段；但300-2,000评论区间仍有12个在售位，品牌集中度中等，差异化空间在『软胶护齿+自洁』组合。",
+      "signal_scores": {
+        "trend": 78,
+        "gap": 45,
+        "profit": 82,
+        "final": 70
+      },
+      "recommendation": "buy"
+    },
+    {
+      "keyword": "schmuckkästchen klein",
+      "keyword_cn": "小型首饰收纳盒（便携旅行款）",
+      "amazon_keyword": "schmuckkästchen klein reiseetui schmuck organizer aufbewahrung damen",
+      "search_1688": "便携首饰盒 旅行 首饰收纳",
+      "demand_signals": [
+        "ABA月搜索6422（本组最高），购买率6.19%全组最高，Top3点击集中度仅29%全组最低=头部最松散（keyword_validate 2026-12-29）",
+        "Valentinstag 2/14礼品季前置47天窗口内，首饰盒为经典情人节礼品，类目库价格带€9.99与红线定价完全重合",
+        "1688便携首饰盒¥5-10/个，有大量跨境现货款，自重120-180g合规（1688搜索2026-12-29）"
+      ],
+      "trend_score": 80,
+      "trend_direction": "up",
+      "reason": "全组需求×竞争比最优：搜索量最高、Top3集中度最低（29%）、购买率最高（6.19%）。情人节47天卡航/快铁窗口已开，2/1-2/10为礼品上架黄金期，空运试单正好衔接。",
+      "action": "落店110。定价€9.99（PU皮+分层款，深色系避开粉色红海）。1688搜索『便携首饰盒 旅行 首饰收纳』，选≤200g、折叠后≤18×12×5cm款。空运试单20件，死线1/10（倒推3周），确保2/1前上架承接情人节流量。",
+      "competition": "头部松散：Top3点击集中度29%，无一品牌垄断；典型头部为无牌白盒与旅行款混战，评论多在200-3000条区间，是新链接最易切入的一条。",
+      "signal_scores": {
+        "trend": 80,
+        "gap": 65,
+        "profit": 72,
+        "final": 74
+      },
+      "recommendation": "buy"
+    },
+    {
+      "keyword": "backpapier heißluftfritteuse",
+      "keyword_cn": "空气炸锅烘焙纸（一次性纸碗衬垫）",
+      "amazon_keyword": "backpapier heißluftfritteuse 100 stück quadratisch kompatibel ninja dual",
+      "search_1688": "空气炸锅纸 一次性硅油纸碗 100张",
+      "demand_signals": [
+        "ABA月搜索1776，购买率4.32%，排名环比+0.1%平稳上行（keyword_validate 2026-12-29）",
+        "12-29榜单Kitchen新上榜区出现『120 Stück Backpapier für Heißluftfritteuse Ninja Dual』（B0BW3NTPWN），双仓机型专用衬纸是当前上升细分（trend_digest 2026-12-29）",
+        "耗材属性：单户月耗30-60张，复购驱动长期BSR，评论里反复出现『kauf wieder/复购』（Amazon.de差评挖掘2026-12-29）"
+      ],
+      "trend_score": 70,
+      "trend_direction": "up",
+      "reason": "圣诞/新年大餐季+1月健康饮食计划（Neujahrsvorsätze）双推空气炸锅使用率，衬纸为配套耗材。头部Baker's Signature €9.99/30,441条已固化通用尺寸，但Ninja Dual双仓22×14cm等机型专用尺寸仅127条评论，结构性空位明确。",
+      "action": "落店3002。定价€8.99（100张机型专用款，盒装）。1688搜索『空气炸锅纸 一次性硅油纸碗 100张』，采购价≤¥9，注意选机型尺寸（Ninja Dual 22×14cm或16cm圆碗）并确认食品级认证。空运试单20件，死线1/05，1月中上架。",
+      "competition": "通用尺寸红海：Baker's Signature 30,441条€9.99、AiQInu 11,820条€8.49，品牌集中度高，不碰。机型专用细分（Ninja Dual/XXL 20×20带凸点结构）头部仅100-600条评论，集中度低，是唯一可打位。",
+      "signal_scores": {
+        "trend": 70,
+        "gap": 50,
+        "profit": 75,
+        "final": 71
+      },
+      "recommendation": "buy"
+    },
+    {
+      "keyword": "schubladeneinsatz küche",
+      "keyword_cn": "厨房抽屉分隔收纳（餐具整理格）",
+      "amazon_keyword": "schubladeneinsatz küche verstellbar organizer besteck aufbewahrung schublade",
+      "search_1688": "抽屉分隔收纳盒 可调节 厨房餐具整理",
+      "demand_signals": [
+        "ABA月搜索3705，购买率4.19%，Top3点击集中度31%（keyword_validate 2026-12-29）",
+        "新年『Aufräumen/大扫除整理』心智1月达峰，收纳为德国1月固定检索主题；该词均价€22.88远高于€6.99-13.99红线，存在明确价格带空位（keyword_validate均价数据）",
+        "1688抽屉分隔收纳¥8-15/套，PP塑料可调节款货源充足（1688搜索2026-12-29）"
+      ],
+      "trend_score": 72,
+      "trend_direction": "up",
+      "reason": "1月整理季刚需+€22.88均价对€12.99定价形成一半价差，转化面清晰。选品红线注意：必须选PP轻量款控制在200g内（多套组合款普遍300-500g，只上单层4格款）。",
+      "action": "落店130。定价€12.99（可调节PP分隔格4件套，单层轻量款）。1688搜索『抽屉分隔收纳盒 可调节 厨房餐具整理』，确认单套毛重≤200g、包装≤30×21×6cm再下单。空运试单20件，死线1/12，赶1月整理季后半程+2月平稳走量。",
+      "competition": "Top3点击集中度31%，头部多为竹木款（重、易碎、€20+），PP轻量款在€10-13价位评论数普遍低于500条，价格带空位真实存在；竹木大牌不构成直接竞争。",
+      "signal_scores": {
+        "trend": 72,
+        "gap": 60,
+        "profit": 68,
+        "final": 69
+      },
+      "recommendation": "buy"
+    }
+  ],
+  "trend_forecast": "未来4-8周（2027年1月上旬至2月中旬）德国需求窗口预测：①1月上旬（1/1-1/15）：Neujahrsvorsätze新年计划驱动健康饮食与居家整理双高峰。空气炸锅使用率因节日大餐余温+1月轻食计划持续走高，衬纸等耗材同步放量；抽屉收纳/大扫除品类受『Aufräumen』检索带动。最晚空运下单死线1/05（按1月月中上架窗口倒推3周），过线只能承接整理季后半程。②1月中旬-2月初（1/15-2/1）：Karneval前热启动。Rosenmontag 2027年2月8日，1月底起狂欢节装扮/装饰检索爬坡，1/11为该窗口空运死线；但12-17已推karneval deko，本期不再触碰该主品类，仅提示卡航/快铁渠道按47天口径已在窗口内，大批量补货走卡航需在1月中旬前锁定仓位。③2月上旬-2/14（2/1-2/14）：Valentinstag礼品季。首饰盒、礼品收纳、深色系桌面装饰为主力，2/1-2/10为上架黄金期，空运死线1/10（窗口开始日2/1倒推3周）；herz deko主品类12-25已推，本期以schmuckkästchen作为情人节礼品承接，属不同主品类合规。④2月中旬-3月初（2/15-3/5）：冬季尾声+Frühjahr早期信号。供暖季相关配件检索回落（thermostatkopf主品类12-16已推不再碰），花园播种（Kiwano Samen等已在Garden新上榜）从2月下旬开始爬坡，Frühjahrsputz清洁收纳于3月启动；该窗口空运死线2/09。⑤贯穿期风险提示：1月为德国退货小高峰（圣诞退件回流），FBA费用表2026年费率下小标准件€2.20成本刚性不变，定价低于€8.99的候选利润承压，采购端严格执行≤¥成本上限以保住20%+净利率口径。"
+}
