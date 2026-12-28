@@ -1,0 +1,492 @@
+{
+  "scan_date": "2026-12-28",
+  "scan_time": "15:31",
+  "scan_ts": "2026-12-28_1531",
+  "stats": {
+    "total_scanned": 25,
+    "passed": 0,
+    "sources": [
+      "amazon",
+      "amazon_de",
+      "keyword",
+      "tiktok"
+    ]
+  },
+  "products": [
+    {
+      "asin": "B0HXDV67YC",
+      "name": "Ente Interaktives Hundespielzeug, Mallard Plüsch Interaktives Hundespielzeug Springen Bewegen Haustier Spielzeug USB-Auf",
+      "price": 2699.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 1,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HXDV67YC",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61l0c9wpIHL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HX4F8RJR",
+      "name": "Enten-Hundespielzeug, springendes quackendes Stockenten-Hundespielzeug | Selbstbewegendes interaktives Hundespielzeug, w",
+      "price": 17.98,
+      "reviews": 1,
+      "rating": 5.0,
+      "rank": 2,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HX4F8RJR",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71nhAUdZszL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HWCXXP9R",
+      "name": "Generisch Hundespielzeug „Ente“ – hüpfende, quakende Stockente für Hunde (Grün, Braun, Gelb (stockenten-farbgebung))",
+      "price": 2988.0,
+      "reviews": 2,
+      "rating": 5.0,
+      "rank": 3,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "2 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HWCXXP9R",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61hYi3xWUzL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FQC2RMBL",
+      "name": "Ableckbarer Pfoten- & Nasenbalsam für Hunde mit Kokosöl, 100 % Natürliche | Spendet Feuchtigkeit für trockene, rissige P",
+      "price": 14.28,
+      "reviews": 1857,
+      "rating": 4.6,
+      "rank": 4,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1857 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0FQC2RMBL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61W+yeJIddL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HVN3SQTL",
+      "name": "2-In-1 Transformierbarer Bouncing Ball für Hunde, Springball für Hunde | Umschaltbar, Magischer Hüpfball & Schwebender S",
+      "price": 1399.0,
+      "reviews": 2,
+      "rating": 1.0,
+      "rank": 5,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "2 Bewertungen, 1.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HVN3SQTL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71tnfHqRy1L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HVK3KQ26",
+      "name": "ZZRSYJ Gehörschutz Hund, Ohrenschutz für Hunde Gewitter & Feuerwerk, Rot M | Verstellbarer Ohrenschützer Hund mit Klettv",
+      "price": 16.8,
+      "reviews": 4,
+      "rating": 5.0,
+      "rank": 6,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "4 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HVK3KQ26",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81TlTnJbzmL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HQJ3W3N3",
+      "name": "2er Pack Tierhaarentferner Handschuh, Fell Magnet für Hunde und Katzen | Waschbares Elektrostatisches Netzgewebe, Enthaa",
+      "price": 13.44,
+      "reviews": 58,
+      "rating": 4.5,
+      "rank": 7,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "58 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HQJ3W3N3",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81nz8jxFrgL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GKQ5SCQ8",
+      "name": "Katzennapf Erhöht – 2 Edelstahl Katzennäpfe mit Spritzschutz, Erhöhter Futternapf Katze, geeignet für Wohnungskatzen & k",
+      "price": 1199.0,
+      "reviews": 249,
+      "rating": 4.5,
+      "rank": 8,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "249 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0GKQ5SCQ8",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/716+fk+kjCL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTHQG2TD",
+      "name": "Interaktiver Pounce Beam Whack A Mouse Boden Projektor Katzen Spielzeug | Lustiges Whack A Mouse Katzen Projektor Spielz",
+      "price": 1999.0,
+      "reviews": 1,
+      "rating": 5.0,
+      "rank": 9,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "1 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HTHQG2TD",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/710ZQlAwzKL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HX3W3CBG",
+      "name": "Ente Hundespielzeug, Springende & Quackende Ente Hundespielzeug (Ente) | USB-wiederaufladbar, selbstbewegendes, interakt",
+      "price": 1799.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 10,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HX3W3CBG",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/718ImshSIhL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HRJM83BV",
+      "name": "Gehörschutz Hund Silvester, Dog Ear Protection for New Year's Eve | Baumwolle, Komfortabel Bei Lauten Geräuschen Wie Don",
+      "price": 15.12,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 11,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HRJM83BV",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81Tt+K+dbVL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0H4HBTMZZ",
+      "name": "Heepoohoma Interaktives Katzenspielzeug-Set, USB-C wiederaufladbarer Propeller-Werfer mit 8 Flugscheiben (5 Standard, 3 ",
+      "price": 10.78,
+      "reviews": 54,
+      "rating": 4.4,
+      "rank": 12,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "54 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0H4HBTMZZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/715aQNvxk0L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HXGJWDD5",
+      "name": "Generisch Hundespielzeug „Ente“ – hüpfende, quakende Stockente für Hunde (Grün, Braun, Gelb (stockenten-farbgebung))",
+      "price": 1898.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 13,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HXGJWDD5",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71T2eWu1gOL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0GZ8GPLV1",
+      "name": "by Amazon Katzenmilch, Laktosefrei, mit Taurin, mit Ballaststoffen (Inulin), Ohne Konservierungsmittel, 3x200ml",
+      "price": 152.0,
+      "reviews": 53,
+      "rating": 4.7,
+      "rank": 14,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "53 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0GZ8GPLV1",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71TY6Nh-OiL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FYNL3ZKS",
+      "name": "Dreamzie - wasserdichte Decke - Hundedecke Sofa, Bett, Auto, Outdoor 152x203cm - Reversible und Maschinenwaschbar Liebes",
+      "price": 23.52,
+      "reviews": 414,
+      "rating": 4.5,
+      "rank": 15,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "414 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0FYNL3ZKS",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/91s6UHAPHxL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HT8X368L",
+      "name": "Springball füR Hunde, Flugball füR Hunde, Magic Bouncing Ball, 2-In-1, Dual-Form Frei Umschaltbar, FüR Innen & AußEn Spi",
+      "price": 999.0,
+      "reviews": 10,
+      "rating": 1.2,
+      "rank": 16,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "10 Bewertungen, 1.2★",
+      "amazon_url": "https://www.amazon.de/dp/B0HT8X368L",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61xlBs9iLJL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HTBC2YZL",
+      "name": "Interaktives Hundespielzeug, Automatisch hüpfender und beweglicher Plüsch-Eichhörnchen mit Quietschenden Geräuschen, für",
+      "price": 1886.0,
+      "reviews": 12,
+      "rating": 2.0,
+      "rank": 17,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "12 Bewertungen, 2.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HTBC2YZL",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71cBJi2OCIL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HV7P4L2M",
+      "name": "katze projektor,Katzen-Maus-Projektionsspielzeug für Wohnungskatzen | Katzenspielzeug Projektor,Katzenspielzeug,Interakt",
+      "price": 3699.0,
+      "reviews": 2,
+      "rating": 5.0,
+      "rank": 18,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "2 Bewertungen, 5.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0HV7P4L2M",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81xtV+X6-VL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HFDT7HTC",
+      "name": "Ordnify® CANIO Dental - Zahnpflegespray für Hunde & Katzen 150ml | Effektiv bei Mundgeruch, Zahnbelag und Vorbeugung von",
+      "price": 1996.0,
+      "reviews": 9,
+      "rating": 4.8,
+      "rank": 19,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "9 Bewertungen, 4.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HFDT7HTC",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81LbvYSG0PL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FJ22Z7Y3",
+      "name": "luciphia wasserdichte Decke Hundedecke Katzendecke Waschbar Sherpa Fleece | Sofadecke für Katzen Hund Welpe, Kuscheldeck",
+      "price": 31.08,
+      "reviews": 157,
+      "rating": 4.3,
+      "rank": 20,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "157 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0FJ22Z7Y3",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/7169WCWns8L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HX8H5WS7",
+      "name": "Generisch Interaktives Hundespielzeug Plüsch Duck Dog Toy Hüpfendes Quakendes Enten-Hundespielzeug Kleine Hunde Plüschti",
+      "price": 3589.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 21,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HX8H5WS7",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/713Gin79ISL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HWKDJKCG",
+      "name": "Elektrischer Springball für Katzen, Automatischer Hundeball | Flauschiges Spinne-Design Interaktives Katzenspielzeug, se",
+      "price": 2398.0,
+      "reviews": 0,
+      "rating": 0.0,
+      "rank": 22,
+      "category": "Pets",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "0 avis",
+      "amazon_url": "https://www.amazon.de/dp/B0HWKDJKCG",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71TwaH5MbBL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0DP1VG1DZ",
+      "name": "Oral-B iO Aufsteckbürsten Ultimative Reinigung, Schwarz, 10 Stück | Original Zahnbürstenaufsatz für Elektrische Zahnbürs",
+      "price": 33.61,
+      "reviews": 19404,
+      "rating": 4.5,
+      "rank": 1,
+      "category": "Bathroom",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "19404 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0DP1VG1DZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81S8kj3Ws8L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FNLX5HL2",
+      "name": "Oral-B iO Aufsteckbürsten Sanfte Reinigung, Schwarz, 10 Stück | Original Zahnbürstenaufsatz für Elektrische Zahnbürste, ",
+      "price": 33.61,
+      "reviews": 3381,
+      "rating": 4.6,
+      "rank": 2,
+      "category": "Bathroom",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3381 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0FNLX5HL2",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81G-2xxpXYL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0976WGLD4",
+      "name": "Oral-B iO Aufsteckbürsten Ultimative Reinigung, Schwarz, 4 Stück | Original Zahnbürstenaufsatz für Elektrische Zahnbürst",
+      "price": 15.12,
+      "reviews": 2289,
+      "rating": 4.6,
+      "rank": 3,
+      "category": "Bathroom",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2289 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0976WGLD4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71igoyutG0L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    }
+  ]
+}
