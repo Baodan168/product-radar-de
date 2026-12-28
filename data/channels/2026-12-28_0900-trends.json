@@ -1,0 +1,245 @@
+{
+  "category_scores": {
+    "kitchen": 65,
+    "car": 48,
+    "lighting": 40,
+    "seasonal": 40,
+    "pets": 73,
+    "crafts": 100,
+    "beauty": 40,
+    "cleaning": 8,
+    "travel": 4,
+    "phone": 32,
+    "office": 57,
+    "storage": 40,
+    "home decor": 36,
+    "baby": 4,
+    "eco": 48,
+    "sports": 32,
+    "bathroom": 8,
+    "bedding": 4,
+    "garden": 8
+  },
+  "category_evidence": {
+    "kitchen": [
+      "kitchen",
+      "gadget",
+      "organiser"
+    ],
+    "car": [
+      "organiser",
+      "car"
+    ],
+    "lighting": [
+      "light",
+      "led"
+    ],
+    "seasonal": [
+      "christmas",
+      "gift"
+    ],
+    "pets": [
+      "toy",
+      "collar",
+      "cat",
+      "pet"
+    ],
+    "crafts": [
+      "brush",
+      "tape",
+      "stickers",
+      "art"
+    ],
+    "beauty": [
+      "skincare",
+      "brush",
+      "hair",
+      "organiser"
+    ],
+    "cleaning": [
+      "brush",
+      "cleaning"
+    ],
+    "travel": [
+      "travel"
+    ],
+    "phone": [
+      "holder",
+      "phone"
+    ],
+    "office": [
+      "office",
+      "pen",
+      "organiser"
+    ],
+    "storage": [
+      "basket",
+      "storage",
+      "box",
+      "organiser"
+    ],
+    "home decor": [
+      "decor",
+      "frame"
+    ],
+    "baby": [
+      "kids"
+    ],
+    "eco": [
+      "eco"
+    ],
+    "sports": [
+      "sport"
+    ],
+    "bathroom": [
+      "toilet",
+      "towel"
+    ],
+    "bedding": [
+      "sheet"
+    ],
+    "garden": [
+      "garden"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "kitchen": 3,
+      "car": 3,
+      "lighting": 1,
+      "seasonal": 1,
+      "pets": 1,
+      "crafts": 5,
+      "beauty": 4,
+      "cleaning": 1,
+      "travel": 1,
+      "phone": 1
+    },
+    "dealabs": {
+      "crafts": 3,
+      "pets": 2,
+      "kitchen": 2,
+      "office": 1,
+      "storage": 1,
+      "phone": 1,
+      "home decor": 1,
+      "baby": 1,
+      "eco": 1,
+      "seasonal": 1
+    },
+    "temu": {
+      "car": 2,
+      "pets": 3,
+      "sports": 2,
+      "crafts": 3,
+      "office": 2,
+      "lighting": 1,
+      "eco": 1
+    },
+    "etsy": {
+      "pets": 1,
+      "crafts": 3,
+      "home decor": 2,
+      "eco": 1,
+      "car": 1,
+      "seasonal": 1
+    },
+    "youtube": {
+      "kitchen": 4,
+      "office": 2,
+      "bathroom": 1,
+      "storage": 1,
+      "lighting": 1,
+      "crafts": 2,
+      "bedding": 1,
+      "phone": 1,
+      "beauty": 1,
+      "home decor": 1,
+      "eco": 1
+    },
+    "google_trends": {
+      "garden": 1,
+      "car": 2,
+      "office": 2,
+      "pets": 3,
+      "crafts": 2,
+      "seasonal": 1,
+      "storage": 2,
+      "eco": 1,
+      "kitchen": 1,
+      "beauty": 1
+    },
+    "reddit": {
+      "crafts": 3,
+      "kitchen": 1,
+      "bathroom": 1,
+      "office": 2,
+      "pets": 2,
+      "sports": 1,
+      "cleaning": 1,
+      "seasonal": 1
+    },
+    "market_intel": {
+      "kitchen": 1,
+      "storage": 2,
+      "pets": 2,
+      "crafts": 3,
+      "phone": 1,
+      "eco": 3,
+      "garden": 1,
+      "office": 1,
+      "lighting": 2,
+      "sports": 1
+    }
+  },
+  "cross_validated": {
+    "kitchen": 6,
+    "car": 4,
+    "lighting": 4,
+    "seasonal": 5,
+    "pets": 7,
+    "crafts": 8,
+    "beauty": 3,
+    "phone": 4,
+    "office": 6,
+    "storage": 4,
+    "home decor": 3,
+    "eco": 6,
+    "sports": 3
+  },
+  "demand_keywords": [
+    "accessoire tendance indispensable",
+    "accessoires de voyage",
+    "accessoires et d",
+    "acheter toutes les cat",
+    "add to",
+    "alternatives to",
+    "are these",
+    "best selling items",
+    "best selling trends",
+    "bon plan",
+    "bon plans",
+    "bons plans",
+    "cadeau tendance populaire",
+    "cela dit",
+    "changer la vie",
+    "clothes to wear in winter",
+    "code promo",
+    "collection japanimation sur",
+    "consumer trends in e",
+    "ecommerce in",
+    "explorez les innovations technologiques",
+    "france says",
+    "french accessories",
+    "french e",
+    "gift ideas to bring to",
+    "gift ideas trending now",
+    "good deals on amazon",
+    "habitat et jardin",
+    "handmade decor items",
+    "handmade products for home decor"
+  ],
+  "season": "winter",
+  "total_queries": 24,
+  "total_results_chars": 61297
+}
