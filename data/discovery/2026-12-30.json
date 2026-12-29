@@ -25,7 +25,8 @@
         "trend": 82,
         "gap": 55,
         "profit": 62,
-        "final": 68
+        "final": 68,
+        "recommendation": "buy"
       },
       "recommendation": "buy"
     },
@@ -49,7 +50,8 @@
         "trend": 70,
         "gap": 65,
         "profit": 85,
-        "final": 72
+        "final": 72,
+        "recommendation": "buy"
       },
       "recommendation": "buy"
     },
@@ -73,7 +75,8 @@
         "trend": 75,
         "gap": 60,
         "profit": 65,
-        "final": 68
+        "final": 68,
+        "recommendation": "buy"
       },
       "recommendation": "buy"
     },
@@ -97,7 +100,8 @@
         "trend": 78,
         "gap": 60,
         "profit": 70,
-        "final": 73
+        "final": 73,
+        "recommendation": "buy"
       },
       "recommendation": "buy"
     },
@@ -121,7 +125,8 @@
         "trend": 60,
         "gap": 55,
         "profit": 68,
-        "final": 62
+        "final": 62,
+        "recommendation": "watch"
       },
       "recommendation": "watch"
     }
