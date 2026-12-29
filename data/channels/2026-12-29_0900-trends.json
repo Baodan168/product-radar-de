@@ -1,0 +1,227 @@
+{
+  "category_scores": {
+    "kitchen": 75,
+    "seasonal": 40,
+    "car": 50,
+    "crafts": 100,
+    "beauty": 15,
+    "storage": 45,
+    "lighting": 15,
+    "pets": 60,
+    "travel": 10,
+    "phone": 30,
+    "eco": 80,
+    "garden": 35,
+    "cleaning": 10,
+    "sports": 15,
+    "office": 35,
+    "home decor": 10,
+    "bedding": 10,
+    "bathroom": 15,
+    "baby": 5
+  },
+  "category_evidence": {
+    "kitchen": [
+      "gadget",
+      "cooking",
+      "cup",
+      "kitchen"
+    ],
+    "seasonal": [
+      "gift",
+      "christmas"
+    ],
+    "car": [
+      "car"
+    ],
+    "crafts": [
+      "tape",
+      "stickers",
+      "art"
+    ],
+    "beauty": [
+      "makeup",
+      "skincare"
+    ],
+    "storage": [
+      "basket",
+      "box"
+    ],
+    "lighting": [
+      "led",
+      "light"
+    ],
+    "pets": [
+      "cat",
+      "pet"
+    ],
+    "travel": [
+      "travel"
+    ],
+    "phone": [
+      "phone"
+    ],
+    "eco": [
+      "eco"
+    ],
+    "garden": [
+      "outdoor",
+      "garden"
+    ],
+    "cleaning": [
+      "cleaning"
+    ],
+    "sports": [
+      "sport"
+    ],
+    "office": [
+      "pen"
+    ],
+    "home decor": [
+      "decor"
+    ],
+    "bedding": [
+      "blanket",
+      "cushion"
+    ],
+    "bathroom": [
+      "towel",
+      "toilet"
+    ],
+    "baby": [
+      "baby"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "kitchen": 3,
+      "seasonal": 1,
+      "car": 2,
+      "crafts": 4,
+      "beauty": 3,
+      "storage": 1,
+      "lighting": 1,
+      "pets": 1,
+      "travel": 1,
+      "phone": 1
+    },
+    "dealabs": {
+      "storage": 1,
+      "crafts": 3,
+      "eco": 2,
+      "car": 1,
+      "kitchen": 2,
+      "garden": 1,
+      "cleaning": 1,
+      "sports": 1,
+      "travel": 1
+    },
+    "temu": {
+      "sports": 2,
+      "crafts": 3,
+      "office": 1,
+      "pets": 1,
+      "kitchen": 1,
+      "car": 1,
+      "storage": 1,
+      "eco": 1
+    },
+    "etsy": {
+      "pets": 1,
+      "crafts": 3,
+      "home decor": 1,
+      "eco": 1,
+      "seasonal": 1
+    },
+    "youtube": {
+      "kitchen": 3,
+      "eco": 2,
+      "office": 2,
+      "pets": 1,
+      "crafts": 1,
+      "garden": 1,
+      "car": 1,
+      "bedding": 2
+    },
+    "google_trends": {
+      "kitchen": 1,
+      "car": 2,
+      "crafts": 2,
+      "phone": 1,
+      "eco": 3,
+      "storage": 1,
+      "pets": 2,
+      "seasonal": 1,
+      "garden": 1,
+      "home decor": 1
+    },
+    "reddit": {
+      "pets": 2,
+      "eco": 1,
+      "kitchen": 1,
+      "bathroom": 3,
+      "office": 1,
+      "crafts": 2,
+      "cleaning": 1,
+      "baby": 1,
+      "seasonal": 1
+    },
+    "market_intel": {
+      "kitchen": 1,
+      "storage": 2,
+      "crafts": 2,
+      "phone": 1,
+      "eco": 3,
+      "garden": 1,
+      "pets": 1,
+      "lighting": 2
+    }
+  },
+  "cross_validated": {
+    "kitchen": 7,
+    "seasonal": 4,
+    "car": 5,
+    "crafts": 8,
+    "storage": 5,
+    "pets": 7,
+    "phone": 3,
+    "eco": 7,
+    "garden": 4,
+    "office": 3
+  },
+  "demand_keywords": [
+    "accessoire tendance indispensable",
+    "accessoires chaussures",
+    "accessoires et d",
+    "achats utiles",
+    "acheter toutes les cat",
+    "add to",
+    "amazon",
+    "amazon presence in",
+    "amazon vs",
+    "basket fell",
+    "best selling trends",
+    "bijoux et",
+    "bonnes affaires sur amazon",
+    "bons plans",
+    "bouillotte rechargeable",
+    "cadeau tendance populaire",
+    "cannot be offered free of charge",
+    "changer la vie",
+    "clothes to wear in winter",
+    "couverture chauffante",
+    "des coupons",
+    "explorez les innovations technologiques",
+    "fait main d",
+    "france says",
+    "french accessories",
+    "french e",
+    "gift ideas to bring to",
+    "gift ideas trending now",
+    "handmade decor items",
+    "handmade products for home decor"
+  ],
+  "season": "winter",
+  "total_queries": 24,
+  "total_results_chars": 62790
+}
