@@ -1,0 +1,226 @@
+{
+  "scan_date": "2026-12-30",
+  "scan_time": "15:30",
+  "scan_ts": "2026-12-30_1530",
+  "stats": {
+    "total_scanned": 11,
+    "passed": 0,
+    "sources": [
+      "amazon",
+      "amazon_de",
+      "keyword",
+      "tiktok"
+    ]
+  },
+  "products": [
+    {
+      "asin": "B0DP1VG1DZ",
+      "name": "Oral-B iO Aufsteckbürsten Ultimative Reinigung, Schwarz, 10 Stück | Original Zahnbürstenaufsatz für Elektrische Zahnbürs",
+      "price": 33.61,
+      "reviews": 19494,
+      "rating": 4.5,
+      "rank": 1,
+      "category": "Bathroom",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "19494 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0DP1VG1DZ",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81S8kj3Ws8L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0976WGLD4",
+      "name": "Oral-B iO Aufsteckbürsten Ultimative Reinigung, Schwarz, 4 Stück | Original Zahnbürstenaufsatz für Elektrische Zahnbürst",
+      "price": 15.12,
+      "reviews": 2304,
+      "rating": 4.7,
+      "rank": 2,
+      "category": "Bathroom",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "2304 Bewertungen, 4.7★",
+      "amazon_url": "https://www.amazon.de/dp/B0976WGLD4",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71igoyutG0L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0FNLX5HL2",
+      "name": "Oral-B iO Aufsteckbürsten Sanfte Reinigung, Schwarz, 10 Stück | Original Zahnbürstenaufsatz für Elektrische Zahnbürste, ",
+      "price": 40.22,
+      "reviews": 3402,
+      "rating": 4.6,
+      "rank": 3,
+      "category": "Bathroom",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "3402 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0FNLX5HL2",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81G-2xxpXYL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0DCFYVR1Z",
+      "name": "PHILIPS OneBlade 360 Face & Body - elektrischer Rasierer, Trimmer & Bodygroomer, 3x 360 Klingen, 4x Trimmaufsätze (1/2/3",
+      "price": 29.4,
+      "reviews": 5854,
+      "rating": 3.0,
+      "rank": 4,
+      "category": "Bathroom",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "5854 Bewertungen, 3.0★",
+      "amazon_url": "https://www.amazon.de/dp/B0DCFYVR1Z",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/813Qt+8Fg6L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSP4F2H1",
+      "name": "valeaf Weihnachtsbaum Anzucht Set I tolle Geschenk-Idee, Wichtelgeschenke Weihnachten, Nikolausgeschenke und Garten Gesc",
+      "price": 690.0,
+      "reviews": 728,
+      "rating": 4.1,
+      "rank": 1,
+      "category": "Garden",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "728 Bewertungen, 4.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0HSP4F2H1",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/91wa23BPNGL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HM23CP1Q",
+      "name": "FLAMECHANGER Anzündwolle 5kg (400 Stück) Anzünder Holzwolle | Wachs Kaminanzünder, Grillanzünder, Schnellzündende Anzünd",
+      "price": 2899.0,
+      "reviews": 37,
+      "rating": 4.4,
+      "rank": 2,
+      "category": "Garden",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "37 Bewertungen, 4.4★",
+      "amazon_url": "https://www.amazon.de/dp/B0HM23CP1Q",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71wwCMvq6+L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HK84BS7S",
+      "name": "naturetrend Neemöl Spray für Pflanzen 1000 ml – Sofort sprühfertige Pflanzenpflege mit kaltgepresstem Neemöl – für Zimme",
+      "price": 1199.0,
+      "reviews": 50,
+      "rating": 4.3,
+      "rank": 3,
+      "category": "Garden",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "50 Bewertungen, 4.3★",
+      "amazon_url": "https://www.amazon.de/dp/B0HK84BS7S",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61WDoSsF0-L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HHJNYK1D",
+      "name": "COMPO SANA Indoor Blumenerde Trauermücken Nein Danke, Zimmerpflanzen, 7,5 L | Ohne Grünkompost und organischen Dünger, m",
+      "price": 989.0,
+      "reviews": 12,
+      "rating": 3.8,
+      "rank": 4,
+      "category": "Garden",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "12 Bewertungen, 3.8★",
+      "amazon_url": "https://www.amazon.de/dp/B0HHJNYK1D",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/71yCSW-71tL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HSSSFGWS",
+      "name": "NewHabitat Buffettisch Kunststoff Schwarz – Gartentisch & Biertisch | Klapptisch klappbar & faltbar für Garten, Festival",
+      "price": 5990.0,
+      "reviews": 76,
+      "rating": 4.6,
+      "rank": 5,
+      "category": "Garden",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "76 Bewertungen, 4.6★",
+      "amazon_url": "https://www.amazon.de/dp/B0HSSSFGWS",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/81K0vsYp9dL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HJN2ZZ65",
+      "name": "Seltene Wüstenrose – Perfekt für sonnige Blumenständer oder als Geschenkpflanze; besticht durch einen einzigartigen Wuch",
+      "price": 1269.0,
+      "reviews": 20,
+      "rating": 3.1,
+      "rank": 6,
+      "category": "Garden",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "20 Bewertungen, 3.1★",
+      "amazon_url": "https://www.amazon.de/dp/B0HJN2ZZ65",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61ZZM17jEuL._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    },
+    {
+      "asin": "B0HHG9F6KM",
+      "name": "IFLO® Krokusse Mix Blumenzwiebeln 50 Stück – lebende Krokus-Zwiebeln, Größe 5/+, winterhart, mehrjährig, bunte Frühlings",
+      "price": 1495.0,
+      "reviews": 25,
+      "rating": 4.5,
+      "rank": 7,
+      "category": "Garden",
+      "channel": "new_releases",
+      "channel_name": "Amazon新品榜",
+      "review_info": "25 Bewertungen, 4.5★",
+      "amazon_url": "https://www.amazon.de/dp/B0HHG9F6KM",
+      "image_url": "https://images-eu.ssl-images-amazon.com/images/I/61h7OaVjL4L._AC_UL300_SR300,200_.jpg",
+      "currency": "EUR",
+      "platform": "Amazon-DE",
+      "sources": [
+        "AmazonDE新品"
+      ]
+    }
+  ]
+}
