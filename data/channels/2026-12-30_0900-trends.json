@@ -1,0 +1,234 @@
+{
+  "category_scores": {
+    "car": 58,
+    "lighting": 39,
+    "pets": 86,
+    "seasonal": 29,
+    "crafts": 100,
+    "beauty": 24,
+    "kitchen": 67,
+    "office": 58,
+    "travel": 5,
+    "phone": 29,
+    "eco": 58,
+    "sports": 39,
+    "storage": 39,
+    "home decor": 5,
+    "bathroom": 14,
+    "cleaning": 10,
+    "bedding": 10,
+    "garden": 10
+  },
+  "category_evidence": {
+    "car": [
+      "organiser",
+      "car",
+      "vehicle"
+    ],
+    "lighting": [
+      "led",
+      "light"
+    ],
+    "pets": [
+      "cat",
+      "pet",
+      "collar"
+    ],
+    "seasonal": [
+      "christmas",
+      "gift"
+    ],
+    "crafts": [
+      "art",
+      "stickers",
+      "tape"
+    ],
+    "beauty": [
+      "hair",
+      "organiser",
+      "skincare",
+      "makeup"
+    ],
+    "kitchen": [
+      "gadget",
+      "kitchen",
+      "cup",
+      "mug",
+      "organiser"
+    ],
+    "office": [
+      "organiser",
+      "pen"
+    ],
+    "travel": [
+      "travel"
+    ],
+    "phone": [
+      "phone"
+    ],
+    "eco": [
+      "eco"
+    ],
+    "sports": [
+      "sport",
+      "resistance"
+    ],
+    "storage": [
+      "basket",
+      "box",
+      "organiser"
+    ],
+    "home decor": [
+      "decor"
+    ],
+    "bathroom": [
+      "bathroom",
+      "bath",
+      "toilet"
+    ],
+    "cleaning": [
+      "cleaning",
+      "cleaner"
+    ],
+    "bedding": [
+      "throw",
+      "blanket"
+    ],
+    "garden": [
+      "plant",
+      "garden"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "car": 3,
+      "lighting": 2,
+      "pets": 3,
+      "seasonal": 1,
+      "crafts": 4,
+      "beauty": 4,
+      "kitchen": 2,
+      "office": 1,
+      "travel": 1,
+      "phone": 1,
+      "eco": 1
+    },
+    "dealabs": {
+      "crafts": 3,
+      "pets": 1,
+      "kitchen": 1,
+      "car": 2,
+      "lighting": 1,
+      "sports": 1
+    },
+    "temu": {
+      "car": 1,
+      "office": 2,
+      "pets": 2,
+      "sports": 1,
+      "crafts": 2,
+      "kitchen": 1,
+      "storage": 1,
+      "eco": 1
+    },
+    "etsy": {
+      "kitchen": 2,
+      "office": 1,
+      "crafts": 4,
+      "pets": 1,
+      "home decor": 1,
+      "eco": 1,
+      "seasonal": 1
+    },
+    "youtube": {
+      "storage": 1,
+      "crafts": 2,
+      "kitchen": 2,
+      "office": 2,
+      "pets": 1,
+      "bathroom": 2,
+      "cleaning": 1,
+      "bedding": 2
+    },
+    "google_trends": {
+      "kitchen": 2,
+      "car": 3,
+      "office": 2,
+      "pets": 3,
+      "crafts": 1,
+      "phone": 1,
+      "eco": 3,
+      "seasonal": 1,
+      "storage": 1,
+      "beauty": 1
+    },
+    "reddit": {
+      "pets": 2,
+      "eco": 1,
+      "kitchen": 1,
+      "bathroom": 1,
+      "crafts": 2,
+      "cleaning": 1,
+      "sports": 1
+    },
+    "market_intel": {
+      "storage": 2,
+      "pets": 2,
+      "sports": 2,
+      "crafts": 3,
+      "phone": 1,
+      "garden": 2,
+      "eco": 2,
+      "office": 1,
+      "lighting": 1
+    }
+  },
+  "cross_validated": {
+    "car": 4,
+    "lighting": 3,
+    "pets": 8,
+    "seasonal": 3,
+    "crafts": 8,
+    "kitchen": 7,
+    "office": 6,
+    "phone": 3,
+    "eco": 6,
+    "sports": 4,
+    "storage": 4
+  },
+  "demand_keywords": [
+    "accessoire tendance indispensable",
+    "accessoires chaussures",
+    "accessoires et d",
+    "achats utiles",
+    "acheter toutes les cat",
+    "add to",
+    "aller aux",
+    "any overlooked discounts from common",
+    "best selling trends",
+    "bijoux et",
+    "bon plan",
+    "bonnes affaires sur amazon",
+    "bons plans",
+    "cadeau tendance populaire",
+    "changer la vie",
+    "clothes to wear in winter",
+    "code promo",
+    "codes promo",
+    "consumer trends in e",
+    "des bijoux personnalis",
+    "des coupons",
+    "ecommerce in",
+    "fait main d",
+    "french e",
+    "gift ideas trending now",
+    "habitat et jardin",
+    "handmade products for home decor",
+    "hiver automne",
+    "how is",
+    "jardinage en"
+  ],
+  "season": "winter",
+  "total_queries": 24,
+  "total_results_chars": 62225
+}
