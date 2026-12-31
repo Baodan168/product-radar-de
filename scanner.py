@@ -163,7 +163,7 @@ def calc_profit(price_eur, category="general"):
     commission = price_eur * comm_rate
     ads = price_eur * c["ad_rate"]
     returns = price_eur * c["return_rate"]
-    sourcing = c.get("sourcing_cost", 0.80)
+    sourcing = c["sourcing_cost"]
 
     total_cost = vat + commission + fba + ads + returns + sourcing
     net_profit = price_eur - total_cost
