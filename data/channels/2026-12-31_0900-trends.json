@@ -1,0 +1,348 @@
+{
+  "category_scores": {
+    "kitchen": 86,
+    "garden": 53,
+    "bathroom": 39,
+    "cleaning": 6,
+    "car": 56,
+    "office": 68,
+    "storage": 56,
+    "lighting": 80,
+    "pets": 100,
+    "crafts": 100,
+    "bedding": 41,
+    "travel": 33,
+    "phone": 91,
+    "beauty": 56,
+    "baby": 47,
+    "eco": 74,
+    "seasonal": 68,
+    "sports": 47,
+    "home decor": 47,
+    "kitchen_gadgets": 30
+  },
+  "category_evidence": {
+    "kitchen": [
+      "cup",
+      "gadget",
+      "kitchen",
+      "mug"
+    ],
+    "garden": [
+      "outdoor",
+      "garden",
+      "grill",
+      "patio",
+      "plant",
+      "solar"
+    ],
+    "bathroom": [
+      "toilet",
+      "soap",
+      "towel",
+      "shower"
+    ],
+    "cleaning": [
+      "brush",
+      "vacuum"
+    ],
+    "car": [
+      "vehicle",
+      "car",
+      "automotive"
+    ],
+    "office": [
+      "mouse",
+      "stationery",
+      "pen",
+      "laptop",
+      "notebook",
+      "desk",
+      "office"
+    ],
+    "storage": [
+      "box",
+      "shelf",
+      "basket",
+      "storage",
+      "container"
+    ],
+    "lighting": [
+      "fairy",
+      "strip",
+      "lamp",
+      "led",
+      "light",
+      "night light"
+    ],
+    "pets": [
+      "grooming",
+      "collar",
+      "cat",
+      "toy",
+      "bed",
+      "dog",
+      "pet"
+    ],
+    "crafts": [
+      "brush",
+      "paint",
+      "tape",
+      "stickers",
+      "art",
+      "craft"
+    ],
+    "bedding": [
+      "blanket",
+      "cushion",
+      "throw",
+      "sheet"
+    ],
+    "travel": [
+      "luggage",
+      "travel",
+      "toiletry"
+    ],
+    "phone": [
+      "case",
+      "holder",
+      "earbuds",
+      "charger",
+      "stand",
+      "cable",
+      "phone",
+      "ring light"
+    ],
+    "beauty": [
+      "brush",
+      "hair",
+      "makeup",
+      "nail",
+      "skincare"
+    ],
+    "baby": [
+      "nursery",
+      "child",
+      "baby",
+      "kids"
+    ],
+    "eco": [
+      "reusable",
+      "eco",
+      "sustainable",
+      "bamboo",
+      "organic"
+    ],
+    "seasonal": [
+      "christmas",
+      "easter",
+      "birthday",
+      "gift"
+    ],
+    "sports": [
+      "sport",
+      "yoga",
+      "water bottle",
+      "fitness"
+    ],
+    "home decor": [
+      "frame",
+      "decor",
+      "clock",
+      "candle",
+      "wall art"
+    ],
+    "kitchen_gadgets": [
+      "kitchen gadget",
+      "timer",
+      "slicer"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "kitchen": 5,
+      "garden": 2,
+      "bathroom": 2,
+      "cleaning": 2,
+      "car": 2,
+      "office": 2,
+      "storage": 4,
+      "lighting": 3,
+      "pets": 5,
+      "crafts": 3,
+      "bedding": 2,
+      "travel": 3,
+      "phone": 5,
+      "beauty": 7,
+      "baby": 2,
+      "eco": 2,
+      "seasonal": 2
+    },
+    "dealabs": {
+      "storage": 1,
+      "crafts": 3,
+      "pets": 1,
+      "phone": 2,
+      "kitchen": 1,
+      "car": 2,
+      "lighting": 1,
+      "sports": 1
+    },
+    "temu": {
+      "car": 2,
+      "office": 4,
+      "kitchen": 5,
+      "garden": 4,
+      "bathroom": 1,
+      "storage": 2,
+      "lighting": 2,
+      "pets": 5,
+      "sports": 1,
+      "crafts": 3,
+      "phone": 5,
+      "home decor": 2,
+      "baby": 1,
+      "eco": 2,
+      "seasonal": 1
+    },
+    "etsy": {
+      "crafts": 7,
+      "pets": 5,
+      "home decor": 5,
+      "eco": 4,
+      "kitchen": 2,
+      "garden": 1,
+      "bathroom": 3,
+      "car": 1,
+      "office": 2,
+      "storage": 2,
+      "lighting": 1,
+      "sports": 1,
+      "bedding": 1,
+      "travel": 2,
+      "phone": 3,
+      "beauty": 3,
+      "baby": 4,
+      "seasonal": 4
+    },
+    "youtube": {
+      "kitchen": 4,
+      "eco": 5,
+      "garden": 2,
+      "car": 3,
+      "office": 2,
+      "storage": 2,
+      "lighting": 3,
+      "pets": 4,
+      "sports": 2,
+      "crafts": 2,
+      "phone": 4,
+      "beauty": 1,
+      "baby": 3,
+      "kitchen_gadgets": 3,
+      "seasonal": 4,
+      "bedding": 2
+    },
+    "google_trends": {
+      "kitchen": 3,
+      "car": 2,
+      "pets": 6,
+      "crafts": 4,
+      "phone": 4,
+      "eco": 4,
+      "garden": 2,
+      "bathroom": 1,
+      "office": 2,
+      "storage": 3,
+      "lighting": 4,
+      "sports": 2,
+      "bedding": 1,
+      "travel": 1,
+      "beauty": 1,
+      "home decor": 2,
+      "baby": 1,
+      "kitchen_gadgets": 1,
+      "seasonal": 2
+    },
+    "reddit": {
+      "pets": 3,
+      "crafts": 3,
+      "kitchen": 1,
+      "office": 1,
+      "car": 1,
+      "seasonal": 1
+    },
+    "market_intel": {
+      "kitchen": 3,
+      "bathroom": 1,
+      "car": 1,
+      "office": 5,
+      "lighting": 3,
+      "pets": 5,
+      "sports": 4,
+      "crafts": 5,
+      "bedding": 1,
+      "phone": 3,
+      "beauty": 2,
+      "kitchen_gadgets": 1,
+      "eco": 3,
+      "garden": 2
+    }
+  },
+  "cross_validated": {
+    "kitchen": 8,
+    "garden": 6,
+    "bathroom": 5,
+    "car": 8,
+    "office": 7,
+    "storage": 6,
+    "lighting": 7,
+    "pets": 8,
+    "crafts": 8,
+    "bedding": 5,
+    "travel": 3,
+    "phone": 7,
+    "beauty": 5,
+    "baby": 5,
+    "eco": 6,
+    "seasonal": 6,
+    "sports": 6,
+    "home decor": 3,
+    "kitchen_gadgets": 3
+  },
+  "demand_keywords": [
+    "abonnements et essais gratuits",
+    "accessoires de coiffure",
+    "accessoires de t",
+    "accessoires et d",
+    "accident",
+    "add to",
+    "affordable fashion",
+    "amazon coupons",
+    "amazon presence in",
+    "are tiny handbags about to",
+    "art mural",
+    "articles de papeterie",
+    "autres produits",
+    "available on",
+    "best selling trends",
+    "best way to get good",
+    "bijoux personnalis",
+    "biographie d",
+    "bon plan",
+    "bonnes affaires sur amazon",
+    "bons plans",
+    "cadeau original pour maman",
+    "cadeau personnalis",
+    "cadeau pour elle",
+    "cadeau pour maman",
+    "cadeaux les plus vendus sur",
+    "cahier de vacances de la",
+    "cela pourrait",
+    "cette croissance est tir",
+    "changer la vie"
+  ],
+  "season": "winter",
+  "total_queries": 24,
+  "total_results_chars": 233521
+}
