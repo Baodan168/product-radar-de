@@ -2,6 +2,7 @@
 """
 Festival Planner — 从 uk-festival-planner 提取数据，集成到选品平台
 """
+from pathlib import Path as _UserPath
 
 import html as htmlmod
 import json
@@ -71,7 +72,7 @@ def _current_season_key() -> str:
 # 节日 Tab 全空的页面，把上一份好数据覆盖掉。加两级仓库内的回退。
 FESTIVAL_SOURCES = [
     BASE / 'data' / 'de_festivals_data.js',             # 德国专属节日数据（最高优先级，2026-10-23 DE 化）
-    Path('/home/lee/uk-festival-planner/index.html'),   # 原始项目（若在本机）
+    Path(str(_UserPath.home() / 'uk-festival-planner/index.html')),   # 原始项目（若在本机）
     BASE / 'data' / 'festivals_data.js',                # 仓库内回退副本
     BASE / 'output' / 'data' / 'festivals.js',          # 上次生成的产物（纯 JSON）
 ]
